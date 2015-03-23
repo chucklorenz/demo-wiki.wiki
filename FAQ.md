@@ -1,0 +1,2 @@
+###What's the difference between Adapt Origin and Adapt Builder?
+The Adapt authoring tool hasn't been released yet. While in development, it has been known by different names; but they both refer to the same thing: the Adapt authoring tool.
