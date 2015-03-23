@@ -4,7 +4,8 @@
 3. [Open a command prompt with administrator's rights](Just-Enough-Command-Line-for-Installing).
 4. Run the command:  
 ``$ setx /M PATH "path\to\ffmpeg\bin;%PATH%"``  
-Be sure to alter the command so that ``path\to`` reflects the folder path from your root to ``ffmpeg\bin``. 
+Be sure to alter the command so that ``path\to`` reflects the folder path from your root to ``ffmpeg\bin``.  
+([Here's another explanation with pictures.](http://www.wikihow.com/Install-FFmpeg-on-Windows))
 
 ##<a name="mac"></a>Installing FFmpeg in OS X
 
