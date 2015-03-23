@@ -1,3 +1,5 @@
+.markdown-body table {border: 0, none, #FFFFFF;}
+
 **This is your friend.**  
 It goes by various names: terminal, command line, bash, shell, PowerShell; and looks a little different in each operating system.
 
