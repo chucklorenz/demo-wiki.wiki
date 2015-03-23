@@ -1,9 +1,9 @@
-Getting Started
+**Getting Started**
 * [Install](Home)
 
-Plugins
+**Plugins**
 * Sample Layout
 
-Resources
+**Resources**
 * Just Enough Command Line for Installing
 * Installing FFmpeg
