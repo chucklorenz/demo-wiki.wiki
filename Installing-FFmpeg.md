@@ -17,4 +17,3 @@ Here are a couple of links to instructions:
     $ sudo apt-get update  
     $ sudo apt-get install ffmpeg  
     $ sudo apt-get install frei0r-plugins  
-(ref https://community.adaptlearning.org/mod/forum/discuss.php?d=602)
