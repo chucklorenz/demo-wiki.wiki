@@ -1,7 +1,7 @@
 **This is your friend.**  
 It goes by various names: terminal, command line, bash, shell, PowerShell; and looks a little different in each operating system.
 
-<table border="0">
+<table border-style="none">
 <tr>
 <td border="0">
 <img src="./images/cmd_basic.jpg" alt="Window’s Command Prompt">
@@ -42,12 +42,12 @@ Open the Applications folder and then the Utilities folder. Click on Terminal.ap
 </tr>
 <tr>
 <td border="0">
-<img src="./images/windows_search.jpg" alt="">
+<img src="./images/windows_search.jpg" alt="Window's Search box">
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-<img src="./images/terminal_app.jpg" alt=""><br>
+<img src="./images/terminal_app.jpg" alt="icon for Mac's Terminal app" align="center"><br>
 Terminal.app
 </td>
 </tr>
