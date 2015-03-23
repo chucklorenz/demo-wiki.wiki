@@ -3,7 +3,15 @@ _(Describe what it does.)_
 
 _(Show some images.)_
 
-_(Provide essential metadata.)_
+_(Provide essential metadata.)_  
+Version number  
+Author / maintainer  
+Framework versions  
+Cross-platform coverage  
+Accessibility support / which standard  
+RTL support  
+
+(Bundled core components: Author - Adapt Core Team; RTL - yes; Accessibility - WAI AA )
 
 _(Provide boilerplate that directs the reader to the plugin's wiki for more information about functionality, JSON properties, etc.)_
 
