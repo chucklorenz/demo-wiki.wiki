@@ -11,7 +11,7 @@ The authoring tool and the Adapt framework depend on other software to run. We�
 We’ll download the code from its repository on GitHub.
 
 3. **<a href="#3">Run the install script.</a>**  
-The install script will use the prerequisite software you installed to find instructions within the project code. It will download more components and make a connections between all the pieces.
+The install script will use the prerequisite software you installed to find instructions within the project code. It will download more components and make connections between all the pieces.
 
 4. **<a href="#4">Run the application.</a>**  
  By this point we’ll have all the project pieces in place. In order to access the authoring tool, we need three things running: the database, a web server, and a browser. We’ll get these going, then log in to the authoring tool.
