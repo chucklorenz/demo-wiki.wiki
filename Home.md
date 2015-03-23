@@ -64,9 +64,9 @@ If npm is installed, a version number will be displayed. If not, you’ll need t
 ###Install FFmpeg
 *Using FFmpeg with the authoring tool is not required, but it will produce nice thumbnails for the images and video assets you upload to the tool.*
 
-[Installing FFmpeg in Windows](installing-ffmpeg.md).  
-[Installing FFmpeg in OS X](installing-ffmpeg.md).  
-[Installing FFmpeg in Ubuntu](installing-ffmpeg.md).  
+[Installing FFmpeg in Windows](installing-ffmpeg#win).  
+[Installing FFmpeg in OS X](installing-ffmpeg#mac).  
+[Installing FFmpeg in Ubuntu](installing-ffmpeg#ubu).  
 
 ###Install the Grunt and Adapt Command Line Tools
 *A command line interface (CLI) allows us to issue commands to a particular program using the command line of a terminal window. Grunt.js is used to build the course. The Adapt CLI is used for a variety of tasks.*
