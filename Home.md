@@ -98,7 +98,7 @@ The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt
 `$ git clone https://github.com/adaptlearning/adapt_authoring.git`
 
     **Not using git:**  
-    Using your browser, go to the <a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring repository</a> on GitHub. <img src="images/download_zip_btn.jpg" align="right" /> Click the "Download ZIP" button located in the sidebar on the right.  Extract the downloaded compressed file. Move its contents to your newly created folder.
+    Using your browser, go to the <a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring repository</a> on GitHub. <img src="./wiki/images/download_zip_btn.jpg" align="right" /> Click the "Download ZIP" button located in the sidebar on the right.  Extract the downloaded compressed file. Move its contents to your newly created folder.
 
 ##<a name="3"></a>3. Run the Install Script
 
