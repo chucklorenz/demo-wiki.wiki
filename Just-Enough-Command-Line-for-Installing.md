@@ -4,12 +4,12 @@ It goes by various names: terminal, command line, bash, shell, PowerShell; and l
 <table border="0">
 <tr>
 <td border="0">
-<img src="./wiki/images/cmd_basic.jpg" alt="Window’s Command Prompt">
+<img src="./images/cmd_basic.jpg" alt="Window’s Command Prompt">
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-<img src="./wiki/images/terml_basic.jpg" alt="Mac OS X’s Terminal">
+<img src="./images/terml_basic.jpg" alt="Mac OS X’s Terminal">
 </td>
 </tr>
 <tr>
