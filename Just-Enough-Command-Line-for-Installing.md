@@ -75,7 +75,7 @@ The lowest line in the terminal displays the current working directory--the fold
 ###The Command Prompt
 Following the current working directory is a character that indicates where the command line begins. This is the command prompt. In Windows, it is the greater-than sign: `>`; in OS X and Linux, it is a dollar sign: `$`.
 
-Regardless of which operating system is being used, coding instructions *sometimes* indicate a command by preceding it with the dollar sign.  
+Regardless of which operating system is being used, coding instructions sometimes indicate a command by preceding it with the dollar sign.  
 `$ npm install -g grunt-cli`  
 The dollar sign is not typed as part of the command.  
 <table border="0">
