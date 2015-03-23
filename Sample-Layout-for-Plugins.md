@@ -2,14 +2,15 @@ _(Describe what it does.)_
 **Hot Graphic** is a component that enables a user to click on hot spots over an image and display a detailed popup that includes an image with text.
 
 _(Show some images.)_
+[[.images/cmd.npm|float|align=right]]
 
 _(Provide essential metadata.)_  
 Version number  
-Author / maintainer  
 Framework versions  
-Cross-platform coverage  
+Author / maintainer  
 Accessibility support / which standard  
 RTL support  
+Cross-platform coverage  
 
 (Bundled core components: Author - Adapt Core Team; RTL - yes; Accessibility - WAI AA )
 
