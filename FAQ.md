@@ -3,9 +3,11 @@ The Adapt framework contains in its code all the functionality needed to constru
 
 The Adapt authoring tool cannot function without the framework. When the tool is installed, the framework is installed with it. So why was the authoring tool developed? Since the framework has no graphic user interface, it can be a little intimidating to use. The authoring tool tries to bridge the gap between users who are comfortable working with command lines and the precision required by JSON and all that and users who are more confident when they are supported by an interface with text fields, menu selections, and buttons. These kinds of interfaces can really cut down on the number of errors.  
 
-So courses can be built in either, but doing so in the stand-alone framework requires a little more technical prowess.
+So courses can be built in either, but doing so in the stand-alone framework requires a little more technical prowess.  
+
 -----------------------------
-####<a name="aoab"></a>What's the difference between Adapt Origin and Adapt Builder?
+
+####<a name="aoab"></a>What's the difference between Adapt Origin and Adapt Builder?  
 The Adapt authoring tool hasn't been released yet. While in development, it has been known by different names; but they both refer to the same thing: the Adapt authoring tool.
 -----------------------------
 ####<a name="cetp"></a>What's the difference between a component, an extension, a theme, a menu, and a plugin?  
