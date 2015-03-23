@@ -8,7 +8,7 @@ Be sure to alter the command so that ``path\to`` reflects the folder path from y
 (<a href="http://www.wikihow.com/Install-FFmpeg-on-Windows" target="_blank">Here's another explanation with pictures.</a>)
 
 ##<a name="mac"></a>Installing FFmpeg in OS X  
-Here is a link to instructions:
+Here is a link to instructions:  
 <a href="http://sangatpedas.com/20140218/installing-ffmpeg-osx-mavericks/" target="_blank">http://sangatpedas.com/20140218/installing-ffmpeg-osx-mavericks/</a>
 
 ##<a name="ubu"></a>Installing FFmpeg in Ubuntu
