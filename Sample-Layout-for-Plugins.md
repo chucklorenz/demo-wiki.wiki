@@ -1,1 +1,9 @@
-**Hot Graphic** component that enables a user to click on hot spots over an image and display a detailed popup that includes an image with text.
+_(Describe what it does.)_  
+**Hot Graphic** is a component that enables a user to click on hot spots over an image and display a detailed popup that includes an image with text.
+
+_(Show some images.)_
+
+_(Provide essential metadata.)_
+
+_(Provide boilerplate that directs the reader to the plugin's wiki for more information about functionality, JSON properties, etc.)_
+
