@@ -163,14 +163,14 @@ Use the keyboard's up and down arrows.
 If a program is installed, it typically has the ability to report its version number. If it is not installed, your computer will not recognize the commands.
 
 The following commands will return version numbers for key programs used by Adapt.  
-`$ git --version`  
-`$ node -v`  
-`$ nodist -v`  
-`$ nvm --version`  
-`$ npm -v`  
-`$ ffmpeg -version`  
-`$ grunt --version`  
-`$ adapt --version`
+`git --version`  
+`node -v`  
+`nodist -v`  
+`nvm --version`  
+`npm -v`  
+`ffmpeg -version`  
+`grunt --version`  
+`adapt --version`
 
 ----------------------------------
 
