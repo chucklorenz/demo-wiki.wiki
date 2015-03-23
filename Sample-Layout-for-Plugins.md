@@ -13,5 +13,5 @@ RTL support
 
 (Bundled core components: Author - Adapt Core Team; RTL - yes; Accessibility - WAI AA )
 
-_(Provide boilerplate that directs the reader to the plugin's wiki for more information about functionality, JSON properties, etc.)_
-
+_(Provide boilerplate that directs the reader to the plugin's wiki for more information about functionality, JSON properties, etc.)_  
+Visit the wiki for more information about Hot Graphic's functionality and explanations of key properties. 
