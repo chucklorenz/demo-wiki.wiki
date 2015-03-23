@@ -106,7 +106,7 @@ The technique you use will depend on your version of Windows. This guide explain
 **In OS X:**  
 Open a terminal in the usual way.
 Begin your command with `sudo` followed by a space, as in the following example.  
-`sudo`  
+`sudo npm install -g grunt-cli`  
 If sudo does not work, check with your systems administrator.
 
 ----------------------------------
