@@ -1,4 +1,4 @@
-####<a name="afat"></a>What's the difference between the Adapt framework and the Adapt authoring tool?
+####<a name="afat"></a>What's the difference between the Adapt framework and the Adapt authoring tool?  
 The Adapt framework contains in its code all the functionality needed to construct a responsive e-learning course. It is not dependent on the authoring tool at all.  
 
 The Adapt authoring tool cannot function without the framework. When the tool is installed, the framework is installed with it. So why was the authoring tool developed? Since the framework has no graphic user interface, it can be a little intimidating to use. The authoring tool tries to bridge the gap between users who are comfortable working with command lines and the precision required by JSON and all that and users who are more confident when they are supported by an interface with text fields, menu selections, and buttons. These kinds of interfaces can really cut down on the number of errors.
