@@ -41,12 +41,12 @@ Open the Applications folder and then the Utilities folder. Click on Terminal.ap
 </tr>
 <tr>
 <td border="0">
-![Window Search box](./wiki/images/windows_search.jpg)
+<img src="./images/windows_search.jpg" alt="">
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-![Mac's Terminal](./wiki/images/terminal_app.jpg)<br>
+<img src="./images/terminal_app.jpg" alt=""><br>
 Terminal.app
 </td>
 </tr>
@@ -63,15 +63,12 @@ The lowest line in the terminal displays the current working directory--the fold
 <table border="0">
 <tr>
 <td border="0">
-![Command Prompt with current working  
-directory circled](./wiki/images/cmd_cwd.jpg)
+<img src="./images/cmd_cwd.jpg" alt="Command Prompt with current working directory circled">
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-![Terminal with current working directory circled]  
-(./
-wiki/images/terml_cwd.jpg)
+<img src="./images/terml_cwd.jpg" alt="Terminal with current working directory circled">
 </td>
 </tr>
 </table>
@@ -85,15 +82,12 @@ The dollar sign is not typed as part of the command.
 <table border="0">
 <tr>
 <td border="0">
-![Command Prompt with typed command]  
-(./wiki/images/cmd_npm.jpg)
+<img src="./images/cmd_npm.jpg" alt="Command Prompt with typed command">
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-![Terminal with with typed command]  
-(./wiki/images/terml_npm.jpg)
-</td>
+<img src="./images/terml_npm.jpg" alt="Terminal with with typed command">
 </tr>
 </table>
 
