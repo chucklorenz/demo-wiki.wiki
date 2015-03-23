@@ -52,12 +52,6 @@ Terminal.app
 </tr>
 </table>
 
-**In Windows:**  
-In the Search box, type Command Prompt, then in the list of results, double-click Command Prompt.
-
-**In OS X:**  
-Open the Applications folder and then the Utilities folder. Click on Terminal.app
-
 ###The Current Working Directory
 The lowest line in the terminal displays the current working directory--the folder that can be affected by any commands that are entered at the command line.
 <table border="0">
