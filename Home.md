@@ -35,12 +35,8 @@ The following is optional but makes life more enjoyable:
 
 **Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
-**Using git.** <a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates accessing software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>. Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  
-`git clone git://github.com/marcelklehr/nodist.git`  
-Such commands will not work if git is not installed. To check if git is already installed, [open a terminal window][cmd-line] and enter the following command.  
-`git --version`  
-If git is installed, a version number will be displayed.  
-You do not need to use git to download software from GitHub. You can use the "Download ZIP" button found on each GitHub repository page.
+###Install Git
+<a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates downloading software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>. Adapt source code and most of the code it depends on is hosted here on GitHub. 
 
 ###Install Node.js
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
