@@ -42,7 +42,7 @@ Adapt source code and most of the code it depends on is hosted here on GitHub. G
 
 To check if Git is already installed, [run the following command][cmd-line].  
 `git --version `   
-To install Git, <a href="http://git-scm.com" target="_blank">download it</a> and install following the <a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">instructions on Git's website</a>.
+To install Git, <a href="http://git-scm.com/downloads" target="_blank">download it</a> and install following the <a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">instructions on Git's website</a>.
 
 ###Install Node.js
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
