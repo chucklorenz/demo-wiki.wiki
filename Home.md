@@ -91,7 +91,7 @@ The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt
 > **Note:**
 > Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. The Develop branch is currently the default branch. That's the branch you want and will get using the `git clone` command below.
 
-Running the following command will create a folder named "adapt_authoring-develop" that will contain the project source code. Using the [command prompt, navigate to a folder][cmd-line] where you want this to be created. Then run the following command.  
+Running the following command will create a folder named "adapt_authoring" that will contain the project source code. Using the [command prompt, navigate to a folder][cmd-line] where you want this to be created. Then run the following command.  
 `git clone https://github.com/adaptlearning/adapt_authoring.git`
 
 ##<a name="3"></a>3. Run the Install Script
