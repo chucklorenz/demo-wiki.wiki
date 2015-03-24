@@ -56,7 +56,7 @@ It is likely that other versions will be acceptable in the future, but not today
 
 Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install and to load node v0.10.33.  
 
-If you prefer not to use a version manager, the [community wiki of Node.js](https://github.com/joyent/node/wiki/Community) provides [installation instructions for various operating systems](https://github.com/joyent/node/wiki/Installation) and [various package managers](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).
+If you prefer not to use a version manager, the <a href="https://github.com/joyent/node/wiki/Community" target="_blank">community wiki of Node.js</a> provides <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a> and <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">various package managers</a>.
 
 ###Verify npm is installed
 *The node package manager (npm) is used to download and install the stuff the authoring tool depends on. It comes with Node.js, so we simply want to make sure that nothing prevented it from installing.*
