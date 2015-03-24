@@ -24,13 +24,13 @@ ____________
 > Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing#check-version)
 
 The authoring tool will not run without the following:
+* git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
 * grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
 * adapt-cli <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
 
-The following are optional but make life more enjoyable:
-* git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
+The following is optional but makes life more enjoyable:
 * FFmpeg <a href="https://www.ffmpeg.org/index.html" target="_blank">www.ffmpeg.org/index.html</a>
 
 **Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
