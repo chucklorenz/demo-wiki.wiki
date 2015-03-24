@@ -36,7 +36,12 @@ The following is optional but makes life more enjoyable:
 **Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
 ###Install Git
-<a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates downloading software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>. Adapt source code and most of the code it depends on is hosted here on GitHub. 
+*<a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates downloading software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>.*  
+
+Adapt source code and most of the code it depends on is hosted here on GitHub. Git makes it easy download and update source code. The Adapt code will use it later during installation.  
+To check if Git is already installed, [run the following command][cmd-line].  
+`git -v `   
+To install Git, <a href="http://git-scm.com" target="_blank">download it</a> and install following the <a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">instructions on Git's website</a>.
 
 ###Install Node.js
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
