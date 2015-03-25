@@ -38,7 +38,19 @@ If you prefer not to use a version manager, the <a href="https://github.com/joye
 |adapt-cli  |<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>  |  |
 |adapt_authoring  |  |  |
 
-##1. Install Prerequisites
+##1. Install Prerequisites  
+
+For convenience...  
+`git --version`  
+`node -v`  
+`nodist -v`  
+`nvm --version`  
+`npm -v`  
+`ffmpeg -version`  
+`grunt --version`  
+`adapt --version`  
+
+
 ###Install FFmpeg
 *Using FFmpeg with the authoring tool is not required, but it will produce nice thumbnails for the images and video assets you upload to the tool.*
 
