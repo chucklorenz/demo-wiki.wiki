@@ -37,7 +37,7 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 ##Install Guides  
 | software |download  |installation  |
 |:---|:---|:---|
-|<a href="http://git-scm.com" target="_blank">git</a>|<a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>|<a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">installing</a>  |
+|<a href="http://git-scm.com" target="_blank">git</a>|<a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>|<a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">Getting Started: Installing Git</a>  |
 |<a href="http://nodejs.org/" target="_blank">Node.js</a>|  |<a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a>  |
 |<a href="https://github.com/marcelklehr/nodist" target="_blank">Nodist</a>|  |  |
 |<a href="https://github.com/creationix/nvm" target="_blank">NVM</a>|  |  |
