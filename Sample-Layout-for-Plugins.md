@@ -1,4 +1,4 @@
-[Proposed layout for README.md with link to wiki for more detailed information.]  
+[Proposed layout for README.md including link to wiki for more detailed information.]  
 
 #adapt-contrib-hotgraphic  
 
