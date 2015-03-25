@@ -47,6 +47,7 @@ For convenience...
 `nvm --version`  
 `npm -v`  
 `ffmpeg -version`  
+`mongod --version`  
 `grunt --version`  
 `adapt --version`  
 
