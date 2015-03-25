@@ -3,23 +3,16 @@ This is a version of install instructions contains only the essential details. [
 
 ##Installation Overview
 1. **<a href="#1">Install prerequisites.</a>**  
-The authoring tool and the Adapt framework depend on other software to run. We’ve got to make sure these are in place first.
 
 2. **<a href="#2">Clone the adapt_authoring project.</a>**  
-We’ll download the code from its repository on GitHub.
 
 3. **<a href="#3">Run the install script.</a>**  
-The install script will use the prerequisite software you installed to find instructions within the project code. It will download more components and make connections between all the pieces.
 
 4. **<a href="#4">Run the application.</a>**  
- By this point we’ll have all the project pieces in place. In order to access the authoring tool, we need three things running: the database, a web server, and a browser. We’ll get these going, then log in to the authoring tool.
 
 ____________
 
 ##<a name="1"></a>1. Install Prerequisites
-
-> **Tip:**
-> Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing#check-version)
 
 The authoring tool will not run without the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
@@ -31,23 +24,8 @@ The authoring tool will not run without the following:
 The following is optional but makes life more enjoyable:
 * FFmpeg <a href="https://www.ffmpeg.org/index.html" target="_blank">www.ffmpeg.org/index.html</a>
 
-**Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
-###Install Git
-*<a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates downloading software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>.*  
 
-Adapt source code and most of the code it depends on is hosted here on GitHub. Git makes it easy download and update source code. The Adapt code will use it later during installation.  
-
-To check if Git is already installed, [run the following command][cmd-line].  
-`git --version `   
-To install Git, <a href="http://git-scm.com/downloads" target="_blank">download it</a> and install following the <a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">instructions on Git's website</a>.
-
-###Install Node.js
-*[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
-
-[Open a terminal window.][cmd-line] Check if node is already installed by entering the following command.  
-`node -v `   
-If node is installed, a version number will be displayed. 
 
 **The node version required by the authoring tool is v0.10.33.**
 It is likely that other versions will be acceptable in the future, but not today. How to change your version of Node? Broadly speaking, you uninstall the current version [(from Windows](http://sixrevisions.com/web-development/installing-node-windows/);[ from OS X and Linux](http://blog.tunwinnaing.x10.mx/blog/2014/how-to-completely-uninstall-node-js-mac-os-x/)) and [install the required version](http://nodejs.org/dist/v0.10.33/). However, if you spend a few extra minutes to install a node version manager, we think you’ll be saving time and energy in the long run.
@@ -56,12 +34,6 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 
 If you prefer not to use a version manager, the <a href="https://github.com/joyent/node/wiki/Community" target="_blank">community wiki of Node.js</a> provides <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a> and <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">various package managers</a>.
 
-###Verify npm is installed
-*The node package manager (npm) is used to download and install the stuff the authoring tool depends on. It comes with Node.js, so we simply want to make sure that nothing prevented it from installing.*
-
-[Open a terminal window.][cmd-line] Check if npm is installed by entering the following command.  
-`npm -v`  
-If npm is installed, a version number will be displayed. If not, you’ll need to troubleshoot. Because npm is installed along with Node.js, it is likely that node did not install correctly. Consider reinstalling node.
 
 ###Install FFmpeg
 *Using FFmpeg with the authoring tool is not required, but it will produce nice thumbnails for the images and video assets you upload to the tool.*
@@ -71,7 +43,6 @@ If npm is installed, a version number will be displayed. If not, you’ll need t
 [Installing FFmpeg in Ubuntu](installing-ffmpeg#ubu).  
 
 ###Install the Grunt and Adapt Command Line Tools
-*A command line interface (CLI) allows us to issue commands to a particular program using the command line of a terminal window. Grunt.js is used to build the course. The Adapt CLI is used for a variety of tasks.*
 
 To install:  
 `npm install -g grunt-cli`  
@@ -79,19 +50,18 @@ To install:
 Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](Just-Enough-Command-Line-for-Installing#elev-perm). 
 
 ###Install MongoDB
-*When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
+*User profiles, course content, etc., is stored in MongoDB.* 
 
 <a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>  
 >**Tip:**  
 >System administrators might find <a href="" target="_blank">Robomongo</a> helpful. Adapt core developers have.
 
 ##<a name="2"></a>2. Clone the Adapt_Authoring Project
-
-The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt_authoring) on GitHub. You need a copy of it on your computer.   
+  
 > **Note:**
 > Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. The Develop branch is currently the default branch. That's the branch you want and will get using the `git clone` command below.
 
-Running the following command will create a folder named "adapt_authoring" that will contain the project source code. Using the [command prompt, navigate to a folder][cmd-line] where you want this to be created. Then run the following command.  
+ run the following command.  
 `git clone https://github.com/adaptlearning/adapt_authoring.git`
 
 ##<a name="3"></a>3. Run the Install Script
@@ -133,4 +103,3 @@ Press Enter.
 
 When the login page appears, enter the super user's e-mail address and password. 
 
-[cmd-line]: Just-Enough-Command-Line-for-Installing
