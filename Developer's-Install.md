@@ -5,17 +5,6 @@ This version of instructions contains only the essential details. [A more detail
 
 ____________
 
-
-
-
-**The node version required by the authoring tool is v0.10.33.**
-It is likely that other versions will be acceptable in the future, but not today. 
-
-Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install and to load node v0.10.33.  
-
-If you prefer not to use a version manager, the <a href="https://github.com/joyent/node/wiki/Community" target="_blank">community wiki of Node.js</a> provides <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a> and <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">various package managers</a>.
-
-
 ##1. Install Prerequisites  
 
 The authoring tool will not run without the following:
@@ -38,6 +27,12 @@ For your convenience...
 `mongod --version`  
 `grunt --version`  
 `adapt --version`  
+
+**The node version required by the authoring tool is v0.10.33.**
+It is likely that other versions will be acceptable in the future, but not today. 
+
+Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. 
+
 
 ##Install Guides  
 | software |download  |installation  |
