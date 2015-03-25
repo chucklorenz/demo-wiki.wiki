@@ -59,7 +59,7 @@ To install the Grunt and Adapt Command Lines globally:
 
 ##<a name="2"></a>2. Clone the Adapt_Authoring Project
   
-> **Note:**
+> **Note:**  
 > Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. The Develop branch is currently the default branch. That's the branch you want and will get using the `git clone` command below.
 
 `git clone https://github.com/adaptlearning/adapt_authoring.git`
