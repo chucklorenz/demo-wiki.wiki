@@ -2,8 +2,10 @@
 * [User's Install](Home)  
 * [Developer's Install](Developer's-Install)
 
-**Plugins**
-* [Sample Layout](Sample-Layout-for-Plugins)
+**Plugins**  
+&nbsp;&nbsp;**Components**  
+* [Hot Graphic](Sample-Layout-for-Plugins)  
+* MCQ  
 
 **Resources**
 * [FAQ](FAQ)
