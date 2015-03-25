@@ -10,7 +10,7 @@ When a user click on a hot spot within an image, a popup is displayed that consi
 <img src="./images/hotgraphic01.gif" alt="Window’s Command Prompt">
 
 **Version number:** 1.1.6  
-**Framework versions:** 1.0, 1.1  
+**Framework versions:** 1.1.1, 1.1.0, 1.0.0  
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
 **RTL support:** yes  
