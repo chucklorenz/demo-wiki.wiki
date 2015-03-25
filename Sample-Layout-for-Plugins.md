@@ -5,6 +5,8 @@
 **Hot Graphic** is a *content presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 When a user click on a hot spot within an image, a popup is displayed that consists of text with an image.
 
+[Visit the Hit Graphic Wiki](Sample Layout's Wiki Page) for more information about Hot Graphic's functionality and explanations of key properties. 
+
 <img src="./images/hotgraphic01.gif" alt="Window’s Command Prompt">
 
 *Version number:* 1.1.6  
@@ -13,5 +15,3 @@ When a user click on a hot spot within an image, a popup is displayed that consi
 *Accessibility support:* WAI AA   
 *RTL support:* yes  
 *Cross-platform coverage:*    
-
-[Visit the Hit Graphic Wiki](Sample Layout's Wiki Page) for more information about Hot Graphic's functionality and explanations of key properties. 
