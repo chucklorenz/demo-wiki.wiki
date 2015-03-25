@@ -51,20 +51,11 @@ For convenience...
 `grunt --version`  
 `adapt --version`  
 
+###Installing the Grunt and Adapt Command Line Tools
 
-###Install FFmpeg
-*Using FFmpeg with the authoring tool is not required, but it will produce nice thumbnails for the images and video assets you upload to the tool.*
-
-[Installing FFmpeg in Windows](installing-ffmpeg#win).  
-[Installing FFmpeg in OS X](installing-ffmpeg#mac).  
-[Installing FFmpeg in Ubuntu](installing-ffmpeg#ubu).  
-
-###Install the Grunt and Adapt Command Line Tools
-
-To install:  
+To install globally:  
 `npm install -g grunt-cli`  
 `npm install -g adapt-cli`  
-Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](Just-Enough-Command-Line-for-Installing#elev-perm). 
 
 ###Install MongoDB
 *User profiles, course content, etc., is stored in MongoDB.* 
