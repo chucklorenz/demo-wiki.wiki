@@ -1,9 +1,9 @@
 ##Introduction  
 The Adapt authoring tool is a node app that provides a user interface to the Adapt framework.  
-This is aversion of install instructions contains only the essential details. [A more detailed set of installation instructions is also provided.](Home)  
+
+This version of instructions contains only the essential details. [A more detailed set of installation instructions is also provided.](Home) If you need assistance troubleshooting, consult the Adapt community's <a href="" target="_blank">Technical Discussion Forum</a>.  
 
 ____________
-
 
 
 The authoring tool will not run without the following:
@@ -26,16 +26,16 @@ If you prefer not to use a version manager, the <a href="https://github.com/joye
 ##Install Guides  
 | software |download  |installation  |
 |:---|:---|:---|
-|git |  |  |
-|node  |  |  |
-|nodist  |  |  |
-|nvm  |  |  |
+|git |<a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>  |  |
+|<a href="http://nodejs.org/" target="_blank">Node.js</a>|  |<a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a>  |
+|<a href="https://github.com/marcelklehr/nodist" target="_blank">Nodist</a>|  |  |
+|<a href="https://github.com/creationix/nvm" target="_blank">NVM</a>|  |  |
 |npm  |  |  |
-|MongoDB  |  |  |
+|MongoDB  |  |<a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>  |
 |RoboMongo  |  |  |
 |FFmpeg  |  |  |
-|grunt-cli  |  |  |
-|adapt-cli  |  |  |
+|grunt-cli  |  |<a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>  |
+|adapt-cli  |<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>  |  |
 |adapt_authoring  |  |  |
 
 ##1. Install Prerequisites
@@ -106,4 +106,3 @@ If your server is listening on a different port, take note of it.
 Press Enter.
 
 When the login page appears, enter the super user's e-mail address and password. 
-
