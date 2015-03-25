@@ -1,18 +1,10 @@
-##Introduction
-This is a version of install instructions contains only the essential details. [A more detailed set of installation instructions is also provided.](Home)
-
-##Installation Overview
-1. **<a href="#1">Install prerequisites.</a>**  
-
-2. **<a href="#2">Clone the adapt_authoring project.</a>**  
-
-3. **<a href="#3">Run the install script.</a>**  
-
-4. **<a href="#4">Run the application.</a>**  
+##Introduction  
+The Adapt authoring tool is a node app that provides a user interface to the Adapt framework.  
+This is aversion of install instructions contains only the essential details. [A more detailed set of installation instructions is also provided.](Home)  
 
 ____________
 
-##<a name="1"></a>1. Install Prerequisites
+
 
 The authoring tool will not run without the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
@@ -21,20 +13,32 @@ The authoring tool will not run without the following:
 * adapt-cli <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
 
-The following is optional but makes life more enjoyable:
+The following is optional, but can be used to provide thumbnails for image and video assets:
 * FFmpeg <a href="https://www.ffmpeg.org/index.html" target="_blank">www.ffmpeg.org/index.html</a>
 
-
-
-
 **The node version required by the authoring tool is v0.10.33.**
-It is likely that other versions will be acceptable in the future, but not today. How to change your version of Node? Broadly speaking, you uninstall the current version [(from Windows](http://sixrevisions.com/web-development/installing-node-windows/);[ from OS X and Linux](http://blog.tunwinnaing.x10.mx/blog/2014/how-to-completely-uninstall-node-js-mac-os-x/)) and [install the required version](http://nodejs.org/dist/v0.10.33/). However, if you spend a few extra minutes to install a node version manager, we think you’ll be saving time and energy in the long run.
+It is likely that other versions will be acceptable in the future, but not today. 
 
 Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install and to load node v0.10.33.  
 
 If you prefer not to use a version manager, the <a href="https://github.com/joyent/node/wiki/Community" target="_blank">community wiki of Node.js</a> provides <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a> and <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">various package managers</a>.
 
+##Install Guides  
+| software |download  |installation  |
+|:---|:---|:---|
+|git |  |  |
+|node  |  |  |
+|nodist  |  |  |
+|nvm  |  |  |
+|npm  |  |  |
+|MongoDB  |  |  |
+|RoboMongo  |  |  |
+|FFmpeg  |  |  |
+|grunt-cli  |  |  |
+|adapt-cli  |  |  |
+|adapt_authoring  |  |  |
 
+##1. Install Prerequisites
 ###Install FFmpeg
 *Using FFmpeg with the authoring tool is not required, but it will produce nice thumbnails for the images and video assets you upload to the tool.*
 
