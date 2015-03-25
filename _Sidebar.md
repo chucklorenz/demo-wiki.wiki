@@ -1,5 +1,6 @@
 **Getting Started**
-* [Install](Home)
+* [User's Install](Home)  
+* [Developer's Install](Developer's-Install)
 
 **Plugins**
 * [Sample Layout](Sample-Layout-for-Plugins)
