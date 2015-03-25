@@ -169,6 +169,7 @@ The following commands will return version numbers for key programs used by Adap
 `nvm --version`  
 `npm -v`  
 `ffmpeg -version`  
+`mongod --version`  
 `grunt --version`  
 `adapt --version`
 
