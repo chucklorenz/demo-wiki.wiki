@@ -56,7 +56,7 @@ To install the Grunt and Adapt Command Lines globally:
 `npm install -g adapt-cli`  
   
 >**Tip:**  
->System administrators might find <a href="" target="_blank">Robomongo</a> helpful. Adapt core developers have.
+><a href="" target="_blank">Robomongo</a> is not required, but you might find it helpful.
 
 ##<a name="2"></a>2. Clone the Adapt_Authoring Project
   
