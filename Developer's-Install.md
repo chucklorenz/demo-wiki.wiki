@@ -31,7 +31,7 @@ If you prefer not to use a version manager, the <a href="https://github.com/joye
 |<a href="https://github.com/marcelklehr/nodist" target="_blank">Nodist</a>|  |  |
 |<a href="https://github.com/creationix/nvm" target="_blank">NVM</a>|  |  |
 |npm  |  |  |
-|MongoDB  |  |<a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>  |
+|MongoDB  |  |<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">installation guides</a>  |
 |RoboMongo  |  |  |
 |FFmpeg  |  |  |
 |grunt-cli  |  |<a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>  |
@@ -51,16 +51,10 @@ For convenience...
 `grunt --version`  
 `adapt --version`  
 
-###Installing the Grunt and Adapt Command Line Tools
-
-To install globally:  
+To install the Grunt and Adapt Command Lines globally:  
 `npm install -g grunt-cli`  
 `npm install -g adapt-cli`  
-
-###Install MongoDB
-*User profiles, course content, etc., is stored in MongoDB.* 
-
-<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>  
+  
 >**Tip:**  
 >System administrators might find <a href="" target="_blank">Robomongo</a> helpful. Adapt core developers have.
 
