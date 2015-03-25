@@ -75,7 +75,7 @@ The lowest line in the terminal displays the current working directory--the fold
 ###The Command Prompt
 Following the current working directory is a character that indicates where the command line begins. This is the command prompt. In Windows, it is the greater-than sign: `>`; in OS X and Linux, it is a dollar sign: `$`.
 
-Regardless of which operating system is being used, coding instructions will often (but not always!) indicate a command by preceding it with the dollar sign.  
+Regardless of which operating system is being used, coding instructions sometimes indicate a command by preceding it with the dollar sign.  
 `$ npm install -g grunt-cli`  
 The dollar sign is not typed as part of the command.  
 <table border="0">
@@ -106,8 +106,8 @@ The technique you use will depend on your version of Windows. This guide explain
 **In OS X:**  
 Open a terminal in the usual way.
 Begin your command with `sudo` followed by a space, as in the following example.  
-`$ sudo`  
-If sudo does not work, check with your systems administrator.
+`sudo npm install -g grunt-cli`  
+If sudo does not work, consult your systems administrator.
 
 ----------------------------------
 
@@ -129,18 +129,18 @@ Most often a command needs to be run within the folder that contains the file th
 ----------------------------------
 
 ###To list the contents (both files and folders) of the current working directory:
-`$ ls` (in OS X and Linux)  
-`> dir` (in Windows)
+`ls` (in OS X and Linux)  
+`dir` (in Windows)
 
 ----------------------------------
 
 ###To change to directory that is within the current working directory:
-`$ cd directory-name`
+`cd directory-name`
 
 ----------------------------------
 
 ###To change to subdirectory:
-`$ cd directory-name/subdirectory-name`
+`cd directory-name/subdirectory-name`
 
 ----------------------------------
 
@@ -163,14 +163,15 @@ Use the keyboard's up and down arrows.
 If a program is installed, it typically has the ability to report its version number. If it is not installed, your computer will not recognize the commands.
 
 The following commands will return version numbers for key programs used by Adapt.  
-`$ git --version`  
-`$ node -v`  
-`$ nodist -v`  
-`$ nvm --version`  
-`$ npm -v`  
-`$ ffmpeg -version`  
-`$ grunt --version`  
-`$ adapt --version`
+`git --version`  
+`node -v`  
+`nodist -v`  
+`nvm --version`  
+`npm -v`  
+`ffmpeg -version`  
+`mongod --version`  
+`grunt --version`  
+`adapt --version`
 
 ----------------------------------
 

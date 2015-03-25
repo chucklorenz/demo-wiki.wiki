@@ -11,7 +11,7 @@ The authoring tool and the Adapt framework depend on other software to run. We�
 We’ll download the code from its repository on GitHub.
 
 3. **<a href="#3">Run the install script.</a>**  
-The install script will use the prerequisite software you installed to find instructions within the project code. It will download more components and make a connections between all the pieces.
+The install script will use the prerequisite software you installed to find instructions within the project code. It will download more components and make connections between all the pieces.
 
 4. **<a href="#4">Run the application.</a>**  
  By this point we’ll have all the project pieces in place. In order to access the authoring tool, we need three things running: the database, a web server, and a browser. We’ll get these going, then log in to the authoring tool.
@@ -24,56 +24,60 @@ ____________
 > Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing#check-version)
 
 The authoring tool will not run without the following:
+* git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
 * grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
 * adapt-cli <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
 
-The following are optional but make life more enjoyable:
-* git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
+The following is optional but makes life more enjoyable:
 * FFmpeg <a href="https://www.ffmpeg.org/index.html" target="_blank">www.ffmpeg.org/index.html</a>
 
 **Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
-**Using git.** <a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates accessing software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>. Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  
-`$ git clone git://github.com/marcelklehr/nodist.git`  
-Such commands will not work if git is not installed. To check if git is already installed, [open a terminal window][cmd-line] and enter the following command.  
-`$ git --version`  
-If git is installed, a version number will be displayed.  
-You do not need to use git to download software from GitHub. You can use the "Download ZIP" button found on each GitHub repository page.
+###Install Git
+*<a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates downloading software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>.*  
+
+Adapt source code and most of the code it depends on is hosted here on GitHub. Git makes it easy download and update source code. The Adapt code will use it later during installation.  
+
+To check if Git is already installed, [run the following command][cmd-line].  
+`git --version `   
+To install Git, <a href="http://git-scm.com/downloads" target="_blank">download it</a> and install following the <a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">instructions on Git's website</a>.
 
 ###Install Node.js
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
 
 [Open a terminal window.][cmd-line] Check if node is already installed by entering the following command.  
-`$ node -v `   
+`node -v `   
 If node is installed, a version number will be displayed. 
 
 **The node version required by the authoring tool is v0.10.33.**
 It is likely that other versions will be acceptable in the future, but not today. How to change your version of Node? Broadly speaking, you uninstall the current version [(from Windows](http://sixrevisions.com/web-development/installing-node-windows/);[ from OS X and Linux](http://blog.tunwinnaing.x10.mx/blog/2014/how-to-completely-uninstall-node-js-mac-os-x/)) and [install the required version](http://nodejs.org/dist/v0.10.33/). However, if you spend a few extra minutes to install a node version manager, we think you’ll be saving time and energy in the long run.
 
-Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install and to load node v0.10.33.
+Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install and to load node v0.10.33.  
+
+If you prefer not to use a version manager, the <a href="https://github.com/joyent/node/wiki/Community" target="_blank">community wiki of Node.js</a> provides <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a> and <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">various package managers</a>.
 
 ###Verify npm is installed
 *The node package manager (npm) is used to download and install the stuff the authoring tool depends on. It comes with Node.js, so we simply want to make sure that nothing prevented it from installing.*
 
 [Open a terminal window.][cmd-line] Check if npm is installed by entering the following command.  
-`$ npm -v`  
+`npm -v`  
 If npm is installed, a version number will be displayed. If not, you’ll need to troubleshoot. Because npm is installed along with Node.js, it is likely that node did not install correctly. Consider reinstalling node.
 
 ###Install FFmpeg
 *Using FFmpeg with the authoring tool is not required, but it will produce nice thumbnails for the images and video assets you upload to the tool.*
 
-[Installing FFmpeg in Windows](installing-ffmpeg.md).  
-[Installing FFmpeg in OS X](installing-ffmpeg.md).  
-[Installing FFmpeg in Ubuntu](installing-ffmpeg.md).  
+[Installing FFmpeg in Windows](installing-ffmpeg#win).  
+[Installing FFmpeg in OS X](installing-ffmpeg#mac).  
+[Installing FFmpeg in Ubuntu](installing-ffmpeg#ubu).  
 
 ###Install the Grunt and Adapt Command Line Tools
 *A command line interface (CLI) allows us to issue commands to a particular program using the command line of a terminal window. Grunt.js is used to build the course. The Adapt CLI is used for a variety of tasks.*
 
 To install:  
-`$ npm install -g grunt-cli`  
-`$ npm install -g adapt-cli`  
+`npm install -g grunt-cli`  
+`npm install -g adapt-cli`  
 Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](Just-Enough-Command-Line-for-Installing#elev-perm). 
 
 ###Install MongoDB
@@ -87,25 +91,17 @@ Including the `-g` tells npm to install the CLI globally. That means you will be
 
 The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt_authoring) on GitHub. You need a copy of it on your computer.   
 > **Note:**
-> Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. You need to copy the Develop branch.
+> Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. The Develop branch is currently the default branch. That's the branch you want and will get using the `git clone` command below.
 
-1. Create a folder on your computer for the authoring tool. 
-
-2. Copy the adapt_authoring code to your newly created folder using one of the following methods:
-
-    **Using git:**  
-    Using the [command prompt, navigate to your newly created folder][cmd-line] in order to make it the current working directory. Then run the following command.  
-`$ git clone https://github.com/adaptlearning/adapt_authoring.git`
-
-    **Not using git:**  <img src="./wiki/images/download_zip_btn.jpg" align="right" />  
-    Using your browser, go to the <a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring repository</a> on GitHub.  Click the "Download ZIP" button located in the sidebar on the right.  Extract the downloaded compressed file. Move its contents to your newly created folder.
+Running the following command will create a folder named "adapt_authoring" that will contain the project source code. Using the [command prompt, navigate to a folder][cmd-line] where you want this to be created. Then run the following command.  
+`git clone https://github.com/adaptlearning/adapt_authoring.git`
 
 ##<a name="3"></a>3. Run the Install Script
 
 It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped.
 
 [Navigate to the folder][cmd-line] where you copied the adapt_authoring project and run the following command:  
-`$ npm install`  
+`npm install`  
 Be patient; it can take a few minutes to complete. If any error occurs, read the output. Determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="" target="_blank">Technical Discussion Forum</a>. If this script completes successfully, you get to run the install script. 
 
 The final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. The only input you are required to provide are an email address and password for the super user account. (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
@@ -116,7 +112,7 @@ The final script will help you configure the authoring tool. Most configuration 
 >In the future the authoring tool will be able to send notifications via e-mail. Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. Because this is not yet functioning, your responses have no impact. Accept the default of "none" for the SMTP service and leave the others blank.  
 
 [Run the following command.][cmd-line]  
-`$ node install`  
+`node install`  
 
 If all goes well, you'll receive the following message:  
 `Done, without errors.`  
@@ -127,7 +123,7 @@ And you'll be instructed to
 First you're going to start the web server that comes with Node; and then you're going to use a browser to access the authoring tool.
 
 1. [Run the following command.][cmd-line] 
-`$ node server`  
+`node server`  
 As the server starts, it will report in the terminal:  
 `Server started listening on port 5000`  
 If your server is listening on a different port, take note of it.
