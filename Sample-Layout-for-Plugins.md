@@ -3,7 +3,7 @@
 #adapt-contrib-hotgraphic  
 
 _(Describe what it does.)_  
-**Hot Graphic** is a *content presentation* component bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+**Hot Graphic** is a *content presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 It enables a user to click on hot spots over an image and display a detailed popup that includes an image with text.
 
 _(Show some images.)_
