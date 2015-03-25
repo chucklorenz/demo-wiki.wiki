@@ -7,14 +7,11 @@ When a user click on a hot spot within an image, a popup is displayed that consi
 
 <img src="./images/hotgraphic01.gif" alt="Window’s Command Prompt">
 
-_(Provide essential metadata.)_  
-Version number  
-Framework versions  
-Author / maintainer  
-Accessibility support / which standard  
-RTL support  
-Cross-platform coverage  
-
-(Bundled core components: Author - Adapt Core Team; RTL - yes; Accessibility - WAI AA )
+*Version number:* 1.1.6  
+*Framework versions:* 1.0, 1.1  
+*Author / maintainer:* Adapt Core Team  
+*Accessibility support:* WAI AA   
+*RTL support:* yes  
+*Cross-platform coverage:*    
 
 [Visit the Hit Graphic Wiki](Sample Layout's Wiki Page) for more information about Hot Graphic's functionality and explanations of key properties. 
