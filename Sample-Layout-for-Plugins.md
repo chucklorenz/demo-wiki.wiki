@@ -7,7 +7,7 @@ _(Describe what it does.)_
 It enables a user to click on hot spots over an image and display a detailed popup that includes an image with text.
 
 _(Show some images.)_
-<img src="./images/hotgraphic.gif" alt="Window’s Command Prompt">
+<img src="./images/hotgraphic01.gif" alt="Window’s Command Prompt">
 
 _(Provide essential metadata.)_  
 Version number  
