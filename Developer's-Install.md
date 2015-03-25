@@ -7,7 +7,7 @@ ____________
 
 ##1. Install Prerequisites  
 
-The authoring tool will not run without the following:
+The authoring tool requires the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
 * grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
