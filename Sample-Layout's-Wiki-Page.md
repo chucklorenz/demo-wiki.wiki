@@ -1,6 +1,9 @@
 #adapt-contrib-hotgraphic
 
-A contributed hot graphic component that enables a user to click on hot spots over an image and display a detailed popup that includes an image with text.
+**Hot Graphic** is a *content presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+When a user click on a hot spot within an image, a popup is displayed that consists of text with an image.
+
+When the viewport size changes to the smallest range (e.e.g, smart phone), this component behaves like Adapt's [Narrative component (adapt-contrib-narrative)](https://github.com/adaptlearning/adapt-contrib-narrative). All information remains available but is formatted as a narrative.
 
 ##Installation
 
@@ -125,7 +128,6 @@ When viewport size changes to the smallest range this component will behave like
 ##Browser spec
 
 This component has been tested to the standard Adapt browser specification.
-
 
 
 
