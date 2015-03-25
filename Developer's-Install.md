@@ -6,6 +6,18 @@ This version of instructions contains only the essential details. [A more detail
 ____________
 
 
+
+
+**The node version required by the authoring tool is v0.10.33.**
+It is likely that other versions will be acceptable in the future, but not today. 
+
+Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install and to load node v0.10.33.  
+
+If you prefer not to use a version manager, the <a href="https://github.com/joyent/node/wiki/Community" target="_blank">community wiki of Node.js</a> provides <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a> and <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">various package managers</a>.
+
+
+##1. Install Prerequisites  
+
 The authoring tool will not run without the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
@@ -16,12 +28,16 @@ The authoring tool will not run without the following:
 The following is optional, but can be used to provide thumbnails for image and video assets:
 * FFmpeg <a href="https://www.ffmpeg.org/index.html" target="_blank">www.ffmpeg.org/index.html</a>
 
-**The node version required by the authoring tool is v0.10.33.**
-It is likely that other versions will be acceptable in the future, but not today. 
-
-Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install and to load node v0.10.33.  
-
-If you prefer not to use a version manager, the <a href="https://github.com/joyent/node/wiki/Community" target="_blank">community wiki of Node.js</a> provides <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a> and <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">various package managers</a>.
+For your convenience...  
+`git --version`  
+`node -v`  
+`nodist -v`  
+`nvm --version`  
+`npm -v`  
+`ffmpeg -version`  
+`mongod --version`  
+`grunt --version`  
+`adapt --version`  
 
 ##Install Guides  
 | software |download  |installation  |
@@ -38,18 +54,6 @@ If you prefer not to use a version manager, the <a href="https://github.com/joye
 |adapt-cli  |<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>  |  |
 |adapt_authoring  |  |  |
 
-##1. Install Prerequisites  
-
-For convenience...  
-`git --version`  
-`node -v`  
-`nodist -v`  
-`nvm --version`  
-`npm -v`  
-`ffmpeg -version`  
-`mongod --version`  
-`grunt --version`  
-`adapt --version`  
 
 To install the Grunt and Adapt Command Lines globally:  
 `npm install -g grunt-cli`  
