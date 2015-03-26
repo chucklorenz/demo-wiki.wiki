@@ -41,14 +41,12 @@ The following is optional but makes life more enjoyable:
 Adapt source code and most of the code it depends on is hosted here on GitHub. Git makes it easy download and update source code. The Adapt code will use it later during installation.  
 
 To check if Git is already installed, [run the following command][cmd-line].  
-`git --version `   
+`git --version`   
 To install Git, <a href="http://git-scm.com/downloads" target="_blank">download it</a> and install following the <a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">instructions on Git's website</a>.  
 
 If you are installing Git for the first time, don't forget to configure it:  
-```
-git config --global user.name "Your Name"
-git config --global user.email "youremail@domain.com"
-```
+`git config --global user.name "Your Name"`
+`git config --global user.email "youremail@domain.com"`
 
 ###Install Node.js
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
