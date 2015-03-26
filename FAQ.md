@@ -25,4 +25,4 @@ The Adapt framework was designed to use a system of code modules. By encapsulati
 
 **Menus** are types of gateways into pages of content. They present options to the learner. Sometimes they reflect sections of a topic. Boxmenu comes bundled with the Adapt framework. As one might infer, it displays content options in a grid of boxes. 
 
-[[include:Test-Insert]]
+[[include:Test-Insert.md]]
