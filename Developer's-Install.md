@@ -47,7 +47,7 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 |<a href="http://robomongo.org/" target="_blank">Robomongo</a>|<a href="http://robomongo.org/" target="_blank">installation packages</a>|<a href="https://github.com/paralect/robomongo" target="_blank">GitHub</a>|
 |FFmpeg  |  |  |
 |grunt-cli  |  |<a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>  |
-|adapt-cli  |<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">download from GitHub</a>  |  |
+|<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">adapt-cli</a>|<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">download from GitHub</a>|<a href="https://github.com/adaptlearning/adapt-cli#installation" target="_blank">installation</a>|
 |<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring</a>|<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">download from GitHub</a>|  |
 
 
