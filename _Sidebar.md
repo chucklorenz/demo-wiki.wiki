@@ -6,7 +6,7 @@
 
 &nbsp;&nbsp;&nbsp;**Components**  
 * [Hot Graphic](Sample-Layout-for-Plugins)  
-* MCQ  
+* [Matching](adapt-contrib-matching)  
 
 **Resources**
 * [FAQ](FAQ)
