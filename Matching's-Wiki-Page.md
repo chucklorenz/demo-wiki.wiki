@@ -5,9 +5,9 @@ The learner chooses their answer/s from one or more drop-downs. Upon submission,
 
 ##Installation
 
-Matching is bundled with the [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring). Its installation is also a part of the typical [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) installation. 
+**Matching** is bundled with the [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring). Its installation is also a part of the typical [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) installation. 
 
-If Matching has been uninstalled from the Adapt framework, it may be reinstalled.
+If **Matching** has been uninstalled from the Adapt framework, it may be reinstalled.
 With the [Adapt Command Line Interface](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-matching`
 
@@ -30,7 +30,7 @@ If one or more answers are incorrect, the user may reset their submission, and t
 ##Settings overview
 
 
-Matching components are comprised of question ``text`` and one or more answer ``items``. Each answer item contains multiple ``options``, consisting of ``text`` and ``correct`` attributes.
+**Matching** components are comprised of question ``text`` and one or more answer ``items``. Each answer item contains multiple ``options``, consisting of ``text`` and ``correct`` attributes.
 
 For example JSON format, see [example.json](https://github.com/adaptlearning/adapt-contrib-matching/blob/master/example.json)
 
