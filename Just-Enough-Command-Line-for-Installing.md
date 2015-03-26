@@ -179,4 +179,4 @@ The following commands will return version numbers for key programs used by Adap
 
 ####There are many resources on the web that give more thorough explanations of terminal commands. Please access them. This short explanation is provided to make installation easier.
 
-[image2]: https://github.com/chucklorenz/demo-wiki/wiki/images/terml_npm.jpg "This is where the title goes" float align=right
+[image2]: https://github.com/chucklorenz/demo-wiki/wiki/images/terml_npm.jpg "This is where the title goes" align=right
