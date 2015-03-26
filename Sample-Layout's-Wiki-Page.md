@@ -7,7 +7,7 @@ When the viewport size changes to the smallest range (e.e.g, smart phone), this 
 
 ##Installation
 
-Hot Graphic is bundled with the Adapt framework. It will be installed as part of the framework whenever the Adapt framework is installed. Since the Adapt authoring tool is dependent on the Adapt framework, Hot Graphic is installed within the authoring tool.
+Hot Graphic is bundled with the [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring). Its installation is also a part of the typical [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) installation. 
 
 If Hot Graphic has been uninstalled from the Adapt framework, it may be reinstalled.
 With the [Adapt Command Line Interface](https://github.com/cajones/adapt-cli) installed, run the following from the command line:
