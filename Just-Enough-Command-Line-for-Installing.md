@@ -90,7 +90,7 @@ The dollar sign is not typed as part of the command.
 </tr>
 </table>
 
-![image2][]
+![][image2]
 
 ----------------------------------
 
