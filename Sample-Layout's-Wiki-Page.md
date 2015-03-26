@@ -13,8 +13,11 @@ If Hot Graphic has been uninstalled from the Adapt framework, it may be reinstal
 With the [Adapt Command Line Interface](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-hotgraphic`
 
-Alternatively, this component can also be installed by adding the following line of code to the adapt.json file before running `adapt install`:  
-`"adapt-contrib-hotgraphic": "*"`
+Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+`"adapt-contrib-hotgraphic": "*"`  
+Then running the command:  
+`adapt install`  
+(This second method will reinstall all plugins listed in adapt.json.)
 
 ###Usage
 
@@ -128,6 +131,5 @@ When viewport size changes to the smallest range this component will behave like
 ##Browser spec
 
 This component has been tested to the standard Adapt browser specification.
-
 
 
