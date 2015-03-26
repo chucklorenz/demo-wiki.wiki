@@ -7,7 +7,7 @@ When a learner clicks on a hot spot within the image, a popup is displayed that 
 
 [Visit the Hot Graphic Wiki](Sample Layout's Wiki Page) for more information about its functionality and for explanations of key properties. 
 
-<img src="./images/hotgraphic01.gif" alt="Window’s Command Prompt">
+<img src="./images/hotgraphic01.gif" alt="Hot Graphic in action">
 
 **Version number:** 1.1.6  
 **Framework versions:** 1.1.1, 1.1.0, 1.0.0  
