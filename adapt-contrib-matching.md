@@ -9,7 +9,7 @@ When a user clicks on a hot spot within the image, a popup is displayed that con
 
 <img src="./images/matching01.gif" alt="Matching in action">
 
-**Version number:** 1.1.6  
+**Version number:** 1.1.4  
 **Framework versions:** 1.1.1, 1.1.0, 1.0.0  
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
