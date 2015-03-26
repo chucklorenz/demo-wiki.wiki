@@ -71,7 +71,7 @@ It is essential that you verify that the MongoDB service has started and is runn
 Navigate to the folder where you cloned adapt_authoring and run the following command:  
 `npm install`  
 
-The following and final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. The only input you are required to provide are an email address and password for the super user account. (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
+The following and final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. **The only input you are required to provide are an email address and password for the super user account.** (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
 >**Note:**  
 >FFmpeg is not used by default. When the question "Will ffmpeg be used?" N for no will appear as the default. If FFmpeg is installed and you want to use it, type Y before pressing the Enter key.
 
@@ -96,4 +96,4 @@ If your server is listening on a different port, take note of it.
 2. Open a browser and in the address bar type:   
 `localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
 
-When the login page appears, enter the super user's e-mail address and password. 
+When the login page appears, **enter the super user's e-mail address and password.** 
