@@ -4,7 +4,7 @@
 
 **Plugins**  
 
-&nbsp;&nbsp;**Components**  
+&nbsp;&nbsp;&nbsp;**Components**  
 * [Hot Graphic](Sample-Layout-for-Plugins)  
 * MCQ  
 
