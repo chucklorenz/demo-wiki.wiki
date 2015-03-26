@@ -39,7 +39,7 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 |:---|:---|:---|
 |<a href="http://git-scm.com" target="_blank">git</a>|<a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>|<a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">Getting Started: Installing Git</a>|
 |<a href="http://nodejs.org/" target="_blank">Node.js</a>|<a href="http://nodejs.org/dist/v0.10.33/" target="_blank">v0.10.33</a>|<a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a>|
-|<a href="https://github.com/marcelklehr/nodist" target="_blank">Nodist</a>|<a href="https://github.com/marcelklehr/nodist" target="_blank">download</a>|<a href="https://github.com/marcelklehr/nodist#installation" target="_blank">installation</a>|
+|<a href="https://github.com/marcelklehr/nodist" target="_blank">Nodist</a>|<a href="https://github.com/marcelklehr/nodist" target="_blank">download from GitHub</a>|<a href="https://github.com/marcelklehr/nodist#installation" target="_blank">installation</a>|
 |<a href="https://github.com/creationix/nvm" target="_blank">NVM</a>|  |  |
 |npm  |  |  |
 |MongoDB  |  |<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">installation guides</a>  |
