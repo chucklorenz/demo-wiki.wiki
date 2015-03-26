@@ -5,13 +5,17 @@ The learner chooses their answer/s from one or more drop-downs. Upon submission,
 
 ##Installation
 
-First, be sure to install the [Adapt Command Line Interface](https://github.com/adaptlearning/adapt-cli), then from the command line run:-
+Matching is bundled with the [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring). Its installation is also a part of the typical [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) installation. 
 
-        adapt install adapt-contrib-matching
+If Matching has been uninstalled from the Adapt framework, it may be reinstalled.
+With the [Adapt Command Line Interface](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
+`adapt install adapt-contrib-matching`
 
-This component can also be installed by adding the component to the adapt.json file before running `adapt install`:
- 
-        "adapt-contrib-matching": "*"
+Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+`"adapt-contrib-matching": "*"`  
+Then running the command:  
+`adapt install`  
+(This second method will reinstall all plugins listed in adapt.json.)
 
 ##Usage
 
