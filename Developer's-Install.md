@@ -46,7 +46,7 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 |<a href="http://www.mongodb.org/" target="_blank">MongoDB</a>|<a href="http://www.mongodb.org/downloads?_ga=1.242755403.854231756.1427374809" target="_blank">download</a>|<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">installation guides</a>|
 |<a href="http://robomongo.org/" target="_blank">Robomongo</a>|<a href="http://robomongo.org/" target="_blank">installation packages</a>|<a href="https://github.com/paralect/robomongo" target="_blank">GitHub</a>|
 |FFmpeg  |  |  |
-|grunt-cli  |  |<a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>  |
+|<a href="http://gruntjs.com/" target="_blank">grunt-cli</a>|<a href="http://gruntjs.com/getting-started" target="_blank">download</a>|<a href="http://gruntjs.com/getting-started#installing-the-cli" target="_blank">installation</a>|
 |<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">adapt-cli</a>|<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">download from GitHub</a>|<a href="https://github.com/adaptlearning/adapt-cli#installation" target="_blank">installation</a>|
 |<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring</a>|<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">download from GitHub</a>|<a href="https://github.com/adaptlearning/adapt_authoring#installation" target="_blank">installation</a>|
 
