@@ -39,7 +39,7 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 | software |download  |installation  |
 |:---|:---|:---|
 |<a href="http://git-scm.com" target="_blank">git</a>|<a href="http://git-scm.com/downloads" target="_blank">downloads</a>|<a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">Getting Started: Installing Git</a>|
-|<a href="http://nodejs.org/" target="_blank">Node.js</a>|<a href="http://nodejs.org/dist/v0.10.33/" target="_blank">v0.10.33</a>|<a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a>|
+|<a href="http://nodejs.org/" target="_blank">Node.js</a>|<a href="http://nodejs.org/dist/v0.10.33/" target="_blank">v0.10.33</a>|<a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation on various operating systems</a>, <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">with package manager</a>|
 |<a href="https://github.com/marcelklehr/nodist" target="_blank">Nodist</a>|<a href="https://github.com/marcelklehr/nodist" target="_blank">download from GitHub</a>|<a href="https://github.com/marcelklehr/nodist#installation" target="_blank">installation</a>|
 |<a href="https://github.com/creationix/nvm" target="_blank">NVM</a>|<a href="https://github.com/creationix/nvm" target="_blank">download from GitHub</a>|<a href="https://github.com/creationix/nvm#installation" target="_blank">installation</a>|
 |<a href="https://www.npmjs.com/" target="_blank">npm</a>|bundled with Node.js|bundled with Node.js|
