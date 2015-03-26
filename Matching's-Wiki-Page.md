@@ -1,7 +1,7 @@
 #adapt-contrib-matching
 
-
-A question component that allows the learner to match the options to question stems.
+**Matching** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+The learner chooses their answer/s from one or more drop-downs. Upon submission, feedback is provided via the [tutor extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers.
 
 ##Installation
 
