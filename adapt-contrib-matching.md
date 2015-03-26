@@ -1,1 +1,17 @@
-ASa
+[Proposed layout for README.md including link to wiki for more detailed information.]  
+
+#adapt-contrib-matching  
+
+**Matching** is a *content presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+When a user clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+
+[Visit the Matching Wiki](Matching's Wiki Page) for more information about its functionality and for explanations of key properties. 
+
+<img src="./images/matching01.gif" alt="Matching in action">
+
+**Version number:** 1.1.6  
+**Framework versions:** 1.1.1, 1.1.0, 1.0.0  
+**Author / maintainer:** Adapt Core Team  
+**Accessibility support:** WAI AA   
+**RTL support:** yes  
+**Cross-platform coverage:**    
