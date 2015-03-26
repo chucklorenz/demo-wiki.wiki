@@ -7,14 +7,16 @@ When the viewport size changes to the smallest range (e.e.g, smart phone), this 
 
 ##Installation
 
+Hot Graphic is bundled with the Adapt framework. It will be installed as part of the framework whenever the Adapt framework is installed. Since the Adapt authoring tool is dependent on the Adapt framework, Hot Graphic is installed within the authoring tool.
 
-First, be sure to install the [Adapt Command Line Interface](https://github.com/cajones/adapt-cli), then from the command line run:-
+If Hot Graphic has been uninstalled from the Adapt framework, it may be reinstalled.
+With the [Adapt Command Line Interface](https://github.com/cajones/adapt-cli) installed, run the following from the command line:
 
-        adapt install adapt-contrib-hotgraphic
+`adapt install adapt-contrib-hotgraphic`
 
 This component can also be installed by adding the component to the adapt.json file before running `adapt install`:
 
-        "adapt-contrib-hotgraphic": "*"
+`"adapt-contrib-hotgraphic": "*"`
 
 ###Usage
 
