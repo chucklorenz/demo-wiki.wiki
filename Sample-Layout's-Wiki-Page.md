@@ -3,13 +3,13 @@
 **Hot Graphic** is a *content presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 When a user clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
 
-When the viewport size changes to the smallest range (e.e.g, smart phone), this component behaves like Adapt's [Narrative component (adapt-contrib-narrative)](https://github.com/adaptlearning/adapt-contrib-narrative). All information remains available but is formatted as a narrative.
+When the viewport size changes to the smallest range (e.e.g, smart phone), this component behaves like Adapt's [**Narrative** component (adapt-contrib-narrative)](https://github.com/adaptlearning/adapt-contrib-narrative). All information remains available but is formatted as **Narrative**.
 
 ##Installation
 
-Hot Graphic is bundled with the [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring). Its installation is also a part of the typical [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) installation. 
+**Hot Graphic** is bundled with the [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring). Its installation is also a part of the typical [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) installation. 
 
-If Hot Graphic has been uninstalled from the Adapt framework, it may be reinstalled.
+If **Hot Graphic** has been uninstalled from the Adapt framework, it may be reinstalled.
 With the [Adapt Command Line Interface](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-hotgraphic`
 
@@ -126,7 +126,7 @@ Enter the number of pixels this hot spot should be from the left border of the m
 
 ##Limitations
  
-When viewport size changes to the smallest range this component will behave like a narrative component. All information will be available but as a narrative rather than hot spots on a graphic.
+When viewport size changes to the smallest range this component will behave like the **Narrative** component. All information will be available but as a narrative rather than as hot spots on a graphic.
 
 ##Browser spec
 
