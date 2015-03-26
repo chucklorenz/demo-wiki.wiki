@@ -1,6 +1,8 @@
-###For Users  
-**Getting Started**
-* [User's Install](Home)  
+[](./images/5629464.jpg)
+
+###For Users
+* [Installation](Home)
+* [Creating a Course]()
 
 ###For Developers  
 * [Developer's Install](Developer's-Install) 
