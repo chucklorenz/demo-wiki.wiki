@@ -10,6 +10,7 @@ ____________
 The authoring tool requires the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
+* npm <a href="https://www.npmjs.com/" target="_blank">npmjs.com</a>
 * grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
 * adapt-cli <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
@@ -41,7 +42,7 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 |<a href="http://nodejs.org/" target="_blank">Node.js</a>|<a href="http://nodejs.org/dist/v0.10.33/" target="_blank">v0.10.33</a>|<a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a>|
 |<a href="https://github.com/marcelklehr/nodist" target="_blank">Nodist</a>|<a href="https://github.com/marcelklehr/nodist" target="_blank">download from GitHub</a>|<a href="https://github.com/marcelklehr/nodist#installation" target="_blank">installation</a>|
 |<a href="https://github.com/creationix/nvm" target="_blank">NVM</a>|<a href="https://github.com/creationix/nvm" target="_blank">download from GitHub</a>|<a href="https://github.com/creationix/nvm#installation" target="_blank">installation</a>|
-|npm  |  |  |
+|<a href="https://www.npmjs.com/" target="_blank">npm</a>|  |  |
 |MongoDB  |  |<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">installation guides</a>  |
 |<a href="http://robomongo.org/" target="_blank">Robomongo</a>|<a href="http://robomongo.org/" target="_blank">installation packages</a>|<a href="https://github.com/paralect/robomongo" target="_blank">GitHub</a>|
 |FFmpeg  |  |  |
