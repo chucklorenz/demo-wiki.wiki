@@ -2,22 +2,16 @@
 
 #adapt-contrib-hotgraphic  
 
-_(Describe what it does.)_  
 **Hot Graphic** is a *content presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It enables a user to click on hot spots over an image and display a detailed popup that includes an image with text.
+When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
 
-_(Show some images.)_
+[Visit the Hot Graphic Wiki](Sample Layout's Wiki Page) for more information about its functionality and for explanations of key properties. 
 
+<img src="./images/hotgraphic01.gif" alt="Hot Graphic in action">
 
-_(Provide essential metadata.)_  
-Version number  
-Framework versions  
-Author / maintainer  
-Accessibility support / which standard  
-RTL support  
-Cross-platform coverage  
-
-(Bundled core components: Author - Adapt Core Team; RTL - yes; Accessibility - WAI AA )
-
-_(Provide boilerplate that directs the reader to the plugin's wiki for more information about functionality, JSON properties, etc.)_  
-[Visit the wiki](Sample Layout's Wiki Page) for more information about Hot Graphic's functionality and explanations of key properties. 
+**Version number:** 1.1.6  
+**Framework versions:** 1.1.1, 1.1.0, 1.0.0  
+**Author / maintainer:** Adapt Core Team  
+**Accessibility support:** WAI AA   
+**RTL support:** yes  
+**Cross-platform coverage:**    

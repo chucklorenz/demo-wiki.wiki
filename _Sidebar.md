@@ -2,8 +2,11 @@
 * [User's Install](Home)  
 * [Developer's Install](Developer's-Install)
 
-**Plugins**
-* [Sample Layout](Sample-Layout-for-Plugins)
+**Plugins**  
+
+&nbsp;&nbsp;&nbsp;**Components**  
+* [Hot Graphic](Sample-Layout-for-Plugins)  
+* [Matching](adapt-contrib-matching)  
 
 **Resources**
 * [FAQ](FAQ)
