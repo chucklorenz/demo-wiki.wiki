@@ -1,3 +1,4 @@
+<img src="./images/5629464.jpg">
 ![Adapt logo](/chucklorenz/demo-wiki/wiki/images/5629464.jpg)
 [[images/5629464.jpg]]
 
