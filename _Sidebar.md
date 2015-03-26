@@ -1,4 +1,4 @@
-![Adapt logo](.wiki/images/5629464.jpg)
+![Adapt logo](https://github.com/chucklorenz/demo-wiki/wiki/images/5629464.jpg)
 
 ###For Users
 * [Installation](Home)
