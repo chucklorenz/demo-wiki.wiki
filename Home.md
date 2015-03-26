@@ -45,7 +45,7 @@ To check if Git is already installed, [run the following command][cmd-line].
 To install Git, <a href="http://git-scm.com/downloads" target="_blank">download it</a> and install following the <a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">instructions on Git's website</a>.  
 
 If you are installing Git for the first time, don't forget to configure it:  
-`git config --global user.name "Your Name"`
+`git config --global user.name "Your Name"`  
 `git config --global user.email "youremail@domain.com"`
 
 ###Install Node.js
