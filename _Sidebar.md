@@ -3,6 +3,7 @@
 * [Developer's Install](Developer's-Install)
 
 **Plugins**  
+
 &nbsp;&nbsp;**Components**  
 * [Hot Graphic](Sample-Layout-for-Plugins)  
 * MCQ  
