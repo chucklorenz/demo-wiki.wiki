@@ -88,13 +88,15 @@ And you'll be instructed to
 `Run the command 'node server' (or 'foreman start' if using heroku toolbelt) to start your instance.`  
 
 ##<a name="4"></a>4. Run the Application  
-1. Run the following command.  
+1. Verify MongoDB service is running.  
+
+2. Run the following command.  
 `node server`  
 As the server starts, it will report in the terminal:  
 `Server started listening on port 5000`  
 If your server is listening on a different port, take note of it.  
 
-2. Open a browser and in the address bar type:   
+3. Open a browser and in the address bar type:   
 `localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
 
 When the login page appears, **enter the super user's e-mail address and password.** 
