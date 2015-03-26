@@ -97,6 +97,6 @@ As the server starts, it will report in the terminal:
 If your server is listening on a different port, take note of it.  
 
 3. Open a browser and in the address bar type:   
-`localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
+`localhost:5000` (If your server is listening on a different port, substitute your port for 5000.)    
 
 When the login page appears, **enter the super user's e-mail address and password.** 
