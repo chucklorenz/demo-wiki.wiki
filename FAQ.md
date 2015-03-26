@@ -24,5 +24,3 @@ The Adapt framework was designed to use a system of code modules. By encapsulati
 **Themes** contain the "look and feel" that is applied to a course. They typically provide the fonts, icons, styles, and perhaps some images, that establish the graphic design of the course. A theme can be "tweaked" while loaded, so one theme can serve as the foundation for many different looks. Adapt's bundled theme is called Vanilla.
 
 **Menus** are types of gateways into pages of content. They present options to the learner. Sometimes they reflect sections of a topic. Boxmenu comes bundled with the Adapt framework. As one might infer, it displays content options in a grid of boxes. 
-
-[[include:Test-Insert.md]]
