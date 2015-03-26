@@ -98,7 +98,7 @@ Running the following command will create a folder named "adapt_authoring" that 
 
 ##<a name="3"></a>3. Run the Install Script
 
-It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped.
+It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped. (If you installed on Linux, the service should automatically start. OSX users may have to manually run mongod from a terminal. Windows users may have to start it manually; verify using the Services tab of the Task Manager.)
 
 [Navigate to the folder][cmd-line] where you copied the adapt_authoring project and run the following command:  
 `npm install`  
