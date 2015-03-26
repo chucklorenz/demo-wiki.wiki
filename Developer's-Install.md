@@ -48,7 +48,7 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 |FFmpeg  |  |  |
 |grunt-cli  |  |<a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>  |
 |adapt-cli  |<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>  |  |
-|adapt_authoring  |  |  |
+|<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring</a>|<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">GitHub</a>|  |
 
 
 To install the Grunt and Adapt Command Lines globally:  
