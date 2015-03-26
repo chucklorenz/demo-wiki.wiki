@@ -139,4 +139,9 @@ Press Enter.
 
 When the login page appears, enter the super user's e-mail address and password. 
 
+-----------------
+
+> **Tip:**  
+> You can run the <a href="#3">install script</a> again at anytime. However, while rerunning the install script, if you enter the same configuration values for the master tenant (the database connection), the master tenant will be recreated and you will lose existing data. This is occasionally desired, especially when you want to start again with a clean installation.
+
 [cmd-line]: Just-Enough-Command-Line-for-Installing
