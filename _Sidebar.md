@@ -1,4 +1,4 @@
-###For Users
+<span align=center>###For Users</span>
 * [Installation](Home)
 * [Creating a Course]()
 
