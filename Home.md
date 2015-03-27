@@ -20,7 +20,7 @@ ____________
 
 ##<a name="1"></a>1. Install Prerequisites
 
-> **Tip:**
+> **Tip:**  
 > Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing#check-version)
 
 The authoring tool will not run without the following:
