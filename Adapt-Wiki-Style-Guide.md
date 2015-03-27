@@ -1,0 +1,3 @@
+[This *Style Guide* is a draft. It is a work in progress. Perhaps in the future, some form of style guide may be adopted by the Adapt community.]
+
+It is not the intent of this style guide to address every situation encountered in writing a wiki. The intention is to bring a modicum of stylistic uniformity across wiki pages, making them easier to comprehend and easier for an open source community to write. 
