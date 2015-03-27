@@ -5,6 +5,47 @@
 * [Plugin Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager)
 * [FAQ](FAQ)
 
+**Plugins**
+&nbsp;&nbsp;&nbsp;**Presentation Components**
+* [Hot Graphic](Sample-Layout-for-Plugins)
+* Media
+* Narrative
+* Blank
+* Graphic
+* Text
+* Accordion
+*
+
+&nbsp;&nbsp;&nbsp;**Question Components**
+* [Matching](adapt-contrib-matching)
+* Slider
+* MCQ
+* GMCQ  
+* Text Input
+* Confidence Slider
+* Linked Confidence Slider
+
+
+
+&nbsp;&nbsp;&nbsp;**Extensions**
+* Page-Level Progress
+* Spoor
+* Trickle
+* Resources
+* Tutor
+* Glossary
+* Triggered
+* Assessment
+
+
+
+
+&nbsp;&nbsp;&nbsp;**Menus**
+* Box Menu
+
+&nbsp;&nbsp;&nbsp;**Themes**
+* Vanilla
+
 ----------------
 
 ###For Developers  
@@ -33,18 +74,10 @@
 * Plugin Manager
 * Sidebar
 
-
-**Plugins**  
-
-&nbsp;&nbsp;&nbsp;**Components**  
-* [Hot Graphic](Sample-Layout-for-Plugins)  
-* [Matching](adapt-contrib-matching)
-
-&nbsp;&nbsp;&nbsp;**Extensions**
-
-&nbsp;&nbsp;&nbsp;**Menus**
-
-&nbsp;&nbsp;&nbsp;**Themes**
+**Plugins**
+* Plugin Compatibility
+* Developer's Guide: Components
+* Developer's Guide: Themes
 
 ----------------
 
