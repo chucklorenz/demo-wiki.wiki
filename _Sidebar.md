@@ -1,6 +1,8 @@
 ###For Users
 * [Installation](Home)
-* [Creating a Course]()
+* [Creating a Course](https://github.com/adaptlearning/adapt_authoring/wiki/Creating-a-Course)
+* [Asset Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Asset-Manager)
+* [Plugin Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager)
 
 ----------------
 
