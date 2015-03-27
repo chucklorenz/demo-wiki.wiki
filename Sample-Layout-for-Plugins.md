@@ -1,4 +1,5 @@
-[Proposed layout for README.md including link to wiki for more detailed information.]  
+[Proposed layout for README.md including link to wiki for more detailed information.  
+Rejected 3/27/2015: Because README.md is downloaded with source code, it should retain information about installation, usage, and key properties.]  
 
 #adapt-contrib-hotgraphic  
 
