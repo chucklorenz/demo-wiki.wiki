@@ -14,12 +14,25 @@
 * Frontend Overview
 * The `lib` Folder
 * Application Module Architecture
+* Web Security Audit
 
 **API**
 * Core Events
+* Modal
 * Router
 * Scaffold
 * Sockets
+
+&nbsp;&nbsp;&nbsp;**Submodules**
+* Asset Manager
+* Context Menu
+* Global Menu
+* Location
+* Navigation
+* Notify
+* Plugin Manager
+* Sidebar
+
 
 **Plugins**  
 
