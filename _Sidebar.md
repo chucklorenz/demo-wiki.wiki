@@ -5,7 +5,7 @@
 * [Plugin Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager)
 * [FAQ](FAQ)
 
-**Plugins**
+**Plugins**  
 &nbsp;&nbsp;&nbsp;**Presentation Components**
 * [Hot Graphic](Sample-Layout-for-Plugins)
 * Media
