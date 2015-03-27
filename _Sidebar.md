@@ -7,42 +7,33 @@
 
 **Plugins**  
 &nbsp;&nbsp;&nbsp;**Presentation Components**
+* Accordion
+* Blank
+* Graphic
 * [Hot Graphic](Sample-Layout-for-Plugins)
 * Media
 * Narrative
-* Blank
-* Graphic
 * Text
-* Accordion  
 
 &nbsp;&nbsp;&nbsp;**Question Components**
+* GMCQ
+* MCQ
 * [Matching](adapt-contrib-matching)
 * Slider
-* MCQ
-* GMCQ  
 * Text Input
-* Confidence Slider
-* Linked Confidence Slider
-
-
 
 &nbsp;&nbsp;&nbsp;**Extensions**
+* Assessment
 * Page-Level Progress
+* Resources
 * Spoor
 * Trickle
-* Resources
 * Tutor
-* Glossary
-* Triggered
-* Assessment
 
-
-
-
-&nbsp;&nbsp;&nbsp;**Menus**
+&nbsp;&nbsp;&nbsp;**Menu**
 * Box Menu
 
-&nbsp;&nbsp;&nbsp;**Themes**
+&nbsp;&nbsp;&nbsp;**Theme**
 * Vanilla
 
 ----------------
