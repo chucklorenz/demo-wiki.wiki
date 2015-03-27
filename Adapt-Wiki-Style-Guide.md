@@ -2,6 +2,16 @@
 
 It is not the intent of this style guide to address every situation encountered in writing a wiki. The intention is to bring a modicum of stylistic uniformity across wiki pages, making them easier to comprehend and easier for an open source community to write. 
 
+**Audiences:**  
+* [**Adapt Framework:**](https://github.com/adaptlearning/adapt_framework/wiki)  
+  - the technical user: This is a person who is capable of using the command line; who has familiarity with GitHUb, web servers, JSON, HTML, and CSS; who understands broad concepts of web development even if it is not their forte. 
+  - the developer: This is a person whose technical skills exceed the technical user's in the areas of programming, testing, and the web stack.  
+  - *(A case may be made for non-technical users being capable of using the framework after it is installed. Their success is dependent upon the use of JSON and the grunt and adapt CLIs, etc. These are technical skills. Adapt has made the decision to provide the Adapt authoring_tool as an interface for the non-technical user. While some so-called "non-technical" users may benefit from information in the framework wiki, no specific effort will be made to address their needs through it.)* 
+* [**Adapt Authoring Tool:**](https://github.com/adaptlearning/adapt_authoring/wiki)  
+  - the non-technical user: This is a person who is capable of using the command line.  
+  - the technical user: This is a person who is capable of using the command line.  
+  - the developer: This is a person who is capable of using the command line.  
+
 **Code:**  
 * Code will be styled with a tick, a fenced code block, or syntax highlighting. 
 
