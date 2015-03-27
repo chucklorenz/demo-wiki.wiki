@@ -2,6 +2,8 @@
 * [Installation](Home)
 * [Creating a Course]()
 
+----------------
+
 ###For Developers  
 * [Developer's Install](Developer's-Install) 
 
