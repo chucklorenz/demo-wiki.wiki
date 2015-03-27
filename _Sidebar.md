@@ -7,13 +7,30 @@
 ----------------
 
 ###For Developers  
-* [Developer's Install](Developer's-Install) 
+* [Developer's Install](Developer's-Install)
+* The Node App
+* Backend Overview
+* Frontend Overview
+* The `lib` Folder
+* Application Module Architecture
+
+**API**
+* Core Events
+* Router
+* Scaffold
+* Sockets
 
 **Plugins**  
 
 &nbsp;&nbsp;&nbsp;**Components**  
 * [Hot Graphic](Sample-Layout-for-Plugins)  
-* [Matching](adapt-contrib-matching)  
+* [Matching](adapt-contrib-matching)
+
+&nbsp;&nbsp;&nbsp;**Extensions**
+
+&nbsp;&nbsp;&nbsp;**Menus**
+
+&nbsp;&nbsp;&nbsp;**Themes**  
 
 ----------------
 
