@@ -13,7 +13,7 @@ It is not the intent of this style guide to address every situation encountered 
   - **the developer:** This is a person whose technical skills exceed the technical user's in the areas of programming, testing, and the web stack. They have the skills to create and modify plugins or to contribute to the Adapt codebase with new code or testing. 
 
 **Code:**  
-* Code will be styled with a tick, a fenced code block, or syntax highlighting. 
+* Code will be styled with appropriate markdown that indicates code: a tick, a fenced code block, or syntax highlighting. 
 
 **Command Lines:**  
 * Code that is presented as command lines will not start with a prompt such as `$`. Including it complicates using the code via copying and pasting, since the `$` must be deleted.  
