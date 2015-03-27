@@ -3,6 +3,7 @@
 * [Creating a Course](https://github.com/adaptlearning/adapt_authoring/wiki/Creating-a-Course)
 * [Asset Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Asset-Manager)
 * [Plugin Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager)
+* [FAQ](FAQ)
 
 ----------------
 
@@ -30,7 +31,7 @@
 
 &nbsp;&nbsp;&nbsp;**Menus**
 
-&nbsp;&nbsp;&nbsp;**Themes**  
+&nbsp;&nbsp;&nbsp;**Themes**
 
 ----------------
 
