@@ -13,8 +13,7 @@
 * Blank
 * Graphic
 * Text
-* Accordion
-*
+* Accordion  
 
 &nbsp;&nbsp;&nbsp;**Question Components**
 * [Matching](adapt-contrib-matching)
