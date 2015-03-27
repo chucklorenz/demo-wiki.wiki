@@ -13,7 +13,9 @@
 * [Hot Graphic](Sample-Layout-for-Plugins)  
 * [Matching](adapt-contrib-matching)  
 
-**Resources**
+----------------
+
+###Resources
 * [FAQ](FAQ)
 * [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
 * [Installing FFmpeg](Installing-FFmpeg)
