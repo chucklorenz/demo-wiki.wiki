@@ -1,4 +1,4 @@
-<span align="center">For Users</span>
+<div align="center"><h3>For Users</h3></div>
 * [Installation](Home)
 * [Creating a Course]()
 
