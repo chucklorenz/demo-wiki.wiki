@@ -50,7 +50,7 @@ For Developers
 * Application Module Architecture
 * Web Security Audit
 
-**API**  
+###API  
 &nbsp;&nbsp;&nbsp;**Core**
 * Core Events
 * Modal
@@ -68,7 +68,7 @@ For Developers
 * Plugin Manager
 * Sidebar
 
-**Developing Plugins**
+###Developing Plugins
 * Plugin Compatibility
 * Developer's Guide: Components
 * Developer's Guide: Themes
