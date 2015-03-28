@@ -1,1 +1,0 @@
-This a dummy page created to host the sidebar navigation proposed for adapt_framework.
