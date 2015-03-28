@@ -51,7 +51,7 @@ For Developers
 * Web Security Audit
 
 **API**
-&nbsp;&nbsp;&nbsp;**Core**
+&nbsp;&nbsp;&nbsp;**Core**  
 * Core Events
 * Modal
 * Router
