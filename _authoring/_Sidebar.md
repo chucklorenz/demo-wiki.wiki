@@ -50,8 +50,8 @@ For Developers
 * Application Module Architecture
 * Web Security Audit
 
-**API**
-&nbsp;&nbsp;&nbsp;**Core**  
+**API**  
+&nbsp;&nbsp;&nbsp;**Core**
 * Core Events
 * Modal
 * Router
