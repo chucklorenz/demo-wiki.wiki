@@ -1,13 +1,13 @@
-##The Authoring Tool
+The Authoring Tool
 -------------------
-##Getting Started  
+###Getting Started
 * [Installation](Home)
 * [Creating a Course](https://github.com/adaptlearning/adapt_authoring/wiki/Creating-a-Course)
 * [Asset Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Asset-Manager)
 * [Plugin Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager)
 * [FAQ](FAQ)
 
-##Plugins
+###Plugins
 &nbsp;&nbsp;&nbsp;**Presentation Components**
 * Accordion
 * Blank
