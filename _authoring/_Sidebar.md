@@ -51,6 +51,7 @@ For Developers
 * Web Security Audit
 
 **API**
+&nbsp;&nbsp;&nbsp;**Core**
 * Core Events
 * Modal
 * Router
@@ -67,7 +68,7 @@ For Developers
 * Plugin Manager
 * Sidebar
 
-**Plugins**
+**Developing Plugins**
 * Plugin Compatibility
 * Developer's Guide: Components
 * Developer's Guide: Themes
