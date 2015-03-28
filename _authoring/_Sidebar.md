@@ -12,7 +12,7 @@ The Authoring Tool
 * Accordion
 * Blank
 * Graphic
-* [Hot Graphic](Sample-Layout-for-Plugins)
+* Hot Graphic
 * Media
 * Narrative
 * Text
@@ -20,7 +20,7 @@ The Authoring Tool
 &nbsp;&nbsp;&nbsp;**Question Components**
 * GMCQ
 * MCQ
-* [Matching](adapt-contrib-matching)
+* Matching
 * Slider
 * Text Input
 
@@ -50,7 +50,7 @@ For Developers
 * Application Module Architecture
 * Web Security Audit
 
-###API  
+###API
 &nbsp;&nbsp;&nbsp;**Core**
 * Core Events
 * Modal
