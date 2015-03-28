@@ -38,8 +38,8 @@
 * Core Model Attributes
 * Adapt Command Line Interface
 * Accessibility
-* Accessibility: Worked Example
-* Accessibility: Worked Example (patch 1)
-* Accessibility: Worked Example (patch 2)
+    * Accessibility: Worked Example
+    * Accessibility: Worked Example (patch 1)
+    * Accessibility: Worked Example (patch 2)
 * Adapt Framework RTL Support
 * Brainstorming of New Assessment Extension
