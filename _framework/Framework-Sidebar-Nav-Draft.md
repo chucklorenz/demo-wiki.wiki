@@ -6,6 +6,7 @@ Why use a custom sidebar?
 * The "Pages" list is an automated feature of the GitHub wiki and does not allow editing. The list is alphabetized and cannot be reordered. No headers can be introduced.
 * In a custom sidebar headers can be introduced, making it easier for the user to navigate information.
 * Grouping pages under headers in a custom sidebar makes it easier for writers/editors to bring focus to wiki information.
+* A custom sidebar can accommodate links to pages in wikis of other repositories (e.g., adapt_authoring can have links to adapt_framework and vice versa).
 
 What is under consideration:
 * the introduction a custom sidebar at this time
