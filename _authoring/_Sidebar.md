@@ -1,4 +1,6 @@
-#The Authoring Tool
+##The Authoring Tool
+-------------------
+##Getting Started  
 * [Installation](Home)
 * [Creating a Course](https://github.com/adaptlearning/adapt_authoring/wiki/Creating-a-Course)
 * [Asset Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Asset-Manager)
@@ -39,7 +41,7 @@
 ----------------
 
 For Developers
----------
+--------------
 * [Developer's Install](Developer's-Install)
 * The Node App
 * Backend Overview
