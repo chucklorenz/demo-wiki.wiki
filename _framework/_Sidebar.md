@@ -1,77 +1,45 @@
-###For Framework
-* [Installation](Home)
-* [Creating a Course](https://github.com/adaptlearning/adapt_authoring/wiki/Creating-a-Course)
-* [Asset Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Asset-Manager)
-* [Plugin Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager)
-* [FAQ](FAQ)
-
-**Plugins**  
-&nbsp;&nbsp;&nbsp;**Presentation Components**
-* Accordion
-* Blank
-* Graphic
-* [Hot Graphic](Sample-Layout-for-Plugins)
-* Media
-* Narrative
-* Text
-
-&nbsp;&nbsp;&nbsp;**Question Components**
-* GMCQ
-* MCQ
-* [Matching](adapt-contrib-matching)
-* Slider
-* Text Input
-
-&nbsp;&nbsp;&nbsp;**Extensions**
-* Assessment
-* Page-Level Progress
-* Resources
-* Spoor
-* Trickle
-* Tutor
-
-&nbsp;&nbsp;&nbsp;**Menu**
-* Box Menu
-
-&nbsp;&nbsp;&nbsp;**Theme**
-* Vanilla
+###Getting Started
+* Framework in Five Minutes
+* Getting Started
+* Manual Installation of the Adapt Framework
+* Setting up Your Development Environment
+* Adapt Command Line Interface
+* Common Issues
 
 ----------------
 
-###For Developers  
-* [Developer's Install](Developer's-Install)
-* The Node App
-* Backend Overview
-* Frontend Overview
-* The `lib` Folder
-* Application Module Architecture
+###Course Authoring
+* Creating Your First Course
+* Styling Your Course
+* Core Plugins in the Adapt Learning Framework
+* Deploying and Testing Your Adapt Course
+
+----------------
+
+###Framework Development
+* Contributing to the Adapt Framework
+* Git Flow
+* Adapt API
+* Adapt Command Line Interface
+* Core Events
+* Core Modal Attributes
+* Core Modules
 * Web Security Audit
 
-**API**
-* Core Events
-* Modal
-* Router
-* Scaffold
-* Sockets
-
-&nbsp;&nbsp;&nbsp;**Submodules**
-* Asset Manager
-* Context Menu
-* Global Menu
-* Location
-* Navigation
-* Notify
-* Plugin Manager
-* Sidebar
-
-**Plugins**
-* Plugin Compatibility
-* Developer's Guide: Components
-* Developer's Guide: Themes
-
 ----------------
 
-###Resources
-* [FAQ](FAQ)
-* [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
-* [Installing FFmpeg](Installing-FFmpeg)
+###Plugin Development
+* Plugins
+* Developing Plugins
+* Developer's Guide: Components
+* Developer's Guide: Theme
+* Registering a Plugin
+* Semantic Version Numbers
+* Core Model Attributes
+* Adapt Command Line Interface
+* Accessibility
+* Accessibility: Worked Example
+* Accessibility: Worked Example (patch 1)
+* Accessibility: Worked Example (patch 2)
+* Adapt Framework RTL Support
+* Brainstorming of New Assessment Extension
