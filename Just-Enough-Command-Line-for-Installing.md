@@ -4,7 +4,7 @@ It goes by various names: terminal, command line, bash, shell, PowerShell; and l
 <table border-style="none">
 <tr>
 <td border="0">
-<img src="./images/cmd_basic.jpg" alt="Window’s Command Prompt">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/cmd_basic.jpg" alt="Window’s Command Prompt">
 </td>
 <td border="0" width="10px">
 </td>
