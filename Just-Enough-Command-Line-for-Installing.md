@@ -6,7 +6,7 @@ It goes by various names: terminal, command line, bash, shell, PowerShell; and l
 <td border="0">
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/cmd_basic.jpg" alt="Window’s Command Prompt">
 </td>
-<td border="0" width="10px">
+<td border="0" width="5px">
 </td>
 <td border="0">
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/terml_basic.jpg" alt="Mac OS X’s Terminal">
@@ -16,7 +16,7 @@ It goes by various names: terminal, command line, bash, shell, PowerShell; and l
 <td border="0">
 Window’s Command Prompt
 </td>
-<td border="0" width="10px">
+<td border="0" width="5px">
 </td>
 <td border="0">
 Mac OS X’s Terminal
@@ -33,7 +33,7 @@ Mac OS X’s Terminal
 <strong>In Windows:</strong><br>
 In the Search box, type "Command Prompt", then in the list of results, double-click Command Prompt.
 </td>
-<td border="0" width="10px">
+<td border="0" width="5px">
 </td>
 <td border="0">
 <strong>In OS X:</strong><br>
@@ -44,7 +44,7 @@ Open the Applications folder and then the Utilities folder. Click on Terminal.ap
 <td border="0">
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/windows_search.jpg" alt="Window's Search box">
 </td>
-<td border="0" width="10px">
+<td border="0" width="5px">
 </td>
 <td border="0">
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/terminal_app.jpg" alt="icon for Mac's Terminal app" align="center"><br>
@@ -62,7 +62,7 @@ The lowest line in the terminal displays the current working directory--the fold
 <td border="0">
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/cmd_cwd.jpg" alt="Command Prompt with current working directory circled">
 </td>
-<td border="0" width="10px">
+<td border="0" width="5px">
 </td>
 <td border="0">
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/terml_cwd.jpg" alt="Terminal with current working directory circled">
@@ -83,7 +83,7 @@ The dollar sign is not typed as part of the command.
 <td border="0">
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/cmd_npm.jpg" alt="Command Prompt with typed command">
 </td>
-<td border="0" width="10px">
+<td border="0" width="5px">
 </td>
 <td border="0">
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/terml_npm.jpg" alt="Terminal with with typed command">
