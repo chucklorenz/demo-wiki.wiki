@@ -8,12 +8,11 @@ One task of the install script is to gather input for configuration variables. B
 
 -------------------------
 
-`This will install the Adapt builder. Would you like to continue? Y/n (Y)`    
-`Y/n` *displays the acceptable input. You may type either* `Y` *or* `y` *or* `N` *or* `n`.  
-`(Y)` *indicates that 'Y' is the default. To accept the default, do not type anything; simply press the Enter (or Return) key.*  
-
-*The framework is uninstalled with each installation.*
-The Adapt framework was not found. It will be installed.  
+|Script|Comment|
+|------|-------|
+|`This will install the Adapt builder. Would you like to continue? Y/n (Y)`|`Y/n` *displays the acceptable input. You may type either* `Y` *or* `y` *or* `N` *or* `n`. `(Y)` *indicates that 'Y' is the default. To accept the default, do not type anything; simply press the Enter (or Return) key.*  |
+|`The Adapt framework was not found. It will be installed.`|*The framework has not been installed yet. If you are rerunning the install script, the framework was uninstalled earlier to prepare for a clean install at this time.*|
+  
 Clone from github was successful.  
 Running npm install for the Adapt framework.  
 Completed the npm install.  
