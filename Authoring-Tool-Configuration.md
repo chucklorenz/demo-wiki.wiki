@@ -1,4 +1,9 @@
-This will install the Adapt builder. Would you like to continue?  
+During installation of the Adapt authoring tool, a script is executed by running the command 
+`node install`.  
+
+One task of the install script is to gather input for configuration variables. Below are the questions that you will encounter. They are formatted visually in a `monospace font`. Interlaced are some comments that might help you decide what your input will be. Such comments are formatted visually in *italics*.
+
+`This will install the Adapt builder. Would you like to continue? Y/n (Y)`    
 { name: 'Y/n', type: 'string', default: 'Y' }  
 
 *The framework is uninstalled with each installation.*
