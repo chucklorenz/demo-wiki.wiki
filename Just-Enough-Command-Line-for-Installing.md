@@ -9,7 +9,7 @@ It goes by various names: terminal, command line, bash, shell, PowerShell; and l
 <td border="0" width="10px">
 </td>
 <td border="0">
-<img src="./images/terml_basic.jpg" alt="Mac OS X’s Terminal">
+src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/terml_basic.jpg" alt="Mac OS X’s Terminal">
 </td>
 </tr>
 <tr>
@@ -42,12 +42,12 @@ Open the Applications folder and then the Utilities folder. Click on Terminal.ap
 </tr>
 <tr>
 <td border="0">
-<img src="./images/windows_search.jpg" alt="Window's Search box">
+src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/windows_search.jpg" alt="Window's Search box">
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-<img src="./images/terminal_app.jpg" alt="icon for Mac's Terminal app" align="center"><br>
+src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/terminal_app.jpg" alt="icon for Mac's Terminal app" align="center"><br>
 Terminal.app
 </td>
 </tr>
@@ -60,12 +60,12 @@ The lowest line in the terminal displays the current working directory--the fold
 <table border="0">
 <tr>
 <td border="0">
-<img src="./images/cmd_cwd.jpg" alt="Command Prompt with current working directory circled">
+src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/cmd_cwd.jpg" alt="Command Prompt with current working directory circled">
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-<img src="./images/terml_cwd.jpg" alt="Terminal with current working directory circled">
+src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/terml_cwd.jpg" alt="Terminal with current working directory circled">
 </td>
 </tr>
 </table>
@@ -81,12 +81,12 @@ The dollar sign is not typed as part of the command.
 <table border="0">
 <tr>
 <td border="0">
-<img src="./images/cmd_npm.jpg" alt="Command Prompt with typed command">
+src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/cmd_npm.jpg" alt="Command Prompt with typed command">
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-<img src="./images/terml_npm.jpg" alt="Terminal with with typed command">
+src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/terml_npm.jpg" alt="Terminal with with typed command">
 </tr>
 </table>
 
