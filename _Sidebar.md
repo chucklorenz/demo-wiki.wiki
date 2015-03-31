@@ -10,7 +10,7 @@
 * Accordion
 * Blank
 * Graphic
-* [Hot Graphic](Sample-Layout-for-Plugins)
+* Hot Graphic
 * Media
 * Narrative
 * Text
@@ -18,7 +18,7 @@
 &nbsp;&nbsp;&nbsp;**Question Components**
 * GMCQ
 * MCQ
-* [Matching](adapt-contrib-matching)
+* Matching
 * Slider
 * Text Input
 
