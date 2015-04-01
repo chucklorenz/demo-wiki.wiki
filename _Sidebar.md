@@ -5,36 +5,14 @@
 * [Plugin Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager)
 * [FAQ](FAQ)
 
-**Plugins**  
-&nbsp;&nbsp;&nbsp;**Presentation Components**
-* Accordion
-* Blank
-* Graphic
-* Hot Graphic
-* Media
-* Narrative
-* Text
+**Plug-ins**  
+&nbsp;&nbsp;&nbsp;[**Components**](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components)
 
-&nbsp;&nbsp;&nbsp;**Question Components**
-* GMCQ
-* MCQ
-* Matching
-* Slider
-* Text Input
+&nbsp;&nbsp;&nbsp;[**Extensions**](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions)
 
-&nbsp;&nbsp;&nbsp;**Extensions**
-* Assessment
-* Page-Level Progress
-* Resources
-* Spoor
-* Trickle
-* Tutor
+&nbsp;&nbsp;&nbsp;[**Menu**](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#menus)
 
-&nbsp;&nbsp;&nbsp;**Menu**
-* Box Menu
-
-&nbsp;&nbsp;&nbsp;**Theme**
-* Vanilla
+&nbsp;&nbsp;&nbsp;[**Theme**](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#themes)
 
 ----------------
 
