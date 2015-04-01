@@ -47,6 +47,7 @@
 ----------------
 
 ###Resources
+* [Adapt Community Home](https://community.adaptlearning.org/)
 * [FAQ](FAQ)
 * [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
 * [Installing FFmpeg](Installing-FFmpeg)
