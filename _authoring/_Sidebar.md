@@ -7,36 +7,11 @@ The Authoring Tool
 * [Plugin Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager)
 * [FAQ](FAQ)
 
-###Plugins
-&nbsp;&nbsp;&nbsp;**Presentation Components**
-* [Accordion](https://github.com/adaptlearning/adapt-contrib-accordion)
-* [Blank](https://github.com/adaptlearning/adapt-contrib-blank)
-* [Graphic](https://github.com/adaptlearning/adapt-contrib-graphic)
-* [Hot Graphic](https://github.com/adaptlearning/adapt-contrib-hotgraphic)
-* [Media](https://github.com/adaptlearning/adapt-contrib-media)
-* [Narrative](https://github.com/adaptlearning/adapt-contrib-narrative)
-* [Text](https://github.com/adaptlearning/adapt-contrib-text)
-
-&nbsp;&nbsp;&nbsp;**Question Components**
-* [GMCQ](https://github.com/adaptlearning/adapt-contrib-gmcq)
-* [MCQ](https://github.com/adaptlearning/adapt-contrib-mcq)
-* [Matching](https://github.com/adaptlearning/adapt-contrib-matching)
-* [Slider](https://github.com/adaptlearning/adapt-contrib-slider)
-* [Text Input](https://github.com/adaptlearning/adapt-contrib-textInput)
-
-&nbsp;&nbsp;&nbsp;**Extensions**
-* [Assessment](https://github.com/adaptlearning/adapt-contrib-assessment)
-* [Page-Level Progress](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress)
-* [Resources](https://github.com/adaptlearning/adapt-contrib-resources)
-* [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor)
-* [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle)
-* [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor)
-
-&nbsp;&nbsp;&nbsp;**Menu**
-* [Box Menu](https://github.com/adaptlearning/adapt-contrib-boxmenu)
-
-&nbsp;&nbsp;&nbsp;**Theme**
-* [Vanilla](https://github.com/adaptlearning/adapt-contrib-vanilla)
+###Plug-ins
+* [Components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components)
+* [Extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions)
+* [Menu](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#menus)
+* [Theme](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#themes)
 
 ----------------
 
