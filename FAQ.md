@@ -11,6 +11,7 @@ The Adapt framework contains in its code all the functionality needed to constru
 The Adapt authoring tool cannot function without the framework. When the tool is installed, the framework is installed with it. So why was the authoring tool developed? Since the framework has no graphic user interface, some find it a little intimidating to use. The authoring tool tries to bridge the gap between users who are comfortable working with command lines and the precision required by JSON and all that and users who are more confident when they are supported by an interface with text fields, menu selections, and buttons. These kinds of interfaces can really cut down on the number of errors.  
 
 So courses can be built in either, but doing so in the stand-alone framework requires a little more technical prowess.  
+<span align=right>[Back to Top](#top)</span>
 
 -----------------------------
 
