@@ -55,5 +55,5 @@ It will generate a list of all plug-ins that have been properly registered. Regi
 To install a plug-in while using the Adapt framework, run the "adapt install" command followed by the pug-in's name, as in the example that follows.  
 `adapt install adapt-contrib-hotgraphic`
 
-To install a plug-in in the Authoring tool, download the plug-in's source code ("Download ZIP") from GitHub. Then use the authoring tool's Plug-in Manager to upload the zipped source code file.  
+To install a plug-in in the Authoring tool, download the plug-in's source code ("Download ZIP") from GitHub. Then use the authoring tool's Plugin Management to upload the zipped source code file.  
 <div float align=right><a href="#top">Back to Top</a></div>
