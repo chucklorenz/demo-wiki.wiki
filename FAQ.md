@@ -1,3 +1,10 @@
+- [What's the difference between the Adapt framework and the Adapt authoring tool?](#afat)  
+- [What's the difference between Adapt Origin and Adapt Builder?](#aoab)  
+- [What's the difference between a component, an extension, a theme, a menu, and a plug-in?](#cetp)    
+- [What distinguishes a "core" plug-in from any other plug-in?](#cpop) 
+- [How can I find other plug-ins besides the core plug-ins?](#hfop) 
+
+-----------------------------
 ####<a name="afat"></a>What's the difference between the Adapt framework and the Adapt authoring tool?  
 The Adapt framework contains in its code all the functionality needed to construct a responsive e-learning course. It is not dependent on the authoring tool at all.    
 
