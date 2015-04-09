@@ -50,7 +50,7 @@ The source code of most plug-ins is hosted in GitHub repositories. Search [GitHu
 
 Developers have been encouraged to register their completed plug-ins, so that they can be easily located by the [Adapt CLI](https://github.com/adaptlearning/adapt-cli) (command line interface). If you have the framework or the authoring tool installed, the Adapt CLI is installed. In a terminal [run the following command](https://github.com/chucklorenz/demo-wiki/wiki/Just-Enough-Command-Line-for-Installing#open-a-terminal-window).  
 `adapt search`  
-It will generate a list of all plug-ins that have been properly registered. Registration is not an indication of bug-free code, maintained code, or the ability to work in every situation. It is simply a way to make locating plug-ins easier. Be sure to understand the potential limitations of using a non-core plug-in. 
+It will generate a list of all plug-ins that have been properly registered. Registration is not an indication of bug-free code, maintained code, or the ability to work in every situation. It is simply a way to make locating plug-ins easier. Be sure to understand the [potential limitations](#cpop) of using a non-core plug-in. 
 
 To install a plug-in while using the Adapt framework, run the "adapt install" command followed by the pug-in's name, as in the example that follows.  
 `adapt install adapt-contrib-hotgraphic`
