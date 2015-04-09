@@ -16,7 +16,7 @@ So one might say that the Adapt framework is meant to be used by developers, whe
 -----------------------------
 
 ####<a name="aoab"></a>What's the difference between Adapt Origin and Adapt Builder?  
-The Adapt authoring tool hasn't been released yet. While in development, it has been known by different names; but they both refer to the same thing: the Adapt authoring tool.  
+The Adapt authoring tool hasn't been released yet. While in development, it has been known by different names; but they both refer to the same thing: the Adapt authoring tool. Perhaps you have a good idea for a name?  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 -----------------------------
