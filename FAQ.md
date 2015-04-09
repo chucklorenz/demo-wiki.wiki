@@ -11,12 +11,13 @@ The Adapt framework contains in its code all the functionality needed to constru
 The Adapt authoring tool cannot function without the framework. When the tool is installed, the framework is installed with it. So why was the authoring tool developed? Since the framework has no graphic user interface, some find it a little intimidating to use. The authoring tool tries to bridge the gap between users who are comfortable working with command lines and the precision required by JSON and all that and users who are more confident when they are supported by an interface with text fields, menu selections, and buttons. These kinds of interfaces can really cut down on the number of errors.  
 
 So courses can be built in either, but doing so in the stand-alone framework requires a little more technical prowess.  
-<span align=right>[Back to Top](#top)</span>
+<div float align=right><a href="#top">Back to Top</a></div>
 
 -----------------------------
 
 ####<a name="aoab"></a>What's the difference between Adapt Origin and Adapt Builder?  
 The Adapt authoring tool hasn't been released yet. While in development, it has been known by different names; but they both refer to the same thing: the Adapt authoring tool.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 -----------------------------
 
@@ -32,13 +33,15 @@ The Adapt framework was designed to use a system of code modules. By encapsulati
 **[Themes](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#themes)** contain the "look and feel" that is applied to a course. They typically provide the fonts, icons, styles, and perhaps some images, that establish the graphic design of the course. A theme can be "tweaked" while loaded, so one theme can serve as the foundation for many different looks. Adapt's bundled theme is called Vanilla.
 
 **[Menus](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#menus)** are types of gateways into pages of content. They present options to the learner. Sometimes they reflect sections of a topic. Boxmenu comes bundled with the Adapt framework. As one might infer, it displays content options in a grid of boxes. 
+<div float align=right><a href="#top">Back to Top</a></div>
 
 -----------------------------
 
 ####<a name="cpop"></a>What distinguishes a "core" plug-in from any other plug-in? 
 The leadership of the Adapt open source project has made a commitment to maintain the code of certain plug-ins. This group of plug-ins is known as the [core plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework). You can expect that core plug-ins will work with the Adapt framework and the Adapt authoring tool. As new versions of the framework and authoring tool are released, the code of the core plug-ins will be revised as necessary to maintain their compatibility. Core plug-ins are bundled with the Adapt framework and are loaded in the authoring tool when it is installed.
 
-Other "non-core" plug-ins are available. Their compatibility with the framework and authoring tool varies. Some of these plug-ins were developed by the same persons and companies that created the core plug-ins. They are deployed regularly in courses, and their creators have a stake in keeping them current. On the other hand, a plug-in may have been developed as a solution to an odd problem or as a proof-of-concept or as a homework assignment. It might work on desktops but not on mobile devices. It might work only with certain browsers. The developer may no longer have an interest in keeping the code current or may have chosen to maintain it in its current state. It is your responsibility to determine if the plug-in will work for your situation. If it doesn't, you always have the options of further developing the code yourself or of contacting the plug-in's developer.
+Other "non-core" plug-ins are available. Their compatibility with the framework and authoring tool varies. Some of these plug-ins were developed by the same persons and companies that created the core plug-ins. They are deployed regularly in courses, and their creators have a stake in keeping them current. On the other hand, a plug-in may have been developed as a solution to an odd problem or as a proof-of-concept or as a homework assignment. It might work on desktops but not on mobile devices. It might work only with certain browsers. The developer may no longer have an interest in keeping the code current or may have chosen to maintain it in its current state. It is your responsibility to determine if the plug-in will work for your situation. If it doesn't, you always have the options of further developing the code yourself or of contacting the plug-in's developer.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 -----------------------------
 
@@ -52,4 +55,5 @@ It will generate a list of all plug-ins that have been properly registered. Regi
 To install a plug-in while using the Adapt framework, run the "adapt install" command followed by the pug-in's name, as in the example that follows.  
 `adapt install adapt-contrib-hotgraphic`
 
-To install a plug-in in the Authoring tool, download the plug-in's source code ("Download ZIP") from GitHub. Then use the authoring tool's Plug-in Manager to upload the zipped source code file. 
+To install a plug-in in the Authoring tool, download the plug-in's source code ("Download ZIP") from GitHub. Then use the authoring tool's Plug-in Manager to upload the zipped source code file.  
+<div float align=right><a href="#top">Back to Top</a></div>
