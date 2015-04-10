@@ -8,4 +8,4 @@
 
 ## Uninstalling
 
-## Searching for Plugins
+## Searching for Plug-ins
