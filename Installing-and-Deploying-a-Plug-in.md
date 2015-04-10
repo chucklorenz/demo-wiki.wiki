@@ -3,9 +3,10 @@
 * [Installing an Unregistered Plug-in](#installing-an-unregistered-plug-in)  
 * [Uninstalling](#uninstalling)  
 * [Searching for Plug-ins](#searching-for-plug-ins)
-* [Installing a Plug-in in the Adapt Authoring Tool](#installing-a-plug-in-in-the-adapt-authoring-tool) 
+* [Deploying a Plug-in in a Course](#deploying-a-plug-in-in-a-course) 
 
 ## Overview  
+(plug-ins are a significant feature of Adapt; ensure plug-in works with the framework version; understand the standards and support of core-plugins versus other plugins; themes and menus need to be uninstalled?; these are instructions for installing in the framework, not the authoring tool; go here for installing in the authoring tool)
 
 ## Installing  
 
@@ -17,4 +18,4 @@
 
 ## Searching for Plug-ins
 
-## Installing a Plug-in in the Adapt authoring tool 
+## Deploying a Plug-in in a Course 
