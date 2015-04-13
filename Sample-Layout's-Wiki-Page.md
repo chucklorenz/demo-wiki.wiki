@@ -7,7 +7,7 @@ When the viewport size changes to the smallest range (e.e.g, smart phone), this 
 
 ##Installation
 
-**Hot Graphic** is bundled with the [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring). Its installation is also a part of the typical [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) installation. 
+As one of Adapt's *core components* **Hot Graphic** is included during the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
 If **Hot Graphic** has been uninstalled from the Adapt framework, it may be reinstalled.
 With the [Adapt Command Line Interface](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
