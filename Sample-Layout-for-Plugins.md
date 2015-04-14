@@ -21,9 +21,9 @@ Alternatively, this component can also be installed by adding the following line
 `"adapt-contrib-hotgraphic": "*"`  
 Then running the command:  
 `adapt install`  
-(This second method will reinstall all plugins listed in adapt.json.)  
+(This second method will reinstall all plug-ins listed in adapt.json.)  
 
-If **Hot Graphic** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plugin Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+If **Hot Graphic** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
 ##Settings overview
 
