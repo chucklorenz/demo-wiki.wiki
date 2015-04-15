@@ -1,6 +1,6 @@
 Adapt Authoring
 ===============
-**Adapt** creates fully responsive, multi-device, HTML5 e-learning content. This repository holds the Adapt authoring codebase. The Adapt authoring tool uses the Adapt framework, but it has [its own repository](https://github.com/adaptlearning/adapt_framework).
+**Adapt** creates fully responsive, multi-device, HTML5 e-learning content. This repository holds the Adapt authoring tool codebase. The Adapt authoring tool uses the Adapt framework, but it has [its own repository](https://github.com/adaptlearning/adapt_framework).
 
 | [Installation](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)      | [Project & Community](https://community.adaptlearning.org)            | [Authoring Tool Wiki](https://github.com/adaptlearning/adapt_framework/wiki)|
 |:---------------------------|:--------------------------------|:------------------------------|
