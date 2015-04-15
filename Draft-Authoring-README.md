@@ -4,7 +4,7 @@ Adapt Authoring
 
 | [Installation](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)      | [Project & Community](https://community.adaptlearning.org)            | [Authoring Tool Wiki](https://github.com/adaptlearning/adapt_framework/wiki)|
 |:---------------------------|:--------------------------------|:------------------------------|
-| Instructions for installing the authoring tool | About the open-source project, our community and how to contribute | Documentation about the authoring tool and how to use it to author courses |
+| Instructions for installing the authoring tool | About the open-source project, our community, and how to contribute | Documentation about the authoring tool and how to use it to author courses |
 ||||
 | **[Info for Developers](https://github.com/adaptlearning/adapt_authoring/wiki)**    | **[Troubleshooting](https://community.adaptlearning.org/mod/forum/view.php?id=4)**             | **[Adapt Framework](https://github.com/adaptlearning/adapt_framework/wiki)**     | 
 | Documentation about developing plug-ins | Visit the Technical Discussion Forum to search for help and to ask questions of the community | Documentation about the Adapt framework and how to use it to develop courses |
