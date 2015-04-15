@@ -6,14 +6,12 @@ This code is currently a developers release.
 
  [![Build Status](https://secure.travis-ci.org/adaptlearning/adapt_framework.png)](http://travis-ci.org/adaptlearning/adapt_framework)  
 
-| Installation               | Project & Community             | Wiki               |
+| [Installation](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)      | [Project & Community](https://community.adaptlearning.org)            | [Framework Wiki](https://github.com/adaptlearning/adapt_framework/wiki)|
 |:---------------------------|:--------------------------------|:------------------------------|
-| [Install Guide](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment) | [Project & Community](https://community.adaptlearning.org) |  [Framework Wiki](https://github.com/adaptlearning/adapt_framework/wiki) | 
 | Instructions for installing and running Adapt framework | About the open-source project, our community and how to contribute | Detailed technical documentation on Adapt Authoring Tool |
 ||||
-| **Info for developers**        | Troubleshooting                 | Adapt Authoring Tool         |
-| [Install Guide](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment) | [Project & Community](https://community.adaptlearning.org) |  [The Node App](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app) | 
-| A step-by-step guide to installing and running Adapt framework | About the open-source project, our community and how to contribute | Detailed technical documentation on Adapt Authoring Tool |
+| **Info for developers**    | **[Troubleshooting](https://community.adaptlearning.org/mod/forum/view.php?id=4)**             | **Adapt Authoring Tool**     | 
+| A step-by-step guide to installing and running Adapt framework | Visit the Technical Discussion Forum to search for help and to ask questions of the community | Detailed technical documentation on Adapt Authoring Tool |
 
 
 ## Learn more about the Open Source Project
