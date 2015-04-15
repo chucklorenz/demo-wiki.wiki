@@ -4,12 +4,10 @@ Adapt Framework
 
 This code is currently a developers release.
 
- [![Build Status](https://secure.travis-ci.org/adaptlearning/adapt_framework.png)](http://travis-ci.org/adaptlearning/adapt_framework)
-
-## Quick navigation
+ [![Build Status](https://secure.travis-ci.org/adaptlearning/adapt_framework.png)](http://travis-ci.org/adaptlearning/adapt_framework)  
 
 | Install Guide              | Project & Community             | Info for developers          |
-|----------------------------|---------------------------------|-------------------------------|
+|:---------------------------|:--------------------------------|:------------------------------|
 | [Install Guide](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment) | [Project & Community](https://community.adaptlearning.org) |  [The Node App](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app) | 
 | A step-by-step guide to installing and running Adapt framework | About the open-source project, our community and how to contribute | Detailed technical documentation on Adapt Authoring Tool |
 
