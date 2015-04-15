@@ -8,7 +8,7 @@ This code is currently a developers release.
 
 | Installation               | Project & Community             | Wiki               |
 |:---------------------------|:--------------------------------|:------------------------------|
-| [Install Guide](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment) | [Project & Community](https://community.adaptlearning.org) |  [The Node App](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app) | 
+| [Install Guide](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment) | [Project & Community](https://community.adaptlearning.org) |  [Framework Wiki](https://github.com/adaptlearning/adapt_framework/wiki) | 
 | A step-by-step guide to installing and running Adapt framework | About the open-source project, our community and how to contribute | Detailed technical documentation on Adapt Authoring Tool |
 
 | Info for developers        | Troubleshooting                 | Adapt Authoring Tool         |
