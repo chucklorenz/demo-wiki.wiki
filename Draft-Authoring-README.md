@@ -14,4 +14,4 @@ Adapt Authoring
 
 If you would like to learn more or get involved with this project, please visit [community.adaptlearning.org](http://community.adaptlearning.org/).
 
-Want to see what the Adapt framework is capable of, [view some demo materials](https://community.adaptlearning.org/demo/index.html) we have published.
+Want to see what Adapt is capable of? [View some demo materials](https://community.adaptlearning.org/demo/index.html) we have published.
