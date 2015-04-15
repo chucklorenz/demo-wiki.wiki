@@ -10,10 +10,10 @@ Adapt Framework
 | Documentation about developing plug-ins | Visit the Technical Discussion Forum to search for help and to ask questions of the community | Documentation about the Adapt authoring tool and how to use it to develop courses |
 
 
-## Learn more about the Open Source Project
+## Learn more about the Adapt open source project
 
 If you would like to learn more or get involved with this project please visit [community.adaptlearning.org](http://community.adaptlearning.org/).
 
-If you would like to see what the Adapt Framework is capable of you can [view some demo materials](https://community.adaptlearning.org/demo/index.html) we have published.
+Want to see what the Adapt framework is capable of,[view some demo materials](https://community.adaptlearning.org/demo/index.html) we have published.
 
 
