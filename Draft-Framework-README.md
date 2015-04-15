@@ -11,6 +11,12 @@ This code is currently a developers release.
 | [Install Guide](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment) | [Project & Community](https://community.adaptlearning.org) |  [The Node App](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app) | 
 | A step-by-step guide to installing and running Adapt framework | About the open-source project, our community and how to contribute | Detailed technical documentation on Adapt Authoring Tool |
 
+| Install Guide              | Project & Community             | Info for developers          |
+|:---------------------------|:--------------------------------|:------------------------------|
+| [Install Guide](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment) | [Project & Community](https://community.adaptlearning.org) |  [The Node App](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app) | 
+| A step-by-step guide to installing and running Adapt framework | About the open-source project, our community and how to contribute | Detailed technical documentation on Adapt Authoring Tool |
+
+
 ## Learn more about the Open Source Project
 
 If you would like to learn more or get involved with this project please visit [community.adaptlearning.org](http://community.adaptlearning.org/).
