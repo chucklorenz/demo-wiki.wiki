@@ -2,12 +2,12 @@ Adapt Authoring
 ===============
 **Adapt** creates fully responsive, multi-device, HTML5 e-learning content. This repository holds the Adapt authoring codebase. The Adapt authoring tool uses the Adapt framework, but it has [its own repository](https://github.com/adaptlearning/adapt_framework).
 
-| [Installation](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)      | [Project & Community](https://community.adaptlearning.org)            | [Framework Wiki](https://github.com/adaptlearning/adapt_framework/wiki)|
+| [Installation](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)      | [Project & Community](https://community.adaptlearning.org)            | [Authoring Tool Wiki](https://github.com/adaptlearning/adapt_framework/wiki)|
 |:---------------------------|:--------------------------------|:------------------------------|
-| Instructions for installing and running Adapt framework | About the open-source project, our community and how to contribute | Documentation about the framework and how to use it to author courses |
+| Instructions for installing and running Adapt framework | About the open-source project, our community and how to contribute | Documentation about the authoring tool and how to use it to author courses |
 ||||
-| **[Info for Developers](https://github.com/adaptlearning/adapt_framework/wiki)**    | **[Troubleshooting](https://community.adaptlearning.org/mod/forum/view.php?id=4)**             | **[Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring/wiki)**     | 
-| Documentation about developing plug-ins | Visit the Technical Discussion Forum to search for help and to ask questions of the community | Documentation about the Adapt authoring tool and how to use it to develop courses |
+| **[Info for Developers](https://github.com/adaptlearning/adapt_authoring/wiki)**    | **[Troubleshooting](https://community.adaptlearning.org/mod/forum/view.php?id=4)**             | **[Adapt Framework](https://github.com/adaptlearning/adapt_framework/wiki)**     | 
+| Documentation about developing plug-ins | Visit the Technical Discussion Forum to search for help and to ask questions of the community | Documentation about the Adapt framework and how to use it to develop courses |
 
 
 ## Learn more about the Adapt open source project
