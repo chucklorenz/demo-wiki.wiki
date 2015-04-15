@@ -10,7 +10,7 @@ This code is currently a developers release.
 |:---------------------------|:--------------------------------|:------------------------------|
 | Instructions for installing and running Adapt framework | About the open-source project, our community and how to contribute | Documentation about the framework and how to use it to author courses |
 ||||
-| **[Info for developers](https://github.com/adaptlearning/adapt_framework/wiki)**    | **[Troubleshooting](https://community.adaptlearning.org/mod/forum/view.php?id=4)**             | **[Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring/wiki)**     | 
+| **[Info for Developers](https://github.com/adaptlearning/adapt_framework/wiki)**    | **[Troubleshooting](https://community.adaptlearning.org/mod/forum/view.php?id=4)**             | **[Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring/wiki)**     | 
 | Documentation about developing plug-ins | Visit the Technical Discussion Forum to search for help and to ask questions of the community | Documentation about the Adapt authoring tool and how to use it to develop courses |
 
 
