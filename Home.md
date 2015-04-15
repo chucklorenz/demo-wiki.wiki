@@ -1,1 +1,3 @@
-Don't confuse this wiki with Adapt's wikis: [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki) & [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). This one is a construction zone. It's used to construct parts of pages and to visualize ideas, and, yes, sometimes they get put together into real pages. But the good stuff gets moved. So anything you find here is either not finished, left-over and unmaintained, or broken in some way.
+Don't confuse this wiki with Adapt's wikis: [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki) & [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
+
+This one is a construction zone. It's used to construct parts of pages and to visualize ideas, and, yes, sometimes they get put together into real pages. But the good stuff gets moved. So anything you find here is either not finished, left-over and unmaintained, or broken in some way.
