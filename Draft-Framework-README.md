@@ -8,9 +8,9 @@ This code is currently a developers release.
 
 | [Installation](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)      | [Project & Community](https://community.adaptlearning.org)            | [Framework Wiki](https://github.com/adaptlearning/adapt_framework/wiki)|
 |:---------------------------|:--------------------------------|:------------------------------|
-| Instructions for installing and running Adapt framework | About the open-source project, our community and how to contribute | Detailed technical documentation about the Adapt framework |
+| Instructions for installing and running Adapt framework | About the open-source project, our community and how to contribute | Documentation about using Adapt framework to author courses |
 ||||
-| **Info for developers**    | **[Troubleshooting](https://community.adaptlearning.org/mod/forum/view.php?id=4)**             | **Adapt Authoring Tool**     | 
+| **[Info for developers](https://github.com/adaptlearning/adapt_framework/wiki)**    | **[Troubleshooting](https://community.adaptlearning.org/mod/forum/view.php?id=4)**             | **Adapt Authoring Tool**     | 
 | A step-by-step guide to installing and running Adapt framework | Visit the Technical Discussion Forum to search for help and to ask questions of the community | Detailed technical documentation on Adapt Authoring Tool |
 
 
