@@ -2,10 +2,6 @@ Adapt Framework
 ===============
 **Adapt** creates fully responsive, multi-device, HTML5 e-learning content. This repository holds the Adapt framework codebase. The [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring) uses this framework, but it has [its own repository](https://github.com/adaptlearning/adapt_authoring).
 
-This code is currently a developers release.
-
- [![Build Status](https://secure.travis-ci.org/adaptlearning/adapt_framework.png)](http://travis-ci.org/adaptlearning/adapt_framework)  
-
 | [Installation](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)      | [Project & Community](https://community.adaptlearning.org)            | [Framework Wiki](https://github.com/adaptlearning/adapt_framework/wiki)|
 |:---------------------------|:--------------------------------|:------------------------------|
 | Instructions for installing and running Adapt framework | About the open-source project, our community and how to contribute | Documentation about the framework and how to use it to author courses |
