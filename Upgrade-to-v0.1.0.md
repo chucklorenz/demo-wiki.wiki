@@ -4,7 +4,7 @@
 1. Delete the root directory of the authoring tool, adapt_authoring.
 2. Complete the installation using the [install instructions](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin) found in the authoring tool wiki.
  
-#### If you need to preserve the data, the steps are:
+#### If you need to preserve the data:
 1. Get the latest code from GitHub  
     Navigate into the tool's root directory (adapt_authoring).
     Run the following commands
