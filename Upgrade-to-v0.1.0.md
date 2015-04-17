@@ -25,3 +25,5 @@
 4. **Run the application**    
     Ensure that MongoDB is running. While in adapt_authoring, run the following command   
     `node server`  
+    Browse to 'localhost:5000'    
+    When the login page appears, enter the super user's e-mail address and password.
