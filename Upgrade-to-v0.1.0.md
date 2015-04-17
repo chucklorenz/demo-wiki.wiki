@@ -9,7 +9,7 @@
     Navigate into the tool's root directory (adapt_authoring).  
     Run the following commands  
     `git fetch origin`  
-    `git pull origin master`  
+    `git checkout master && git pull`  
     This will update the authoring tool's code.  
 
 2. **Run npm install**  
