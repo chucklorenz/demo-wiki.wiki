@@ -19,8 +19,9 @@
 
 3. **Recompile the code**    
     While in adapt_authoring, run the following command   
-    `grunt build`  
-    Note: The grunt file provides some options. You may choose to run `grunt build` or `grunt build:prod` or `grunt build:dev` depending on your needs.  
+    `grunt build:prod`  
+    >**Note:**  
+    >The grunt file provides options. You may choose to run `grunt build:prod` or `grunt build:dev` depending on your needs. `grunt build:prod` uglifies the .js files, thereby decreasing download time. `grunt build:dev` does not, so it makes it easier to debug. If in doubt, use `grunt build:prod`.
 
 4. **Run the application**    
     Ensure that MongoDB is running. While in adapt_authoring, run the following command   
