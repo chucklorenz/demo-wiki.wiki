@@ -15,7 +15,7 @@
 2. **Run npm install**  
     While in adapt_authoring, run the following command  
     `npm install`  
-    This will update the modules required by the new version, including the adapt framework.  
+    This will update the modules required by the new version, including the Adapt framework.  
 
 3. **Recompile the code**    
     While in adapt_authoring, run the following command   
