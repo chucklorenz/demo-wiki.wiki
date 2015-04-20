@@ -28,4 +28,6 @@ Once the upload completes successfully, your theme will be appear as a selection
 
 
 ### Updating Your Theme  
-The version needs to be updated
+The Plugin Management feature does more than insert your theme into the proper folders. It tracks the version numbers of all plug-ins to ensure they are compatible with versions of the authoring tool and the framework. When plug-ins are [registered](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin), Plugin Management notes when new versions are available and makes it easy for you to update them. 
+
+When you make a change to your theme, or any other type of plug-in, Plugin Management requires that it have a different version number than the one in its database. Before zipping your file, you will need to [increment the version numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers) found in *bower.json* and *package.json*.
