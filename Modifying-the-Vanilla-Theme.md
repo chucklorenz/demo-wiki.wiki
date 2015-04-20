@@ -9,7 +9,7 @@ While there are a variety of ways to create a theme, perhaps the most straightfo
 #### 1. Make a copy of Vanilla.  
 In a typical installation of the authoring tool, the root folder of Vanilla can be found at this location:  
 `adapt_authoring\adapt_framework\src\theme\adapt-contrib-vanilla`  
-Copy the adapt-contrib-vanilla folder to another convenient location. Change the name of the folder to reflect your new theme. Two files must be updated: *bower.json* and *package.json*. At a minimum, the 'displayName' (*bower.json*) and the 'name' (*package.json) must be changed to reflect your theme. However, it is a good time to update as much of these files as you can (e.g., "version": "0.0.1"). More about this below in [Updating Your Theme](#Updating Your Theme).  
+Copy the adapt-contrib-vanilla folder to another convenient location. Change the name of the folder to reflect your new theme. Two files must be updated: *bower.json* and *package.json*. At a minimum, the 'displayName' (*bower.json*) and the 'name' (*package.json*) must be changed to reflect your theme. However, it is a good time to update as much of these files as you can (e.g., "version": "0.0.1"). More about this below in [Updating Your Theme](#Updating Your Theme).  
 #### 2. Make your changes.  
 Adapt uses the [Less CSS preprocessor](http://lesscss.org/). One of the big advantages is that Less allows Adapt to use variables within CSS. You don't have to install it, but you have to work with it. When you publish your course, the `.less` files are processed and converted into `.css` files.  
 
