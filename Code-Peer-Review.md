@@ -8,13 +8,13 @@ After writing some code (be it in the form of a new feature, or bug fix), it mus
 4. Code is merged after the required +1s are received.
 
 The process is governed by these rules:
+* The developer who submits the PR is not allowed to cast a +1.
 * If a commit is added to the PR, any +1s given so far are invalidated. (Someone adds strikethrough/some visual indication that previous +1s are now void.) Everyone must post their assessment/+1 after reviewing the commit.
 * For code to be merged, a minimum of three +1s is required. Of the three, at least two +1s must have come from a core team member. 
 * Any concerns signaled by a -1 warrant careful consideration, but no one has veto rights. 
 
 ###General notes###
 
-It goes without saying that if the developer submitting the PR has +1 status, they are not allowed to cast their vote.
 Giving a +1 to a PR assumes the following:
 You understand the intentions of the submitter.
 You accept the implementation of the PR.
