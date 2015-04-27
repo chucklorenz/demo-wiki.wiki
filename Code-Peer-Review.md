@@ -2,12 +2,15 @@
 
 After writing some code (be it in the form of a new feature, or bug fix), it must go through a vetting process by the Adapt collaborators before it is incorporated in the collaborator-maintained codebases:
 
-1. Code submitted for review as a pull request.
-2. Code reviewed by peers with any discussion taking place in public, on the PR page itself.
+1. Code is submitted for review as a pull request.
+2. Code is reviewed by peers with any discussion taking place in public, on the PR page itself.
 3. Peers post their assessment of the code on the PR page with any of the following: -1, +1, +2. 
-4. If further commits are added to the PR, any +1s given so far are invalidated. (Someone adds strikethrough/some visual indication that previous +1s are now void, everyone must re-add their assessment/+1.)
-5. For code to be merged, a minimum of three +1s is required. Of the three, at least two +1s must have come from a core team member. 
-6. No one has veto rights. Any concerns signaled by a -1 warrant careful consideration.
+4. Code is merged after the required +1s are received.
+
+The process is governed by these rules:
+* If a commit is added to the PR, any +1s given so far are invalidated. (Someone adds strikethrough/some visual indication that previous +1s are now void.) Everyone must post their assessment/+1 after reviewing the commit.
+* For code to be merged, a minimum of three +1s is required. Of the three, at least two +1s must have come from a core team member. 
+* Any concerns signaled by a -1 warrant careful consideration, but no one has veto rights. 
 
 ###General notes###
 
