@@ -15,17 +15,14 @@ The process is governed by these rules:
 * Any concerns signaled by a -1 warrant careful consideration, but no one has veto rights. 
 
 ###Review Scoring###
-Use the following scores to indicate these assumptions:  
+Scores indicate the following:  
 <dl>
 <dt>-1:</dt>
-<dd>- You understand the intentions of the submitter.<br /> 
-- You accept the implementation of the PR.<br />
-- You don’t forsee any issues with the proposed changes.<br />
-- A +1 does not assume that you have personally tested the code.</dd>
-<dd>- You understand the intentions of the submitter.<br /> 
-- You accept the implementation of the PR.<br />
-- You don’t forsee any issues with the proposed changes.<br />
-- A +1 does not assume that you have personally tested the code.</dd>
+<dd>- Please do not commit.<br /> 
+- The fails testing.<br />
+- You have unresolved questions about the intent of the code.<br />
+- The code does not meet Adapt standards.<br />
+- The code negatively impacts the application.</dd>
 <dt>+1:</dt>
 <dd>- You understand the intentions of the submitter.<br /> 
 - You accept the implementation of the PR.<br />
