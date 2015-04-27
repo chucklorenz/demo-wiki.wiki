@@ -8,6 +8,7 @@ Name | Description | Persisting
 ---- | ----------- | ----------
 `master` | Contains the stable, released code. | yes
 `develop` | The ‘working’ branch. Is the the parent of all feature and release branches, and contains the latest code. Develop **does not** contain tested code, and should definitely not be considered production ready. | yes
+release (e.g. `v2.0`) | A release candidate branch. Contains code currently being tested. | no
 
 
 We apply the following rules to the core Adapt repos (i.e. those owned by [@adaptlearning](https://github.com/adaptlearning)):
