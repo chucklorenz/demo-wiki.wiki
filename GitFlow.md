@@ -8,15 +8,12 @@ Name | Description | Persisting
 ---- | ----------- | ----------
 `master` | Contains the stable, released code. | yes
 `develop` | The ‘working’ branch. Is the the parent of all feature and release branches, and contains the latest code. Develop **does not** contain tested code, and should definitely not be considered production ready. | yes
-release (e.g. `v2.0`) | A release candidate branch. Contains code currently being tested. | no
-`hotfix/TICKET_NAME` | Self-contained bug-fix. Should not be pushed to the core repo, but rather a personal fork. Changes submitted as a pull request | no
-`feature/FEATURE_NAME` | Self-contained feature. Should not be pushed to the core repo, but rather a personal fork. Changes submitted as a pull request | no
+
 
 We apply the following rules to the core Adapt repos (i.e. those owned by [@adaptlearning](https://github.com/adaptlearning)):
 
-* Core repos should only ever have `master`, `develop`, and `release` branches.
+* Core repos should only ever have `master`, `develop` branches.
 * The `master` branch contains only thoroughly tested code, and only ever merges in `release` branches (and `hotfix` branches in the case that an urgent bug is found).
-* Feature branches represent isolated, new functionality, and should be taken from develop.
 * Hotfix branches are used to fix issues, and merged into both `develop` and `master`.
 * The `master` and `develop` branches are the only persisting branches. All other branches should be deleted post-merge.
 * Anyone who is making a change to a repo creates their own fork, and works from that (this should include the core team). 
