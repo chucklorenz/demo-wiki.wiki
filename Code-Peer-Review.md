@@ -18,18 +18,20 @@ The process is governed by these rules:
 Scores indicate the following:  
 <dl>
 <dt>-1:</dt>
-<dd>- Please do not commit.<br /> 
+<dd>- Do not commit.<br /> 
 - The fails testing.<br />
 - You have unresolved questions about the intent of the code.<br />
 - The code does not meet Adapt standards.<br />
 - The code negatively impacts the application.</dd>
 <dt>+1:</dt>
-<dd>- You understand the intentions of the submitter.<br /> 
+<dd>- Commit.<br /> 
+- You understand the intentions of the submitter.<br /> 
 - You accept the implementation of the PR.<br />
 - You don’t forsee any issues with the proposed changes.<br />
 - A +1 does not assume that you have personally tested the code.</dd>
 <dt>+2:</dt>
-<dd>- You have tested the code and confirm it to be working.<br />
+<dd><dd>- Commit.<br /> 
+- You have tested the code and confirm it to be working.<br />
 - It does not count as two +1s.</dd>
 </dl>
 
