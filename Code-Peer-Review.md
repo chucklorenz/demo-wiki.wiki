@@ -36,6 +36,12 @@ Scores indicate the following:
 - It does not count as two +1s.</dd>
 </dl>
 
+### Core Team Members
+
+**Adapt Framework Core Developers:** Tom Taylor, Ollie Foster, Dan Gray
+
+**Adapt Authoring Tool Core Developers:**
+
 ### References
 
 [SmartBear: 11 Best Practices for Peer Code Review](http://smartbear.com/smartbear/media/pdfs/wp-cc-11-best-practices-of-peer-code-review.pdf)
