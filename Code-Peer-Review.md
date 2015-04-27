@@ -1,0 +1,26 @@
+## Peer review process
+
+After writing some code (be it in the form of a new feature, or bug fix), it must go through a vetting process by the Adapt collaborators before it is incorporated in the collaborator-maintained codebases:
+
+1. Code submitted for review as a pull request.
+2. Code reviewed by peers with any discussion taking place in public, on the PR page itself.
+3. Peers post their assessment of the code on the PR page with any of the following: -1, +1, +2. 
+4. If further commits are added to the PR, any +1s given so far are invalidated. (Someone adds strikethrough/some visual indication that previous +1s are now void, everyone must re-add their assessment/+1.)
+5. For code to be merged, a minimum of three +1s is required. Of the three, at least two +1s must have come from a core team member. 
+6. No one has veto rights. Any concerns signaled by a -1 warrant careful consideration.
+
+###General notes###
+
+It goes without saying that if the developer submitting the PR has +1 status, they are not allowed to cast their vote.
+Giving a +1 to a PR assumes the following:
+You understand the intentions of the submitter.
+You accept the implementation of the PR.
+You don’t forsee any issues with the proposed changes.
+A +1 does not assume that you have personally tested the code.
+Developers may also give a ’+2’ to a PR. This does not count as two +1s(?), but rather signifies that you have tested the code and confirm it to be working.
+The merger must also state their +1 in a comment, we do not assume that a merger has read through the code themselves prior to merging.
+A -1 means...
+Any new functionality/feature requests discovered during an existing PR must be separated into new issues/PRs.
+References
+
+SmartBear: 11 Best Practices for Peer Code Review
