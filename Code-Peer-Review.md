@@ -11,23 +11,29 @@ The process is governed by these rules:
 * The developer who submits the PR is not allowed to cast a +1.
 * If a commit is added to the PR, any +1s given so far are invalidated. (Someone adds strikethrough/some visual indication that previous +1s are now void.) Everyone must post their assessment/+1 after reviewing the commit.
 * **For code to be merged, a minimum of three +1s is required. Of the three, at least two +1s must have come from a core team member.**  
+* The person who merges must also post their +1 prior to merging.
 * Any concerns signaled by a -1 warrant careful consideration, but no one has veto rights. 
 
 ###Review Scoring###
 Use the following scores to indicate these assumptions:  
-+1:  - You understand the intentions of the submitter.  
-     - You accept the implementation of the PR.  
-     - You don’t forsee any issues with the proposed changes.  
-     - A +1 does not assume that you have personally tested the code.  
 <dl>
+<dt>-1:</dt>
+<dd>- You understand the intentions of the submitter.<br /> 
+- You accept the implementation of the PR.<br />
+- You don’t forsee any issues with the proposed changes.<br />
+- A +1 does not assume that you have personally tested the code.</dd>
+<dd>- You understand the intentions of the submitter.<br /> 
+- You accept the implementation of the PR.<br />
+- You don’t forsee any issues with the proposed changes.<br />
+- A +1 does not assume that you have personally tested the code.</dd>
 <dt>+1:</dt>
 <dd>- You understand the intentions of the submitter.<br /> 
 - You accept the implementation of the PR.<br />
 - You don’t forsee any issues with the proposed changes.<br />
 - A +1 does not assume that you have personally tested the code.</dd>
-<dd>- You accept the implementation of the PR. </dd>
-<dd>- You don’t forsee any issues with the proposed changes. </dd>
-<dd>- A +1 does not assume that you have personally tested the code. </dd>
+<dt>+2:</dt>
+<dd>- You have tested the code and confirm it to be working.<br />
+- It does not count as two +1s.</dd>
 </dl>
 
 Developers may also give a ’+2’ to a PR. This does not count as two +1s(?), but rather signifies that you have tested the code and confirm it to be working.
