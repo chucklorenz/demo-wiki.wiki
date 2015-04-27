@@ -20,7 +20,7 @@ Scores indicate the following:
 <dl>
 <dt>-1:</dt>
 <dd>- Do not commit.<br /> 
-- The fails testing.<br />
+- The code fails testing.<br />
 - You have unresolved questions about the intent of the code.<br />
 - The code does not meet Adapt standards.<br />
 - The code negatively impacts the application.</dd>
