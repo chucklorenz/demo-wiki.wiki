@@ -13,7 +13,7 @@ release (e.g. `v2.0`) | A release candidate branch. Contains code currently bein
 
 We apply the following rules to the core Adapt repos (i.e. those owned by [@adaptlearning](https://github.com/adaptlearning)):
 
-* Core repos should only ever have `master`, `develop` branches.
+* Core repos should only ever have `master`, `develop`, and `release` branches.
 * The `master` branch contains only thoroughly tested code, and only ever merges in `release` branches (and `hotfix` branches in the case that an urgent bug is found).
 * Hotfix branches are used to fix issues, and merged into both `develop` and `master`.
 * The `master` and `develop` branches are the only persisting branches. All other branches should be deleted post-merge.
