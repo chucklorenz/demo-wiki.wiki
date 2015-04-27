@@ -13,13 +13,23 @@ The process is governed by these rules:
 * **For code to be merged, a minimum of three +1s is required. Of the three, at least two +1s must have come from a core team member.**  
 * Any concerns signaled by a -1 warrant careful consideration, but no one has veto rights. 
 
-###General notes###
+###Review Scoring###
+Use the following scores to indicate these assumptions:  
++1:  - You understand the intentions of the submitter.  
+     - You accept the implementation of the PR.  
+     - You don’t forsee any issues with the proposed changes.  
+     - A +1 does not assume that you have personally tested the code.  
+<dl>
+<dt>+1:</dt>
+<dd>- You understand the intentions of the submitter.<br /> 
+- You accept the implementation of the PR.<br />
+- You don’t forsee any issues with the proposed changes.<br />
+- A +1 does not assume that you have personally tested the code.</dd>
+<dd>- You accept the implementation of the PR. </dd>
+<dd>- You don’t forsee any issues with the proposed changes. </dd>
+<dd>- A +1 does not assume that you have personally tested the code. </dd>
+</dl>
 
-Giving a +1 to a PR assumes the following:
-You understand the intentions of the submitter.
-You accept the implementation of the PR.
-You don’t forsee any issues with the proposed changes.
-A +1 does not assume that you have personally tested the code.
 Developers may also give a ’+2’ to a PR. This does not count as two +1s(?), but rather signifies that you have tested the code and confirm it to be working.
 The merger must also state their +1 in a comment, we do not assume that a merger has read through the code themselves prior to merging.
 A -1 means...
