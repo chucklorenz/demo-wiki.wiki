@@ -1,4 +1,4 @@
-# adapt-fake-hotgraphic  
+# adapt-contrib-hotgraphic  
 
 **Hot Graphic** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
