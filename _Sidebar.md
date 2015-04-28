@@ -1,20 +1,20 @@
 ###v2.0 Core Plug-ins
-Hot Graphic  
-MCQ  
-Text  
-Blank  
-Graphic  
-Accordion  
-Narrative  
-TextInput
-GMCQ  
-Media  
-Matching  
-Triggered  
-Assessment  
-Trickle  
-BoxMenu  
-Vanilla    
+Hot Graphic RDME  Wiki   
+MCQ RDME  Wiki    
+Text RDME  Wiki    
+Blank RDME  Wiki    
+Graphic RDME  Wiki    
+Accordion RDME  Wiki    
+Narrative RDME  Wiki    
+TextInput RDME  Wiki  
+GMCQ RDME  Wiki    
+Media RDME  Wiki    
+Matching RDME  Wiki    
+Triggered RDME  Wiki    
+Assessment RDME  Wiki    
+Trickle RDME  Wiki    
+BoxMenu RDME  Wiki    
+Vanilla RDME  Wiki      
 
 --------------
 ###For End Users
