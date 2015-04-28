@@ -28,7 +28,7 @@ Scores indicate the following:
 - The code does not meet Adapt standards.<br />
 - The code negatively impacts the application.</dd>
 <dt>+1: <em>Commit.</em></dt>
-<dd>A core developer may give a -1 because any (or all) of the following:<br /> 
+<dd>A core developer may give a +1 because any (or all) of the following:<br /> 
 - You understand the intentions of the submitter.<br /> 
 - You accept the implementation of the PR.<br />
 - You don’t foresee any negative issues resulting from the proposed changes.
