@@ -1,14 +1,14 @@
 ###v2.0 Core Plug-ins
 Hot Graphic [RDME](hotgraphic-RDME)  [Wiki](hotgraphic-wiki)   
-MCQ [RDME](mcq-RDME)  Wiki    
 Text [RDME](text-RDME)  Wiki    
 Blank [RDME](blank-RDME)  Wiki    
 Graphic [RDME](graphic-RDME)  Wiki    
 Accordion [RDME](accordion-RDME)  Wiki    
 Narrative [RDME](narrative-RDME)  Wiki    
+Media [RDME](media-RDME)  Wiki   
 TextInput [RDME](textinput-RDME)  Wiki  
-GMCQ [RDME](gmcq-RDME)  Wiki    
-Media [RDME](media-RDME)  Wiki    
+GMCQ [RDME](gmcq-RDME)  Wiki     
+MCQ [RDME](mcq-RDME)  Wiki    
 Matching [RDME](matching-RDME)  Wiki    
 Triggered [RDME](triggered-RDME)  Wiki    
 Assessment [RDME](assessment-RDME)  Wiki    
