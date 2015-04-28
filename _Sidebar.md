@@ -1,5 +1,5 @@
 ###v2.0 Core Plug-ins
-Hot Graphic RDME  [Wiki](hotgraphic-wiki)   
+Hot Graphic [RDME](hotgraphic-RDME)  [Wiki](hotgraphic-wiki)   
 MCQ RDME  Wiki    
 Text RDME  Wiki    
 Blank RDME  Wiki    
