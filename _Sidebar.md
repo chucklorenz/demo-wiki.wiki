@@ -1,3 +1,21 @@
+###v2.0 Core Plug-ins
+Hot Graphic  
+MCQ  
+Text  
+Blank  
+Graphic  
+Accordion  
+Narrative  
+TextInput
+GMCQ  
+Media  
+Matching  
+Triggered  
+Assessment  
+Trickle  
+Boxmenu  
+Vanilla    
+--------------
 ###For End Users
 * [Installation](Home)
 * [Creating a Course](https://github.com/adaptlearning/adapt_authoring/wiki/Creating-a-Course)
