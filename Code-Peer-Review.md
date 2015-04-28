@@ -22,7 +22,7 @@ The process is governed by these rules:
 Scores indicate the following:  
 <dl>
 <dt>-1: <em>Do not commit.</em></dt>
-<dd><em>Do not commit.</em> A core developer may give a -1 because any (or all) of the following:<br /> 
+<dd>A core developer may give a -1 because any (or all) of the following:<br /> 
 - The code fails testing.<br />
 - You have unresolved questions about the intent of the code.<br />
 - The code does not meet Adapt standards.<br />
