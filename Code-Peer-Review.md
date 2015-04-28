@@ -12,7 +12,7 @@ The process is governed by these rules:
 * If a commit is added to the PR, any +1s given so far are invalidated. Everyone must post their assessment/+1 after reviewing the commit.
 * Any new functionality/feature requests uncovered during review of a PR must be separated into new issues/PRs.
 * **For code to be merged, a minimum of three +1s is required. Of these, at least two +1s must have come from a core team member.**  
-* The person who merges must also post their +1 prior to merging (if their vote is required).
+* The person who merges the PR must also post their +1 prior to merging (if their vote is required).
 * Any concerns signaled by a -1 warrant careful consideration, but no one has veto rights. 
 
 ### Review Scoring
