@@ -13,13 +13,17 @@ The process is governed by these rules:
 * Any new functionality/feature requests uncovered during review of a PR must be separated into new issues/PRs.
 * **For code to be merged, a minimum of three +1s is required. Of these, at least two +1s must have come from a core team member.**  
 * The person who merges the PR must also post their +1 prior to merging if their vote is required.
+* A vote of -1 must be accompanied by an explanation of why the PR should not be merged. Without this, the -1 will be disregarded.
 * Any concerns signaled by a -1 warrant careful consideration, but no one has veto rights. 
+  1. Efforts to resolve these concerns begin with conversations between the submitter of the PR and the reviewer posting the -1. When/if satisfied, the reviewer will change the vote to +1.
+  2. Upon an impasse, the Project Manager will specify a course of action.
 
 ### Review Scoring
 Scores indicate the following:  
 <dl>
 <dt>-1:</dt>
-<dd>- Do not commit.<br /> 
+<dd><em>Do not commit.</em><br /> 
+A core developer may give a -1 because any (or all) of the following:
 - The code fails testing.<br />
 - You have unresolved questions about the intent of the code.<br />
 - The code does not meet Adapt standards.<br />
@@ -35,6 +39,15 @@ Scores indicate the following:
 - You have tested the code and confirm it to be working.<br />
 - It does not count as two +1s.</dd>
 </dl>
+
+**-1:** Do not commit.   
+A core developer may give a -1 because any (or all) of the following:
+* The code fails testing.  
+* You have unresolved questions about the intent of the code.  
+* The code does not meet Adapt standards.  
+* The code negatively impacts the application.  
+
+
 
 ### Core Team Members
 
