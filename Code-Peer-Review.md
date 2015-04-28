@@ -24,9 +24,9 @@ Scores indicate the following:
 <dt>-1: Do not commit.</dt>
 <dd>A core developer may give a -1 because any (or all) of the following:<br /> 
 - The code fails testing.<br />
-- You have unresolved questions about the intent of the code.<br />
 - The code does not meet Adapt standards.<br />
-- The code negatively impacts the application.</dd>
+- The code negatively impacts the application.<br />
+- You have unresolved questions about the intent of the code.</dd>
 <dt>+1: Commit.</dt>
 <dd>A core developer may give a +1 because any (or all) of the following:<br /> 
 - You understand the intentions of the submitter.<br /> 
