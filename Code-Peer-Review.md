@@ -14,34 +14,30 @@ The process is governed by these rules:
 * **For code to be merged, a minimum of three +1s is required. Of these, at least two +1s must have come from a core team member.**  
 * The person who merges the PR must also post their +1 prior to merging if their vote is required.
 * A vote of -1 must be accompanied by an explanation of why the PR should not be merged. Without this, the -1 will be disregarded.
-* Any concerns signaled by a -1 warrant careful consideration, but no one has veto rights. 
-  1. Efforts to resolve these concerns begin with conversations between the submitter of the PR and the reviewer posting the -1. When/if satisfied, the reviewer will change the vote to +1.
-  2. Upon an impasse, the Project Manager will specify a course of action.
+* Any concerns signaled by a -1 warrant careful consideration, but no reviewer has veto rights. 
+  1. Concerns will be resolved in conversation between the submitter of the PR and the reviewer posting the -1. When/if satisfied, the reviewer will change the vote to +1.
+  2. At an impasse, the Project Manager will specify a course of action.
 
 ### Review Scoring
 Scores indicate the following:  
 <dl>
-<dt>-1:</dt>
-<dd><em>Do not commit.</em><br /> 
-A core developer may give a -1 because any (or all) of the following:
+<dt>-1: <em>Do not commit.</em></dt>
+<dd><em>Do not commit.</em> A core developer may give a -1 because any (or all) of the following:<br /> 
 - The code fails testing.<br />
 - You have unresolved questions about the intent of the code.<br />
 - The code does not meet Adapt standards.<br />
 - The code negatively impacts the application.</dd>
-<dt>+1:</dt>
-<dd>- Commit.<br /> 
+<dt>+1: <em>Commit.</em></dt>
+<dd>A score +1 does not assume that you have personally tested the code. A core developer may give a -1 because any (or all) of the following:<br /> 
 - You understand the intentions of the submitter.<br /> 
 - You accept the implementation of the PR.<br />
-- You don’t forsee any issues with the proposed changes.<br />
-- A +1 does not assume that you have personally tested the code.</dd>
-<dt>+2:</dt>
-<dd>- Commit.<br /> 
-- You have tested the code and confirm it to be working.<br />
-- It does not count as two +1s.</dd>
+- You don’t foresee any negative issues resulting from the proposed changes.
+</dd>
+<dt>+2: <em>Commit.</em></dt>
+<dd>Added to the meaning of +1, is the understanding that you have tested the code and confirm it to be working. A vote of +2 does not count as two +1s.</dd>
 </dl>
 
-**-1:** Do not commit.   
-A core developer may give a -1 because any (or all) of the following:
+**-1:** *Do not commit.* A core developer may give a -1 because any (or all) of the following:
 * The code fails testing.  
 * You have unresolved questions about the intent of the code.  
 * The code does not meet Adapt standards.  
