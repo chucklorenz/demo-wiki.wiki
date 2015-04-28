@@ -3,7 +3,7 @@
 **XXXX ** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
 
-[Visit the **XXXX** Wiki](hotgraphic-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **XXXX** Wiki](RRRR-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="" alt="XXXX in action">
 
