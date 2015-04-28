@@ -49,8 +49,8 @@ Scores indicate the following:
 
 ### Core Team Members
 
-[Adapt Framework Core Developers]  
-[Adapt Authoring Tool Core Developers]  
+[Adapt Framework Core Developers]()  
+[Adapt Authoring Tool Core Developers]()  
 
 ### References
 
