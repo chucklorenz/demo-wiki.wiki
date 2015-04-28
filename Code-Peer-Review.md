@@ -21,27 +21,25 @@ The process is governed by these rules:
 ### Review Scoring
 Scores indicate the following:  
 <dl>
-<dt>-1: <em>Do not commit.</em></dt>
+<dt>-1: Do not commit.</dt>
 <dd>A core developer may give a -1 because any (or all) of the following:<br /> 
 - The code fails testing.<br />
 - You have unresolved questions about the intent of the code.<br />
 - The code does not meet Adapt standards.<br />
 - The code negatively impacts the application.</dd>
-<dt>+1: <em>Commit.</em></dt>
+<dt>+1: Commit.</dt>
 <dd>A core developer may give a +1 because any (or all) of the following:<br /> 
 - You understand the intentions of the submitter.<br /> 
 - You accept the implementation of the PR.<br />
 - You don’t foresee any negative issues resulting from the proposed changes.
 </dd>
-<dt>+2: <em>Commit.</em></dt>
+<dt>+2: Commit.</dt>
 <dd>In addition to the meaning of +1, a score of +2 indicates that you have tested the code and confirm it to be working. A vote of +2 does not count as two +1s.</dd>
 </dl>
 
-**-1:** *Do not commit.* A core developer may give a -1 because any (or all) of the following:
-* The code fails testing.  
-* You have unresolved questions about the intent of the code.  
-* The code does not meet Adapt standards.  
-* The code negatively impacts the application.  
+----------
+
+**-1: Do not commit.** A core developer may give a -1 because any (or all) of the following: The code fails testing; The code does not meet Adapt standards; The code negatively impacts the application; You have unresolved questions about the intent of the code. 
 
 
 
