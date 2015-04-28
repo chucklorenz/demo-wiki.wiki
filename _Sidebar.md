@@ -13,8 +13,9 @@ Matching
 Triggered  
 Assessment  
 Trickle  
-Boxmenu  
+BoxMenu  
 Vanilla    
+
 --------------
 ###For End Users
 * [Installation](Home)
