@@ -15,7 +15,7 @@ The process is governed by these rules:
 * The person who merges the PR must also post their +1 prior to merging if their vote is required.
 * A vote of -1 must be accompanied by an explanation of why the PR should not be merged. Without this, the -1 will be disregarded.
 * Any concerns signaled by a -1 warrant careful consideration, but no reviewer has veto rights. 
-  1. Concerns will be resolved in conversation between the submitter of the PR and the reviewer posting the -1. When/if satisfied, the reviewer will change the vote to +1.
+  1. Concerns will be resolved in conversation between the submitter of the PR and the reviewer who posted the -1. When/if satisfied, the reviewer will change the vote to +1.
   2. At an impasse, the Project Manager will specify a course of action.
 
 ### Review Scoring
