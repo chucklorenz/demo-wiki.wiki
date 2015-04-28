@@ -1,6 +1,6 @@
 # adapt-contrib-mcq  
 
-**MC** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+**MC** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
 
 [Visit the **MCQ** Wiki](mcq-wiki) for more information about its functionality and for explanations of key properties. 
