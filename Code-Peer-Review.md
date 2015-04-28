@@ -9,7 +9,7 @@ After writing some code (be it in the form of a new feature, or bug fix), it mus
 
 The process is governed by these rules:
 * The developer who submits the PR is not allowed to cast a +1.
-* If a commit is added to the PR, any +1s given so far are invalidated. (Someone adds strikethrough/some visual indication that previous +1s are now void.) Everyone must post their assessment/+1 after reviewing the commit.
+* If a commit is added to the PR, any +1s given so far are invalidated. Everyone must post their assessment/+1 after reviewing the commit.
 * Any new functionality/feature requests uncovered during review of a PR must be separated into new issues/PRs.
 * **For code to be merged, a minimum of three +1s is required. Of these, at least two +1s must have come from a core team member.**  
 * The person who merges must also post their +1 prior to merging.
