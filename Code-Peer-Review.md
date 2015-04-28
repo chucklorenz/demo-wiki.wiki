@@ -39,9 +39,9 @@ Scores indicate the following:
 
 ----------
 
-**-1: Do not commit.** A core developer may give a -1 because any (or all) of the following: (1) The code fails testing; (2) The code does not meet Adapt standards; (3) The code negatively impacts the application; (4) You have unresolved questions about the intent of the code. 
+**-1: Do not commit.** A core developer may give a -1 because any (or all) of the following: (a) The code fails testing; (b) The code does not meet Adapt standards; (c) The code negatively impacts the application; (d) You have unresolved questions about the intent of the code. 
 
-**+1: Commit.** A core developer may give a +1 because any (or all) of the following: (1) You understand the intentions of the submitter; (2) You accept the implementation of the PR; (3) You don’t foresee any negative issues resulting from the proposed changes.
+**+1: Commit.** A core developer may give a +1 because any (or all) of the following: (a) You understand the intentions of the submitter; (b) You accept the implementation of the PR; (c) You don’t foresee any negative issues resulting from the proposed changes.
 
 **+2: Commit.** In addition to the meaning of +1, a score of +2 indicates that you have tested the code and confirm it to be working. A vote of +2 does not count as two +1s. 
 
