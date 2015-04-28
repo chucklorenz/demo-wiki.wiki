@@ -39,8 +39,9 @@ Scores indicate the following:
 
 ### Core Team Members
 
-[Adapt Framework Core Developers]()  
-[Adapt Authoring Tool Core Developers]()  
+Adapt Framework Core Developers: Daryl Hedley, Chris Jones, Brian Quinn, Alan Bourne, Himanshu Rajotia, Matt Leathes, Tom Taylor, Oliver Foster, Dan Gray, Petra Nussdorfer, Dennis Heaney
+ 
+Adapt Authoring Tool Core Developers: Daryl Hedley, Dennis Heaney, Brian Quinn, Dan Gray, Petra Nussdorfer, Tom Taylor, Finbar Tracey
 
 ### References
 
