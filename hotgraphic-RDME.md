@@ -35,7 +35,11 @@ The attributes listed below are used in components.json to configure **Hotgraphi
 
 **_classes** (string): CSS class name to be applied to [core plug-in]’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`. 
+**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
+
+**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.  
+
+**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `false`.
 
 **mobileBody** (string): This is optional text that will be substituted for 'body' when viewed on mobile.
 
