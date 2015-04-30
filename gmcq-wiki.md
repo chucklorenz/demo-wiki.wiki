@@ -1,6 +1,6 @@
 #adapt-contrib-gmcq
 
-**GMCQ** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+**GMCQ** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Primary description.
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/gmcq01.gif" alt="GMCQ in action" alt="GMCQ in action">
