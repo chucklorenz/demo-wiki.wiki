@@ -73,7 +73,7 @@ The attributes listed below are used in components.json to configure **Hotgraphi
 
 ## Limitations
  
-
+When viewport size changes to the smallest range, this component will behave like a [**Narrative** component](https://github.com/adaptlearning/adapt-contrib-narrative). All information will remain available but formatted as a narrative rather than as hot spots on a graphic.  
 
 ## Browser spec
 
