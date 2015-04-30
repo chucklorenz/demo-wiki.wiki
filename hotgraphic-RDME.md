@@ -37,7 +37,39 @@ The attributes listed below are used in components.json to configure **Hotgraphi
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`. 
 
+**mobileBody** (string): This is optional text that will be substituted for 'body' when viewed on mobile.
 
+**mobileInstruction** (string): This is optional text that will be substituted for 'instruction' when viewed on mobile.
+
+**_graphic** (string): The main image that appears below the hot spots. It contains values for `src`, `alt` and `title`.
+
+>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,
+`course/en/images/origami-menu-two.jpg`).
+
+>**alt** (string): This text becomes the image’s `alt` attribute.
+
+>**title** (string): This text becomes the image’s `title` attribute.
+
+**_items** (string): Multiple items may be created. Each item represents one hot spot for this component and contains values for `title`, `body` and `_graphic`.
+
+>**title** (string): This is the title text for a hot spot popup.
+
+>**body** (string): This is the main text for a hot spot popup.
+
+>**_graphic** (string): The image that appears as a hot spot. Its location is controlled by `_top` and `_left`. It contains values for `src`, `alt`, and `title`.
+
+>>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,
+`course/en/images/origami-menu-two.jpg`).
+
+>>**alt** (string): This text becomes the image’s `alt` attribute.
+
+>>**title** (string): This text becomes the image’s `title` attribute.
+
+>**strapline** (string): Enter text for a strapline. This will be displayed when viewport size changes to the smallest range and is shown as a title above the image.
+
+>**_top** (integer): Each hot spot must contain `_top` and `_left` coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the top border of the main graphic.
+
+>**_left** (integer): Enter the number of pixels this hot spot should be from the left border of the main graphic.  
 
 ## Limitations
  
