@@ -75,6 +75,22 @@ The attributes listed below are used in components.json to configure **Hotgraphi
 
 >**_left** (integer): Enter the number of pixels this hot spot should be from the left border of the main graphic.  
 
+_buttons (object): Multiple button objects and properties that govern their use.  
+
+_submit (object): A button object that triggers the evaluation of a response. Contains values for
+buttonText and ariaLabel.  
+
+_reset (object): A button object that clears the learner’s selection or input. Contains values for buttonText and ariaLabel.  
+
+_showCorrectAnswer (object): A button object that displays the correct answer. Contains values for
+buttonText and ariaLabel.  
+
+_hideCorrectAnswer (object): A button object that removes the correct answer from view. The opposite
+behavior of _showCorrectAnswer. Contains values for buttonText and ariaLabel.  
+
+_showFeedback (object): A button object that displays the current feedback text. Contains values for
+buttonText and ariaLabel.  
+
 ## Limitations
  
 When viewport size changes to the smallest range, this component will behave like a [**Narrative** component](https://github.com/adaptlearning/adapt-contrib-narrative). All information will remain available but formatted as a narrative rather than as hot spots on a graphic.  
