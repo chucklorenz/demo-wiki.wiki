@@ -55,43 +55,12 @@ Further settings for this component are:
 
 **Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
 
-**Mobile only instruction text** (`mobileInstruction`): This text is displayed on mobile devices when this component turns into a Narrative. It replaces Instruction.
-
-**Main hotgraphic** (`_graphic`): The component's main image upon which the pins are positioned. It has three properties: alt, src, and title.
-
->**Select graphic:** (`src`): File name (including path) of the image. This text will be set when you upload an image or select one from the Asset Manager.
-
->**Alternative text:** (`alt`): This text becomes the image’s `alt` attribute. It is intended to be a text equivalent of the information conveyed by the image. It is read by assistive technology such as screen readers.
-
->**Graphic title:** (`title`): This text becomes the image’s title attribute. It should complement the alt
-attribute. It is displayed in a “tool tip” when the cursor hovers over the image. 
-
-**Hotspots** (`_items`): Multiple itemss can be created. Each item represents one clickable hot spot and contains values for `title`, `body` and `_graphic`. Within _graphic, 'src', 'title', 'alt' and '_classes' can be set.
-
->**Hotspot title** (`title`): This is the main title for a hot spot popup.
-
->**Hotspot main body text** (`body`): This is the main text for a hot spot popup.
-
->**Strapline** (`strapline`): Enter text for a strapline (header). This will be displayed when viewport size changes to the smallest range and is shown as a title above the image.
-
->**Hotspot graphic** (`_graphic`): Each hotspot can contain an image. Details for the image are entered within this setting.
-
->>**Alternative text** (`alt`): This text becomes the image’s `alt` attribute. It is intended to be a text equivalent of the information conveyed by the image. It is read by assistive technology such as screen readers.
-
->>**Select graphic** (`src`): File name (including path) of the image. This text will be set when you upload an image or select one from the Asset Manager.
-
->>**Graphic title** (`title`): This text becomes the image’s `title` attribute. It should complement the `alt`
-attribute. It is displayed in a “tool tip” when the cursor hovers over the image.
-
->**Hotspot left positioning** (`_left`): Each hot spot must contain `_top` and `_left` coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the left border of the main graphic.
-
->**Hotspot top positioning** (`_top`): Each hot spot must contain `_top` and `_left` coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the top border of the main graphic.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
 ##Limitations
  
-When viewport size changes to the smallest range this component will behave like the **Narrative** component. All information will be available but as a narrative rather than as hot spots on a graphic.  
+No known limitations.   
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
