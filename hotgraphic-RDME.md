@@ -5,7 +5,7 @@ When a learner clicks on a hot spot within the image, a popup is displayed that 
 
 [Visit the **Hotgraphic** Wiki](hotgraphic-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="Hotgraphic in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic01.gif" alt="Hot Graphic in action">
 
 ##Installation
 
