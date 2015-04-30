@@ -1,6 +1,6 @@
 ###v2.0 Core Plug-ins
 Hot Graphic [RDME](hotgraphic-RDME)  [Wiki](hotgraphic-wiki)   
-Text [RDME](text-RDME)  Wiki    
+Text [RDME](text-RDME)  [Wiki](text-wiki)    
 Blank [RDME](blank-RDME)  Wiki    
 Graphic [RDME](graphic-RDME)  Wiki    
 Accordion [RDME](accordion-RDME)  Wiki    
