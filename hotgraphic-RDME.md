@@ -56,16 +56,14 @@ The attributes listed below are used in components.json to configure **Hotgraphi
 
 >**body** (string): This is the main text for a hot spot popup.
 
->**_graphic** (string): The image that appears as a hot spot. Its location is controlled by **_top** and **_left**. It contains values for **src**, **alt**, and **title**.
+>**_graphic** (string): The image that appears as a hot spot. Its location is controlled by **_top** and **_left**. It contains values for **src**, and **alt**.
 
 >>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,
 `course/en/images/origami-menu-two.jpg`).
 
 >>**alt** (string): This text becomes the image’s `alt` attribute.
 
->>**title** (string): This text becomes the image’s `title` attribute.
-
->>**_classes** (string): This text becomes the image’s `title` attribute.
+>**pinAlt** (string): This text becomes the image’s `title` attribute.
 
 >**strapline** (string): Enter text for a strapline. This will be displayed when viewport size changes to the smallest range and is shown as a title above the image.
 
