@@ -65,27 +65,13 @@ The attributes listed below are used in components.json to configure **Hotgraphi
 
 >>**title** (string): This text becomes the image’s `title` attribute.
 
+>>**_classes** (string): This text becomes the image’s `title` attribute.
+
 >**strapline** (string): Enter text for a strapline. This will be displayed when viewport size changes to the smallest range and is shown as a title above the image.
 
 >**_top** (integer): Each hot spot must contain **_top** and **_left** coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the top border of the main graphic.
 
 >**_left** (integer): Enter the number of pixels this hot spot should be from the left border of the main graphic.  
-
-_buttons (object): Multiple button objects and properties that govern their use.  
-
-_submit (object): A button object that triggers the evaluation of a response. Contains values for
-buttonText and ariaLabel.  
-
-_reset (object): A button object that clears the learner’s selection or input. Contains values for buttonText and ariaLabel.  
-
-_showCorrectAnswer (object): A button object that displays the correct answer. Contains values for
-buttonText and ariaLabel.  
-
-_hideCorrectAnswer (object): A button object that removes the correct answer from view. The opposite
-behavior of _showCorrectAnswer. Contains values for buttonText and ariaLabel.  
-
-_showFeedback (object): A button object that displays the current feedback text. Contains values for
-buttonText and ariaLabel.  
 
 ## Limitations
  
