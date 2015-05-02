@@ -63,8 +63,6 @@ The attributes listed below are used in components.json to configure **Hotgraphi
 
 >>**alt** (string): This text becomes the image’s `alt` attribute.
 
->**pinAlt** (string): This text becomes the image’s `title` attribute.
-
 >**strapline** (string): Enter text for a strapline. This will be displayed when viewport size changes to the smallest range and is shown as a title above the image.
 
 >**_top** (integer): Each hot spot must contain **_top** and **_left** coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the top border of the main graphic.
