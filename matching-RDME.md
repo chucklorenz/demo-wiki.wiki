@@ -31,15 +31,19 @@ The attributes listed below are used in components.json to configure **Matching*
 
 [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. [Read more](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
 
-**_component** (string): This value must be: `matching`.
+**_component** (string): This value must be: `matching`.  
 
-**_classes** (string): CSS class name to be applied to **Matching**’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **Matching**’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.  
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
 
-**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.  
+**instruction** (string):  
 
-**_isRandom** (boolean): Setting this value to `true` will cause the _items to appear in a random order each time the component is loaded. The default is `false`.
+**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+
+**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
+
+**placeholder** (string): This text is displayed as input before a learner interacts with the element.  
 
 
 
