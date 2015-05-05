@@ -45,7 +45,15 @@ The attributes listed below are used in components.json to configure **Matching*
 
 **placeholder** (string): This text is displayed as input before a learner interacts with the element.  
 
-**_items** (array): Multiple items may be created. Each item represents one question and its possible answers.
+**_items** (array): Multiple items may be created. Each item represents one question and its possible answers. Each _item_ contains values for `text` and multiple `_options`.  
+
+>>**text** (string):  
+
+>>**_options** (array): Each _option_
+
+>>>**text** ():  
+
+>>>**_isCorrect** ():  
 
 ## Limitations
  
