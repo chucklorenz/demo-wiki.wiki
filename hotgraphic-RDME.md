@@ -78,8 +78,8 @@ When viewport size changes to the smallest range, this component will behave lik
 This component has been tested to the standard Adapt browser specification.
 
 ----------------------------
-**Version number:**  
-**Framework versions:**   
+**Version number:**  1.1.6  
+**Framework versions:**  2.0     
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
 **RTL support:** yes  
