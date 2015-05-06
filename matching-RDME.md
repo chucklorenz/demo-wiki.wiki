@@ -58,11 +58,19 @@ The attributes listed below are used in components.json to configure **Matching*
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
 contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
 
->**correct** ():  
+>**correct** (string): Text that will be displayed when the submitted answer is correct.  
 
->**_incorrect** ():  
+>**_incorrect** (object): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: `final` and `notFinal`. 
 
->**_partlyCorrect** ():  
+>>**final** (string): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
+
+>>**notFinal** (string): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
+
+>**_partlyCorrect** (object): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: `final` and `notFinal`.  
+
+>>**final** (string): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
+
+>>**notFinal** (string): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.
 
 ## Limitations
  
