@@ -47,13 +47,13 @@ The attributes listed below are used in components.json to configure **Matching*
 
 **_items** (array): Multiple items may be created. Each _item_ represents one question and its possible answers. It contains values for `text` and multiple `_options`.  
 
->>**text** (string): Text that functions as the question.  
+>**text** (string): Text that functions as the question.  
 
->>**_options** (array): Multiple options may be created. Each _option_ functions as a possible answer to the question text. It contains values for `text` and `isCorrect`.  
+>**_options** (array): Multiple options may be created. Each _option_ functions as a possible answer to the question text. It contains values for `text` and `isCorrect`.  
 
->>>**text** (string): This is the value of the dropdown. It is the text of a possible answer.  
+>>**text** (string): This is the value of the dropdown. It is the text of a possible answer.  
 
->>>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this _option_ is a correct answer. The default is `false`.
+>>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this _option_ is a correct answer. The default is `false`.
 
 ## Limitations
  
