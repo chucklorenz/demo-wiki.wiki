@@ -68,9 +68,9 @@ contains values for three types of answers: `correct`, `_incorrect`, and `_partl
 
 >**_partlyCorrect** (object): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: `final` and `notFinal`.  
 
->>**final** (string): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
+>>**final** (string): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
 
->>**notFinal** (string): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.
+>>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.
 
 ## Limitations
  
