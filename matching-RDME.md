@@ -55,7 +55,14 @@ The attributes listed below are used in components.json to configure **Matching*
 
 >>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this _option_ is a correct answer. The default is `false`.  
 
-**_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled,
+**_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
+contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
+
+>**correct** ():  
+
+>**_incorrect** ():  
+
+>**_partlyCorrect** ():  
 
 ## Limitations
  
