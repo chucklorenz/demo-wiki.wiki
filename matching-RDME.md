@@ -88,6 +88,14 @@ behavior of _showCorrectAnswer. Contains values for buttonText and ariaLabel.
 >**_showFeedback** (object): A button object that displays the current feedback text. Contains values for
 buttonText and ariaLabel.
 
+"submit": "",  
+        "reset": "",  
+        "showCorrectAnswer": "",  
+        "hideCorrectAnswer": "",  
+        "showFeedback": "",  
+        "remainingAttempts": "",  
+        "remainingAttempt": ""  
+
 ## Limitations
  
 
