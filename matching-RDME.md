@@ -1,7 +1,7 @@
 # adapt-contrib-matching  
 
 **Matching** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Possible answers to the question are presented within one or more drop-downs. Upon submission, feedback is provided via the [tutor extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured.
+Possible answers to the question are presented within one or more drop-downs. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured.
 
 [Visit the **Matching** Wiki](matching-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -53,7 +53,9 @@ The attributes listed below are used in components.json to configure **Matching*
 
 >>**text** (string): This is the value of the dropdown. It is the text of a possible answer.  
 
->>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this _option_ is a correct answer. The default is `false`.
+>>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this _option_ is a correct answer. The default is `false`.  
+
+**_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled,
 
 ## Limitations
  
