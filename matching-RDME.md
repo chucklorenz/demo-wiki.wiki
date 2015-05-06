@@ -53,7 +53,7 @@ The attributes listed below are used in components.json to configure **Matching*
 
 >>>**text** (string): This is the value of the dropdown. It is the text of a possible answer.  
 
->>>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set this option to `true` if this _option_ is a correct answer. The default is `false`.
+>>>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this _option_ is a correct answer. The default is `false`.
 
 ## Limitations
  
