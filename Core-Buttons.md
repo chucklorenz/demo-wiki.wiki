@@ -2,6 +2,36 @@ The Adapt framework provides a core set of buttons intended to be used with [que
 
 All question components are expected to extend [_questionView.js_](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/questionView.js). _questionView.js_ builds these buttons using [_buttonView.js_](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/buttonsView.js) and takes label text from the model.  
 
+### Example JSON  
+
+````
+"_buttons": {
+    "_submit": {
+        "buttonText": "Submit",
+        "ariaLabel": "Select here to submit your answer."
+    },
+    "_reset": {
+        "buttonText": "Reset",
+        "ariaLabel": ""
+    },
+    "_showCorrectAnswer": {
+        "buttonText": "Correct Answer",
+        "ariaLabel": ""
+    },
+    "_hideCorrectAnswer": {
+        "buttonText": "My Answer",
+        "ariaLabel": ""
+    },
+    "_showFeedback": {
+        "buttonText": "Show feedback",
+        "ariaLabel": ""
+    },
+    "remainingAttemptsText": "attempts remaining",
+    "remainingAttemptText": "final attempt",
+    "disabledAriaLabel": "This button is disabled at the moment"
+}
+````
+
 ### Attributes  
 
 **_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in `theme/templates/partials/buttons.hbs`.
@@ -52,48 +82,8 @@ behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`
 Text values for button labels can be set in two places:  
 
 * **course.json:**  When button values are provided in _course.json_, they will apply to all question components.   
-Example JSON:
-````
-"_buttons": {
-    "submit": "Submit",
-    "reset": "Reset",
-    "showCorrectAnswer": "Correct Answer",
-    "hideCorrectAnswer": "My Answer",
-    "showFeedback": "Feedback",
-    "remainingAttempts": "attempts remaining",
-    "remainingAttempt": "final attempt"
-}
-````
 
 * **components.json:** When button values are provided in _components.json_, they will override what is provided in _course.json_.  
-Example JSON:
-````
-"_buttons": {
-    "_submit": {
-        "buttonText": "Submit",
-        "ariaLabel": "Select here to submit your answer."
-    },
-    "_reset": {
-        "buttonText": "Reset",
-        "ariaLabel": ""
-    },
-    "_showCorrectAnswer": {
-        "buttonText": "Correct Answer",
-        "ariaLabel": ""
-    },
-    "_hideCorrectAnswer": {
-        "buttonText": "My Answer",
-        "ariaLabel": ""
-    },
-    "_showFeedback": {
-        "buttonText": "Show feedback",
-        "ariaLabel": ""
-    },
-    "remainingAttemptsText": "attempts remaining",
-    "remainingAttemptText": "final attempt",
-    "disabledAriaLabel": "This button is disabled at the moment"
-}
-````
 
 For ease of maintenance, it is recommended that default values be set in _course.json_ and that values be set in _components.json_ only for those components that require different labels. Components that will use the default values in _course.json_ do not need to provide button properties in _components.json_.    
 <div float align=right><a href="#top">Back to Top</a></div>
