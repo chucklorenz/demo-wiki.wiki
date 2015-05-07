@@ -19,7 +19,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Blank** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Blank** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -34,7 +35,7 @@ The attributes listed below are used in components.json to configure **Blank**, 
 **_classes** (string): CSS class name to be applied to **Blank**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
-
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
