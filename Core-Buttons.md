@@ -1,7 +1,3 @@
-Applies to   
-Adapt framework: v2.0+
-Adapt authoring tool: v0.2+
-
 The Adapt framework provides a core set of buttons intended to be used with question components.  
 
 <image of buttons>  
@@ -109,4 +105,9 @@ Themes are expected to provide a template and CSS/Less for the buttons (typicall
 
 To style buttons:  
 * Directly modify the theme's _buttons.hbs_ and _buttons.less_, **OR**  
-* Add a custom/bespoke class to the theme that includes the buttons' containing `div` among the selectors. Then add the class name to the component's `_classes` property. _Avoid class names already in use by the theme._
+* Add a custom/bespoke class to the theme that includes the buttons' containing `div` among the selectors. Then add the class name to the component's `_classes` property. _Avoid class names already in use by the theme._   
+-----------------
+
+**Applies to**   
+**Adapt framework:** v2.0+
+**Adapt authoring tool:** v0.2+
