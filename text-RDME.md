@@ -44,9 +44,8 @@ The attributes listed below are used in components.json to configure **Text**, a
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.
 
-**body** (string): Although optional, this text constitutes what is thought of as the _text_ of the **Text** component. HTML is permitted.
+**body** (string): Although optional, this text constitutes what is thought of as the primary _text_ of the **Text** component. HTML is permitted.  
 
-  
 
 ## Limitations
  
