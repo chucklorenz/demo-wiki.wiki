@@ -77,36 +77,36 @@ contains values for three types of answers: `correct`, `_incorrect`, and `_partl
 >**_submit** (object): A button object that triggers the evaluation of a response. Contains values for
 `buttonText` and `ariaLabel`.  
 
->>**buttonText** (string):  
+>>**buttonText** (string): Text that is used to label the button.  
 
->>**ariaLabel** (string):  
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
 
 >**_reset** (object): A button object that clears the learner’s selection or input. Contains values for `buttonText` and `ariaLabel`.  
 
->>**buttonText** (string):  
+>>**buttonText** (string): Text that is used to label the button.  
 
->>**ariaLabel** (string):  
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
 
 >**_showCorrectAnswer** (object): A button object that displays the correct answer. Contains values for
 `buttonText` and `ariaLabel`.  
 
->>**buttonText** (string):  
+>>**buttonText** (string): Text that is used to label the button.  
 
->>**ariaLabel** (string):  
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
   
 >**_hideCorrectAnswer** (object): A button object that removes the correct answer from view. The opposite
 behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`.  
 
->>**buttonText** (string):  
+>>**buttonText** (string): Text that is used to label the button.  
 
->>**ariaLabel** (string):  
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
 
 >**_showFeedback** (object): A button object that displays the current feedback text. Contains values for
 `buttonText` and `ariaLabel`.  
 
->>**buttonText** (string):  
+>>**buttonText** (string): Text that is used to label the button.  
 
->>**ariaLabel** (string):  
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
 
 "submit": "",  
         "reset": "",  
