@@ -114,14 +114,6 @@ behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`
 
 >**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.  
 
-"submit": "",  
-        "reset": "",  
-        "showCorrectAnswer": "",  
-        "hideCorrectAnswer": "",  
-        "showFeedback": "",  
-        "remainingAttempts": "",  
-        "remainingAttempt": ""  
-
 ## Limitations
  
 
