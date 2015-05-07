@@ -21,7 +21,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Matching** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Matching** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -114,6 +115,7 @@ behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`
 >**remainingAttemptsText** (string): This text is concatenated to the number of times a learner may submit an answer.  
 
 >**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
