@@ -37,6 +37,9 @@ The attributes listed below are used in components.json to configure **Hotgraphi
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
 
+**instruction** (string): This optional text appears above the component. It is frequently used to
+guide the learner’s interaction with the component.  
+
 **mobileBody** (string): This is optional text that will be substituted for **body** when viewed on mobile.
 
 **mobileInstruction** (string): This is optional text that will be substituted for **instruction** when viewed on mobile.
