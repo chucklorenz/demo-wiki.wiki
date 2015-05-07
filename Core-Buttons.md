@@ -19,4 +19,10 @@ Text values for button labels can be set in two places:
 For ease of maintenance, it is recommended that default values be set in _course.json_ and that values be set in _components.json_ only for those components that require different labels. Components that will use the default values in _course.json_ do not need to provide button properties in _components.json_.
 
 
-### Button Templates  
+### Button Templates and Styling
+
+Themes are expected to provide a template and CSS/Less for the buttons (typically named _buttons.hbs_ and _buttons.less_, respectively). If a component provides its own _buttons.hbs,_ it will be overridden by the theme's _buttons.hbs._   
+
+To style buttons:  
+* Directly modify the theme's _buttons.hbs_ and _buttons.less_, **OR**  
+* Add a custom/bespoke class to the theme that includes the buttons' containing div among the selectors. Then add the class name to the component's `_classes` property. _Avoid class names already in use by the theme._
