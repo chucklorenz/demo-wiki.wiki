@@ -1,7 +1,7 @@
 # adapt-contrib-text  
 
 **Text** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+It's simple purpose is to present text. The text may include HTML.
 
 [Visit the **Text** Wiki](text-wiki) for more information about its functionality and for explanations of key properties. 
 
