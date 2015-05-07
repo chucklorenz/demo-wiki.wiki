@@ -37,7 +37,8 @@ The attributes listed below are used in components.json to configure **Matching*
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
 
-**instruction** (string):  
+**instruction** (string): This optional text appears above the component. It is frequently used to
+guide the learner’s interaction with the component.
 
 **_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
 
