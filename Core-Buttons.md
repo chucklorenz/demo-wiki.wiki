@@ -25,4 +25,4 @@ Themes are expected to provide a template and CSS/Less for the buttons (typicall
 
 To style buttons:  
 * Directly modify the theme's _buttons.hbs_ and _buttons.less_, **OR**  
-* Add a custom/bespoke class to the theme that includes the buttons' containing div among the selectors. Then add the class name to the component's `_classes` property. _Avoid class names already in use by the theme._
+* Add a custom/bespoke class to the theme that includes the buttons' containing `div` among the selectors. Then add the class name to the component's `_classes` property. _Avoid class names already in use by the theme._
