@@ -12,9 +12,49 @@ All question components are expected to extend [_questionView.js_](#). _question
 
 Text values for button labels can be set in two places:  
 
-* **course.json:**  When button values are provided in _course.json_, they will apply to all question components.  
+* **course.json:**  When button values are provided in _course.json_, they will apply to all question components.   
+Example JSON:
+````
+"_buttons": {
+        "submit": "Submit",
+        "reset": "Reset",
+        "showCorrectAnswer": "Correct Answer",
+        "hideCorrectAnswer": "My Answer",
+        "showFeedback": "Feedback",
+        "remainingAttempts": "attempts remaining",
+        "remainingAttempt": "final attempt"
+    }
+````
 
 * **components.json:** When button values are provided in _components.json_, they will override what is provided in _course.json_.  
+Example JSON:
+````
+"_buttons": {
+      "_submit": {
+        "buttonText": "Submit",
+        "ariaLabel": "Select here to submit your answer."
+      },
+      "_reset": {
+        "buttonText": "Reset",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "Correct Answer",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "My Answer",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "Show feedback",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "attempts remaining",
+      "remainingAttemptText": "final attempt",
+      "disabledAriaLabel": "This button is disabled at the moment"
+    }
+````
 
 For ease of maintenance, it is recommended that default values be set in _course.json_ and that values be set in _components.json_ only for those components that require different labels. Components that will use the default values in _course.json_ do not need to provide button properties in _components.json_.
 
