@@ -50,6 +50,12 @@ guide the learner’s interaction with the component.
 
 >**small** (string): File name (including path) of the image used with small device width. Path should be relative to the `src` folder (e.g., `course/en/images/origami-menu-two.jpg`).  
 
+## Note for Developers  
+
+In order to render images, two corresponding data attributes in the JSON must be set to the source of the various images.  
+````
+<img src="{{_graphic.src}}" aria-label="{{_graphic.alt}}" data-large="{{_graphic.large}}" data-small="{{_graphic.small}}"  tabindex="0"/>
+````  
 
 ## Limitations
  
