@@ -1,11 +1,9 @@
 # adapt-contrib-blank  
 
 **Blank** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+Its purpose is to maintain a blank area among other visible components.
 
-[Visit the **Blank** Wiki](blank-wiki) for more information about its functionality and for explanations of key properties. 
-
-<img src="" alt="Blank in action">
+[Visit the **Blank** Wiki](blank-wiki) for more information about its functionality and for explanations of key properties.  
 
 ##Installation
 
@@ -33,10 +31,9 @@ The attributes listed below are used in components.json to configure **Blank**, 
 
 **_component** (string): This value must be: `blank`.
 
-**_classes** (string): CSS class name to be applied to [core plug-in]’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **Blank**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`. 
-
+**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
 
 
 ## Limitations
@@ -48,7 +45,7 @@ The attributes listed below are used in components.json to configure **Blank**, 
 This component has been tested to the standard Adapt browser specification.
 
 ----------------------------
-**Version number:**  
+**Version number:**  0.2
 **Framework versions:**   
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
