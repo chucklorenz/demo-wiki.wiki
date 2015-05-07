@@ -57,7 +57,7 @@ guide the learner’s interaction with the component.
 This component has been tested to the standard Adapt browser specification.
 
 ----------------------------
-**Version number:**  
+**Version number:**  2.0
 **Framework versions:**   
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
