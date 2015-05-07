@@ -21,7 +21,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Text** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Text** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -45,7 +46,7 @@ The attributes listed below are used in components.json to configure **Text**, a
 guide the learner’s interaction with the component.
 
 **body** (string): Although optional, this text constitutes what is thought of as the primary _text_ of the **Text** component. HTML is permitted.  
-
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
