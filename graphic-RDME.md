@@ -52,7 +52,8 @@ guide the learner’s interaction with the component.
 
 ## Note for Developers  
 
-In order to render images, two corresponding data attributes in the JSON must be set to the source of the various images.  
+`_graphic.src` is not set in _components.json_. Instead _graphics.js_ stores the various image sources (`large` and `small`) in `data-xxx` attributes of the `<img>` tag. When the device size is queried, _graphics.js_ will set the `src` from the appropriate `data-xxx` attribute.    
+Snippet from 'graphic.hbs': 
 ````
 <img src="{{_graphic.src}}" aria-label="{{_graphic.alt}}" data-large="{{_graphic.large}}" data-small="{{_graphic.small}}"  tabindex="0"/>
 ````  
