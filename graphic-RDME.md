@@ -1,7 +1,7 @@
 # adapt-contrib-graphic  
 
 **Graphic** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+It displays graphic content that has been optimized for various devices. The **Graphic** component swaps out images based upon the devices's screen size.  
 
 [Visit the **Graphic** Wiki](graphic-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -33,9 +33,22 @@ The attributes listed below are used in components.json to configure **Graphic**
 
 **_component** (string): This value must be: `graphic`.
 
-**_classes** (string): CSS class name to be applied to [core plug-in]’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **Graphic**’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`. 
+**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
+
+**instruction** (string): This optional text appears above the component. It is frequently used to
+guide the learner’s interaction with the component.  
+
+**_graphic** (object):  
+
+>**alt** (string):  
+
+>**title** (string):  
+
+>**large** (string):  
+
+>**small** (string):  
 
 
 
