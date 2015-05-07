@@ -109,5 +109,5 @@ To style buttons:
 
 -----------------  
 **Applies to**   
-**Adapt framework:** v2.0+
+**Adapt framework:** v2.0+  
 **Adapt authoring tool:** v0.2+
