@@ -1,6 +1,4 @@
-The Adapt framework provides a core set of buttons intended to be used with question components.  
-
-<image of buttons>  
+The Adapt framework provides a core set of buttons intended to be used with question components.   
 
 All question components are expected to extend [_questionView.js_](#). _questionView.js_ builds these buttons using [_buttonView.js_](#) and takes label text from the model.  
 
