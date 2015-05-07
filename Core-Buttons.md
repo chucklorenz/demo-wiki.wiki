@@ -16,7 +16,7 @@ Text values for button labels can be set in two places:
 
 * **components.json:** When button values are provided in _components.json_, they will override what is provided in _course.json_.  
 
-For ease of maintenance, it is recommended that default values be set in _course.json_ and that values be set in components.json only for those components that require different labels. Components that will use the default values in _course.json_ do not need to provide button properties in _components.json_.
+For ease of maintenance, it is recommended that default values be set in _course.json_ and that values be set in _components.json_ only for those components that require different labels. Components that will use the default values in _course.json_ do not need to provide button properties in _components.json_.
 
 
 ### Button Templates  
