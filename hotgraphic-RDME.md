@@ -21,7 +21,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Hotgraphic** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Hotgraphic** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -71,6 +72,7 @@ guide the learner’s interaction with the component.
 >**_top** (integer): Each hot spot must contain **_top** and **_left** coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the top border of the main graphic.
 
 >**_left** (integer): Enter the number of pixels this hot spot should be from the left border of the main graphic.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
