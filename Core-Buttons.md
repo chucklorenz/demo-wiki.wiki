@@ -30,7 +30,8 @@ All question components are expected to extend [_questionView.js_](https://githu
     "remainingAttemptText": "final attempt",
     "disabledAriaLabel": "This button is disabled at the moment"
 }
-````
+````  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ### Attributes  
 
