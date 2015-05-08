@@ -55,7 +55,9 @@ guide the learner’s interaction with the component.
 
 >**cc** (array):  
 
->>**srcLang** (string):   
+>>**srcLang** (string): The language of the closed captions (e.g., `en`). Acceptable values can be found at [http://www.w3schools.com/tags/ref_language_codes.asp].
+
+>>**src** (string): The path to closed-captions resource accepted by track tag (e.g., VTT file).
 
 >**transcriptLink** (string):    
 
