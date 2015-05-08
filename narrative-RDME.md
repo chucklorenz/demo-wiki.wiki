@@ -1,7 +1,7 @@
 # adapt-contrib-narrative  
 
 **Narrative** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It displays items (or slides) that present an image and text side-by-side. Left and right navigation controls allow the learner to progress horizontally through the items.
+It displays items (or slides) that present an image and text side-by-side. Left and right navigation controls allow the learner to progress horizontally through the items. Optional text may precede it. Useful for detailing a sequential process. On mobile devices, the narrative text is collapsed above the image.
 
 [Visit the **Narrative** Wiki](narrative-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -55,13 +55,13 @@ The attributes listed below are used in components.json to configure **Narrative
 
 >>**title** (string): This text becomes the image’s `title` attribute.
 
->**strapline** (string): A strapline should be entered. This is displayed when Adapt.device.screenSize is 'small' and is shown as a title above the image.
+>**strapline** (string): This text is displayed as a title above the image when `Adapt.device.screenSize` is `small` (i.e., when viewed on mobile devices).
 
 
 
 ## Limitations
  
-"body": "This is display text 1. If viewing on desktop or tablet, this text will appear to the right of the image. On mobile, you’ll need to select the plus icon to reveal this text.",
+On mobile devices, the narrative text is collapsed above the image. It is accessed by clicking an icon (+) next the to strapline.
 
 ## Browser spec
 
