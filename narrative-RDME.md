@@ -41,13 +41,13 @@ The attributes listed below are used in components.json to configure **Narrative
 
 **mobileInstruction** (string): This is optional instruction text that will be shown when viewed on mobile. It may be used to guide the learner’s interaction with the component.   
 
-**_items** (array): Multiple items may be created. Each item represents one slide and contains values for `text` (the narrative), `_graphic` (the image), and `_strapLine` (the slide's header when viewed on a mobile device).
+**_items** (array): Multiple items may be created. Each item represents one slide and contains values for the narrative (`title`, `body`), the image (`_graphic`), and the slide's header when viewed on a mobile device (`_strapLine`).
 
 >**title** (string): This value is the title for this narrative element.
 
 >**body** (string): This is the main text for this narrative element.
 
->**_graphic** (object): The image for this narrative element is defined within this element. This element should contain only one value for `src`, `alt`, `title` and `strapline`.
+>**_graphic** (object): The image that appears next to the narrative text. It contains values for `src`, `alt`, and `title`.
 
 >>**src** (string): Enter a path to the image. Paths should be relative to the src folder, e.g., `course/en/images/image-slider-1.jpg`
 
