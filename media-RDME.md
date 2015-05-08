@@ -47,7 +47,12 @@ guide the learner’s interaction with the component.
 
 **_setCompletionOn**
 
-**_playerOptions**
+**_playerOptions** (object): In the interest of customisability, all of MediaElement.js's player options can be configured via the component JSON.
+
+The ```_playerOptions``` object is an **optional** dynamic object which can be used to set as many (or as few) of the supported player settings as required. See [the MediaElement website](http://mediaelementjs.com/#options) for a full reference of what options are available.
+
+>**Note:**  
+>This feature is experimental; as these settings are not implemented by the Adapt community, there is no guarantee that all features and combinations thereof will be compatible with your device set up. See [example.json](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) for a suggested configuration that has been confirmed as working on the full range of Adapt's supported devices.  
 
 
 <div float align=right><a href="#top">Back to Top</a></div>
