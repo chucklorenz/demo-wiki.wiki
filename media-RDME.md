@@ -1,7 +1,9 @@
 # adapt-contrib-media  
 
 **Media** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+It is a basic media component that plays audio and video. This component uses the HTML5 audio and video specification and has a Flash/Silverlight alternative for browsers that don't support HTML5.  
+
+The component uses [MediaElement.js (v2.13.2)](http://mediaelementjs.com/), a player with a number of useful features including subtitles and accessible (and CSS-skinnable) controls. [MediaElement.js](https://github.com/johndyer/mediaelement) carries the MIT license compatible with Adapt.  
 
 [Visit the **Media** Wiki](media-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -21,7 +23,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Media** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Media** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -33,10 +36,21 @@ The attributes listed below are used in components.json to configure **Media**, 
 
 **_component** (string): This value must be: `media`.
 
-**_classes** (string): CSS class name to be applied to [core plug-in]’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **Media**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`. 
 
+**instruction** (string): This optional text appears above the component. It is frequently used to
+guide the learner’s interaction with the component.  
+
+**_media** (object): 
+
+**_setCompletionOn**
+
+**_playerOptions**
+
+
+<div float align=right><a href="#top">Back to Top</a></div>
 
 
 ## Limitations
