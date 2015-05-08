@@ -1,7 +1,7 @@
 # adapt-contrib-accordion  
 
 **Accordion** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+The component can be used to create an accordion comprised of collapsible content panels containing display text. Clickable title items are used to toggle the visibility of these content panels.
 
 [Visit the **Accordion** Wiki](accordion-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -33,7 +33,7 @@ The attributes listed below are used in components.json to configure **Accordion
 
 **_component** (string): This value must be: `accordion`.
 
-**_classes** (string): CSS class name to be applied to [core plug-in]’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **Accordion**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`. 
 
