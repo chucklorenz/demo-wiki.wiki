@@ -35,7 +35,15 @@ The attributes listed below are used in components.json to configure **Accordion
 
 **_classes** (string): CSS class name to be applied to **Accordion**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`. 
+**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
+
+**_items** (array): Each _item_ represents one element of the accordion. Text values can be entered for `alt`, `title` and `body` for each element.
+
+>**alt** (string): The alt setting provides alternative information for the image.
+
+>**title** (string): Enter a title value for this accordion element. This text is displayed at all times.
+
+>**body** (string): The text entered for the body will be shown when the reader opens this accordion element.
 
 
 
