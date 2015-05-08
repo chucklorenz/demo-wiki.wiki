@@ -1,7 +1,7 @@
 # adapt-contrib-accordion  
 
 **Accordion** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-The component can be used to create an accordion comprised of collapsible content panels containing display text. Clickable title items are used to toggle the visibility of these content panels.
+The component has collapsible content panels. Clickable titles toggle their visibility.
 
 [Visit the **Accordion** Wiki](accordion-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -57,7 +57,7 @@ The attributes listed below are used in components.json to configure **Accordion
 This component has been tested to the standard Adapt browser specification.
 
 ----------------------------
-**Version number:**  
+**Version number:**  v0.0.2
 **Framework versions:**   
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
