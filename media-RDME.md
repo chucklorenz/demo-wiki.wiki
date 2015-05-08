@@ -45,19 +45,21 @@ guide the learner’s interaction with the component.
 
 **_media** (object): 
 
->**mp4**  
+>**mp4** (string): 
 
->**ogv**
+>**ogv** (string): 
 
->**poster**
+>**poster** (string): 
 
->**useClosedCaption**  
+>**useClosedCaption** (string):    
 
->**cc**  
+>**cc** (array):  
 
->**transcriptLink**  
+>>**srcLang** (string):   
 
->**transcriptText**  
+>**transcriptLink** (string):    
+
+>**transcriptText** (string):    
 
 **_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).
 
