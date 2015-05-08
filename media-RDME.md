@@ -53,9 +53,9 @@ guide the learner’s interaction with the component.
 
 >**useClosedCaption** (string):    
 
->**cc** (array):  
+>**cc** (array):  Closed captions in multiple languages may be provided. Each object in this list contains values for `srcLang` and `src`.
 
->>**srcLang** (string): The language of the closed captions (e.g., `en`). Acceptable values can be found at [http://www.w3schools.com/tags/ref_language_codes.asp].
+>>**srcLang** (string): The language of the closed captions (e.g., `en` for English). Acceptable values can be found at http://www.w3schools.com/tags/ref_language_codes.asp.
 
 >>**src** (string): The path to closed-captions resource accepted by track tag (e.g., VTT file).
 
