@@ -38,6 +38,9 @@ The attributes listed below are used in components.json to configure **Accordion
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
 
+**instruction** (string): This optional text appears above the component. It is frequently used to
+guide the learner’s interaction with the component.  
+
 **_items** (array): Multiple items may be created. Each _item_ represents one element of the accordion and contains values for `alt`, `title` and `body`.  
 
 >**alt** (string): The alt setting provides alternative information for the image.  
