@@ -1,7 +1,7 @@
 # adapt-contrib-narrative  
 
 **Narrative** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+It displays items that present an image and text side-by-side. Left and right navigation controls allow the learner to progress through the items.
 
 [Visit the **Narrative** Wiki](narrative-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -33,9 +33,30 @@ The attributes listed below are used in components.json to configure **Narrative
 
 **_component** (string): This value must be: `narrative`.
 
-**_classes** (string): CSS class name to be applied to [core plug-in]’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **Narrative**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`. 
+**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
+
+**instruction** ():  
+
+**mobileInstruction** (string): This is optional instruction text that will be shown when viewed on mobile.
+
+**_items** (array): Each item represents one narrative slide and contains values for `text`, `_shouldBeSelected` and `_graphic`.
+
+
+>**title** (string): This value is the title for this narrative element.
+
+>**body** (string): This is the main text for this narrative element.
+
+>**_graphic** (object): The image for this narrative element is defined within this element. This element should contain only one value for `src`, `alt`, `title` and `strapline`.
+
+>>**src** (string): Enter a path to the image. Paths should be relative to the src folder, e.g., `course/en/images/image-slider-1.jpg`
+
+>>**alt** (string): A value for images alternative text can be entered here.
+
+>>**title** (string): This setting is for the title attribute on the image.
+
+>>**strapline** (string): A strapline should be entered. This is displayed when Adapt.device.screenSize is 'small' and is shown as a title above the image.
 
 
 
