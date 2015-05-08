@@ -49,11 +49,11 @@ The attributes listed below are used in components.json to configure **Narrative
 
 >**_graphic** (object): The image that appears next to the narrative text. It contains values for `src`, `alt`, and `title`.
 
->>**src** (string): Enter a path to the image. Paths should be relative to the src folder, e.g., `course/en/images/image-slider-1.jpg`
+>>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,`course/en/images/origami-menu-two.jpg`).
 
->>**alt** (string): A value for images alternative text can be entered here.
+>>**alt** (string): This text becomes the image’s `alt` attribute.
 
->>**title** (string): This setting is for the title attribute on the image.
+>>**title** (string): This text becomes the image’s `title` attribute.
 
 >>**strapline** (string): A strapline should be entered. This is displayed when Adapt.device.screenSize is 'small' and is shown as a title above the image.
 
