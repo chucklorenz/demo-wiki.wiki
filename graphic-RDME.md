@@ -50,20 +50,6 @@ guide the learner’s interaction with the component.
 
 >**small** (string): File name (including path) of the image used with small device width. Path should be relative to the `src` folder (e.g., `course/en/images/origami-menu-two.jpg`).  
 
-## Note for Developers  
-
-`_graphic.src` is not set in _components.json_. Instead _adapt-contrib-graphic.js_ stores the various image sources (`large` and `small`) in `data-`width attributes of the `<img>` tag. When the device size is queried, _adapt-contrib-graphic.js_ sets the `src` from the appropriate `data-`width attribute.    
-
-From _graphic.hbs_: 
-````
-<img src="{{_graphic.src}}" aria-label="{{_graphic.alt}}" data-large="{{_graphic.large}}" data-small="{{_graphic.small}}"  tabindex="0"/>
-````  
-
-From _adapt-contrib-graphic.js_:  
-````
-var src = this.$('.graphic-widget img').attr('data-' + width);
-this.$('.graphic-widget img').attr('src', src);  
-````
 
 ## Limitations
  
