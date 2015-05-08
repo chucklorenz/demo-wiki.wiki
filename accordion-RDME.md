@@ -21,7 +21,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Accordion** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Accordion** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -37,14 +38,14 @@ The attributes listed below are used in components.json to configure **Accordion
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
 
-**_items** (array): Each _item_ represents one element of the accordion. Text values can be entered for `alt`, `title` and `body` for each element.
+**_items** (array): Multiple items may be created. Each _item_ represents one element of the accordion and contains values for `alt`, `title` and `body`.  
 
->**alt** (string): The alt setting provides alternative information for the image.
+>**alt** (string): The alt setting provides alternative information for the image.  
 
->**title** (string): Enter a title value for this accordion element. This text is displayed at all times.
+>**title** (string): This text is displayed as the element's header. It is displayed at all times, even when the `body` has been collapsed.
 
->**body** (string): The text entered for the body will be shown when the reader opens this accordion element.
-
+>**body** (string): This content will be displayed when the learner opens this accordion element. It may contain HTML.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 
 ## Limitations
