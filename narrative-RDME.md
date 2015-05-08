@@ -1,7 +1,7 @@
 # adapt-contrib-narrative  
 
 **Narrative** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It displays items that present an image and text side-by-side. Left and right navigation controls allow the learner to progress through the items.
+It displays items (or slides) that present an image and text side-by-side. Left and right navigation controls allow the learner to progress horizontally through the items.
 
 [Visit the **Narrative** Wiki](narrative-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -37,12 +37,11 @@ The attributes listed below are used in components.json to configure **Narrative
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
 
-**instruction** ():  
+**instruction** (string): This optional text appears above the component. It is frequently used to guide the learner’s interaction with the component.   
 
-**mobileInstruction** (string): This is optional instruction text that will be shown when viewed on mobile.
+**mobileInstruction** (string): This is optional instruction text that will be shown when viewed on mobile. It may be used to guide the learner’s interaction with the component.   
 
-**_items** (array): Each item represents one narrative slide and contains values for `text`, `_shouldBeSelected` and `_graphic`.
-
+**_items** (array): Multiple items may be created. Each item represents one slide and contains values for `text` (the narrative), `_graphic` (the image), and `_strapLine` (the slide's header when viewed on a mobile device).
 
 >**title** (string): This value is the title for this narrative element.
 
@@ -62,7 +61,7 @@ The attributes listed below are used in components.json to configure **Narrative
 
 ## Limitations
  
-
+"body": "This is display text 1. If viewing on desktop or tablet, this text will appear to the right of the image. On mobile, you’ll need to select the plus icon to reveal this text.",
 
 ## Browser spec
 
