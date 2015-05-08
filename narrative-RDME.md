@@ -55,7 +55,7 @@ The attributes listed below are used in components.json to configure **Narrative
 
 >>**title** (string): This text becomes the image’s `title` attribute.
 
->>**strapline** (string): A strapline should be entered. This is displayed when Adapt.device.screenSize is 'small' and is shown as a title above the image.
+>**strapline** (string): A strapline should be entered. This is displayed when Adapt.device.screenSize is 'small' and is shown as a title above the image.
 
 
 
