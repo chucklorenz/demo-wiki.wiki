@@ -21,7 +21,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Narrative** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Narrative** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -55,9 +56,8 @@ The attributes listed below are used in components.json to configure **Narrative
 
 >>**title** (string): This text becomes the image’s `title` attribute.
 
->**strapline** (string): This text is displayed as a title above the image when `Adapt.device.screenSize` is `small` (i.e., when viewed on mobile devices).
-
-
+>**strapline** (string): This text is displayed as a title above the image when `Adapt.device.screenSize` is `small` (i.e., when viewed on mobile devices).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
