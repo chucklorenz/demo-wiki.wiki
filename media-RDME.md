@@ -57,7 +57,7 @@ guide the learner’s interaction with the component.
 
 >>**srclang** (string): The language of the closed captions (e.g., `en` for English). Acceptable values can be found at http://www.w3schools.com/tags/ref_language_codes.asp.
 
->>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)).
+>>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)). Path should be relative to the src folder (e.g., `course/en/pdf/video-1.pdf`).
 
 >**transcriptLink** (string): File name (including path) of the optional transcript. Path should be relative to the src folder (e.g., `course/en/pdf/video-1.pdf`).
 
