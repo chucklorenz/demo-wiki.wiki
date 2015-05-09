@@ -53,15 +53,15 @@ guide the learner’s interaction with the component.
 
 >**useClosedCaption** (string):    
 
->**cc** (array):  Closed captions in multiple languages may be provided. Each object in this list contains values for `srcLang` and `src`.
+>**cc** (array):  Closed captions in multiple languages may be provided. Each object in this list contains values for `srclang` and `src`.
 
->>**srcLang** (string): The language of the closed captions (e.g., `en` for English). Acceptable values can be found at http://www.w3schools.com/tags/ref_language_codes.asp.
+>>**srclang** (string): The language of the closed captions (e.g., `en` for English). Acceptable values can be found at http://www.w3schools.com/tags/ref_language_codes.asp.
 
->>**src** (string): The path to closed-captions resource accepted by track tag (e.g., VTT file).
+>>**src** (string): The path to the closed captions resource accepted by `<track>` (e.g., VTT file).
 
->**transcriptLink** (string):    
+>**transcriptLink** (string): File name (including path) of the optional transcript. Path should be relative to the src folder (e.g., `course/en/pdf/video-1.pdf`).
 
->**transcriptText** (string):    
+>**transcriptText** (string): Optional text to be displayed instead of the `transcriptLink` URI.
 
 **_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).
 
