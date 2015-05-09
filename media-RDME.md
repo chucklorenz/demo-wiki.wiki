@@ -74,16 +74,16 @@ For example JSON format, see [example.json](https://github.com/adaptlearning/ada
 **Audio example:**
 ```json
 "_media": {
-	"mp3": "course/assets/audio.mp3",
-	"ogg": "course/assets/audio.ogg"
+	"mp3": "course/en/audio/audio.mp3",
+	"ogg": "course/en/audio/audio.ogg"
 },
 ```
 
 **Video example:**
 ```json
 "_media": {
-	"mp4": "course/assets/video.mp4",
-	"ogv": "course/assets/video.ogv"
+	"mp4": "course/en/video/video.mp4",
+	"ogv": "course/en/video/video.ogv"
 },
 ```
 
