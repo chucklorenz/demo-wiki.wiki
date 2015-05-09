@@ -1,7 +1,7 @@
 # adapt-contrib-textInput  
 
 **TextInput** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+It allows the user to input a free-form answer in response to an initial question. The author may supply multiple 'correct' answers to accommodate, for example, variations in spelling. The author may also supply a suffix and prefix to be added to the text field.
 
 [Visit the **TextInput** Wiki](textInput-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -96,6 +96,8 @@ behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`
 
 >**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.  
 
+>**Note to developers:  
+>**TextInput** varies slightly from other Adapt _question components_ in that the answer object does not have a "_isCorrect". Only one answer object is supplied and its values determine which responses are correct.
 
 ## Limitations
  
