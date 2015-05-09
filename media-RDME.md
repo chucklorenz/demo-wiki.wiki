@@ -43,7 +43,7 @@ The attributes listed below are used in components.json to configure **Media**, 
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_media** (object): 
+**_media** (object): It contains values for `mp4`, `ogy`, `poster`, `_useClosedCaptions`, `cc`, `transcriptLink`, `transcriptText
 
 >**mp4** (string): 
 
@@ -51,7 +51,7 @@ guide the learner’s interaction with the component.
 
 >**poster** (string): 
 
->**useClosedCaption** (string):    
+>**_useClosedCaption** (string):    
 
 >**cc** (array):  Closed captions in multiple languages may be provided. Each object in this list contains values for `srclang` and `src`.
 
