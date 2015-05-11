@@ -37,6 +37,19 @@ The attributes listed below are used in components.json to configure **TextInput
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
 
+**instruction** (string): This optional text appears above the component. It is frequently used to
+guide the learner’s interaction with the component.  
+
+**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+
+**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
+
+**_allowsAnyCase** (boolean): _not yet finished_  
+
+**_allowsPunctuation** (boolean): _not yet finished_
+
+**_items** (array):  _not yet finished_
+
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
 contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
 
