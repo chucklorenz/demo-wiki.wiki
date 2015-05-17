@@ -1,7 +1,7 @@
 # adapt-contrib-mcq  
 
-**MC** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+**MCQ** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+It is a multiple choice question which presents possible answers. It can be configured with a single correct answer or multiple correct answers. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured. [**GMCQ**](https://github.com/adaptlearning/gmcq/wiki) is a variation that includes an image. 
 
 [Visit the **MCQ** Wiki](mcq-wiki) for more information about its functionality and for explanations of key properties. 
 
