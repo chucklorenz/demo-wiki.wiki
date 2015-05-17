@@ -50,6 +50,14 @@ guide the learner’s interaction with the component.
 
 >**_graphic**  
 
+>>**large**  
+
+>>**small**  
+
+>>**alt**  
+
+>>**title**  
+
 >**text**  
 
 >**shouldBeSelected**  
