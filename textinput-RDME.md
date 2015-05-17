@@ -46,12 +46,20 @@ guide the learner’s interaction with the component.
 
 **_allowsAnyCase** (boolean): This setting determines whether or not the learner's input must match the uppercase and lowercase letters of the supplied answer/s. Set to `false` if capitalization is required for a correct answer. The default is `true`.  
 
-**_allowsPunctuation** (boolean): _not yet finished_   The default is `true`.  
+**_allowsPunctuation** (boolean): This setting determines whether the learner's input may include punctuation characters listed below. The default is `true`.  
 ```
 ) ( ~ ` _ - = } { : ; * & ^ % £ $ ! # - / , .`
 ```
 
-**_items** (array):  _not yet finished_
+**_items** (array): Each item represents one one text input box for this question and contains values for `_answers`, `prefix`, `suffix`, and `placeholder`.  
+
+>**_answers** (string array): Multiple answers can be created.  
+
+>**prefix**  (): Text entered in this setting will appear before the input area.  
+
+>**suffix** (): Text entered in this setting will appear after the input area.  
+
+>**placeholder** ():
 
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
 contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
