@@ -35,7 +35,32 @@ The attributes listed below are used in components.json to configure **MCQ**, an
 
 **_classes** (string): CSS class name to be applied to [core plug-in]’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`. 
+**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
+
+**instruction** (string): This optional text appears above the component. It is frequently used to
+guide the learner’s interaction with the component.  
+
+**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+
+**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.   
+
+**_selectable** (integer): Defines the number of `_items`, or answers, that can be selected. If the value of `selectable` is `1`, `_items` will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of `_items` whose `_shouldBeSelected` is set to `true`. The default is `1`.
+
+**_items** (array): Each *item* represents one choice for the multiple choice question and contains values for `_graphic`, `text`, and `_shouldBeSelected`.
+
+>**_graphic** (object): The image that appears as a possible answer. It contains values for `large`, `small`, `alt`, and `title`. 
+
+>>**large** (string): File name (including path) of the image used with large device width. Path should be relative to the `src` folder (e.g., `course/en/images/origami-menu-two.jpg`).  
+
+>>**small** (string): File name (including path) of the image used with small device width. Path should be relative to the `src` folder (e.g., `course/en/images/origami-menu-two.jpg`).
+
+>>**alt** (string): This text becomes the image’s `alt` attribute.
+
+>>**title** (string): This text becomes the image’s `title` attribute.
+
+>**text** (string): Optional text that is displayed as part of the multiple choice option.  
+
+>**_shouldBeSelected** (boolean): Value can be `true` or `false`. Use `true` for items that must be selected for a correct answer. The value of `_selectable` must correspond to the number of `_items` where `_shouldBeSelected` is set to `true`. 
 
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
 contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
