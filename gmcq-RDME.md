@@ -48,7 +48,7 @@ guide the learner’s interaction with the component.
 
 **_items**  
 
->**_graphic** (object): The image that appears as a possible answer. It contains values for [`large`, `small`, `alt`, and `title`. 
+>**_graphic** (object): The image that appears as a possible answer. It contains values for `large`, `small`, `alt`, and `title`. 
 
 >>**large** (string): File name (including path) of the image used with large device width. Path should be relative to the src folder (e.g., `course/en/images/origami-menu-two.jpg`).  
 
