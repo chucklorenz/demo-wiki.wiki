@@ -48,11 +48,12 @@ guide the learner’s interaction with the component.
 
 **_items**  
 
+>**_graphic**  
+
 >**text**  
 
 >**shouldBeSelected**  
 
->**feedback**  
 
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
 contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
