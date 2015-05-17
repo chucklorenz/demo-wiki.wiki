@@ -1,7 +1,7 @@
 # adapt-contrib-gmcq  
 
 **GMCQ** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-**GMCQ** is a variation on **MCQ**. It is a multiple choice question which presents possible answers as graphics or images. It can be configured with a single correct answer or multiple correct answers. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured.
+**GMCQ** is a variation on [**MCQ**](https://github.com/adaptlearning/mcq/wiki). It is a multiple choice question which presents possible answers as graphics or images. It can be configured with a single correct answer or multiple correct answers. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured.
 
 [Visit the **GMCQ** Wiki](gmcq-wiki) for more information about its functionality and for explanations of key properties. 
 
