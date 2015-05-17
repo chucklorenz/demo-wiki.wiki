@@ -51,13 +51,18 @@ guide the learner’s interaction with the component.
 
 **_items** (object array): Each item represents one one text input box for this question and contains values for `_answers`, `prefix`, `suffix`, and `placeholder`.  
 
->**_answers** (string array): Multiple answers can be created.  
+>**_answers** (string array): Text value/s that must be matched by the learner's input. Multiple answers can be created to accommodate, for example, variations in spelling.  Example:  
+````
+    "_answers": [  
+        "2",
+        "two"
+    ]
+````
+>**prefix**  (string): Text entered in this setting will appear before the input area.  
 
->**prefix**  (): Text entered in this setting will appear before the input area.  
+>**suffix** (string): Text entered in this setting will appear after the input area.  
 
->**suffix** (): Text entered in this setting will appear after the input area.  
-
->**placeholder** ():
+>**placeholder** (string): This text supplies a short hint describing the expected value of the input field.
 
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
 contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
