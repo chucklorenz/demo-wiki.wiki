@@ -42,11 +42,14 @@ guide the learner’s interaction with the component.
 
 **_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
 
-**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
+**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.   
 
-**_allowsAnyCase** (boolean): _not yet finished_  
+**_allowsAnyCase** (boolean): This setting determines whether or not the learner's input must match the uppercase and lowercase letters of the supplied answer/s. Set to `false` if capitalization is required for a correct answer. The default is `true`.  
 
-**_allowsPunctuation** (boolean): _not yet finished_
+**_allowsPunctuation** (boolean): _not yet finished_   The default is `true`.  
+```
+) ( ~ ` _ - = } { : ; * & ^ % £ $ ! # - / , .`
+```
 
 **_items** (array):  _not yet finished_
 
