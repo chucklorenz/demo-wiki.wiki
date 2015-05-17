@@ -58,7 +58,7 @@ guide the learner’s interaction with the component.
 
 >>**title** (string): This text becomes the image’s `title` attribute.
 
->**text**  
+>**text** (string): Optional text that is displayed as part of the multiple choice option.  
 
 >**shouldBeSelected**  
 
