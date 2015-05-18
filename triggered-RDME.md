@@ -1,7 +1,7 @@
 # adapt-contrib-triggered  
 
 **Triggered** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+**Triggered** is attached to a component. It hides the component while displaying a button in its stead. When the learner clicks on the button the component is displayed and the button hidden.
 
 [Visit the **Triggered** Wiki](triggered-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -25,19 +25,28 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-The attributes listed below are used in components.json to configure **Triggered**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-triggered/blob/master/example.json). Visit the [**Triggered** wiki](triggered/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
-
-### Attributes
-
+The attributes listed below are used to configure **Triggered**. They are appended to a component model in components.json. Visit the [**Triggered** wiki](triggered/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 ````
-"_triggered": {
+    "_triggered": {
 	"_isEnabled":true,
 	"_top": 30,
 	"_left": 30,
 	"showButtonText": "Click me to show",
 	"hideButtonText": "Click me to hide"
-}
+    }
 ````
+
+### Attributes  
+
+**_isEnabled** (boolean):   
+
+**_top** (number):  
+
+**_left** (number):  
+
+**showButtonText** (string):  
+
+**hideButtonText** (string):  
 
 [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. [Read more](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
 
