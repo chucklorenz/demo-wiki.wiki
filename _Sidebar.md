@@ -11,8 +11,14 @@ TextInput [RDME](textinput-RDME)  [Wiki](textinput-wiki)
 GMCQ [RDME](gmcq-RDME)  [Wiki](gmcq-wiki)       
 MCQ [RDME](mcq-RDME)  [Wiki](mcq-wiki)       
 Triggered [RDME](triggered-RDME)  Wiki    
+Slider [RDME](slider-RDME)  Wiki  
 Assessment [RDME](assessment-RDME)  Wiki    
 Trickle [RDME](trickle-RDME)  Wiki    
+Tutor [RDME](tutor-RDME)  Wiki  
+Bookmarking [RDME](bookmarking-RDME)  Wiki  
+Spoor [RDME](spoor-RDME)  Wiki  
+PageLevelProgress [RDME](pageLevelProgress-RDME)  Wiki  
+Resources [RDME](resources-RDME)  Wiki  
 BoxMenu [RDME](boxmenu-RDME)  Wiki    
 Vanilla [RDME](vanilla-RDME)  Wiki      
 
