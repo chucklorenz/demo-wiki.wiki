@@ -48,9 +48,6 @@ The attributes listed below are used to configure **Triggered**. They are append
 
 **hideButtonText** (string):  
 
-[**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. [Read more](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
-
-
 
 ## Limitations
  
