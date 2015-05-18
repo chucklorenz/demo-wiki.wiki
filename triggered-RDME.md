@@ -29,6 +29,16 @@ The attributes listed below are used in components.json to configure **Triggered
 
 ### Attributes
 
+````
+"_triggered": {
+	"_isEnabled":true,
+	"_top": 30,
+	"_left": 30,
+	"showButtonText": "Click me to show",
+	"hideButtonText": "Click me to hide"
+}
+````
+
 [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. [Read more](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
 
 **_component** (string): This value must be: `triggered`.
