@@ -38,11 +38,11 @@ The attributes listed below are used to configure **Triggered**. They are append
 
 ### Attributes  
 
-**_isEnabled** (boolean):   
+**_isEnabled** (boolean): The extension can be deactivated by setting this attribute to `false`. This attribute is most useful during development. It should be set to `true` before publishing.
 
-**_top** (number):  
+**_top** (number): This attribute positions the top edge of the button to this number of pixels below the top edge of the component's containing element. Positive numbers position the button below the top edge; negative numbers position it above.  
 
-**_left** (number):  
+**_left** (number): This attribute positions the left edge of the button to this number of pixels from the left edge of the component's containing element. Positive numbers position the button to the right of the left edge; negative numbers position it to the left.  
 
 **showButtonText** (string):  
 
