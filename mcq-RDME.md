@@ -50,7 +50,9 @@ guide the learner’s interaction with the component.
 
 >**text** (string): Text that comprises the multiple choice option.  
 
->**_shouldBeSelected** (boolean): Value can be `true` or `false`. Use `true` for items that must be selected for a correct answer. The value of `_selectable` must correspond to the number of `_items` where `_shouldBeSelected` is set to `true`. 
+>**_shouldBeSelected** (boolean): Determines whether the item must be selected for the answer to be correct. Value can be `true` or `false`. The value of `_selectable` must correspond to the total number of `_items` where `_shouldBeSelected` is set to `true`.  
+
+>**feedback** (string): This attribute is used only when the value for `_selectable` is set to `1` (i.e., radio button style questions). This text will be shown if the learner selects this item, and it is an incorrect answer. 
 
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
 contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
