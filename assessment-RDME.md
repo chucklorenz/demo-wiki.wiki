@@ -7,7 +7,7 @@
 <tr><td>Events</td><td></td><td>Compatibility</td></tr>
 </table>
 
-- Overview  
+- Overview        &bull; API
 - Installation  
 - Settings  
 - Events  
