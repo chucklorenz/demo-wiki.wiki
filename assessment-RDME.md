@@ -29,11 +29,12 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ### Attributes  
 
-#### course.json 
+#### course.json  
+The following attributes, set within course.json, configure the defaults for all assessments in the course. These attributes are overridden on a per assessment basis by attributes of the same names that are set in articles.json.
 
 **_assessment** (object): The Assessment object that contains values for `_scoreToPass`, `_isPercentageBased`, and `_postTotalScoreToLms`. 
 
->**_scoreToPass** (integer): This is the 'pass' mark for the assessment. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.
+>**_scoreToPass** (integer): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.
 
 >**_isPercentageBased** (boolean): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`. 
 
@@ -47,9 +48,11 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 >**_id** (string): This is a unique name for the assessment.  
 
->**_isPercentageBased** (boolean): Set this to `true` if the `_scoreToPass` attribute should work on percentages, or `false` for otherwise.   
+>**_isPercentageBased** (boolean): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`.   
 
->**_scoreToPass** (number): This is the 'pass' mark for the assessment. If `_isPercentageBased` is set to `true`, this will be a percentage, e.g. 60 would equal 60%.    
+>**_scoreToPass** (number): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.    
+
+>**_postScoreToLms** (boolean): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
 
 >**_banks** (object): Contains attributes for controlling which questions the user should receive based on a series of banks/question buckets (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains
 values for [list of object properties].  
@@ -73,8 +76,6 @@ values for [list of object properties].
 >>**_resetType** (string): "hard",  
 
 >>**_canShowFeedback** (boolean): false  
-
->**_postScoreToLms** (boolean): To signify that the score should be sent to the LMS (as a percentage).    
 
 >**_assessmentWeight** (number): If there are multiple assessments in the course, this value controls the proportion of the Lms score which is attributed to this assessment. 1 = 100%.    
 
