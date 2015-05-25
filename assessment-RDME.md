@@ -3,7 +3,7 @@
 **Assessment** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 A basic assessment for the Adapt Framework which attaches to an 'article' object in order to group various question components (such as [adapt-contrib-mcq](https://github.com/adaptlearning/adapt-contrib-mcq), [adapt-contrib-textInput](https://github.com/adaptlearning/adapt-contrib-textInput) and [adapt-contrib-matching](https://github.com/adaptlearning/adapt-contrib-matching)) and provide a score with feedback.  
 
-It is a basic assessment for use with the Adapt Framework. It is not a single question component. It is an extension that provides a score and feedback for all the question components contained within a single article.
+It is a basic assessment for use with the Adapt Framework. It is not a single [question component](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components). It is an extension that provides a score and feedback for all the question components contained within a single article.
 
 [Visit the **Assessment** Wiki](assessment-wiki) for more information about its functionality and for explanations of key properties. 
 
