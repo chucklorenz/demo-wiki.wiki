@@ -31,13 +31,13 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 #### course.json 
 
-**_assessment** (object): {  
+**_assessment** (object): The Assessment object that contains values for `_isPercentageBased`, `_scoreToPass`, and `_postTotalScoreToLms`. 
 
->**_isPercentageBased** (bolean): Set this to true if the scoreToPass attribute should work on percentages, or false for otherwise.     
+>**_isPercentageBased** (bolean): Set this to `true` if the `_scoreToPass` attribute should work on percentages, or `false` for otherwise.     
 
->**_scoreToPass** (integer): This is the 'pass' mark for the assessment. If _isPercentageBased is set to true this will be a percentage, e.g. 60 would equal 60%.     
+>**_scoreToPass** (integer): This is the 'pass' mark for the assessment. If `_isPercentageBased` is set to `true` this will be a percentage, i.e., 60 would equal 60%.     
 
->**_postTotalScoreToLms** (boolean): To signify that the total score should be sent to the Lms (as a percentage).   
+>**_postTotalScoreToLms** (boolean): To signify that the total score should be sent to the LMS (as a percentage).   
 
 #### articles.json 
 
