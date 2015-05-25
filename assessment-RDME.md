@@ -5,7 +5,7 @@ A basic assessment for the Adapt Framework which attaches to an 'article' object
 
 [Visit the **Assessment** Wiki](assessment-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="assessment in action">
+<img src="" alt="Assessment in action">
 
 ##Installation
 
@@ -25,7 +25,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-The attributes listed below are used to configure **Assessment**. They are appended to an article model in articles.json. Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
+The attributes listed below are used to configure **Assessment**. They are appended to a single article model in articles.json. Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 
 A [sample JSON](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/example.json) is given below which can be added to a single article block:
 
