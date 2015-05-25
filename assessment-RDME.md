@@ -33,11 +33,11 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 **_assessment** (object): {  
 
->**_isPercentageBased** (bolean): true    
+>**_isPercentageBased** (bolean): Set this to true if the scoreToPass attribute should work on percentages, or false for otherwise.     
 
->**_scoreToPass** (number): 75    
+>**_scoreToPass** (integer): This is the 'pass' mark for the assessment. If _isPercentageBased is set to true this will be a percentage, e.g. 60 would equal 60%.     
 
->**_postTotalScoreToLms** (boolean): true  
+>**_postTotalScoreToLms** (boolean): To signify that the total score should be sent to the Lms (as a percentage).   
 
 #### articles.json 
 
@@ -83,6 +83,8 @@ values for [list of object properties].
 >**_attempts** (number): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.  
 
 #### blocks.json 
+
+**_quizBankID** (string):  
 
 ## Limitations
  
