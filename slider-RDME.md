@@ -1,0 +1,68 @@
+# adapt-contrib-slider  
+
+**Slider** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+The component has collapsible content panels. Clickable titles toggle their visibility.
+
+[Visit the **Slider** Wiki](slider-wiki) for more information about its functionality and for explanations of key properties. 
+
+<img src="" alt="Slider in action">
+
+##Installation
+
+As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Slider** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
+
+* If **Slider** has been uninstalled from the Adapt framework, it may be reinstalled.
+With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
+`adapt install adapt-contrib-slider`
+
+    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    `"adapt-contrib-slider": "*"`  
+    Then running the command:  
+    `adapt install`  
+    (This second method will reinstall all plug-ins listed in adapt.json.)  
+
+* If **Slider** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
+
+## Settings overview
+
+The attributes listed below are used in components.json to configure **Slider**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-slider/blob/master/example.json). Visit the [**Slider** wiki](slider/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+
+### Attributes
+
+[**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. [Read more](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
+
+**_component** (string): This value must be: `slider`.
+
+**_classes** (string): CSS class name to be applied to **Slider**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+
+**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
+
+**instruction** (string): This optional text appears above the component. It is frequently used to
+guide the learner’s interaction with the component.  
+
+**_items** (array): Multiple items may be created. Each _item_ represents one element of the accordion and contains values for `alt`, `title` and `body`.  
+
+>**alt** (string): The alt setting provides alternative information for the image.  
+
+>**title** (string): This text is displayed as the element's header. It is displayed at all times, even when the `body` has been collapsed.
+
+>**body** (string): This content will be displayed when the learner opens this accordion element. It may contain HTML.  
+<div float align=right><a href="#top">Back to Top</a></div>
+
+
+## Limitations
+ 
+
+
+## Browser spec
+
+This component has been tested to the standard Adapt browser specification.
+
+----------------------------
+**Version number:**  v0.0.2
+**Framework versions:**   
+**Author / maintainer:** Adapt Core Team  
+**Accessibility support:** WAI AA   
+**RTL support:** yes  
+**Cross-platform coverage:**    
