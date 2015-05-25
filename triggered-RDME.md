@@ -25,7 +25,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-The attributes listed below are used to configure **Triggered**. They are appended to a component model in components.json. Visit the [**Triggered** wiki](triggered/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
+The attributes listed below are used to configure **Triggered**. They are appended to a component model in components.json and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-triggered/blob/master/example.json).  Visit the [**Triggered** wiki](triggered/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 ```
   "_triggered": {
       "_isEnabled":true,
