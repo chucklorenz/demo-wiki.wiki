@@ -33,9 +33,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 **_assessment** (object): The Assessment object that contains values for `_scoreToPass`, `_isPercentageBased`, and `_postTotalScoreToLms`. 
 
->**_scoreToPass** (integer): This is the 'pass' mark for the assessment. If `_isPercentageBased` is set to `true`, this value will be interpreted as a percentage, i.e., 60 would equal 60%. 
+>**_scoreToPass** (integer): This is the 'pass' mark for the assessment. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.
 
->**_isPercentageBased** (bolean): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score (cumulative points earned). Set this to `true` if the `_scoreToPass` attribute should be a percentage.         
+>**_isPercentageBased** (bolean): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true` and the value of `_scoreToPass` is `60`, `60` will be treated as `60%`. 
 
 >**_postTotalScoreToLms** (boolean): To signify that the total score should be sent to the LMS (as a percentage).   
 
@@ -47,9 +47,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 >**_id** (string): This is a unique name for the assessment.  
 
->**_isPercentageBased** (boolean): Set this to true if the scoreToPass attribute should work on percentages, or false for otherwise.   
+>**_isPercentageBased** (boolean): Set this to `true` if the `_scoreToPass` attribute should work on percentages, or `false` for otherwise.   
 
->**_scoreToPass** (number): This is the 'pass' mark for the assessment. If _isPercentageBased is set to true this will be a percentage, e.g. 60 would equal 60%.    
+>**_scoreToPass** (number): This is the 'pass' mark for the assessment. If `_isPercentageBased` is set to `true`, this will be a percentage, e.g. 60 would equal 60%.    
 
 >**_banks** (object): Contains attributes for controlling which questions the user should receive based on a series of banks/question buckets (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains
 values for [list of object properties].  
