@@ -27,13 +27,13 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 The attributes listed below are used to configure **Triggered**. They are appended to a component model in components.json. Visit the [**Triggered** wiki](triggered/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 ```
-    "_triggered": {
-	"_isEnabled":true,
-	"_top": 30,
-	"_left": 30,
-	"showButtonText": "Click me to show",
-	"hideButtonText": "Click me to hide"
-    }
+  "_triggered": {
+      "_isEnabled":true,
+      "_top": 30,
+      "_left": 30,
+      "showButtonText": "Click me to show",
+      "hideButtonText": "Click me to hide"
+  }
 ```
 
 ### Attributes  
