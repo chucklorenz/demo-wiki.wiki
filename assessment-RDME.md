@@ -31,15 +31,16 @@ The attributes listed below are used to configure **Assessment**. They are appen
 
 **_assessment** (object): The Assessment object that contains values for `_isEnabled`, `_id`, `_isPercentageBased`, `_scoreToPass`, `_banks`, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
 
->**_isEnabled** (boolean):  
+>**_isEnabled** (boolean): Turns the assessment on or off.  
 
->**_id** (string): "Assessment 1"  
+>**_id** (string): This is a unique name for the assessment.  
 
->**_isPercentageBased** (boolean) : true,  
+>**_isPercentageBased** (boolean): Set this to true if the scoreToPass attribute should work on percentages, or false for otherwise.   
 
->**_scoreToPass** (number) : 75,  
+>**_scoreToPass** (number): This is the 'pass' mark for the assessment. If _isPercentageBased is set to true this will be a percentage, e.g. 60 would equal 60%.    
 
->**_banks** (object):  
+>**_banks** (object): Contains attributes for controlling which questions the user should receive based on a series of banks/question buckets (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains
+values for [list of object properties].  
 
 >>**_isEnabled** (boolean): true,  
 
@@ -47,25 +48,27 @@ The attributes listed below are used to configure **Assessment**. They are appen
 
 >>**_randomisation** (boolean): true  
 
->**_randomisation** (object):  
+>**_randomisation** (object): Contains attributes for controlling how many random questions the user should receive (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains
+values for [list of object properties].  
 
->>**_isEnabled** (boolean): false,  
+>>**_isEnabled** (boolean):    
 
 >>**_blockCount** (number): 1  
 
->**_questions** (object):  
+>**_questions** (object): Contains attributes for overriding question component behaviours. Each item represents one [plug-in specific noun] and contains
+values for [list of object properties].  
 
 >>**_resetType** (string): "hard",  
 
 >>**_canShowFeedback** (boolean): false  
 
->**_postScoreToLms** (boolean): true,  
+>**_postScoreToLms** (boolean): To signify that the score should be sent to the LMS (as a percentage).    
 
->**_assessmentWeight** (number): 1,  
+>**_assessmentWeight** (number): If there are multiple assessments in the course, this value controls the proportion of the Lms score which is attributed to this assessment. 1 = 100%.    
 
->**_isResetOnRevisit** (boolean): false,  
+>**_isResetOnRevisit** (boolean): Controls if the assessment should automatically reset (up to the number of available attempts) when a user revisits the page.  
 
->**_attempts** (number):  
+>**_attempts** (number): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.
 
 ## Limitations
  
