@@ -30,7 +30,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 ### Attributes  
 
 #### course.json  
-The following attributes, set within course.json, configure the defaults for all assessments in the course. These attributes are overridden on a per assessment basis by attributes of the same names that are set in articles.json.
+The following attributes, set within course.json, configure the defaults for all assessments in the course. These attributes can be overridden on a per assessment basis by setting attributes of the same names in articles.json.
 
 **_assessment** (object): The Assessment object that contains values for `_scoreToPass`, `_isPercentageBased`, and `_postTotalScoreToLms`. 
 
