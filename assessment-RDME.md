@@ -29,6 +29,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ### Attributes  
 
+#### course.json 
+
 #### articles.json 
 
 **_assessment** (object): The Assessment object that contains values for `_isEnabled`, `_id`, `_isPercentageBased`, `_scoreToPass`, `_banks`, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
@@ -70,7 +72,9 @@ values for [list of object properties].
 
 >**_isResetOnRevisit** (boolean): Controls if the assessment should automatically reset (up to the number of available attempts) when a user revisits the page.  
 
->**_attempts** (number): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.
+>**_attempts** (number): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.  
+
+#### blocks.json 
 
 ## Limitations
  
