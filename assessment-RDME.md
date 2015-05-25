@@ -41,6 +41,12 @@ The attributes listed below are used to configure **Assessment**. They are appen
 
 >**_banks** (object):  
 
+>>**_isEnabled** (boolean): true,  
+
+>>**_split** (string): "2,1",  
+
+>>**_randomisation** (boolean): true  
+
 >**_randomisation** (object):  
 
 >**_questions** (object):  
