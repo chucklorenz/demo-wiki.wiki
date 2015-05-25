@@ -1,11 +1,11 @@
 # adapt-contrib-slider  
 
-**Slider** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-The component has collapsible content panels. Clickable titles toggle their visibility.
+**Slider** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+Possible answers to the question are presented within one or more drop-downs. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured.
 
 [Visit the **Slider** Wiki](slider-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="Slider in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/slider01.gif" alt="Slider in action">
 
 ##Installation
 
@@ -32,24 +32,90 @@ The attributes listed below are used in components.json to configure **Slider**,
 
 [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. [Read more](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
 
-**_component** (string): This value must be: `slider`.
+**_component** (string): This value must be: `slider`.  
 
-**_classes** (string): CSS class name to be applied to **Slider**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **Slider**’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.  
 
 **_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
 
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_items** (array): Multiple items may be created. Each _item_ represents one element of the accordion and contains values for `alt`, `title` and `body`.  
+**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
 
->**alt** (string): The alt setting provides alternative information for the image.  
+**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
 
->**title** (string): This text is displayed as the element's header. It is displayed at all times, even when the `body` has been collapsed.
+**placeholder** (string): This text is displayed as input before a learner interacts with the element.  
 
->**body** (string): This content will be displayed when the learner opens this accordion element. It may contain HTML.  
+**_items** (array): Multiple items may be created. Each _item_ represents one question and its possible answers. It contains values for `text` and multiple `_options`.  
+
+>**text** (string): Text that functions as the question.  
+
+>**_options** (array): Multiple options may be created. Each _option_ functions as a possible answer to the question text. It contains values for `text` and `isCorrect`.  
+
+>>**text** (string): This is the value of the dropdown. It is the text of a possible answer.  
+
+>>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this _option_ is a correct answer. The default is `false`.  
+
+**_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
+contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
+
+>**correct** (string): Text that will be displayed when the submitted answer is correct.  
+
+>**_incorrect** (object): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: `final` and `notFinal`. 
+
+>>**final** (string): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
+
+>>**notFinal** (string): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
+
+>**_partlyCorrect** (object): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: `final` and `notFinal`.  
+
+>>**final** (string): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
+
+>>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
+
+**_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in `theme/templates/partials/buttons.hbs`.
+
+>**_submit** (object): A button object that triggers the evaluation of a response. Contains values for
+`buttonText` and `ariaLabel`.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+
+>**_reset** (object): A button object that clears the learner’s selection or input. Contains values for `buttonText` and `ariaLabel`.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+
+>**_showCorrectAnswer** (object): A button object that displays the correct answer. Contains values for
+`buttonText` and `ariaLabel`.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+  
+>**_hideCorrectAnswer** (object): A button object that removes the correct answer from view. The opposite
+behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+
+>**_showFeedback** (object): A button object that displays the current feedback text. Contains values for
+`buttonText` and `ariaLabel`.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+
+>**disabledAriaLabel** (string): This text labels a disabled (“greyed-out”) element that has no visible text label. The text is read aloud by screen readers.  
+
+>**remainingAttemptsText** (string): This text is concatenated to the number of times a learner may submit an answer.  
+
+>**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.  
 <div float align=right><a href="#top">Back to Top</a></div>
-
 
 ## Limitations
  
@@ -60,7 +126,7 @@ guide the learner’s interaction with the component.
 This component has been tested to the standard Adapt browser specification.
 
 ----------------------------
-**Version number:**  v0.0.2
+**Version number:**  
 **Framework versions:**   
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
