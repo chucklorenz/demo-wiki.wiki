@@ -35,9 +35,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 >**_scoreToPass** (integer): This is the 'pass' mark for the assessment. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.
 
->**_isPercentageBased** (bolean): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true` and the value of `_scoreToPass` is `60`, `60` will be treated as `60%`. 
+>**_isPercentageBased** (boolean): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`. 
 
->**_postTotalScoreToLms** (boolean): To signify that the total score should be sent to the LMS (as a percentage).   
+>**_postTotalScoreToLms** (boolean): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
 
 #### articles.json 
 
