@@ -49,7 +49,15 @@ The attributes listed below are used to configure **Assessment**. They are appen
 
 >**_randomisation** (object):  
 
+>>**_isEnabled** (boolean): false,  
+
+>>**_blockCount** (number): 1  
+
 >**_questions** (object):  
+
+>>**_resetType** (string): "hard",  
+
+>>**_canShowFeedback** (boolean): false  
 
 >**_postScoreToLms** (boolean): true,  
 
