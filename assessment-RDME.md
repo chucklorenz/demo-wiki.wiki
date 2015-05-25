@@ -89,7 +89,12 @@ values for [list of object properties].
 #### blocks.json  
 
 
-**_quizBankID** (string): Add the `_quizBankID` attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.
+**_quizBankID** (string): Add the `_quizBankID` attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.  
+
+### Events
+
+####assessments:register `stateObject`, `assessmentModel'  
+Triggered when an assessment is registered, between app:dataReady and adapt:initialize events
 
 ## Limitations
  
