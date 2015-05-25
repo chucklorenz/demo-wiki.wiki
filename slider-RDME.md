@@ -51,13 +51,13 @@ guide the learner’s interaction with the component.
 
 **_scaleEnd** (number): This value is the numeric end of the scale. It is used to calculate the slider's position on the scale.  
 
-**_correctAnswer** (string): Used to set a single value on the slider scale as the correct answer. (Since the attribute is a string, numeric values must appear in JSON within quotes.)
+**_correctAnswer** (string): Used to set a single value on the slider scale as the correct answer. (Since the attribute expects a string, numeric values must appear in JSON within quotes.)
 
-**_correctRange** (object):  Used to set a range of values on the slider scale as the correct answer. Numeric values for `_bottom` and `_top` must be provided. (Since `_bottom` and `_top` are numbers, their values must appear in JSON without quotes.)
+**_correctRange** (object):  Used to set a range of values on the slider scale as the correct answer. The range is determined by `_bottom` and `_top`.  
 
->**_bottom** (number): This setting is the start value for the correct range. It's value must be numeric.  
+>**_bottom** (number): This number is the start value for the correct range.  
 
->**_top** (number): This setting is the end value for the correct range. It's value must be numeric.  
+>**_top** (number): This number is the end value for the correct range.  
 
 **_showNumber** (boolean): When set to `true`, a numeric value appears above the scale when the slider is moved. The value indicates the slider's position on the scale. The default is `true`.  
 
