@@ -31,6 +31,14 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 #### course.json 
 
+**_assessment** (object): {  
+
+>**_isPercentageBased** (bolean): true    
+
+>**_scoreToPass** (number): 75    
+
+>**_postTotalScoreToLms** (boolean): true  
+
 #### articles.json 
 
 **_assessment** (object): The Assessment object that contains values for `_isEnabled`, `_id`, `_isPercentageBased`, `_scoreToPass`, `_banks`, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
