@@ -29,10 +29,29 @@ The attributes listed below are used to configure **Assessment**. They are appen
 
 ### Attributes
 
+**_assessment** (object): The Assessment object that contains values for `_isEnabled`, `_id`, `_isPercentageBased`, `_scoreToPass`, `_banks`, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
 
+>**_isEnabled** (boolean):  
 
+>**_id** (string): "Assessment 1"  
 
+>**_isPercentageBased** (boolean) : true,  
 
+>**_scoreToPass** (number) : 75,  
+
+>**_banks** (object):  
+
+>**_randomisation** (object):  
+
+>**_questions** (object):  
+
+>**_postScoreToLms** (boolean): true,  
+
+>**_assessmentWeight** (number): 1,  
+
+>**_isResetOnRevisit** (boolean): false,  
+
+>**_attempts** (number):  
 
 ## Limitations
  
