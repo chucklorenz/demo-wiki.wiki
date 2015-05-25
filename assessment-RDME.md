@@ -1,7 +1,7 @@
 # adapt-contrib-assessment  
 
 **Assessment** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
- It is a basic assessment for use with the Adapt framework. It is not a single [question component](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components). It is an extension that provides a score and feedback for all the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) contained within a single [article](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure).
+It is a basic assessment for use with the Adapt framework. It is not a single [question component](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components). It is an extension that provides a score for all the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) contained within a single [article](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure) and that communicates the score to the LMS if desired.
 
 [Visit the **Assessment** Wiki](assessment-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -26,6 +26,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 ## Settings overview
 
 **Assessment** is configured with the attributes that follow. It is configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json), article (articles.json), and block (blocks.json). The attributes are so grouped below and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/example.json). Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).   
+
+IMPORTANT: Please only include question blocks inside the assessment article. The article's children blocks may get randomised when the assessment attempt begins (depending on your settings), effecting the order of the blocks. Please put results components in a separate article + block.
 
 ### Attributes  
 
