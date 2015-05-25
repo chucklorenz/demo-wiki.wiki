@@ -44,9 +44,9 @@ The attributes listed below are used to configure **Triggered**. They are append
 
 **_left** (number): This attribute positions the left edge of the button to this number of pixels from the left edge of the component's containing element. Positive numbers position the button to the right of the left edge; negative numbers position it to the left.  
 
-**showButtonText** (string):  
+**showButtonText** (string):  Text on the button that shows the component.
 
-**hideButtonText** (string):  
+**hideButtonText** (string):  Text on the button that hides the component.
 
 
 ## Limitations
