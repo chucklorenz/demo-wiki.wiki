@@ -1,7 +1,7 @@
 # adapt-contrib-slider  
 
 **Slider** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Possible answers to the question are presented within one or more drop-downs. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured.
+To respond to the question, the learner positions a slider along a scale. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured.
 
 [Visit the **Slider** Wiki](slider-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -41,21 +41,27 @@ The attributes listed below are used in components.json to configure **Slider**,
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.  
 
-**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
+**labelStart** (string): Text/characters that appear at the start of the slider scale.    
 
-**placeholder** (string): This text is displayed as input before a learner interacts with the element.  
+**labelEnd** (string): Text/characters that appear at the end of the slider scale.   
 
-**_items** (array): Multiple items may be created. Each _item_ represents one question and its possible answers. It contains values for `text` and multiple `_options`.  
+**_scaleStart** (number): This value is the numeric start of the scale. It is used to calculate the slider's position on the scale.  
 
->**text** (string): Text that functions as the question.  
+**_scaleEnd** (number): This value is the numeric end of the scale. It is used to calculate the slider's position on the scale.  
 
->**_options** (array): Multiple options may be created. Each _option_ functions as a possible answer to the question text. It contains values for `text` and `isCorrect`.  
+**_correctAnswer** (string): Used to set a single value on the slider scale as the correct answer. (Since the attribute is a string, numeric values must appear in JSON within quotes.)
 
->>**text** (string): This is the value of the dropdown. It is the text of a possible answer.  
+**_correctRange** (object):  Used to set a range of values on the slider scale as the correct answer. Numeric values for `_bottom` and `_top` must be provided. (Since `_bottom` and `_top` are numbers, their values must appear in JSON without quotes.)
 
->>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this _option_ is a correct answer. The default is `false`.  
+>**_bottom** (number): This setting is the start value for the correct range. It's value must be numeric.  
+
+>**_top** (number): This setting is the end value for the correct range. It's value must be numeric.  
+
+**_showNumber** (boolean): When set to `true`, a numeric value appears above the scale when the slider is moved. The value indicates the slider's position on the scale. The default is `true`.  
+
+**_showScaleIndicator** (boolean): When set to `true`, a marker for the position of the slider along the scale is shown. If `_showNumber` is `true` this marker will contain a numeric value. If `_showNumber` is `false` a blank marker is shown.  
 
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
 contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
