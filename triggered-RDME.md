@@ -29,7 +29,7 @@ The attributes listed below are used to configure **Triggered**. They are append
 
 ### Attributes  
 
-**_triggered** (object):  
+**_triggered** (object):  The Triggered object that contains values for `_isEnabled`, `_top`, `_left`, `showButtonText`, and `hideButtonText`.
 
 >**_isEnabled** (boolean): The extension can be deactivated by setting this attribute to `false`. This attribute is most useful during development. It should be set to `true` before publishing.
 
