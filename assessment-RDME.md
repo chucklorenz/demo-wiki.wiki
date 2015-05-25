@@ -93,7 +93,7 @@ values for [list of object properties].
 
 ### Events
 
-####assessments:register `stateObject`, `assessmentModel'  
+**assessments:register** (stateObject, assessmentModel)    
 Triggered when an assessment is registered, between app:dataReady and adapt:initialize events
 
 ## Limitations
