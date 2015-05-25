@@ -27,37 +27,6 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 The attributes listed below are used to configure **Assessment**. They are appended to a single article model in articles.json and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/example.json). Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 
-```json
-"_assessment": {
-    "_isEnabled" : true,
-    "_isPercentageBased" : true,
-    "_scoreToPass" : 60,
-    "_completionMessage" : {
-        "title" : "You have finished the assessment",
-        "message": "You have scored [SCORE] out of [MAXSCORE].  [FEEDBACK]"
-    },
-    "_bands": [
-        {
-            "_score": 0,
-            "feedback": "You must try harder"
-        },
-        {
-            "_score": 25,
-            "feedback": "I think you can do better than this"
-        },
-        {
-            "_score": 50,
-            "feedback": "Good effort, you're getting there..."
-        },
-        {
-            "_score": 75,
-            "feedback": "Excellent!"
-        }
-    ]
-}
-```
-
-
 ### Attributes
 
 
