@@ -1,16 +1,4 @@
 # adapt-contrib-assessment  
-
-<table>
-<tr><td>Overview</td><td></td><td>API</td></tr>
-<tr><td>Installation</td><td></td><td>Limitations</td></tr>
-<tr><td>Settings</td><td></td><td>Browser Specs</td></tr>
-<tr><td>Events</td><td></td><td>Compatibility</td></tr>
-</table>
-
-- Overview        &bull; API
-- Installation  
-- Settings  
-- Events  
     
 **Assessment** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 It is a basic assessment for use with the Adapt framework. It is not a single [question component](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components). It is an extension that provides a score for all the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) contained within a single [article](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure) and that communicates the score to the LMS if so configured. It does not display results. Results are presented with the [Assessment Results](https://github.com/adaptlearning/adapt-contrib-assessmentResults) component (for the results from a single assessment) or the [Assessment Results Total](https://github.com/adaptlearning/adapt-contrib-assessmentResultsTotal) component (for the results from multiple assessments).
@@ -36,7 +24,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Assessment** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Assessment** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -97,11 +86,13 @@ values for [list of object properties].
 >**_isResetOnRevisit** (boolean): Controls if the assessment should automatically reset (up to the number of available attempts) when a user revisits the page.  
 
 >**_attempts** (number): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 #### blocks.json  
 
 
 **_quizBankID** (string): Add the `_quizBankID` attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ### Events
 
@@ -116,6 +107,7 @@ Triggered when the user submits the last question of an assessment.
 
 **assessment:complete** (stateObject, assessmentModel) 
 Triggered when the user submits the last question of the last assessment and the score is to be posted back to the LMS.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
