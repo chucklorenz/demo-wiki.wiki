@@ -12,7 +12,7 @@ GMCQ [RDME](gmcq-RDME)  [Wiki](gmcq-wiki)
 MCQ [RDME](mcq-RDME)  [Wiki](mcq-wiki)       
 Triggered [RDME](triggered-RDME)  Wiki    
 Slider [RDME](slider-RDME)  Wiki  
-Assessment [RDME](assessment-RDME)  Wiki    
+Assessment [RDME](assessment-RDME)  [Wiki](assessment-wiki)    
 Trickle [RDME](trickle-RDME)  Wiki    
 Tutor [RDME](tutor-RDME)  Wiki  
 Bookmarking [RDME](bookmarking-RDME)  Wiki  
