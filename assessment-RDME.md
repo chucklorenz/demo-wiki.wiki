@@ -99,17 +99,21 @@ values for [list of object properties].
 
 ### Events
 
-**assessments:register** (stateObject, assessmentModel)    
+**assessments:register** 
 Triggered when an assessment is registered, between app:dataReady and adapt:initialize events.  
+Returns `stateObject`, `assessmentModel`  
 
-**assessments:reset** (stateObject, assessmentModel) 
+**assessments:reset**  
 Triggered when an assessment is reset.  
+Returns `stateObject`, `assessmentModel`  
 
-**assessments:complete** (stateObject, assessmentModel) 
+**assessments:complete** 
 Triggered when the user submits the last question of an assessment.  
+Returns `stateObject`, `assessmentModel`  
 
-**assessment:complete** (stateObject, assessmentModel) 
+**assessment:complete** 
 Triggered when the user submits the last question of the last assessment and the score is to be posted back to the LMS.  
+Returns `stateObject`, `assessmentModel`  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
