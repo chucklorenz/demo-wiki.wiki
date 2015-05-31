@@ -23,6 +23,19 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
+## Configuration  
+
+In Adapt an assessment is a group of questions resulting in a single score. It differs from several question components merely arranged in proximity to each other in that it offers additional functionality:  
+- the scores from the separate questions are combined  
+- a passing score is specified  
+- the assessment score may be passed to the LMS  
+- "banks" may be established from which questions are drawn  
+- randomisation may be introduced to the selection of questions  
+
+To set up **Assessment**, determine what questions will be included and which question components will be used  
+
+establish an article that will be used to contain the blocks and their question components. It is recommended that you avoid including any presentation components. 
+
 ## Settings overview
 
 **Assessment** is configured with the attributes that follow. It is configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json), article (articles.json), and block (blocks.json). The attributes are so grouped below and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/example.json). Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).   
