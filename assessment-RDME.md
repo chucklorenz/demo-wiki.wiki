@@ -62,18 +62,17 @@ The following attributes are appended to a particular article within articles.js
 
 >**_postScoreToLms** (boolean): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
 
->**_banks** (object): Contains attributes for controlling which questions the user should receive based on a series of banks/question buckets (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains
-values for [list of object properties].  
+>**_banks** (object): Contains attributes for controlling which questions the user should receive based on a series of question banks/buckets. Contains values for `_isEnabled`, `_split`, and `_randomisation`.   (Use either `_banks` or `_randomisation`; the value of their `_isEnabled` attributes must be opposite booleans.)
 
->>**_isEnabled** (boolean): true,  
+>>**_isEnabled** (boolean): Turns on or off the ability to use `_banks`.  
 
->>**_split** (string): "2,1",  
+>>**_split** (string): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. a value of '2,1' in _assessment._banks._split would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.
 
 >>**_randomisation** (boolean): true  
 
 >**_randomisation** (object): Contains attributes for controlling how many random questions the user should receive (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
 
->>**_isEnabled** (boolean):    
+>>**_isEnabled** (boolean): Turns on or off the ability to use `_randomisation`.      
 
 >>**_blockCount** (number): 1  
 
@@ -100,21 +99,55 @@ values for [list of object properties].
 ### Events
 
 **assessments:register** 
-Triggered when an assessment is registered, between app:dataReady and adapt:initialize events.  
-Returns `stateObject`, `assessmentModel`  
+Triggered when an assessment is registered, between app:dataReady and adapt:initialize events. Returns `stateObject`, `assessmentModel`  
 
 **assessments:reset**  
-Triggered when an assessment is reset.  
-Returns `stateObject`, `assessmentModel`  
+Triggered when an assessment is reset. Returns `stateObject`, `assessmentModel`  
 
 **assessments:complete** 
-Triggered when the user submits the last question of an assessment.  
-Returns `stateObject`, `assessmentModel`  
+Triggered when the user submits the last question of an assessment. Returns `stateObject`, `assessmentModel`  
 
 **assessment:complete** 
-Triggered when the user submits the last question of the last assessment and the score is to be posted back to the LMS.  
-Returns `stateObject`, `assessmentModel`  
+Triggered when the user submits the last question of the last assessment and the score is to be posted back to the LMS. Returns `stateObject`  
 <div float align=right><a href="#top">Back to Top</a></div>
+
+####stateObject
+
+A description of the stateObject returned by the assessments:events is as follows:
+
+| Attribute                 | Type         | Description|
+| :-------------------------|:-------------|:-----|
+| id                        | string       | The unique id of the assessment |
+| type                      | string       | The assessment type (to allow for future assessment types, currently 'article-assessment' only) |
+| pageId                    | string       | The page to which the assessment belongs (used to reset the assessment before a pageView:preRender event) |
+| isEnabled                 | bool         | Returns a boolean signifying if the assessment is enabled |
+| isComplete                | bool         | Returns a boolean signifying if the assessment is complete |
+| isPercentageBased         | bool         | Returns a boolean signifying if the assessment scoreToPass is percentage based |
+| scoreToPass               | int          | Defines the threshold score to signify a pass |
+| score                     | int          | Returns the current score of the assessment |
+| scoreAsPercent            | int          | Returns the current score of the assessment as a percentage, (maxScore/score) * 100 |
+| maxScore                  | int          | Returns the maximum attainable score |
+| isPass                    | bool         | Returns a boolean signifying if the assessment is passed |
+| postScoreToLms            | bool         | Signifys that the assessment score will be posted to the Lms |
+| assessmentWeight          | int          | Signifys the portion of the total Lms score which is derived from this assessment, (1 = 100%) |
+| attempts                  | int          | The total number of attempts specified by the configuration (0 = infinite) |
+| attemptsSpent             | int          | The total number of attempts spent by the user |
+| attemptsLeft              | int / bool   | The total number of attempts remaining for the user or true if attempts=infinite |
+| lastAttemptScoreAsPercent | int          | Returns the last attempt score |
+| questions                 | object array | Contains an array of question objects { _id: string, _isCorrect: bool, title: string, displayTitle: string } |
+  
+  
+A description of the stateObject returned by the assessment:complete event is as follows:  
+  
+| Attribute                 | Type         | Description|
+| :-------------------------|:-------------|:-----|
+| isPercentageBased         | bool         | Returns a boolean signifying if the assessment scoreToPass is percentage based |
+| scoreToPass               | int          | Defines the threshold score to signify a pass |
+| score                     | int          | Returns the current score of the assessment |
+| scoreAsPercent            | int          | Returns the current score of the assessment as a percentage, (maxScore/score) * 100 |
+| maxScore                  | int          | Returns the maximum attainable score |
+| isPass                    | bool         | Returns a boolean signifying if the assessment is passed |
+| assessments               | int          | Signifies the number of assessments passed to post back to the Lms |
 
 ## Limitations
  
