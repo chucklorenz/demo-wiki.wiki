@@ -23,49 +23,133 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
-##Settings  
+## Settings overview
 
-The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **MCQ** source code. Finally, an explanation is provided to help the course author better utilize the property.
+**Assessment** is configured with the attributes that follow. It is configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json), article (articles.json), and block (blocks.json). The attributes are so grouped below and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/example.json). Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).   
 
-The relationship between **MCQ's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-mcq/blob/develop/properties.schema).
+### Attributes  
 
+#### course.json  
+The following attributes, set within course.json, configure the defaults for all assessments in the course. These attributes can be overridden on a per assessment basis by setting attributes of the same names in articles.json.
 
-**Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a
-shortened form in tighter spaces, such as in a menu or in the drawer.
+**_assessment** (object): The Assessment object that contains values for `_scoreToPass`, `_isPercentageBased`, and `_postTotalScoreToLms`. 
 
-**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be
-used as a headline. In the authoring tool, Title and Display Title may be linked for easy input. Click the
-chain icon to toggle linking.
+>**_scoreToPass** (integer): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.
 
-**Body** (`body`): Optional text that appears above the component. It can be used in a variety of ways,
-including as an introduction to the content in the component. HTML is permitted.
+>**_isPercentageBased** (boolean): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`. 
 
-**Instruction** (`instruction`): This optional text appears above the component. It is frequently used to
-guide the learner’s interaction with the component.
+>**_postTotalScoreToLms** (boolean): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
 
-**Classes** (`_classes`): Custom classes predefined in the theme's Less files may be applied to this
-component. To do this, enter the name of the CSS class. If using more than one class, separate each with a
-space.
-
-**Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it.
-Choose from `left`, `right`, or `full`. When `left` or `right` is selected, another component can occupy
-the space next to it. If `full` is selected, the component spans the width of the containing block.
-
-Further settings for this component are:
-
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
-
- 
 <div float align=right><a href="#top">Back to Top</a></div>
 
+#### articles.json  
+The following attributes are appended to a particular article within articles.json. Multiple assessments may be used within a course, but they must be configured in separate articles.
 
-##Limitations
- 
-No known limitations. 
+**_assessment** (object): The Assessment object that contains values for `_isEnabled`, `_id`, `_isPercentageBased`, `_scoreToPass`, `_banks`, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
+
+>**_isEnabled** (boolean): Turns the assessment on or off.  
+
+>**_id** (string): This is a unique name for the assessment.  
+
+>**_isPercentageBased** (boolean): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`.   
+
+>**_scoreToPass** (number): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.    
+
+>**_postScoreToLms** (boolean): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
+
+>**_banks** (object): Contains attributes for controlling which questions the user should receive based on a series of question banks/buckets. Contains values for `_isEnabled`, `_split`, and `_randomisation`.   (Use either `_banks` or `_randomisation`; the value of their `_isEnabled` attributes must be opposite booleans.)
+
+>>**_isEnabled** (boolean): Turns on or off the ability to use `_banks`.  
+
+>>**_split** (string): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. a value of '2,1' in _assessment._banks._split would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.
+
+>>**_randomisation** (boolean): true  
+
+>**_randomisation** (object): Contains attributes for controlling how many random questions the user should receive (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
+
+>>**_isEnabled** (boolean): Turns on or off the ability to use `_randomisation`.      
+
+>>**_blockCount** (number): 1  
+
+>**_questions** (object): Contains attributes for overriding question component behaviours. Each item represents one [plug-in specific noun] and contains
+values for [list of object properties].  
+
+>>**_resetType** (string): "hard",  
+
+>>**_canShowFeedback** (boolean): false  
+
+>**_assessmentWeight** (number): If there are multiple assessments in the course, this value controls the proportion of the Lms score which is attributed to this assessment. 1 = 100%.    
+
+>**_isResetOnRevisit** (boolean): Controls if the assessment should automatically reset (up to the number of available attempts) when a user revisits the page.  
+
+>**_attempts** (number): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+#### blocks.json  
 
-##Browser spec
 
-This component has been tested to the standard Adapt browser specification.   
+**_quizBankID** (string): Add the `_quizBankID` attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.  
+<div float align=right><a href="#top">Back to Top</a></div>
+
+### Events
+
+**assessments:register** 
+Triggered when an assessment is registered, between app:dataReady and adapt:initialize events. Returns `stateObject`, `assessmentModel`  
+
+**assessments:reset**  
+Triggered when an assessment is reset. Returns `stateObject`, `assessmentModel`  
+
+**assessments:complete** 
+Triggered when the user submits the last question of an assessment. Returns `stateObject`, `assessmentModel`  
+
+**assessment:complete** 
+Triggered when the user submits the last question of the last assessment and the score is to be posted back to the LMS. Returns `stateObject`  
+<div float align=right><a href="#top">Back to Top</a></div>
+
+####stateObject
+
+A description of the stateObject returned by the assessments:events is as follows:
+
+| Attribute                 | Type         | Description|
+| :-------------------------|:-------------|:-----|
+| id                        | string       | The unique id of the assessment |
+| type                      | string       | The assessment type (to allow for future assessment types, currently 'article-assessment' only) |
+| pageId                    | string       | The page to which the assessment belongs (used to reset the assessment before a pageView:preRender event) |
+| isEnabled                 | bool         | Returns a boolean signifying if the assessment is enabled |
+| isComplete                | bool         | Returns a boolean signifying if the assessment is complete |
+| isPercentageBased         | bool         | Returns a boolean signifying if the assessment scoreToPass is percentage based |
+| scoreToPass               | int          | Defines the threshold score to signify a pass |
+| score                     | int          | Returns the current score of the assessment |
+| scoreAsPercent            | int          | Returns the current score of the assessment as a percentage, (maxScore/score) * 100 |
+| maxScore                  | int          | Returns the maximum attainable score |
+| isPass                    | bool         | Returns a boolean signifying if the assessment is passed |
+| postScoreToLms            | bool         | Signifys that the assessment score will be posted to the Lms |
+| assessmentWeight          | int          | Signifys the portion of the total Lms score which is derived from this assessment, (1 = 100%) |
+| attempts                  | int          | The total number of attempts specified by the configuration (0 = infinite) |
+| attemptsSpent             | int          | The total number of attempts spent by the user |
+| attemptsLeft              | int / bool   | The total number of attempts remaining for the user or true if attempts=infinite |
+| lastAttemptScoreAsPercent | int          | Returns the last attempt score |
+| questions                 | object array | Contains an array of question objects { _id: string, _isCorrect: bool, title: string, displayTitle: string } |
+  
+  
+A description of the stateObject returned by the assessment:complete event is as follows:  
+  
+| Attribute                 | Type         | Description|
+| :-------------------------|:-------------|:-----|
+| isPercentageBased         | bool         | Returns a boolean signifying if the assessment scoreToPass is percentage based |
+| scoreToPass               | int          | Defines the threshold score to signify a pass |
+| score                     | int          | Returns the current score of the assessment |
+| scoreAsPercent            | int          | Returns the current score of the assessment as a percentage, (maxScore/score) * 100 |
+| maxScore                  | int          | Returns the maximum attainable score |
+| isPass                    | bool         | Returns a boolean signifying if the assessment is passed |
+| assessments               | int          | Signifies the number of assessments passed to post back to the Lms |
+
+## Limitations
+ 
+
+
+## Browser spec
+
+This component has been tested to the standard Adapt browser specification.
+
 <div float align=right><a href="#top">Back to Top</a></div>
