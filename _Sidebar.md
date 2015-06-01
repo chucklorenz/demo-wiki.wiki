@@ -10,7 +10,6 @@ Media [RDME](media-RDME)  [Wiki](media-wiki)
 TextInput [RDME](textinput-RDME)  [Wiki](textinput-wiki)    
 GMCQ [RDME](gmcq-RDME)  [Wiki](gmcq-wiki)       
 MCQ [RDME](mcq-RDME)  [Wiki](mcq-wiki)       
-Triggered [RDME](triggered-RDME)  Wiki    
 Slider [RDME](slider-RDME)  Wiki  
 Assessment [RDME](assessment-RDME)  [Wiki](assessment-wiki)    
 Assessment Results [RDME](assessmentResults-RDME)  Wiki  
