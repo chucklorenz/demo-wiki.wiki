@@ -13,8 +13,8 @@ MCQ [RDME](mcq-RDME)  [Wiki](mcq-wiki)
 Triggered [RDME](triggered-RDME)  Wiki    
 Slider [RDME](slider-RDME)  Wiki  
 Assessment [RDME](assessment-RDME)  [Wiki](assessment-wiki)    
-Assessment Results [RDME](assessment-RDME)  Wiki  
-Assessment Results Total [RDME](assessment-RDME)  Wiki  
+Assessment Results [RDME](assessmentResults-RDME)  Wiki  
+Assessment Results Total [RDME](assessmentResultsTotal-RDME)  Wiki  
 Trickle [RDME](trickle-RDME)  Wiki    
 Tutor [RDME](tutor-RDME)  Wiki  
 Bookmarking [RDME](bookmarking-RDME)  Wiki  
