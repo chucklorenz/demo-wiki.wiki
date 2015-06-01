@@ -1,7 +1,7 @@
 # adapt-contrib-assessmentResults  
 
-**Assessment Results** is a *present component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It is a multiple choice question which presents possible answers. It can be configured with a single correct answer or multiple correct answers. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured. [**GMCQ**](https://github.com/adaptlearning/gmcq/wiki) is a variation that includes an image. 
+**Assessment Results** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+It is used to display a single assessment's results. It can be used only in conjunction with [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment). Feedback and the opportunity to retry may be coordinated with range of scores, most importantly, the `_scoreToPass` variable from **Assessment**. 
 
 [Visit the **Assessment Results** Wiki](assessmentResults-wiki) for more information about its functionality and for explanations of key properties. 
 
