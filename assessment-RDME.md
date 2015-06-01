@@ -70,7 +70,7 @@ The following attributes are appended to a particular article within articles.js
 
 >>**_randomisation** (boolean): Determines whether the questions will appear in a random order each time the component is loaded. Acceptable values are `true` or `false`.
 
->**_randomisation** (object): If `_randomisation` is enabled, its attributes controll how many random questions will be presented to the learner. Contains values for `_isEnabled` and `_blockCount`. (Use either `_randomisation` or `_banks`; the value of their `_isEnabled` attributes must be opposite booleans.)
+>**_randomisation** (object): If `_randomisation` is enabled, its attributes control how many random questions will be presented to the learner. Contains values for `_isEnabled` and `_blockCount`. Questions and the order in which they are presented are maintained throughout an attempt, should a learner leave the assessment incomplete and return later. (Use either `_randomisation` or `_banks`; the value of their `_isEnabled` attributes must be opposite booleans.)
 
 >>**_isEnabled** (boolean): Turns on or off the ability to use `_randomisation`.      
 
@@ -86,13 +86,12 @@ The following attributes are appended to a particular article within articles.js
 
 >**_isResetOnRevisit** (boolean): Controls whether the assessment should be reset automatically (up to the number of available attempts) when a user revisits the page. Acceptable values are `true` or `false`.   
 
->**_attempts** (number): Controls the number of attempts available to the user. Any of the following values may be used to indicate an infinite number of attempts: `-1`, `0`, `null`, `undefined`, `"infinite"`.  
+>**_attempts** (number): Controls the number of attempts available to the user. Any of the following values may be used to indicate an infinite number of attempts: `-1`, `0`, `null`, `undefined`, `"infinite"`. 
 <div float align=right><a href="#top">Back to Top</a></div>
 
 #### blocks.json  
 
-
-**_quizBankID** (string): Add the `_quizBankID` attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.  
+**_quizBankID** (string): Add the `_quizBankID` attribute to your assessment blocks in order to organize them into question banks/buckets. IDs are coordinated with positions in the `_split` attribute. Quiz bank IDs are a 1-based index. The first position in the list corresponds to `"_quizBankID": 1`, the second position corresponds to `"_quizBankID": 2`, and so on. A value of '2,1' in `_split` would pick 2 questions from `"_quizBankID": 1` and one question from `"_quizBankID": 2`.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### Events
