@@ -97,7 +97,7 @@ The following attributes are appended to a particular article within articles.js
 ### Events
 
 **assessments:register** 
-Triggered when an assessment is registered, between app:dataReady and adapt:initialize events. Returns `stateObject`, `assessmentModel`  
+Triggered when an assessment is registered. Occurs between app:dataReady and adapt:initialize events. Returns `stateObject`, `assessmentModel`  
 
 **assessments:reset**  
 Triggered when an assessment is reset. Returns `stateObject`, `assessmentModel`  
