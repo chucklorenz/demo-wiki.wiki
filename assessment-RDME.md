@@ -62,22 +62,21 @@ The following attributes are appended to a particular article within articles.js
 
 >**_postScoreToLms** (boolean): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
 
->**_banks** (object): Contains attributes for controlling which questions the user should receive based on a series of question banks/buckets. Contains values for `_isEnabled`, `_split`, and `_randomisation`.   (Use either `_banks` or `_randomisation`; the value of their `_isEnabled` attributes must be opposite booleans.)
+>**_banks** (object): If `_banks` is enabled, its attributes determine which questions from a series of question banks/buckets will be presented to the learner. Contains values for `_isEnabled`, `_split`, and `_randomisation`.   (Use either `_banks` or `_randomisation`; the value of their `_isEnabled` attributes must be opposite booleans. If `_banks` is enabled, blocks must be organized into questions banks by adding  the `_quizBankID` attribute referenced below.)
 
->>**_isEnabled** (boolean): Turns on or off the ability to use `_banks`.  
+>>**_isEnabled** (boolean): Turns on or off the ability to use question banks.  
 
->>**_split** (string): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. a value of '2,1' in _assessment._banks._split would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.
+>>**_split** (string): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. The position of the number in the list corresponds to the `_quizBankID` assigned to a block. A `_split` with a value of "2,1,2" would pick 2 questions from bank 1 (`"_quizBankID": "1"`) and 1 question from bank 2 (`"_quizBankID": "2"`).  
 
->>**_randomisation** (boolean): true  
+>>**_randomisation** (boolean): Determines whether the questions will appear in a random order each time the component is loaded. Acceptable values are `true` or `false`.
 
->**_randomisation** (object): Contains attributes for controlling how many random questions the user should receive (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
+>**_randomisation** (object): If `_randomisation` is enabled, its attributes controll how many random questions will be presented to the learner. Contains values for `_isEnabled` and `_blockCount`. (Use either `_randomisation` or `_banks`; the value of their `_isEnabled` attributes must be opposite booleans.)
 
 >>**_isEnabled** (boolean): Turns on or off the ability to use `_randomisation`.      
 
->>**_blockCount** (number): 1  
+>>**_blockCount** (number): The number of blocks to present to the learner. (Questions are presented by blocks. If one component occupies a block, it will be presented alone. If mulitple components occupy a block, they will always appear together.) 
 
->**_questions** (object): Contains attributes for overriding question component behaviours. Each item represents one [plug-in specific noun] and contains
-values for [list of object properties].  
+>**_questions** (object): Contains attributes for overriding question component behaviours. Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
 
 >>**_resetType** (string): "hard",  
 
