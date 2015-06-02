@@ -40,7 +40,7 @@ The attributes listed below are used in components.json to configure **Assessmen
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_assessmentId** (string):  
+**_assessmentId** (string): This value must match the `_id` of the assessment for which results should be displayed.
 
 **_retry** (object): Contains values for `button` and `feedback`. 
 
