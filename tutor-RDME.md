@@ -27,3 +27,18 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 **Tutor** has no atttributes to configure.  
 
+## Limitations
+ 
+
+
+## Browser spec
+
+This component has been tested to the standard Adapt browser specification.
+
+----------------------------
+**Version number:**  
+**Framework versions:**   
+**Author / maintainer:** Adapt Core Team  
+**Accessibility support:** WAI AA   
+**RTL support:** yes  
+**Cross-platform coverage:**  
