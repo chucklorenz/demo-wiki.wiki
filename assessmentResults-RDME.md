@@ -1,7 +1,7 @@
 # adapt-contrib-assessmentResults  
 
 **Assessment Results** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It is used to display a single assessment's results. It can be used only in conjunction with [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment). Feedback and the opportunity to retry may be coordinated with range of scores, most importantly, the `_scoreToPass` variable from **Assessment**. 
+It is used to display a single assessment's results. It can be used only in conjunction with [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment). Feedback and the opportunity to reattempt the assessement may be coordinated with range of scores, and most importantly, the `_scoreToPass` variable from **Assessment**. 
 
 [Visit the **Assessment Results** Wiki](assessmentResults-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -40,17 +40,23 @@ The attributes listed below are used in components.json to configure **Assessmen
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+**_assessmentId** (string):  
 
-**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.   
+**_retry** (object): Contains values for `button` and `feedback`. 
 
-**_selectable** (integer): Defines the number of `_items`, or answers, that can be selected. If the value of `selectable` is `1`, `_items` will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of `_items` whose `_shouldBeSelected` is set to `true`. The default is `1`.
+>**button** (string):  
 
-**_items** (array): Each *item* represents one choice for the multiple choice question and contains values for `text` and `_shouldBeSelected`.
+>**feedback** (string):  
 
->**text** (string): Text that comprises the multiple choice option.  
+>**_completionBody** (string):  
 
->**_shouldBeSelected** (boolean): Determines whether the item must be selected for the answer to be correct. Value can be `true` or `false`. The value of `_selectable` must correspond to the total number of `_items` where `_shouldBeSelected` is set to `true`.  
+**_bands** (object array):  
+
+>**_score** (number):  
+
+>**feedback** (string):  
+
+>**_allowRetry** (boolean):  
 
 >**feedback** (string): This attribute is used only when the value for `_selectable` is set to `1` (i.e., radio button style questions). This text will be shown if the learner selects this item, and it is an incorrect answer. 
 
