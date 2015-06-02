@@ -29,7 +29,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Limitations
  
-
+No known limitations.  
 
 ## Browser spec
 
