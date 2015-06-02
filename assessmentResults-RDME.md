@@ -46,9 +46,9 @@ guide the learner’s interaction with the component.
 
 >**button** (string): Text that appears on the retry button.
 
->**feedback** (string): This text appears when both `_allowRetry` is `true` and more attempts remain (configured in adapt-contrib-assessment). It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. `{{{feedback}}}`, representing the feedback assigned to the appropriate band, is also allowed.  
+>**feedback** (string): This text is displayed only when both `_allowRetry` is `true` and more attempts remain (configured in adapt-contrib-assessment). It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. `{{{feedback}}}`, representing the feedback assigned to the appropriate band, is also allowed.  
   
-**_completionBody** (string): This text appears upon completion of the assessment. It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. `{{{feedback}}}`, representing the feedback assigned to the appropriate band, is also allowed.  
+**_completionBody** (string): This text overwrites the standard `body` attribute upon completion of the assessment. It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. `{{{feedback}}}`, representing the feedback assigned to the appropriate band, is also allowed.  
 
 **_bands** (object array): Multiple items may be created. Each item represents the feedback and opportunity to retry for the appropriate range of scores. `_bands` contains values for `_score`, `feedback`, and `_allowRetry`.
 
