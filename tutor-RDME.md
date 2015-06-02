@@ -1,7 +1,7 @@
 # adapt-contrib-tutor  
     
-**Tutor** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-An Adapt core contributed extension which is passed some feedback data and displays a basic overlay for question components.
+**Tutor** is an *extension* bundled with the [Adapt framework (https://github.com/adaptlearning/adapt_framework).  
+It provides core *question components* with the ability to display feedback in a modal overlay. Feedback is configured in the individual *question components*, not in **Tutor**.
 
 [Visit the **Tutor** Wiki](tutor-wiki) for more information about its functionality. 
 
