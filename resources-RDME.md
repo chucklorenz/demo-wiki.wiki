@@ -1,0 +1,44 @@
+# adapt-contrib-resources  
+    
+**Resources** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+An Adapt core contributed extension which is passed some feedback data and displays a basic overlay for question components.
+
+[Visit the **Tutor** Wiki](tutor-wiki) for more information about its functionality. 
+
+<img src="" alt="Resources in action">
+
+##Installation
+
+As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions),* **Resources** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
+
+* If **Resources** has been uninstalled from the Adapt framework, it may be reinstalled.
+With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
+`adapt install adapt-contrib-resources`
+
+    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    `"adapt-contrib-resources": "*"`  
+    Then running the command:  
+    `adapt install`  
+    (This second method will reinstall all plug-ins listed in adapt.json.)  
+
+* If **Resources** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+
+##Settings  
+
+**Resources** has no atttributes to configure.  
+
+## Limitations
+ 
+No known limitations.  
+
+## Browser spec
+
+This component has been tested to the standard Adapt browser specification.
+
+----------------------------
+**Version number:**  
+**Framework versions:**   
+**Author / maintainer:** Adapt Core Team  
+**Accessibility support:** WAI AA   
+**RTL support:** yes  
+**Cross-platform coverage:**  
