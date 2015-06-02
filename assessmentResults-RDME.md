@@ -48,7 +48,7 @@ guide the learner’s interaction with the component.
 
 >**feedback** (string):  
 
->**_completionBody** (string):  
+**_completionBody** (string):  
 
 **_bands** (object array): Multiple items may be created. Each item represents the feedback and opportunity to retry for the appropriate range of scores. `_bands` contains values for `_score`, `feedback`, and `_allowRetry`.
 
