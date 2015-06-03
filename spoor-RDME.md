@@ -1,6 +1,6 @@
 # adapt-contrib-spoor  
 
-**Spoor** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+**Spoor** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Its purpose is to maintain a blank area among other visible components.
 
 [Visit the **Spoor** Wiki](spoor-wiki) for more information about its functionality and for explanations of key properties.  
