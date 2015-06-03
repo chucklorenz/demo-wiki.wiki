@@ -33,7 +33,7 @@ No known limitations.
 
 ## Browser spec
 
-This component has been tested to the standard Adapt browser specification.
+This extension has been tested to the standard Adapt browser specification.
 
 ----------------------------
 **Version number:**  2.0  
