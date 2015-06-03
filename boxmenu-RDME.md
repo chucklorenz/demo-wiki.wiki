@@ -29,7 +29,11 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 ### Attributes
 
-[**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. [Read more](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
+**_id** (string):  
+
+** _parentId** (string):  
+
+** _type** (string):  
 
 **_classes** (string): CSS class name to be applied to **BoxMenu**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
@@ -58,7 +62,7 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 ## Browser spec
 
-This component has been tested to the standard Adapt browser specification.
+This extension has been tested to the standard Adapt browser specification.
 
 ----------------------------
 **Version number:**  2.0  
