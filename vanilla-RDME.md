@@ -39,7 +39,7 @@ The attributes listed below are used in components.json to configure **XXXX**, a
 
 ## Browser spec
 
-This component has been tested to the standard Adapt browser specification.
+This theme has been tested to the standard Adapt browser specification.
 
 ----------------------------
 **Version number:**  2.0  
