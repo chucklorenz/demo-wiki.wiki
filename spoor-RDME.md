@@ -42,7 +42,7 @@ The attributes listed below are used in components.json to configure **Spoor**, 
 This component has been tested to the standard Adapt browser specification.
 
 ----------------------------
-**Version number:**  0.2
+**Version number:**  0.2  
 **Framework versions:**   
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** n/a  
