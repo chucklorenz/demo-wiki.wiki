@@ -62,7 +62,7 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 ## Browser spec
 
-This extension has been tested to the standard Adapt browser specification.
+This menu has been tested to the standard Adapt browser specification.
 
 ----------------------------
 **Version number:**  2.0  
