@@ -49,6 +49,6 @@ This component has been tested to the standard Adapt browser specification.
 **Version number:**  0.2
 **Framework versions:**   
 **Author / maintainer:** Adapt Core Team  
-**Accessibility support:** WAI AA   
+**Accessibility support:** n/a  
 **RTL support:** yes  
 **Cross-platform coverage:**    
