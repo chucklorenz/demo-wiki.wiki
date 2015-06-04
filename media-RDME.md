@@ -103,6 +103,7 @@ The attributes described above focus on the component's use with standard video.
 
 ## Limitations
  
+No known limitations.  
 
 
 ## Browser spec
