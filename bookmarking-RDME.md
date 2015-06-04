@@ -29,9 +29,23 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ### Attributes
 
+#### course.json  
+The following attributes, set within course.json, configure the defaults for **Bookmarking**.  
 
+** _bookmarking** (object): The Bookmarking object that contains values for `_isEnabled`, `_level`, `title`, `body`, and `_buttons`.
 
+>**_isEnabled** (boolean): Turns on and off the bookmarking extension. Acceptable values are `true` and `false`.
 
+>**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. The `_id` of the most recent view to trigger `inview` will be used for routing.
+
+>**title** (string):  
+
+>**body** (string):  
+
+>**_buttons(object):  
+
+#### contentObjects.json  
+They can be overridden for each contentObject of "_type": "page" within the contentObjects.json file.
 
 ## Limitations
  
