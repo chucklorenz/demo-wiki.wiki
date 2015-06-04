@@ -3,7 +3,7 @@
 **Resources** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 An Adapt core contributed extension which is passed some feedback data and displays a basic overlay for question components.
 
-[Visit the **Tutor** Wiki](tutor-wiki) for more information about its functionality. 
+[Visit the **Resources** Wiki](resources-wiki) for more information about its functionality. 
 
 <img src="" alt="Resources in action">
 
@@ -24,8 +24,10 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 * If **Resources** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 
 ##Settings  
+The attributes listed below are used in course.json to configure **Resources**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/example.json). Visit the [**Resources** wiki](resources/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 
-**Resources** has no atttributes to configure.  
+**_resources** (object): The resources object. It contains values for 
+
 
 ## Limitations
  
