@@ -52,7 +52,15 @@ The attributes listed below are used in course.json to configure **Resources**, 
 
 >>**linkAria** (string): This text is associated with the button that returns `_resourcesItems` with `"_type": "link"`and is read by assistive technologies.  
 
->**_resourcesItems** (object):  Multiple items may be created. Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
+>**_resourcesItems** (object array):  Multiple resource items may be created. Each contains values for `_type`, `title`, `description` (optional), and `_link`.
+
+>>**`_type` (string):  This text is used to filter resources. If the resource is to be returned in a filtered group, this value must be one of the following: `document`, `media`, or `link`. (Note: There is no file type validation as part of **Resources**.)
+
+>>**`title` (string):  This text appears (along with `description`) as a label on the button that links to the item.  
+
+>>**`description` (string):  This optional text appears (along with `title`) as a label on the button that links to the item.    
+
+>>**`_link` (string):  This value is the URI that accesses the resource item, e.g., `course/en/pdf/diagram.pdf`.
 
 
 ## Limitations
