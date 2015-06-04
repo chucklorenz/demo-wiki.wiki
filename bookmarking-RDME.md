@@ -36,7 +36,7 @@ The following attributes, set within course.json, configure the defaults for **B
 
 >**_isEnabled** (boolean): Turns on and off the bookmarking extension. Acceptable values are `true` and `false`.
 
->**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. The `_id` of the most recent view to trigger `inview` will be used for routing.
+>**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. The `_id` of the most recent view to trigger `inview` is used for routing.
 
 >**title** (string):  
 
