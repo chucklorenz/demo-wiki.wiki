@@ -21,7 +21,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Bookmarking** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Bookmarking** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -42,7 +43,8 @@ The following attributes, set within course.json, configure the defaults for **B
 
 >**body** (string): Text that inquires whether the learner would like to return to where they left off in their last visit. 
 
->**_buttons** (object):  This object retains the labels to be used on the "yes" and "no" buttons. It contains values for `yes` and `no'.
+>**_buttons** (object):  This object retains the labels to be used on the "yes" and "no" buttons. It contains values for `yes` and `no'.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 #### contentObjects.json  
 The defaults set in course.json can be overridden for each contentObject of "_type": "page" by setting the following attributes in contentObjects.json.  
@@ -51,8 +53,8 @@ The defaults set in course.json can be overridden for each contentObject of "_ty
 
 >**_isEnabled** (boolean): Turns on and off the bookmarking extension. Acceptable values are `true` and `false`.
 
->**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. The `_id` of the most recent view to trigger `inview` is used for routing.
-
+>**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. The `_id` of the most recent view to trigger `inview` is used for routing.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
