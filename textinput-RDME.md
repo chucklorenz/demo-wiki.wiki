@@ -88,6 +88,7 @@ contains values for three types of answers: `correct`, `_incorrect`, and `_partl
 
 ## Limitations
  
+No known limitations.  
 
 
 ## Browser spec
