@@ -26,7 +26,17 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 ##Settings  
 The attributes listed below are used in course.json to configure **Resources**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/example.json). Visit the [**Resources** wiki](resources/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 
-**_resources** (object): The resources object. It contains values for 
+**_resources** (object): The Resources object that contains values for `title`, `description`, `filterButtons`, `filterAria`, and `_resourcesItems`.  
+
+>**title** (string):  
+
+>**description** (string):  
+
+>**filterButtons** (object):  
+
+>**filterAria** (object):  
+
+>**_resourcesItems** (object):  
 
 
 ## Limitations
