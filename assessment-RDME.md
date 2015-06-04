@@ -149,6 +149,7 @@ A description of the stateObject returned by the assessment:complete event is as
 
 ## Limitations
  
+No known limitations.  
 
 
 ## Browser spec
