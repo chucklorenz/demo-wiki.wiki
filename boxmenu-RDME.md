@@ -58,6 +58,7 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 ## Limitations
  
+No known limitations.  
 
 
 ## Browser spec
