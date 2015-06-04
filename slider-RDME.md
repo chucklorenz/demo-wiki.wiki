@@ -125,6 +125,7 @@ behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`
 
 ## Limitations
  
+No known limitations.  
 
 
 ## Browser spec
