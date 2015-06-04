@@ -38,7 +38,8 @@ The attributes listed below are used in components.json to configure **Blank**, 
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
- 
+
+No known limitations.   
 
 
 ## Browser spec
