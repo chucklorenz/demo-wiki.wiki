@@ -34,13 +34,13 @@ The attributes listed below are used in course.json to configure **Resources**, 
 
 >**filterButtons** (object):  This object maintains the labels for the four buttons that filter resources by type. It contains values for `all`, `document`, `media`, and `link`.
 
->**all** (string): This text appears on the button that returns all resources.    
+>>**all** (string): This text appears on the button that returns all `_resourcesItems`.    
 
->**document** (string): This text appears on the button that returns resources that are documents.  
+>>**document** (string): This text appears on the button that returns `_resourcesItems` that have `"_type": "document"`.  
 
->**media** (string): This text appears on the button that returns resources that are media.  
+>>**media** (string): This text appears on the button that returns resources that are media.  
 
->**links** (string): This text appears on the button that returns resources that are listed using an URI.    
+>>**links** (string): This text appears on the button that returns resources that are listed using an URI.    
 
 >**filterAria** (object):  
 
