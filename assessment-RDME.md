@@ -96,16 +96,16 @@ The following attributes are appended to a particular article within articles.js
 
 ### Events
 
-**assessments:register** 
+**assessments:register**   
 Triggered when an assessment is registered. Occurs between app:dataReady and adapt:initialize events. Returns `stateObject`, `assessmentModel`  
 
 **assessments:reset**  
 Triggered when an assessment is reset. Returns `stateObject`, `assessmentModel`  
 
-**assessments:complete** 
+**assessments:complete**  
 Triggered when the user submits the last question of an assessment. Returns `stateObject`, `assessmentModel`  
 
-**assessment:complete** 
+**assessment:complete**   
 Triggered when the user submits the last question of the last assessment and the score is to be posted back to the LMS. Returns `stateObject`  
 <div float align=right><a href="#top">Back to Top</a></div>
 
