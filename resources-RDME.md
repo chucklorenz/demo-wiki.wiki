@@ -30,13 +30,21 @@ The attributes listed below are used in course.json to configure **Resources**, 
 
 >**title** (string): This text is displayed (along with the `description`) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
 
->**description** (string):  This text is displayed (along with the `title`) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
+>**description** (string): This text is displayed (along with the `title`) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
 
->**filterButtons** (object):  
+>**filterButtons** (object):  This object maintains the labels for the four buttons that filter resources by type. It contains values for `all`, `document`, `media`, and `link`.
+
+>**all** (string): This text appears on the button that returns all resources.    
+
+>**document** (string): This text appears on the button that returns resources that are documents.  
+
+>**media** (string): This text appears on the button that returns resources that are media.  
+
+>**links** (string): This text appears on the button that returns resources that are listed using an URI.    
 
 >**filterAria** (object):  
 
->**_resourcesItems** (object):  
+>**_resourcesItems** (object):  Multiple items may be created. Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
 
 
 ## Limitations
