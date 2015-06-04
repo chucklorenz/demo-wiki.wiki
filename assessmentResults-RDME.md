@@ -62,6 +62,7 @@ guide the learner’s interaction with the component.
 
 ## Limitations
  
+No known limitations.  
 
 
 ## Browser spec
