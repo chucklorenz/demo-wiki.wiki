@@ -52,9 +52,9 @@ The following attributes are appended to a particular article within articles.js
 
 **_assessment** (object): The Assessment object that contains values for `_isEnabled`, `_id`, `_isPercentageBased`, `_scoreToPass`, `_banks`, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
 
->**_isEnabled** (boolean): Turns the assessment on or off.  
+>**_isEnabled** (boolean): Turns the assessment on or off. Acceptable values are `true` or `false` 
 
->**_id** (string): This is a unique name for the assessment.  
+>**_id** (string): This is a unique name for the assessment. This value is used by other plug-ins, such as [adapt-contrib-assessmentResults](https://github.com/adaptlearning/adapt-contrib-assessmentResults), to identify the assessment and to display its variables.
 
 >**_isPercentageBased** (boolean): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`.   
 
