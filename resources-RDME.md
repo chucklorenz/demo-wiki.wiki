@@ -36,13 +36,21 @@ The attributes listed below are used in course.json to configure **Resources**, 
 
 >>**all** (string): This text appears on the button that returns all `_resourcesItems`.    
 
->>**document** (string): This text appears on the button that returns `_resourcesItems` that have `"_type": "document"`.  
+>>**document** (string): This text appears on the filter button that returns `_resourcesItems` with `"_type": "document"`.  
 
->>**media** (string): This text appears on the button that returns resources that are media.  
+>>**media** (string): This text appears on the filter button that returns `_resourcesItems` with `"_type": "media"`.  
 
->>**links** (string): This text appears on the button that returns resources that are listed using an URI.    
+>>**link** (string): This text appears on the filter button that returns `_resourcesItems` with `"_type": "link"`.    
 
->**filterAria** (object):  
+>**filterAria** (object): This object maintains the Aria labels for the four buttons that filter resources by type. It contains values for `allAria`, `documentAria`, `mediaAria`, and `linkAria`.  
+
+>>**allAria** (string): This text is associated with the button that returns all `_resourcesItems` and is read by assistive technologies.    
+
+>>**documentAria** (string): This text is associated with the button that returns `_resourcesItems` with `"_type": "document"`and is read by assistive technologies.  
+
+>>**mediaAria** (string): This text is associated with the button that returns `_resourcesItems` with `"_type": "media"`and is read by assistive technologies.  
+
+>>**linkAria** (string): This text is associated with the button that returns `_resourcesItems` with `"_type": "link"`and is read by assistive technologies.  
 
 >**_resourcesItems** (object):  Multiple items may be created. Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
 
