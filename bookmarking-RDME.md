@@ -1,7 +1,7 @@
 # adapt-contrib-bookmarking  
 
 **Bookmarking** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+Upon returning to the course, a prompt inquires whether the learner would like to continue where she or he left off. If the learner indicates "yes", the course navigates to the most recently visited structural element (page, block, or component) based on configuration.
 
 [Visit the **Bookmarking** Wiki](bookmarking-wiki) for more information about its functionality and for explanations of key properties. 
 
