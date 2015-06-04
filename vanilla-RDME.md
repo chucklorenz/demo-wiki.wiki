@@ -35,6 +35,7 @@ The attributes listed below are used in components.json to configure **XXXX**, a
 
 ## Limitations
  
+No known limitations.  
 
 
 ## Browser spec
