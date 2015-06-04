@@ -117,9 +117,9 @@ behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`
 >**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-## Limitations
+## Limitations  
  
-
+No known limitations.
 
 ## Browser spec
 
