@@ -38,14 +38,21 @@ The following attributes, set within course.json, configure the defaults for **B
 
 >**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. The `_id` of the most recent view to trigger `inview` is used for routing.
 
->**title** (string):  
+>**title** (string): Text that appears as the header of the prompt. 
 
->**body** (string):  
+>**body** (string): Text that inquires whether the learner would like to return to where they left off in their last visit. 
 
->**_buttons** (object):  
+>**_buttons** (object):  This object retains the labels to be used on the "yes" and "no" buttons. It contains values for `yes` and `no'.
 
 #### contentObjects.json  
-They can be overridden for each contentObject of "_type": "page" within the contentObjects.json file.
+The defaults set in course.json can be overridden for each contentObject of "_type": "page" by setting the following attributes in contentObjects.json.  
+
+**_bookmarking** (object): The Bookmarking object that contains values for `_isEnabled` and `_level`.
+
+>**_isEnabled** (boolean): Turns on and off the bookmarking extension. Acceptable values are `true` and `false`.
+
+>**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. The `_id` of the most recent view to trigger `inview` is used for routing.
+
 
 ## Limitations
  
