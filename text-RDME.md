@@ -49,7 +49,8 @@ guide the learner’s interaction with the component.
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
- 
+
+No known limitations.   
 
 
 ## Browser spec
