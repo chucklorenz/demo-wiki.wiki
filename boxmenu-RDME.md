@@ -31,9 +31,9 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 **_id** (string):  
 
-** _parentId** (string):  
+**_parentId** (string):  
 
-** _type** (string):  
+**_type** (string):  
 
 **_classes** (string): CSS class name to be applied to **BoxMenu**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
