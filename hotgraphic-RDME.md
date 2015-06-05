@@ -45,6 +45,10 @@ guide the learner’s interaction with the component.
 
 **mobileInstruction** (string): This is optional text that will be substituted for **instruction** when viewed on mobile.
 
+**_useGraphicsAsPins** (boolean): false  
+**_canCycleThroughPagination** (boolean): false  
+**_hidePagination** (boolean): false  
+
 **_graphic** (string): The main image that appears below the hot spots. It contains values for **src**, **alt** and **title**.
 
 >**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,
