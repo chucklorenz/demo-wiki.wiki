@@ -5,7 +5,7 @@ Its simple purpose is to present text. The text may include HTML.
 
 [Visit the **Text** Wiki](text-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="Text in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text01.gif" alt="sample text component">
 
 ##Installation
 
