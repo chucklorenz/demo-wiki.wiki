@@ -13,14 +13,14 @@ MCQ [RDME](mcq-RDME)  [Wiki](mcq-wiki)
 Slider [RDME](slider-RDME)  [Wiki](slider-wiki)  
 Assessment [RDME](assessment-RDME)  [Wiki](assessment-wiki)    
 Assessment Results [RDME](assessmentResults-RDME)  [Wiki](assessmentResults-wiki)  
-Trickle [RDME](trickle-RDME)  Wiki    
-Tutor [RDME](tutor-RDME)  Wiki  
-Bookmarking [RDME](bookmarking-RDME)  Wiki  
-Spoor [RDME](spoor-RDME)  Wiki  
-PageLevelProgress [RDME](pageLevelProgress-RDME)  Wiki  
-Resources [RDME](resources-RDME)  Wiki  
-BoxMenu [RDME](boxmenu-RDME)  Wiki    
-Vanilla [RDME](vanilla-RDME)  Wiki      
+Trickle [RDME](trickle-RDME)  [Wiki](trickle-RDME)     
+Tutor [RDME](tutor-RDME)  [Wiki](tutor-RDME)    
+Bookmarking [RDME](bookmarking-RDME)  [Wiki](bookmarking-RDME)    
+Spoor [RDME](spoor-RDME)  [Wiki](spoor-RDME)   
+PageLevelProgress [RDME](pageLevelProgress-RDME)  [Wiki](pageLevelProgress-RDME)    
+Resources [RDME](resources-RDME)  [Wiki](resources-RDME)    
+BoxMenu [RDME](boxmenu-RDME)  [Wiki](boxmenu-RDME)      
+Vanilla [RDME](vanilla-RDME)  [Wiki](vanilla-RDME)        
 
 --------------  
 
