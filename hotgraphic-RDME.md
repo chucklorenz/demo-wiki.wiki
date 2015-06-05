@@ -47,11 +47,12 @@ guide the learner’s interaction with the component.
 
 **_setCompletionOn** (string): This value determines when the component registers as complete. Acceptable values are `"allItems"` and `"inview"`. `"allItems"` requires each pop-up item to be visited. `"inview"` requires the **Hot Graphic** component to enter the view port completely.  
 
-**_useGraphicsAsPins** (boolean): false  
+**_useGraphicsAsPins** (boolean): When this is set to `false`, a main poster image is displayed, overlaid with "pins" that act as hot spot triggers. When this attribute is set to `true`, the main poster image is not displayed, and the item graphics replace the pin icons. The default is `false`. 
+  
 **_canCycleThroughPagination** (boolean): false  
 **_hidePagination** (boolean): false  
 
-**_graphic** (string): The main image that appears below the hot spots. It contains values for **src**, **alt** and **title**.
+**_graphic** (string): The main poster image that appears below the hot spots. It contains values for **src**, **alt** and **title**.
 
 >**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,
 `course/en/images/origami-menu-two.jpg`).
@@ -66,12 +67,16 @@ guide the learner’s interaction with the component.
 
 >**body** (string): This is the main text for a hot spot popup.
 
->**_graphic** (string): The image that appears as a hot spot. Its location is controlled by **_top** and **_left**. It contains values for `src`, `alt`, `title`, and `classes`.
+>**_graphic** (string): The image that appears as a hot spot. Its location is controlled by **_top** and **_left**. It contains values for `src`, `alt`, `title`, and `_classes`.  
 
 >>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,
 `course/en/images/origami-menu-two.jpg`).
 
->>**alt** (string): This text becomes the image’s `alt` attribute.
+>>**alt** (string): This text becomes the image’s `alt` attribute.  
+
+>>**title** (string):
+
+>>**_classes** (string):
 
 >**strapline** (string): Enter text for a strapline. This will be displayed when viewport size changes to the smallest range and is shown as a title above the image.
 
