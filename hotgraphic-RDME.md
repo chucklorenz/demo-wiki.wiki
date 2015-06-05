@@ -45,6 +45,7 @@ guide the learner’s interaction with the component.
 
 **mobileInstruction** (string): This is optional text that will be substituted for **instruction** when viewed on mobile.
 
+**_setCompletionOn** (string): "allItems"  
 **_useGraphicsAsPins** (boolean): false  
 **_canCycleThroughPagination** (boolean): false  
 **_hidePagination** (boolean): false  
