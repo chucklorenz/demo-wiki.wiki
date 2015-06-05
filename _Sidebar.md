@@ -38,39 +38,6 @@ Vanilla [RDME](vanilla-RDME)  Wiki
 
 ----------------
 
-###For Developers  
-* [Developer's Install](Developer's-Install)
-* The Node App
-* Backend Overview
-* Frontend Overview
-* The `lib` Folder
-* Application Module Architecture
-* Web Security Audit
-
-**API**
-* Core Events
-* Modal
-* Router
-* Scaffold
-* Sockets
-
-&nbsp;&nbsp;&nbsp;**Submodules**
-* Asset Manager
-* Context Menu
-* Global Menu
-* Location
-* Navigation
-* Notify
-* Plugin Manager
-* Sidebar
-
-**Plugins**
-* Plugin Compatibility
-* Developer's Guide: Components
-* Developer's Guide: Themes
-
-----------------
-
 ###Resources
 * [Adapt Community Home](https://community.adaptlearning.org/)
 * [FAQ](FAQ)
