@@ -29,11 +29,11 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 ### Attributes
 
-**_id** (string):  
+**_id** (string): This is a unique identifier that establishes relationships with other content structures. It is referenced in articles.json as the `_parentid` of an article model.   
 
-**_parentId** (string):  
+**_parentId** (string): This value is taken from the `_id` found within course.json. It must match. 
 
-**_type** (string):  
+**_type** (string): This value determines what the learner will access by clicking the provided link/button. Acceptable values are `"page"` and `"menu"`.  
 
 **_classes** (string): CSS class name to be applied to **BoxMenu**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
