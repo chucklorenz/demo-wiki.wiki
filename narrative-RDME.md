@@ -42,6 +42,8 @@ The attributes listed below are used in components.json to configure **Narrative
 
 **mobileInstruction** (string): This is optional instruction text that will be shown when viewed on mobile. It may be used to guide the learner’s interaction with the component.   
 
+**_hasNavigationInTextArea** (boolean): Determines the location of the arrows (icons) used to navigate from stage to stage. Navigation can overlay the image or the text. Set to `true` to have the navigation appear in the text region.
+
 **_items** (array): Multiple items may be created. Each item represents one slide and contains values for the narrative (`title`, `body`), the image (`_graphic`), and the slide's header when viewed on a mobile device (`_strapLine`).
 
 >**title** (string): This value is the title for this narrative element.
