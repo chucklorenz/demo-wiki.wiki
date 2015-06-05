@@ -5,7 +5,7 @@ When a learner clicks on a hot spot within the image, a popup is displayed that 
 
 [Visit the **BoxMenu** Wiki](boxMenu-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="BoxMenu in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/boxMenu01.jpg" alt="image of two rectangular menu options produced by box menu">
 
 ##Installation
 
