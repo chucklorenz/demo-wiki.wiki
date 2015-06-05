@@ -7,7 +7,7 @@ The component uses [MediaElement.js (v2.13.2)](http://mediaelementjs.com/), a pl
 
 [Visit the **Media** Wiki](media-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/media01.jpg" alt="image of media component">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/media01.jpg" alt="image of media component">
 
 ##Installation
 
