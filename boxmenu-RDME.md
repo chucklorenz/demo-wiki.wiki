@@ -33,27 +33,27 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 **_parentId** (string): This value is taken from the `_id` found within course.json. It must match. 
 
-**_type** (string): This value determines what the learner will access by clicking the provided link/button. Acceptable values are `"page"` and `"menu"`.  
+**_type** (string): This value determines what the learner will access by clicking the provided link/button. Acceptable values are `"page"` and `"menu"`. `"page"` will direct the learner to a page structured with articles, blocks, and components. `"menu"` will direct the learner to a page with more menus. 
 
 **_classes** (string): CSS class name to be applied to **BoxMenu**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**title** (string):  
+**title** (string): This text is a reference title for the content object.
 
-**displayTitle** (string):  
+**displayTitle** (string):  This text is displayed on the menu item.
 
-**body** (string):  
+**body** (string):  Optional text that appears on the menu item. Often used to inform the learner about the menu choice.
 
-**_graphic** (object):  
+**_graphic** (object): The image that appears on the menu item. It contains values for `alt` and `src`.
 
->**alt** (string):  
+>**alt** (string): This text becomes the image’s `alt` attribute.
 
->**src** (string): "course/en/images/origami-menu-one.jpg"  
+>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g., `"course/en/images/origami-menu-one.jpg"`).  
        
-**linkText** (string): "View"  
+**linkText** (string): This text is displayed on the menu item's link/button.  
 
-**durationLabel** (string): "Duration:"  
+**durationLabel** (string): Optional text which precedes `duration` (e.g., `"Duration:"`).  
 
-**duration** (string): "2 mins"  
+**duration** (string): Optional text which follows `durationLabel` (e.g., `"2 mins"`).  
        
 
 ## Limitations
