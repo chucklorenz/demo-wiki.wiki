@@ -61,7 +61,7 @@ guide the learner’s interaction with the component.
 
 >**transcriptLink** (string): File name (including path) of the optional transcript. Path should be relative to the src folder (e.g., `course/en/pdf/video-1.pdf`).
 
->**transcriptText** (string): Optional text to be displayed instead of the `transcriptLink` URI.
+>**transcriptText** (string): Optional text that replaces the clickable `transcriptLink` URI.
 
 **_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).
 
