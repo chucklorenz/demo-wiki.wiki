@@ -45,7 +45,8 @@ guide the learner’s interaction with the component.
 
 **mobileInstruction** (string): This is optional text that will be substituted for **instruction** when viewed on mobile.
 
-**_setCompletionOn** (string): "allItems"  
+**_setCompletionOn** (string): This value determines when the component registers as complete. Acceptable values are `"allItems"` and `"inview"`. `"allItems"` requires each pop-up item to be visited. `"inview"` requires the **Hot Graphic** component to enter the view port completely.  
+
 **_useGraphicsAsPins** (boolean): false  
 **_canCycleThroughPagination** (boolean): false  
 **_hidePagination** (boolean): false  
@@ -57,7 +58,7 @@ guide the learner’s interaction with the component.
 
 >**alt** (string): This text becomes the image’s `alt` attribute.
 
->**title** (string): This text becomes the image’s `title` attribute.
+>**title** (string): This text becomes the image’s `title` attribute.  
 
 **_items** (string): Multiple items may be created. Each item represents one hot spot for this component and contains values for **title**, **body** and **_graphic**.
 
@@ -65,7 +66,7 @@ guide the learner’s interaction with the component.
 
 >**body** (string): This is the main text for a hot spot popup.
 
->**_graphic** (string): The image that appears as a hot spot. Its location is controlled by **_top** and **_left**. It contains values for **src**, and **alt**.
+>**_graphic** (string): The image that appears as a hot spot. Its location is controlled by **_top** and **_left**. It contains values for `src`, `alt`, `title`, and `classes`.
 
 >>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,
 `course/en/images/origami-menu-two.jpg`).
