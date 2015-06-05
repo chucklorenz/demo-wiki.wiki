@@ -2,7 +2,7 @@
 
 **Blank** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Its purpose is to maintain a blank area among other visible components. [Visit the **Blank** Wiki](blank-wiki) for more information about its functionality and for explanations of key properties.  
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/blank01.gif" alt="sample text component">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/blank01.png" alt="sample blank component">
 
 ##Installation
 
