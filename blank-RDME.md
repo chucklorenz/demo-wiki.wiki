@@ -33,7 +33,7 @@ The attributes listed below are used in components.json to configure **Blank**, 
 
 **_classes** (string): CSS class name to be applied to **Blank**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
+**_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
