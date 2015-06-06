@@ -41,11 +41,11 @@ The attributes listed below are used in components.json to configure **Accordion
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_items** (array): Multiple items may be created. Each _item_ represents one element of the accordion and contains values for `alt`, `title` and `body`.  
+**_items** (array): Multiple items may be created. Each _item_ represents one element of the accordion and contains values for **alt**, **title** and **body**.  
 
 >**alt** (string): The alt setting provides alternative information for the image.  
 
->**title** (string): This text is displayed as the element's header. It is displayed at all times, even when the `body` has been collapsed.
+>**title** (string): This text is displayed as the element's header. It is displayed at all times, even when the **body** has been collapsed.
 
 >**body** (string): This content will be displayed when the learner opens this accordion element. It may contain HTML.  
 <div float align=right><a href="#top">Back to Top</a></div>
