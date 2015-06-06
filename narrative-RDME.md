@@ -44,15 +44,15 @@ The attributes listed below are used in components.json to configure **Narrative
 
 **_hasNavigationInTextArea** (boolean): Determines the location of the arrows (icons) used to navigate from stage to stage. Navigation can overlay the image or the text. Set to `true` to have the navigation appear in the text region.
 
-**_items** (array): Multiple items may be created. Each item represents one slide and contains values for the narrative (`title`, `body`), the image (`_graphic`), and the slide's header when viewed on a mobile device (`_strapLine`).
+**_items** (array): Multiple items may be created. Each item represents one slide and contains values for the narrative (**title**, **body**), the image (**_graphic**), and the slide's header when viewed on a mobile device (**_strapLine**).
 
 >**title** (string): This value is the title for this narrative element.
 
 >**body** (string): This is the main text for this narrative element.
 
->**_graphic** (object): The image that appears next to the narrative text. It contains values for `src`, `alt`, and `title`.
+>**_graphic** (object): The image that appears next to the narrative text. It contains values for **src**, **alt**, and **title**.
 
->>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,`course/en/images/origami-menu-two.jpg`).
+>>**src** (string): File name (including path) of the image. Path should be relative to the `src` folder (e.g.,`course/en/images/origami-menu-two.jpg`).
 
 >>**alt** (string): This text becomes the image’s `alt` attribute.
 
