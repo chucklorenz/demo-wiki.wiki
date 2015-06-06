@@ -23,6 +23,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 * If **Resources** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 
+<div float align=right><a href="#top">Back to Top</a></div>
+
 ##Settings  
 The attributes listed below are used in course.json to configure **Resources**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/example.json). Visit the [**Resources** wiki](resources/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 
@@ -62,6 +64,7 @@ The attributes listed below are used in course.json to configure **Resources**, 
 
 >>**_link** (string):  This value is the URI that accesses the resource item, e.g., `course/en/pdf/diagram.pdf`.
 
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
