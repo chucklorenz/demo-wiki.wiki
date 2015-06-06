@@ -34,7 +34,7 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 | Folder/File         | Description  |
 | :-------------      |:-------------|
 | theme.json          | _Pixel values for_ `screenSize`(`small`, `medium`, and `large`)|
-| selection.json      | _File used for selecting icons at [IcoMoon.io](https://icomoon.io/)_ |
+| selection.json      | _File used for selecting icons at [IcoMoon.io](https://icomoon.io/) that are packaged in fonts/vanilla.*_ |
 | assets              | _Holds any static assets (for example: images, loading gif, etc.)_|
 | fonts/vanilla.*     | _Icon font referenced in the associated .less files_      |   
 | js                  | _JavaScript/JQuery files on which the theme depends go here_      |
