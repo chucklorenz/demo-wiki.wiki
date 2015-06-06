@@ -26,39 +26,39 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 ##Settings  
 The attributes listed below are used in course.json to configure **Resources**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/example.json). Visit the [**Resources** wiki](resources/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 
-**_resources** (object): The Resources object that contains values for `title`, `description`, `filterButtons`, `filterAria`, and `_resourcesItems`.  
+**_resources** (object): The Resources object that contains values for **title**, **description**, **filterButtons**, **filterAria**, and **_resourcesItems**.  
 
->**title** (string): This text is displayed (along with the `description`) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
+>**title** (string): This text is displayed (along with the **description**) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
 
->**description** (string): This text is displayed (along with the `title`) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
+>**description** (string): This text is displayed (along with the **title**) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
 
->**filterButtons** (object):  This object maintains the labels for the four buttons that filter resources by type. It contains values for `all`, `document`, `media`, and `link`.
+>**filterButtons** (object):  This object maintains the labels for the four buttons that filter resources by type. It contains values for **all**, **document**, **media**, and **link**.
 
->>**all** (string): This text appears on the button that returns all `_resourcesItems`.    
+>>**all** (string): This text appears on the button that returns all **_resourcesItems**.    
 
->>**document** (string): This text appears on the filter button that returns `_resourcesItems` with `"_type": "document"`.  
+>>**document** (string): This text appears on the filter button that returns **_resourcesItems** with `"_type": "document"`.  
 
->>**media** (string): This text appears on the filter button that returns `_resourcesItems` with `"_type": "media"`.  
+>>**media** (string): This text appears on the filter button that returns **_resourcesItems** with `"_type": "media"`.  
 
->>**link** (string): This text appears on the filter button that returns `_resourcesItems` with `"_type": "link"`.    
+>>**link** (string): This text appears on the filter button that returns **_resourcesItems** with `"_type": "link"`.    
 
->**filterAria** (object): This object maintains the Aria labels for the four buttons that filter resources by type. It contains values for `allAria`, `documentAria`, `mediaAria`, and `linkAria`.  
+>**filterAria** (object): This object maintains the Aria labels for the four buttons that filter resources by type. It contains values for **allAria**, **documentAria**, **mediaAria**, and **linkAria**.  
 
->>**allAria** (string): This text is associated with the button that returns all `_resourcesItems` and is read by assistive technologies.    
+>>**allAria** (string): This text is associated with the button that returns all **_resourcesItems** and is read by assistive technologies.    
 
->>**documentAria** (string): This text is associated with the button that returns `_resourcesItems` with `"_type": "document"`and is read by assistive technologies.  
+>>**documentAria** (string): This text is associated with the button that returns **_resourcesItems** with `"_type": "document"`and is read by assistive technologies.  
 
->>**mediaAria** (string): This text is associated with the button that returns `_resourcesItems` with `"_type": "media"`and is read by assistive technologies.  
+>>**mediaAria** (string): This text is associated with the button that returns **_resourcesItems** with `"_type": "media"`and is read by assistive technologies.  
 
->>**linkAria** (string): This text is associated with the button that returns `_resourcesItems` with `"_type": "link"`and is read by assistive technologies.  
+>>**linkAria** (string): This text is associated with the button that returns **_resourcesItems** with `"_type": "link"`and is read by assistive technologies.  
 
->**_resourcesItems** (object array):  Multiple resource items may be created. Each contains values for `_type`, `title`, `description` (optional), and `_link`.
+>**_resourcesItems** (object array):  Multiple resource items may be created. Each contains values for **_type**, **title**, **description** (optional), and **_link**.
 
 >>**_type** (string):  This text is used to filter resources. If the resource is to be returned in a filtered group, this value must be one of the following: `document`, `media`, or `link`. (Note: There is no file type validation as part of **Resources**.)
 
->>**title** (string):  This text appears (along with `description`) as a label on the button that links to the item.  
+>>**title** (string):  This text appears (along with **description**) as a label on the button that links to the item.  
 
->>**description** (string):  This optional text appears (along with `title`) as a label on the button that links to the item.    
+>>**description** (string):  This optional text appears (along with **title**) as a label on the button that links to the item.    
 
 >>**_link** (string):  This value is the URI that accesses the resource item, e.g., `course/en/pdf/diagram.pdf`.
 
