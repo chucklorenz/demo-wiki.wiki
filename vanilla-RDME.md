@@ -36,6 +36,7 @@ As with any Adapt compatible theme, the structure of the theme is as follows:
 | Folder/File   | Purpose|
 | ------------- |:-------------|
 | theme.json    | _Pixel values for_ `screenSize`(`small`, `medium`, and `large`)|
+| selection.json| _Icons_ |
 | assets        | _Holds any static assets (for example: images, etc.)_|
 | fonts         | _Any fonts which might be referenced in the associated .less files_      |   
 | js            | _JavaScript/JQuery files on which the theme depends go here_      |
