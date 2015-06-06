@@ -36,7 +36,7 @@ The attributes listed below are used in components.json to configure **Text**, a
 
 **_classes** (string): CSS class name to be applied to **Text**’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Values can be `full`, `left` or `right`.  
+**_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`.  
 
 **title** (string): A reference title for the component. `title` is distinct from the `displayTitle` which, if present, appears above the component. `title` provides the opportunity to use a shortened form in tighter spaces, such as in menus or in the drawer.  
 
