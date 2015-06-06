@@ -48,6 +48,7 @@ guide the learner’s interaction with the component.
 >**title** (string): This text is displayed as the element's header. It is displayed at all times, even when the **body** has been collapsed.
 
 >**body** (string): This content will be displayed when the learner opens this accordion element. It may contain HTML.  
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
