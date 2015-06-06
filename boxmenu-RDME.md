@@ -23,6 +23,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 * If **Box Menu** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
+<div float align=right><a href="#top">Back to Top</a></div>  
+
 ## Settings overview
 
 The attributes listed below are used in contentObjects.json to configure **BoxMenu**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-boxMenu/blob/master/example.json). Visit the [**BoxMenu** wiki](boxMenu/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
@@ -55,6 +57,7 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 **duration** (string): Optional text which follows **durationLabel** (e.g., `"2 mins"`).  
        
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
