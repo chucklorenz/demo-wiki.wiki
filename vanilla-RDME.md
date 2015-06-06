@@ -1,7 +1,7 @@
 # adapt-contrib-vanilla  
 
-**Vanilla ** is a *theme* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+**Vanilla** is a *theme* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+It provides specific values to styles, including colors, padding, margins, and assets such as fonts and background images.
 
 [Visit the **Vanilla** Wiki](vanilla-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -25,13 +25,29 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-The attributes listed below are used in components.json to configure **Vanilla**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/example.json). Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are configured in the course JSON files. 
 
-### Attributes
+ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+
+As with any Adapt compatible theme, the structure of the theme is as follows:
+
+| Folder        | Purpose|
+| ------------- |:-------------|
+| assets        | _Holds any static assets (for example: images, etc.)_|
+| fonts         | _Any fonts which might be referenced in the associated .less files_      |   
+| js            | _JavaScript/JQuery files on which the theme depends go here_      |
+| less          | _Location for any [LESS](http://lesscss.org/) based CSS files_ |
+| templates     | _Location for any snippets of pre-defined HTML templates (see below)_ |
 
 
-
-
+Templates
+---
+Adapt themes support customisation for the rendering of various Adapt elements via the following [Handlebars](http://handlebarsjs.com/) templates.  Note that the filenames match the templates to which they refer:
+* article.hbs
+* block.hbs
+* loading.hbs 
+* navigation.hbs
+* page.hbs  
 
 ## Limitations
  
