@@ -31,8 +31,8 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 
 ## Structure  
 
-| Folder/File         | Purpose|
-| -------------       |:-------------|
+| Folder/File         | Description  |
+| :-------------      |:-------------|
 | theme.json          | _Pixel values for_ `screenSize`(`small`, `medium`, and `large`)|
 | selection.json      | _File used for selecting icons at [IcoMoon.io](https://icomoon.io/)_ |
 | assets              | _Holds any static assets (for example: images, loading gif, etc.)_|
