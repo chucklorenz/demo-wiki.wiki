@@ -5,7 +5,7 @@ It provides specific values to styles, including colors, padding, margins, and a
 
 [Visit the **Vanilla** Wiki](vanilla-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="Vanilla in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla01.png" alt="sample colors from the vanilla theme">
 
 ##Installation
 
