@@ -31,8 +31,6 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 
 ## Structure  
 
-As with any Adapt compatible theme, the structure of the theme is as follows:
-
 | Folder/File   | Purpose|
 | ------------- |:-------------|
 | theme.json    | _Pixel values for_ `screenSize`(`small`, `medium`, and `large`)|
