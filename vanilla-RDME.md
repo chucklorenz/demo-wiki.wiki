@@ -31,26 +31,19 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 
 ## Structure  
 
-| Folder/File   | Purpose|
-| ------------- |:-------------|
-| theme.json    | _Pixel values for_ `screenSize`(`small`, `medium`, and `large`)|
-| selection.json| _File used for selecting icons at [IcoMoon.io](https://icomoon.io/)_ |
-| assets        | _Holds any static assets (for example: images, loading gif, etc.)_|
-| fonts         | _Any fonts which might be referenced in the associated .less files_      |   
-| js            | _JavaScript/JQuery files on which the theme depends go here_      |
-| less          | _Location for any [LESS](http://lesscss.org/) based CSS files_ |
-| less/variables.less| _dfdasd_   |
-| templates     | _Location for any snippets of pre-defined HTML templates (see below)_ |
+| Folder/File         | Purpose|
+| -------------       |:-------------|
+| theme.json          | _Pixel values for_ `screenSize`(`small`, `medium`, and `large`)|
+| selection.json      | _File used for selecting icons at [IcoMoon.io](https://icomoon.io/)_ |
+| assets              | _Holds any static assets (for example: images, loading gif, etc.)_|
+| fonts/vanilla.*     | _Icon font referenced in the associated .less files_      |   
+| js                  | _JavaScript/JQuery files on which the theme depends go here_      |
+| less                | _Location for any [LESS](http://lesscss.org/) based CSS files_ |
+| less/variables.less | _Significant values that are referenced in the associated .less files_   |
+| less/theme.less     | _Bespoke styles for the articles_   |
+| templates           | _Location of pre-defined HTML templates_ |
+| templates/partials  | _Location of pre-defined HTML templates required by other templates, specifically buttons.hbs and component.hbs_ |  
 
-
-## Templates  
-
-Adapt themes support customisation for the rendering of various Adapt elements via the following [Handlebars](http://handlebarsjs.com/) templates.  Note that the filenames match the templates to which they refer:
-* article.hbs
-* block.hbs
-* loading.hbs 
-* navigation.hbs
-* page.hbs  
 
 ## Limitations
  
