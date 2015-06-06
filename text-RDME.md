@@ -38,7 +38,7 @@ The attributes listed below are used in components.json to configure **Text**, a
 
 **_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`.  
 
-**title** (string): A reference title for the component. `title` is distinct from the `displayTitle` which, if present, appears above the component. `title` provides the opportunity to use a shortened form in tighter spaces, such as in menus or in the drawer.  
+**title** (string): A reference title for the component. **title** is distinct from the **displayTitle** which, if present, appears above the component. **title** provides the opportunity to use a shortened form in tighter spaces, such as in menus or in the drawer.  
 
 **displayTitle** (string): Optional text that will display as a title or header above the component. It can be used as a headline.   
 
