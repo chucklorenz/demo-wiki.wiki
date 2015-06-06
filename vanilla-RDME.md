@@ -25,9 +25,11 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are configured in the course JSON files. 
+Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are configured in the course JSON files.  
 
- Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
+
+## Structure  
 
 As with any Adapt compatible theme, the structure of the theme is as follows:
 
@@ -40,8 +42,8 @@ As with any Adapt compatible theme, the structure of the theme is as follows:
 | templates     | _Location for any snippets of pre-defined HTML templates (see below)_ |
 
 
-Templates
----
+## Templates  
+
 Adapt themes support customisation for the rendering of various Adapt elements via the following [Handlebars](http://handlebarsjs.com/) templates.  Note that the filenames match the templates to which they refer:
 * article.hbs
 * block.hbs
