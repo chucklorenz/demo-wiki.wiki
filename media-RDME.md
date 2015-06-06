@@ -67,7 +67,8 @@ guide the learner’s interaction with the component.
 
 **_playerOptions** (object): This optional object can be used to customize the player. Visit the [MediaElement website](http://mediaelementjs.com/#options) for a list of what options are available. Options are configured in component.json. See [example.json](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) for a suggested configuration that has been confirmed as working on the full range of Adapt's supported devices. Currently, the Adapt authoring tool does not accommodate configuring these options; courses that require **Media** must be built directly in the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki).  
 >**Note:**  
->The **_playerOptions** feature is experimental. As these settings are not implemented by the Adapt community, there is no guarantee that all features and combinations thereof will be compatible with your device set up.   
+>The **_playerOptions** feature is experimental. As these settings are not implemented by the Adapt community, there is no guarantee that all features and combinations thereof will be compatible with your device set up.    
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
