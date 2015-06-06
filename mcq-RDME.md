@@ -44,15 +44,15 @@ guide the learner’s interaction with the component.
 
 **_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.   
 
-**_selectable** (integer): Defines the number of `_items`, or answers, that can be selected. If the value of `selectable` is `1`, `_items` will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of `_items` whose `_shouldBeSelected` is set to `true`. The default is `1`.
+**_selectable** (integer): Defines the number of **_items**, or answers, that can be selected. If the value of **_selectable** is `1`, **_items** will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of **_items** whose **_shouldBeSelected** is set to `true`. The default is `1`.
 
-**_items** (array): Each *item* represents one choice for the multiple choice question and contains values for `text` and `_shouldBeSelected`.
+**_items** (array): Each *item* represents one choice for the multiple choice question and contains values for **text** and **_shouldBeSelected**.
 
 >**text** (string): Text that comprises the multiple choice option.  
 
->**_shouldBeSelected** (boolean): Determines whether the item must be selected for the answer to be correct. Value can be `true` or `false`. The value of `_selectable` must correspond to the total number of `_items` where `_shouldBeSelected` is set to `true`.  
+>**_shouldBeSelected** (boolean): Determines whether the *item* must be selected for the answer to be correct. Value can be `true` or `false`. The value of **_selectable** must correspond to the total number of **_items** where **_shouldBeSelected** is set to `true`.  
 
->**feedback** (string): This attribute is used only when the value for `_selectable` is set to `1` (i.e., radio button style questions). This text will be shown if the learner selects this item, and it is an incorrect answer. 
+>**feedback** (string): This attribute is used only when the value for **_selectable** is set to `1` (i.e., radio button style questions). This text will be shown if the learner selects this item, and it is an incorrect answer. 
 
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
 contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
