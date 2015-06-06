@@ -49,8 +49,9 @@ guide the learner’s interaction with the component.
 
 **_useGraphicsAsPins** (boolean): When this is set to `false`, a main poster image is displayed, overlaid with "pins" that act as hot spot triggers. When this attribute is set to `true`, the main poster image is not displayed, and the item graphics replace the pin icons. The default is `false`. 
   
-**_canCycleThroughPagination** (boolean): false  
-**_hidePagination** (boolean): false  
+**_canCycleThroughPagination** (boolean): Enables the pop-ups to be cycled through endlessly using either the previous or next icon. When set to `true`, clicking "next" on the final stage will display the very first stage. When set to `false`, the final stage will display only a "previous" icon. The default is `false`.  
+
+**_hidePagination** (boolean): When set to `true`, hides the "previous" and "next" icons and progress indicator (e.g., "1/5") on the pop-up's toolbar. The default is `false`.  
 
 **_graphic** (string): The main poster image that appears below the hot spots. It contains values for **src**, **alt** and **title**.
 
@@ -85,6 +86,7 @@ guide the learner’s interaction with the component.
 >**_top** (integer): Each hot spot must contain **_top** and **_left** coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the top border of the main graphic.
 
 >**_left** (integer): Enter the number of pixels this hot spot should be from the left border of the main graphic.  
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
