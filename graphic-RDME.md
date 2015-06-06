@@ -40,7 +40,7 @@ The attributes listed below are used in components.json to configure **Graphic**
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_graphic** (object): The image that constitutes the component. It contains values for `alt`, `title`, `large`, and `small`.
+**_graphic** (object): The image that constitutes the component. It contains values for **alt**, **title**, **large**, and **small**.
 
 >**alt** (string): This text becomes the image’s `alt` attribute.  
 
