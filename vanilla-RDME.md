@@ -35,7 +35,7 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 | ------------- |:-------------|
 | theme.json    | _Pixel values for_ `screenSize`(`small`, `medium`, and `large`)|
 | selection.json| _File used for selecting icons at [IcoMoon.io](https://icomoon.io/)_ |
-| assets        | _Holds any static assets (for example: images, etc.)_|
+| assets        | _Holds any static assets (for example: images, loading gif, etc.)_|
 | fonts         | _Any fonts which might be referenced in the associated .less files_      |   
 | js            | _JavaScript/JQuery files on which the theme depends go here_      |
 | less          | _Location for any [LESS](http://lesscss.org/) based CSS files_ |
