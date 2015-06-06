@@ -1,6 +1,6 @@
 # adapt-contrib-boxMenu  
 
-**BoxMenu** is a *menu* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+**Box Menu** is a *menu* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
 
 [Visit the **BoxMenu** Wiki](boxMenu-wiki) for more information about its functionality and for explanations of key properties. 
@@ -9,9 +9,9 @@ When a learner clicks on a hot spot within the image, a popup is displayed that 
 
 ##Installation
 
-As Adapt's *[core menu](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#menu),* **BoxMenu** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
+As Adapt's *[core menu](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#menu),* **Box Menu** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
-* If **BoxMenu** has been uninstalled from the Adapt framework, it may be reinstalled.
+* If **Box Menu** has been uninstalled from the Adapt framework, it may be reinstalled.
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-boxMenu`
 
@@ -21,7 +21,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **BoxMenu** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Box Menu** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
 ## Settings overview
 
@@ -35,7 +35,7 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 **_type** (string): This value determines what the learner will access by clicking the provided link/button. Acceptable values are `"page"` and `"menu"`. `"page"` will direct the learner to a page structured with articles, blocks, and components. `"menu"` will direct the learner to a page with more menus. 
 
-**_classes** (string): CSS class name to be applied to **BoxMenu**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **Box Menu**’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
 **title** (string): This text is a reference title for the content object.
 
@@ -43,17 +43,17 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 **body** (string):  Optional text that appears on the menu item. Often used to inform the learner about the menu choice.
 
-**_graphic** (object): The image that appears on the menu item. It contains values for `alt` and `src`.
+**_graphic** (object): The image that appears on the menu item. It contains values for **alt** and **src**.
 
 >**alt** (string): This text becomes the image’s `alt` attribute.
 
->**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g., `"course/en/images/origami-menu-one.jpg"`).  
+>**src** (string): File name (including path) of the image. Path should be relative to the `src` folder (e.g., `"course/en/images/origami-menu-one.jpg"`).  
        
 **linkText** (string): This text is displayed on the menu item's link/button.  
 
-**durationLabel** (string): Optional text which precedes `duration` (e.g., `"Duration:"`).  
+**durationLabel** (string): Optional text which precedes **duration** (e.g., `"Duration:"`).  
 
-**duration** (string): Optional text which follows `durationLabel` (e.g., `"2 mins"`).  
+**duration** (string): Optional text which follows **durationLabel** (e.g., `"2 mins"`).  
        
 
 ## Limitations
