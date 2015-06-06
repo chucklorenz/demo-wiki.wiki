@@ -43,23 +43,23 @@ The attributes listed below are used in components.json to configure **Media**, 
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_media** (object): It contains values for `mp4`, `ogy`, `poster`, `_useClosedCaptions`, `cc`, `transcriptLink`, and `transcriptText`. Both `mp4` and `ogy` are optional but at least one is required. (See below for alternate properties for YouTube video.)
+**_media** (object): It contains values for **mp4**, **ogy**, **poster**, **_useClosedCaptions**, **cc**, **transcriptLink**, and **transcriptText**. Both **mp4** and **ogy** are optional but at least one is required. (See below for alternate properties for YouTube video.)
 
->**mp4** (string): File name (including path) of the media file. Path should be relative to the src folder (e.g., `course/en/video/video-1.mp4`).
+>**mp4** (string): File name (including path) of the media file. Path should be relative to the `src` folder (e.g., `course/en/video/video-1.mp4`).
 
->**ogv** (string): File name (including path) of the media file. Path should be relative to the src folder (e.g., `course/en/video/video-1.ogy`).
+>**ogv** (string): File name (including path) of the media file. Path should be relative to the `src` folder (e.g., `course/en/video/video-1.ogy`).
 
->**poster** (string): File name (including path) of the optional image to be shown while the video is downloading, or until the user hits the play button. If this is not included, the first frame of the video will be used instead. Path should be relative to the src folder (e.g., `course/en/images/video-1.jpg`).
+>**poster** (string): File name (including path) of the optional image to be shown while the video is downloading, or until the user hits the play button. If this is not included, the first frame of the video will be used instead. Path should be relative to the `src` folder (e.g., `course/en/images/video-1.jpg`).
 
->**_useClosedCaption** (boolean): If set to `true`, video will allow for Closed Captions and the `cc` object will be required. The default is `false`.
+>**_useClosedCaption** (boolean): If set to `true`, video will allow for Closed Captions and the **cc** object will be required. The default is `false`.
 
->**cc** (array):  Closed captions in multiple languages may be provided. Each object in this list contains values for `srclang` and `src`.
+>**cc** (array):  Closed captions in multiple languages may be provided. Each object in this list contains values for **srclang** and **src**.
 
 >>**srclang** (string): The language of the closed captions (e.g., `en` for English). Acceptable values can be found at http://www.w3schools.com/tags/ref_language_codes.asp.
 
->>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)). Path should be relative to the src folder (e.g., `course/en/pdf/video-1.pdf`).
+>>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)). Path should be relative to the `src` folder (e.g., `course/en/pdf/video-1.pdf`).
 
->**transcriptLink** (string): File name (including path) of the optional transcript. Path should be relative to the src folder (e.g., `course/en/pdf/video-1.pdf`).
+>**transcriptLink** (string): File name (including path) of the optional transcript. Path should be relative to the `src` folder (e.g., `course/en/pdf/video-1.pdf`).
 
 >**transcriptText** (string): Optional text that replaces the clickable `transcriptLink` URI.
 
@@ -67,7 +67,7 @@ guide the learner’s interaction with the component.
 
 **_playerOptions** (object): This optional object can be used to customize the player. Visit the [MediaElement website](http://mediaelementjs.com/#options) for a list of what options are available. Options are configured in component.json. See [example.json](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) for a suggested configuration that has been confirmed as working on the full range of Adapt's supported devices. Currently, the Adapt authoring tool does not accommodate configuring these options; courses that require **Media** must be built directly in the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki).  
 >**Note:**  
->The '_playerOptions' feature is experimental. As these settings are not implemented by the Adapt community, there is no guarantee that all features and combinations thereof will be compatible with your device set up.   
+>The **_playerOptions** feature is experimental. As these settings are not implemented by the Adapt community, there is no guarantee that all features and combinations thereof will be compatible with your device set up.   
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
