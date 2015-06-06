@@ -46,17 +46,14 @@ guide the learner’s interaction with the component.
 **mobileInstruction** (string): This is optional text that will be substituted for **instruction** when viewed on mobile.
 
 **_setCompletionOn** (string): This value determines when the component registers as complete. Acceptable values are `"allItems"` and `"inview"`. `"allItems"` requires each pop-up item to be visited. `"inview"` requires the **Hot Graphic** component to enter the view port completely.  
-
-**_useGraphicsAsPins** (boolean): When this is set to `false`, a main poster image is displayed, overlaid with "pins" that act as hot spot triggers. When this attribute is set to `true`, the main poster image is not displayed, and the item graphics replace the pin icons. The default is `false`. 
   
 **_canCycleThroughPagination** (boolean): Enables the pop-ups to be cycled through endlessly using either the previous or next icon. When set to `true`, clicking "next" on the final stage will display the very first stage. When set to `false`, the final stage will display only a "previous" icon. The default is `false`.  
 
 **_hidePagination** (boolean): When set to `true`, hides the "previous" and "next" icons and progress indicator (e.g., "1/5") on the pop-up's toolbar. The default is `false`.  
 
-**_graphic** (string): The main poster image that appears below the hot spots. It contains values for **src**, **alt** and **title**.
+**_graphic** (string): The main image that appears below the hot spots. It contains values for **src**, **alt** and **title**.
 
->**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,
-`course/en/images/origami-menu-two.jpg`).
+>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g., `course/en/images/origami-menu-two.jpg`).
 
 >**alt** (string): This text becomes the image’s `alt` attribute.
 
@@ -68,18 +65,12 @@ guide the learner’s interaction with the component.
 
 >**body** (string): This is the main text for a hot spot popup.
 
->**_graphic** (string): The image that appears as a hot spot. Its location is controlled by **_top** and **_left**. It contains values for `src`, `alt`, `title`, and `_classes`.  
+>**_graphic** (string): The image that appears as a hot spot. Its location is controlled by **_top** and **_left**. It contains values for `src` and `alt`.  
 
 >>**src** (string): File name (including path) of the image. Path should be relative to the src folder (e.g.,
 `course/en/images/origami-menu-two.jpg`).
 
->>**alt** (string): This text becomes the image’s `alt` attribute.  
-
->>**title** (string):  
-
->>**_classes** (string):  
-
->**pinAlt** (string):  
+>>**alt** (string): This text becomes the image’s `alt` attribute.   
 
 >**strapline** (string): Enter text for a strapline. This will be displayed when viewport size changes to the smallest range and is shown as a title above the image.  
 
