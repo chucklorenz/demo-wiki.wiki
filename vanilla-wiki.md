@@ -29,11 +29,11 @@ The settings listed below are the properties that may be configured within the a
 
 The relationship between **XXXX's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-rrrr/blob/develop/properties.schema).
 
-blah blah  
+*blah blah*  
 
 Further settings for this component are:
 
-more blah blah  
+*more blah blah*  
  
 <div float align=right><a href="#top">Back to Top</a></div>
 
