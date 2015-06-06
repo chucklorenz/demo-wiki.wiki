@@ -3,7 +3,7 @@
 **Vanilla** is a *theme* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Primary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/rrrr01.gif" alt="XXXX in action" alt="XXXX in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla01.png" alt="sample colors from the vanilla theme">
 
 Secondary description.
 
