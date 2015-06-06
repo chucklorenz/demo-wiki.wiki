@@ -37,8 +37,8 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 | selection.json      | _File used for selecting icons at [IcoMoon.io](https://icomoon.io/) that are packaged in fonts/vanilla.*_ |
 | assets              | _Holds any static assets (for example: images, loading gif, etc.)_|
 | fonts/vanilla.*     | _Icon font referenced in the associated .less files_      |   
-| js                  | _JavaScript/JQuery files on which the theme depends go here_      |
-| less                | _Location for any [LESS](http://lesscss.org/) based CSS files_ |
+| js                  | _JavaScript file on which the theme depends_      |
+| less                | _Location of any [LESS](http://lesscss.org/) based CSS files_ |
 | less/variables.less | _Significant values that are referenced in the associated .less files_   |
 | less/theme.less     | _Bespoke styles for the articles_   |
 | templates           | _Location of pre-defined HTML templates_ |
