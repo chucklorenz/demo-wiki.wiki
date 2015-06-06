@@ -25,4 +25,5 @@ It is not the intent of this style guide to address every situation encountered 
 
 ###Words, Phrases, Terminology
 * **plug-in:** When identifying components, extensions, menus, themes, etc., indeed any code that resembles AMD or CommonJS modules, "plug-in" will be spelled using a hyphen. While English tends to consolidate hyphenated compound words over time, prominent usage continues to prefer the hyphen--even in [Microsoft's Language Portal](http://www.microsoft.com/Language/en-US/Default.aspx).  
+* **pop-up:** When identifying small windows that open on top of other windows, "pop-up" will be spelled using a hyphen.  
 * **website:** Spelled as a single word: no space, no hyphen.
