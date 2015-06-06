@@ -42,13 +42,13 @@ guide the learner’s interaction with the component.
 
 **_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
 
-**_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.   
+**_isRandom** (boolean): Setting this value to `true` will cause the **_items** to appear in a random order each time the component is loaded. The default is `true`.   
 
-**_selectable** (integer): Defines the number of `_items`, or answers, that can be selected. If the value of `selectable` is `1`, `_items` will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of `_items` whose `_shouldBeSelected` is set to `true`. The default is `1`.
+**_selectable** (integer): Defines the number of **_items**, or answers, that can be selected. If the value of **_selectable** is `1`, **_items** will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of **_items** whose **_shouldBeSelected** is set to `true`. The default is `1`.
 
-**_items** (array): Each *item* represents one choice for the multiple choice question and contains values for `_graphic`, `text`, and `_shouldBeSelected`.
+**_items** (array): Each *item* represents one choice for the multiple choice question and contains values for **_graphic**, **text**, and **_shouldBeSelected**.
 
->**_graphic** (object): The image that appears as a possible answer. It contains values for `large`, `small`, `alt`, and `title`. 
+>**_graphic** (object): The image that appears as a possible answer. It contains values for **large**, **small**, **alt**, and **title**. 
 
 >>**large** (string): File name (including path) of the image used with large device width. Path should be relative to the `src` folder (e.g., `course/en/images/origami-menu-two.jpg`).  
 
@@ -60,20 +60,20 @@ guide the learner’s interaction with the component.
 
 >**text** (string): Optional text that is displayed as part of the multiple choice option.  
 
->**_shouldBeSelected** (boolean): Value can be `true` or `false`. Use `true` for items that must be selected for a correct answer. The value of `_selectable` must correspond to the number of `_items` where `_shouldBeSelected` is set to `true`. 
+>**_shouldBeSelected** (boolean): Value can be `true` or `false`. Use `true` for items that must be selected for a correct answer. The value of **_selectable** must correspond to the number of **_items** where **_shouldBeSelected** is set to `true`. 
 
-**_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. `_feedback`
-contains values for three types of answers: `correct`, `_incorrect`, and `_partlyCorrect`.
+**_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
+contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
 
 >**correct** (string): Text that will be displayed when the submitted answer is correct.  
 
->**_incorrect** (object): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: `final` and `notFinal`. 
+>**_incorrect** (object): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **final** and **notFinal**. 
 
 >>**final** (string): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
 
 >>**notFinal** (string): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
 
->**_partlyCorrect** (object): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: `final` and `notFinal`.  
+>**_partlyCorrect** (object): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **final** and **notFinal**.    
 
 >>**final** (string): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
 
@@ -82,40 +82,38 @@ contains values for three types of answers: `correct`, `_incorrect`, and `_partl
 **_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in `theme/templates/partials/buttons.hbs`.
 
 >**_submit** (object): A button object that triggers the evaluation of a response. Contains values for
-`buttonText` and `ariaLabel`.  
+**buttonText** and **ariaLabel**.  
 
 >>**buttonText** (string): Text that is used to label the button.  
 
 >>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
 
->**_reset** (object): A button object that clears the learner’s selection or input. Contains values for `buttonText` and `ariaLabel`.  
+>**_reset** (object): A button object that clears the learner’s selection or input. Contains values for **buttonText** and **ariaLabel**.  
 
 >>**buttonText** (string): Text that is used to label the button.  
 
 >>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
 
 >**_showCorrectAnswer** (object): A button object that displays the correct answer. Contains values for
-`buttonText` and `ariaLabel`.  
+**buttonText** and **ariaLabel**.  
 
 >>**buttonText** (string): Text that is used to label the button.  
 
 >>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
   
 >**_hideCorrectAnswer** (object): A button object that removes the correct answer from view. The opposite
-behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`.  
+behavior of **_showCorrectAnswer*. Contains values for **buttonText** and **ariaLabel**.  
 
 >>**buttonText** (string): Text that is used to label the button.  
 
 >>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
 
 >**_showFeedback** (object): A button object that displays the current feedback text. Contains values for
-`buttonText` and `ariaLabel`.  
+**buttonText** and **ariaLabel**.  
 
 >>**buttonText** (string): Text that is used to label the button.  
 
 >>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
-
->**disabledAriaLabel** (string): This text labels a disabled (“greyed-out”) element that has no visible text label. The text is read aloud by screen readers.  
 
 >**remainingAttemptsText** (string): This text is concatenated to the number of times a learner may submit an answer.  
 
