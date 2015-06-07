@@ -1,7 +1,6 @@
 #adapt-contrib-vanilla
 
 **Vanilla** is a *theme* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Primary description.
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla02.jpg" alt="sample colors from the vanilla theme">
 
