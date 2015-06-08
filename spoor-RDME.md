@@ -53,7 +53,7 @@ The attributes listed below are used in components.json to configure **Spoor**, 
 
 ## Limitations
  
-No known limitations.  
+SCORM version blah blah, not... 
 
 
 ## Browser spec
