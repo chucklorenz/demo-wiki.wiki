@@ -58,6 +58,10 @@ Further settings for this component are:
  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+##Usage  
+
+Should something be said about moving the placement of straplines via classes?
+
 
 ##Limitations
  
