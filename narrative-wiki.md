@@ -60,7 +60,7 @@ Further settings for this component are:
 
 ##Usage  
 
-Should something be said about moving the placement of straplines via classes?
+Should something be said about moving the placement of straplines via classes?  
 
 
 ##Limitations
