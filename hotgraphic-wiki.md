@@ -88,6 +88,9 @@ attribute. It is displayed in a “tool tip” when the cursor hovers over the i
 >**Hotspot top positioning** (`_top`): Each hot spot must contain `_top` and `_left` coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the top border of the main graphic.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+##Usage  
+
+Should something be said about moving the placement of straplines via classes?  
 
 ##Limitations
  
