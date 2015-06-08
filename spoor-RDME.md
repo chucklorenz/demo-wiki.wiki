@@ -28,7 +28,25 @@ The attributes listed below are used in components.json to configure **Spoor**, 
 
 ### Attributes
 
+**_spoor**: (object): The Spoor object that contains values for **_isEnabled**, **_tracking**, and **_reporting**.
+ 
+>**_isEnabled** (boolean): true,  
 
+>**_tracking** (object): Contains values for **_requireCourseCompleted**, **_requireAssessmentPassed**, **_shouldSubmitScore**.  
+
+>>**_requireCourseCompleted** (boolean): true,  
+
+>>**_requireAssessmentPassed** (boolean): false,  
+
+>>**_shouldSubmitScore** (boolean): false  
+		
+>**_reporting** (object): Contains values for **_comment**, **_onTrackingCriteriaMet**, **_onAssessmentFailure**.  
+
+>>**_comment** (string): Acceptable values are `"completed"`, `"passed"`, `"failed"`, and `"incomplete"`.  
+
+>>**_onTrackingCriteriaMet** (string): "completed"  
+
+>>**_onAssessmentFailure** (string): "incomplete"  
 
 
 <div float align=right><a href="#top">Back to Top</a></div>
