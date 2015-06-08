@@ -53,7 +53,7 @@ The attributes listed below are used in components.json to configure **Spoor**, 
 
 ## Limitations
  
-SCORM version blah blah, not... 
+Currently (officially) only supports SCORM 1.2
 
 
 ## Browser spec
