@@ -74,13 +74,13 @@ The attributes listed below are used in course.json to configure **Spoor**, and 
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
-###Running a course with no tracking while Spoor is installed  
+###Running a course without tracking while Spoor is installed  
 - Use main.html instead of index.html  
-Or  
+*Or*  
 - Set `_isEnabled` to `false` in course.json.
 
 ###Client Local Storage / Fake LMS / Adapt LMS Behaviour Testing
-When spoor is installed, scorm_test_harness.html can be used instead of index.html to allow the browser to store LMS states inside a browser cookie. This allows developer to test LMS specified behaviour outside of an LMS environment.
+When **Spoor* is installed, scorm_test_harness.html can be used instead of index.html to allow the browser to store LMS states inside a browser cookie. This allows developer to test LMS specified behaviour outside of an LMS environment.
 
 ## Limitations
  
