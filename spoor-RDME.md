@@ -72,8 +72,15 @@ The attributes listed below are used in course.json to configure **Spoor**, and 
 
 >>**_onAssessmentFailure** (string): Specifies the status that is reported to the LMS when the assessment is failed. Acceptable values are `"failed"` and `"incomplete"`. Some Learning Management Systems will prevent the user from making further attempts at the course after status has been set to `"failed"`. Therefore, it is common to set this to `"incomplete"` to allow the user more attempts to pass an assessment.  
 
+<div float align=right><a href="#top">Back to Top</a></div>  
 
-<div float align=right><a href="#top">Back to Top</a></div>
+###Running a course with no tracking while Spoor is installed  
+- Use main.html instead of index.html  
+Or  
+- Set `_isEnabled` to `false` in course.json.
+
+###Client Local Storage / Fake LMS / Adapt LMS Behaviour Testing
+When spoor is installed, scorm_test_harness.html can be used instead of index.html to allow the browser to store LMS states inside a browser cookie. This allows developer to test LMS specified behaviour outside of an LMS environment.
 
 ## Limitations
  
