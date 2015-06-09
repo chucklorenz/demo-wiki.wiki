@@ -37,13 +37,13 @@ There are many other ways the manifest can be set up and populated to your advan
 
 ###Add tracking IDs  
 
-Additionally, you must update your course to include tracking IDs in blocks.json - this should be done by running
-```
-$ grunt tracking-insert
-```
-from the command line. N.B. if you add more blocks, you will need to run this again to assign tracking ids to the new blocks.
+Each block in blocks.json must include the following attribute:  
+`"_trackingId": `  
+Its value is a unique number. There is no requirement that these be sequential, but it is highly recommended. Best practice begins the sequence of tracking IDs with `0`.  
 
-
+An alternative to manually inserting the tracking IDs is running the following grunt command. With your course root as the current working directory, run:  
+`grunt tracking-insert`
+If later you add more blocks, run this again to assign tracking IDs to the new blocks. (`grunt tracking-insert` maintains a variable in course.json called `_latestTrackingId`. It is not used by **Spoor**.)
 ###Configure course.json###  
 The attributes listed below are used in course.json to configure **Spoor**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-blank/blob/master/example.json). Visit the [**Spoor** wiki](spoor/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
