@@ -80,7 +80,7 @@ The attributes listed below are used in course.json to configure **Spoor**, and 
 - Set `"_isEnabled": false` in course.json.
 
 ###Client Local Storage / Fake LMS / Adapt LMS Behaviour Testing
-When **Spoor* is installed, scorm_test_harness.html can be used instead of index.html to allow the browser to store LMS states inside a browser cookie. This allows developer to test LMS specified behaviour outside of an LMS environment.
+When **Spoor** is installed, scorm_test_harness.html can be used instead of index.html to allow the browser to store LMS states inside a browser cookie. This allows developer to test LMS specified behaviour outside of an LMS environment.
 
 ## Limitations
  
