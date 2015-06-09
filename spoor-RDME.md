@@ -95,6 +95,6 @@ This extension has been tested to the standard Adapt browser specification.
 **Version number:**  2.0  
 **Framework versions:**  2.0     
 **Author / maintainer:** Adapt Core Team  
-**Accessibility support:** WAI AA   
-**RTL support:** yes  
+**Accessibility support:** n/a   
+**RTL support:** n/a  
 **Cross-platform coverage:** Chrome, Chrome for Android, Firefox (ESR + latest version), IE 11, IE10, IE9, IE8, IE Mobile 11, iPhone (iOS 7+8), Safari iPad (iOS 7+8), Safari 8, Opera    
