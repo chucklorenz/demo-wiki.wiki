@@ -1,7 +1,7 @@
 # adapt-contrib-spoor  
 
 **Spoor** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It provides an interface with the learning management system (LMS), reporting course completion data in accord with the SCORM specification. This plugin uses [pipwerks SCORM API Wrapper](https://github.com/pipwerks/scorm-api-wrapper/) for JavaScript.
+It provides an interface with the learning management system (LMS), reporting course completion data in accord with the SCORM specification. **Spoor** uses [pipwerks SCORM API Wrapper](https://github.com/pipwerks/scorm-api-wrapper/) for JavaScript.
 
 [Visit the **Spoor** Wiki](spoor-wiki) for more information about its functionality and for explanations of key properties.  
 
