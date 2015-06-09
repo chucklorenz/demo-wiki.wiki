@@ -25,7 +25,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 ## Usage instructions  
 The following must be completed in no specific order:  
 - [Edit the manifest file, imsmanifest.xml.](#edit-the-manifest-file)  
-- [Add tracking IDs in block.json.](#add-tracking-ids)  
+- [Add tracking IDs in blocks.json.](#add-tracking-ids)  
 - [Configure course.json.](#configure-coursejson)  
 
 ### Edit the manifest file
