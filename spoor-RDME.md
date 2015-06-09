@@ -54,11 +54,15 @@ The attributes listed below are used in course.json to configure **Spoor**, and 
  
 >**_isEnabled** (boolean): Turns on and off the **Spoor** extension. Most useful during course development. Acceptable values are `true` and `false`. If set to `true`, the plugin will try to connect to a SCORM conformant LMS on course launch. If one is not available, a debug pop-up will display with SCORM data. This pop-up may be ignored, or it may be avoided entirely by setting this to `false`.
 
->**_tracking** (object): Contains values for **_requireCourseCompleted**, **_requireAssessmentPassed**, **_shouldSubmitScore**.  
+>**_tracking** (object): This object contains values for **_requireCourseCompleted**, **_requireAssessmentPassed**, **_shouldSubmitScore**.  
 
->>**_requireCourseCompleted** (boolean): true,  
+>>**_requireCourseCompleted** (boolean): Determines whether the learner must complete all the components in the course before the course can be marked as finished in the LMS. Acceptable values are `true` or `false`. The default is `true`.    
 
->>**_requireAssessmentPassed** (boolean): false,  
+Note: If this attribute and `_requireAssessmentPassed` are both set to `true`, the learner must pass the course assessment as well as complete all components in order for the course can be marked as finished in the LMS.
+
+>>**_requireAssessmentPassed** (boolean): Determines whether the user must pass the course assessment before the course can be marked as finished in the LMS. Acceptable values are `true` or `false`. The default is `false`.  
+
+Note: If this attribute and `_requireCourseCompleted` are both set to `true`, the learner must pass the course assessment as well as complete all components in order for the course can be marked as finished in the LMS.
 
 >>**_shouldSubmitScore** (boolean): false  
 		
