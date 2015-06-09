@@ -1,7 +1,7 @@
 # adapt-contrib-spoor  
 
 **Spoor** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Its purpose is to maintain a blank area among other visible components.
+It provides an interface with the learning management system (LMS).
 
 [Visit the **Spoor** Wiki](spoor-wiki) for more information about its functionality and for explanations of key properties.  
 
