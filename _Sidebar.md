@@ -20,7 +20,8 @@ Spoor [RDME](spoor-RDME)  [Wiki](spoor-wiki)
 Page Level Progress [RDME](pageLevelProgress-RDME)  [Wiki](pageLevelProgress-wiki)    
 Resources [RDME](resources-RDME)  [Wiki](resources-wiki)    
 Box Menu [RDME](boxmenu-RDME)  [Wiki](boxmenu-wiki)      
-Vanilla [RDME](vanilla-RDME)  [Wiki](vanilla-wiki)        
+Vanilla [RDME](vanilla-RDME)  [Wiki](vanilla-wiki)   
+Adapt CLI [RDME](adapt-cli-RDME)     
 
 --------------  
 
