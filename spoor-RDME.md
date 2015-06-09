@@ -52,7 +52,7 @@ The attributes listed below are used in course.json to configure **Spoor**, and 
 
 **_spoor**: (object): The Spoor object that contains values for **_isEnabled**, **_tracking**, and **_reporting**.
  
->**_isEnabled** (boolean): true,  
+>**_isEnabled** (boolean): Turns on and off the **Spoor** extension. Most useful during course development. Acceptable values are `true` and `false`. If set to `true`, the plugin will try to connect to a SCORM conformant LMS on course launch. If one is not available, a debug pop-up will display with SCORM data. This pop-up may be ignored, or it may be avoided entirely by setting this to `false`.
 
 >**_tracking** (object): Contains values for **_requireCourseCompleted**, **_requireAssessmentPassed**, **_shouldSubmitScore**.  
 
