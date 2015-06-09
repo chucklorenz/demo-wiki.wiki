@@ -39,7 +39,7 @@ There are many other ways the manifest can be set up and populated to your advan
 
 Each block in blocks.json must include the following attribute:  
 `"_trackingId": `  
-Its value is a unique number. There is no requirement that these be sequential, but it is highly recommended. Best practice begins the sequence of tracking IDs with `0`.  
+Its value is a unique number. There is no requirement that these values be sequential, but it is highly recommended. Best practice begins the sequence of tracking IDs with `0`.  
 
 An alternative to manually inserting the tracking IDs is running the following grunt command. With your course root as the current working directory, run:  
 `grunt tracking-insert`
