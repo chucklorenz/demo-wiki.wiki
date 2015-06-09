@@ -58,21 +58,19 @@ The attributes listed below are used in course.json to configure **Spoor**, and 
 
 >>**_requireCourseCompleted** (boolean): Determines whether the learner must complete all the components in the course before the course can be marked as finished in the LMS. Acceptable values are `true` or `false`. The default is `true`.    
 
-Note: If this attribute and `_requireAssessmentPassed` are both set to `true`, the learner must pass the course assessment as well as complete all components in order for the course can be marked as finished in the LMS.
+>>**_requireAssessmentPassed** (boolean): Determines whether the user must pass the course assessment, not simply complete it, before the course can be marked as finished in the LMS. Acceptable values are `true` or `false`. The default is `false`.  If this attribute and `_requireCourseCompleted` are both set to `true`, the learner must pass the course assessment as well as complete all components in order for the course can be marked as finished in the LMS.
 
->>**_requireAssessmentPassed** (boolean): Determines whether the user must pass the course assessment before the course can be marked as finished in the LMS. Acceptable values are `true` or `false`. The default is `false`.  
-
-Note: If this attribute and `_requireCourseCompleted` are both set to `true`, the learner must pass the course assessment as well as complete all components in order for the course can be marked as finished in the LMS.
-
->>**_shouldSubmitScore** (boolean): false  
+>>**_shouldSubmitScore** (boolean): Determines whether the numeric scores attained in assessments will be reported to the LMS. Acceptable values are `true` or `false`.  
 		
->**_reporting** (object): Contains values for **_comment**, **_onTrackingCriteriaMet**, **_onAssessmentFailure**.  
+>**_reporting** (object): This object defines what status to report back to the LMS. Contains values for **_comment**, **_onTrackingCriteriaMet**, **_onAssessmentFailure**.  
 
 >>**_comment** (string): Acceptable values are `"completed"`, `"passed"`, `"failed"`, and `"incomplete"`.  
 
->>**_onTrackingCriteriaMet** (string): "completed"  
+>>**_onTrackingCriteriaMet** (string): Specifies the status that is reported to the LMS when the tracking criteria are met. Acceptable values are: `"completed"`, `"passed"`, `"failed"`, and `"incomplete"`. If you are tracking a course by assessment, you would typically set this to `"passed"`. Otherwise, `"completed"` is the usual value.
 
->>**_onAssessmentFailure** (string): "incomplete"  
+>>**_onAssessmentFailure** (string): Specifies the status that is reported to the LMS when the assessment is failed. 
+
+Some Learning Management Systems will prevent the user from making further attempts at the course after it has been set to `"failed"`; therefore, it is common to set this to `"incomplete"` to allow the user more attempts to pass the assessment.  
 
 
 <div float align=right><a href="#top">Back to Top</a></div>
