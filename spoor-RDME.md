@@ -45,6 +45,8 @@ An alternative to manually inserting the tracking IDs is to run the following gr
 `grunt tracking-insert`  
 If later you add more blocks, run this again to assign tracking IDs to the new blocks. (`grunt tracking-insert` maintains a variable in course.json called `_latestTrackingId`. It is not used by **Spoor**.)  
 
+<div float align=right><a href="#top">Back to Top</a></div>  
+
 ### Configure course.json  
 The attributes listed below are used in course.json to configure **Spoor**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-blank/blob/master/example.json). Visit the [**Spoor** wiki](spoor/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 
@@ -68,9 +70,7 @@ The attributes listed below are used in course.json to configure **Spoor**, and 
 
 >>**_onTrackingCriteriaMet** (string): Specifies the status that is reported to the LMS when the tracking criteria are met. Acceptable values are: `"completed"`, `"passed"`, `"failed"`, and `"incomplete"`. If you are tracking a course by assessment, you would typically set this to `"passed"`. Otherwise, `"completed"` is the usual value.
 
->>**_onAssessmentFailure** (string): Specifies the status that is reported to the LMS when the assessment is failed. 
-
-Some Learning Management Systems will prevent the user from making further attempts at the course after it has been set to `"failed"`; therefore, it is common to set this to `"incomplete"` to allow the user more attempts to pass the assessment.  
+>>**_onAssessmentFailure** (string): Specifies the status that is reported to the LMS when the assessment is failed. Acceptable values are `"failed"` and `"incomplete"`. Some Learning Management Systems will prevent the user from making further attempts at the course after status has been set to `"failed"`. Therefore, it is common to set this to `"incomplete"` to allow the user more attempts to pass an assessment.  
 
 
 <div float align=right><a href="#top">Back to Top</a></div>
