@@ -76,7 +76,7 @@ The attributes listed below are used in course.json to configure **Spoor**, and 
 
 ###Running a course without tracking while Spoor is installed  
 - Use main.html instead of index.html  
-*Or*  
+*OR*  
 - Set `_isEnabled` to `false` in course.json.
 
 ###Client Local Storage / Fake LMS / Adapt LMS Behaviour Testing
