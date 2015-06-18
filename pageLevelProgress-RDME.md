@@ -1,6 +1,6 @@
 # adapt-contrib-pageLevelProgress  
 
-**Page Level Progress ** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+**Page Level Progress** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). The learner's progress through the course is indicated at two levels: progress through the page is indicated through a progress bar displayed in the navigation bar and completion status of individual components is displayed when the learner clicks on the progress bar. 
 
 [Visit the **Page Level Progress** Wiki](pageLevelProgress-wiki) for more information about its functionality and for explanations of key properties. 
 
