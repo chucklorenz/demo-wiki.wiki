@@ -27,7 +27,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 The attributes listed below are used in components.json to configure **Page Level Progress**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-RRRR/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
-
+**Page Level Progress** is configured with the attributes that follow. It is configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json), contentObject (contentObjects.json), and component (components.json). The attributes are so grouped below and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 
 
