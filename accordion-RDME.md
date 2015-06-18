@@ -49,6 +49,12 @@ guide the learner’s interaction with the component.
 
 >**body** (string): This content will be displayed when the learner opens this accordion element. It may contain HTML.  
 
+>**_graphic** (object): An optional image inside of the item body which is displayed when the reader opens this accordion element. It contains values for **src** and **alt**.
+
+>>**src** (string):  
+
+>>**alt** (string):  
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
