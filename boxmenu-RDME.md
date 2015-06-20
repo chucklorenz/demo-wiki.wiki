@@ -3,7 +3,7 @@
 **Box Menu** is a *menu* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Menu choices are framed within a box element and arranged in a grid.
 
-[Visit the **BoxMenu** Wiki](boxMenu-wiki) for more information about its functionality and for explanations of key properties. Options include an estimated time for completion (duration) and a progress bar to indicate the percentage of components that have been completed.
+[Visit the **Box Menu** Wiki](boxMenu-wiki) for more information about its functionality and for explanations of key properties. Options include an estimated time for completion (duration) and a progress bar to indicate the percentage of components that have been completed.
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/boxMenu01.jpg" alt="image of two rectangular menu options produced by box menu">
 
