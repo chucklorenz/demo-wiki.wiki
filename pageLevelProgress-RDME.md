@@ -20,7 +20,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
     `adapt install`  
     (This second method will reinstall all plug-ins listed in adapt.json.)  
 
-* If **Page Level Progress** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Page Level Progress** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -33,7 +35,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 >**_isEnabled** (boolean): Turns on and off **Page Level Progress**. Acceptable values are `true` and `false`. 
 
 ### Accessibility
-The progress bar of **Page Level Progress** is assigned an Aria label in course.json. The percent of child components that have been completed is calculated and appended to the default value. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers.
+The progress bar of **Page Level Progress** is assigned an Aria label in course.json. The percent of child components that have been completed is calculated and appended to the default value. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers.  
+
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
