@@ -1,6 +1,6 @@
 # adapt-contrib-pageLevelProgress  
 
-**Page Level Progress** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). The learner's progress through the course is indicated at two levels: progress through the page is indicated through a progress bar displayed in the navigation bar and completion status of individual components is displayed when the learner clicks on the progress bar. 
+**Page Level Progress** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). The learner's progress through a page (menu topic) is indicated by a progress bar displayed in the navigation bar. Progress is calculated as the percentage of child components that have been completed. Clicking on the progress bar opens the drawer to reveal completion status of individual components. Page progress may also be displayed on menu items representing the page.
 
 [Visit the **Page Level Progress** Wiki](pageLevelProgress-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -27,14 +27,14 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 The attributes listed below are used in components.json to configure **Page Level Progress**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-RRRR/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
-**Page Level Progress** is configured with the attributes that follow. The same attributes are configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json), contentObject (contentObjects.json), and component (components.json). The attributes are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+**Page Level Progress** is configured with the attributes that follow. The same attributes are configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json), contentObject (contentObjects.json), and component (components.json). Once enabled course-wide in course.json, it may be disabled for individual menu items in contentsObjects.json and for individual components in components.json. The attributes are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
-**_pageLevelProgress** (object):  The Page Level Progress object that contains values for **_isEnabled** and **altText**.  
+**_pageLevelProgress** (object):  The Page Level Progress object that contains a value for **_isEnabled**.  
 
 >**_isEnabled** (boolean): Turns on and off **Page Level Progress**. Acceptable values are `true` and `false`. 
 
->**altText** (string):  
-
+### Accessibility
+The progress bar of **Page Level Progress** is assigned an Aria label in course.json. The percent of child components that have been completed is calculated and appended to the default value. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers.
 
 ## Limitations
  
