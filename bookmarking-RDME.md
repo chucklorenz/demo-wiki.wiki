@@ -15,29 +15,29 @@ As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-bookmarking`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-bookmarking": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Bookmarking** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
-**Bookmarking** is configured with the attributes that follow. It is configured on two levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json) and contentObject (contentObjects.json). The attributes are so grouped below and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-bookmarking/blob/master/example.json). Visit the [**Bookmarking** wiki](bookmarking/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+**Bookmarking** is configured with the attributes that follow. It is configured on two levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (*course.json*) and contentObject (*contentObjects.json*). The attributes are so grouped below and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-bookmarking/blob/master/example.json). Visit the [**Bookmarking** wiki](bookmarking/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
-#### course.json  
-The following attributes, set within course.json, configure the defaults for **Bookmarking**.  
+#### *course.json*  
+The following attributes, set within *course.json*, configure the defaults for **Bookmarking**.  
 
 **_bookmarking** (object): The Bookmarking object that contains values for **_isEnabled**, **_level**, **title**, **body**, and **_buttons**.
 
 >**_isEnabled** (boolean): Turns on and off the bookmarking extension. Acceptable values are `true` and `false`.
 
->**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. The `_id` of the most recent view to trigger `inview` is used for routing.
+>**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. (The `_id` of the most recent view to trigger `inview` is used for routing.)
 
 >**title** (string): Text that appears as the header of the prompt. 
 
@@ -47,14 +47,14 @@ The following attributes, set within course.json, configure the defaults for **B
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-#### contentObjects.json  
-The defaults set in course.json can be overridden for each contentObject of "_type": "page" by setting the following attributes in contentObjects.json.  
+#### *contentObjects.json*  
+The defaults set in *course.json* can be overridden for each contentObject of `"_type": "page"` by setting the following attributes in *contentObjects.json*.  
 
 **_bookmarking** (object): The Bookmarking object that contains values for **_isEnabled** and **_level**.
 
 >**_isEnabled** (boolean): Turns on and off the bookmarking extension. Acceptable values are `true` and `false`.
 
->**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. The `_id` of the most recent view to trigger `inview` is used for routing.  
+>**_level** (string): This value determines the type of view to which the learner is returned. Acceptable values are `"page"`, `"block"` or `"component"`. (The `_id` of the most recent view to trigger `inview` is used for routing.)  
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
