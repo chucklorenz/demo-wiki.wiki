@@ -18,11 +18,11 @@ As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-assessment`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-assessment": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Assessment** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 
@@ -30,12 +30,12 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-**Assessment** is configured with the attributes that follow. It is configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json), article (articles.json), and block (blocks.json). The attributes are so grouped below and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/example.json). Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).   
+**Assessment** is configured with the attributes that follow. It is configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (*course.json*), article (*articles.json*), and block (*blocks.json*). The attributes are so grouped below and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/example.json). Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).   
 
 ### Attributes  
 
-#### course.json  
-The following attributes, set within course.json, configure the defaults for all assessments in the course. These attributes can be overridden on a per assessment basis by setting attributes of the same names in articles.json.
+#### *course.json*  
+The following attributes, set within *course.json*, configure the defaults for all assessments in the course. These attributes can be overridden on a per assessment basis by setting attributes of the same names in *articles.json*.
 
 **_assessment** (object): The Assessment object that contains values for **_scoreToPass**, **_isPercentageBased**, and **_postTotalScoreToLms**. 
 
@@ -47,8 +47,8 @@ The following attributes, set within course.json, configure the defaults for all
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-#### articles.json  
-The following attributes are appended to a particular article within articles.json. Multiple assessments may be used within a course, but they must be configured in separate articles.
+#### *articles.json*  
+The following attributes are appended to a particular article within *articles.json*. Multiple assessments may be used within a course, but they must be configured in separate articles.
 
 **_assessment** (object): The Assessment object that contains values for **_isEnabled**, **_id**, **_isPercentageBased**, **_scoreToPass**, **_banks**, **_randomisation**,  **_questions**, **_postScoreToLms**, **_assessmentWeight**, **_isResetOnRevisit**, and **_attempts**.  
 
@@ -90,7 +90,7 @@ The following attributes are appended to a particular article within articles.js
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-#### blocks.json  
+#### *blocks.json*  
 
 **_quizBankID** (string): Add the **_quizBankID** attribute to your assessment blocks in order to organize them into question banks/buckets. IDs are coordinated with positions in the **_split** attribute. Quiz bank IDs are a 1-based index. The first position in the list corresponds to `"_quizBankID": 1`, the second position corresponds to `"_quizBankID": 2`, and so on. A value of '2,1' in **_split** would pick 2 questions from `"_quizBankID": 1` and one question from `"_quizBankID": 2`.  
 <div float align=right><a href="#top">Back to Top</a></div>
@@ -127,8 +127,8 @@ A description of the stateObject returned by the assessments:events is as follow
 | scoreAsPercent            | int          | Returns the current score of the assessment as a percentage, (maxScore/score) * 100 |
 | maxScore                  | int          | Returns the maximum attainable score |
 | isPass                    | bool         | Returns a boolean signifying if the assessment is passed |
-| postScoreToLms            | bool         | Signifys that the assessment score will be posted to the Lms |
-| assessmentWeight          | int          | Signifys the portion of the total Lms score which is derived from this assessment, (1 = 100%) |
+| postScoreToLms            | bool         | Signifies that the assessment score will be posted to the LMS |
+| assessmentWeight          | int          | Signifies the portion of the total LMS score which is derived from this assessment, (1 = 100%) |
 | attempts                  | int          | The total number of attempts specified by the configuration (0 = infinite) |
 | attemptsSpent             | int          | The total number of attempts spent by the user |
 | attemptsLeft              | int / bool   | The total number of attempts remaining for the user or true if attempts=infinite |
@@ -146,7 +146,7 @@ A description of the stateObject returned by the assessment:complete event is as
 | scoreAsPercent            | int          | Returns the current score of the assessment as a percentage, (maxScore/score) * 100 |
 | maxScore                  | int          | Returns the maximum attainable score |
 | isPass                    | bool         | Returns a boolean signifying if the assessment is passed |
-| assessments               | int          | Signifies the number of assessments passed to post back to the Lms |
+| assessments               | int          | Signifies the number of assessments passed to post back to the LMS |
 
 ## Limitations
  
