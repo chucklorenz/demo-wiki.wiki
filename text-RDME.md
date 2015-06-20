@@ -15,7 +15,7 @@ As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-text`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-text": "*"`  
     Then running the command:  
     `adapt install`  
@@ -26,7 +26,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-The attributes listed below are used in components.json to configure **Text**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-text/blob/master/example.json). Visit the [**Text** wiki](text/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in components.json to configure **Text**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-text/blob/master/example.json). Visit the [**Text** wiki](text/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
@@ -45,7 +45,7 @@ The attributes listed below are used in components.json to configure **Text**, a
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.
 
-**body** (string): Although optional, this text constitutes what is thought of as the primary _text_ of the **Text** component. HTML is permitted.  
+**body** (string): Although optional, this text constitutes what is thought of as the primary *text* of the **Text** component. HTML is permitted.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
