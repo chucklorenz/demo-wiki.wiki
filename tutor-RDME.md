@@ -1,7 +1,7 @@
 # adapt-contrib-tutor  
     
 **Tutor** is an *extension* bundled with the [Adapt framework (https://github.com/adaptlearning/adapt_framework).  
-It provides core *question components* with the ability to display feedback in a modal overlay. Feedback is configured in the individual *question components*, not in **Tutor**.
+It provides core [*question components*](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) with the ability to display feedback in a modal overlay. Feedback is configured in the individual *question components*, not in **Tutor**.
 
 [Visit the **Tutor** Wiki](tutor-wiki) for more information about its functionality. 
 
@@ -15,17 +15,17 @@ As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-tutor`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-tutor": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Tutor** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 
 ##Settings  
 
-**Tutor** has no atttributes to configure.  
+**Tutor** has no attributes to configure.  
 
 ## Limitations
  
