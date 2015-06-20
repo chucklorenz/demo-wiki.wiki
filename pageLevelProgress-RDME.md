@@ -13,11 +13,11 @@ As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-pageLevelProgress`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-pageLevelProgress": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Page Level Progress** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 
@@ -25,7 +25,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-**Page Level Progress** is configured with the attributes that follow. The same attributes are configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json), contentObject (contentObjects.json), and component (components.json). Once enabled course-wide in course.json, it may be disabled for individual menu items in contentsObjects.json and for individual components in components.json. The attributes are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+**Page Level Progress** is configured with the attributes that follow. The same attributes are configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (*course.json*), contentObject (*contentObjects.json*), and component (*components.json*). Once enabled course-wide in *course.json*, it may be disabled for individual menu items in *contentsObjects.json* and for individual components in *components.json*. The attributes are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
@@ -34,7 +34,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 >**_isEnabled** (boolean): Turns on and off **Page Level Progress**. Acceptable values are `true` and `false`. 
 
 ### Accessibility
-The progress bar of **Page Level Progress** is assigned an Aria label in course.json. The percent of child components that have been completed is calculated and appended to the default value. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers.  
+The progress bar of **Page Level Progress** is assigned an [Aria label in *course.json*](). The percent of child components that have been completed is calculated and appended to the default value. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers.  
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
