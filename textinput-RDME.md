@@ -1,7 +1,7 @@
 # adapt-contrib-textInput  
 
 **Text Input** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It allows the user to input a free-form answer in response to an initial question. The author may supply multiple 'correct' answers to accommodate, for example, variations in spelling. The author may also supply a suffix and prefix to be added to the text field.
+It allows the user to input a free-form answer in response to an initial question. The author may supply multiple correct answers to accommodate, for example, variations in spelling. The author may also supply a suffix and prefix to be added to the text field.
 
 [Visit the **Text Input** Wiki](textInput-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -15,25 +15,25 @@ As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-textInput`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-textInput": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Text Input** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
 ## Settings overview
 
-The attributes listed below are used in components.json to configure **Text Input**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-textInput/blob/master/example.json). Visit the [**TextInput** wiki](textInput/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in *components.json* to configure **Text Input**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-textInput/blob/master/example.json). Visit the [**TextInput** wiki](textInput/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
 [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. [Read more](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
 
-**_component** (string): This value must be: `textInput`. (One word.)
+**_component** (string): This value must be: `textInput`. (One word, with uppercase 'I'.)
 
-**_classes** (string): CSS class name to be applied to [core plug-in]’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to [core plug-in]’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
 **_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`.  
 
@@ -81,10 +81,10 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 >>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
 
-[**core buttons**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons): Adapt _question components_ extend questionView.js which in turn requires buttonView.js. The `_buttons` object is expected to be present in the component model (components.json). [Read more](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons).
+[**core buttons**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons): Adapt *question components* extend *questionView.js* which in turn requires *buttonView.js*. The `_buttons` object is expected to be present in the component model (components.json). [Read more](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons).
 
 >**Note to developers:  
->**Text Input** varies slightly from other Adapt _question components_ in that the answer object does not have a **_isCorrect**. Only one answer object is supplied and its values determine which responses are correct.
+>**Text Input** varies slightly from other Adapt *question components* in that the answer object does not have a **_isCorrect**. Only one answer object is supplied and its values determine which responses are correct.
 
 ## Limitations
  
