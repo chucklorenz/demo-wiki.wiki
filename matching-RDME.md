@@ -15,18 +15,18 @@ As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-matching`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-matching": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Matching** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
-The attributes listed below are used in components.json to configure **Matching**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-matching/blob/master/example.json). Visit the [**Matching** wiki](matching/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in *components.json* to configure **Matching**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-matching/blob/master/example.json). Visit the [**Matching** wiki](matching/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
@@ -51,11 +51,11 @@ guide the learner’s interaction with the component.
 
 >**text** (string): Text that functions as the question.  
 
->**_options** (array): Multiple options may be created. Each _option_ functions as a possible answer to the question text. It contains values for **text** and **isCorrect**.  
+>**_options** (array): Multiple options may be created. Each *option* functions as a possible answer to the question text. It contains values for **text** and **isCorrect**.  
 
 >>**text** (string): This is the value of the dropdown. It is the text of a possible answer.  
 
->>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this _option_ is a correct answer. The default is `false`.  
+>>**_isCorrect** (boolean): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this *option* is a correct answer. The default is `false`.  
 
 **_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
 contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
@@ -74,7 +74,7 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 >>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
 
-**_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in `theme/templates/partials/buttons.hbs`.
+**_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in *theme/templates/partials/buttons.hbs*.
 
 >**_submit** (object): A button object that triggers the evaluation of a response. Contains values for
 **buttonText** and **ariaLabel**.  
@@ -97,7 +97,7 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 >>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
   
 >**_hideCorrectAnswer** (object): A button object that removes the correct answer from view. The opposite
-behavior of _showCorrectAnswer. Contains values for **buttonText** and **ariaLabel**.  
+behavior of **_showCorrectAnswer**. Contains values for **buttonText** and **ariaLabel**.  
 
 >>**buttonText** (string): Text that is used to label the button.  
 
