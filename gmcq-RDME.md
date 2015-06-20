@@ -1,7 +1,7 @@
 # adapt-contrib-gmcq  
 
-**GMCQ** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It is a **g**raphic **m**ultiple **c**hoice **q**uestion which presents possible answers in the form of graphics or images. **GMCQ** is a variation on [**MCQ**](https://github.com/adaptlearning/mcq/wiki). It can be configured with a single correct answer or multiple correct answers. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured.
+**Graphical Multiple Choice Question (GMCQ)** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+It presents possible answers in the form of graphics or images. **GMCQ** is a variation on [**MCQ**](https://github.com/adaptlearning/mcq/wiki). It can be configured with a single correct answer or multiple correct answers. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured.
 
 [Visit the **GMCQ** Wiki](gmcq-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -15,17 +15,17 @@ As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-gmcq`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-gmcq": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **GMCQ** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
 ## Settings overview
 
-The attributes listed below are used in components.json to configure **GMCQ**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-gmcq/blob/master/example.json). Visit the [**GMCQ** wiki](gmcq/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in *components.json* to configure **GMCQ**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-gmcq/blob/master/example.json). Visit the [**GMCQ** wiki](gmcq/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
@@ -33,7 +33,7 @@ The attributes listed below are used in components.json to configure **GMCQ**, a
 
 **_component** (string): This value must be: `gmcq`.
 
-**_classes** (string): CSS class name to be applied to **GMCQ**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **GMCQ**’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
 **_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`.  
 
@@ -50,9 +50,9 @@ guide the learner’s interaction with the component.
 
 >**_graphic** (object): The image that appears as a possible answer. It contains values for **large**, **small**, **alt**, and **title**. 
 
->>**large** (string): File name (including path) of the image used with large device width. Path should be relative to the `src` folder (e.g., `course/en/images/origami-menu-two.jpg`).  
+>>**large** (string): File name (including path) of the image used with large device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).  
 
->>**small** (string): File name (including path) of the image used with small device width. Path should be relative to the `src` folder (e.g., `course/en/images/origami-menu-two.jpg`).
+>>**small** (string): File name (including path) of the image used with small device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).
 
 >>**alt** (string): This text becomes the image’s `alt` attribute.
 
@@ -79,7 +79,7 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 >>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
 
-**_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in `theme/templates/partials/buttons.hbs`.
+**_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in *theme/templates/partials/buttons.hbs*.
 
 >**_submit** (object): A button object that triggers the evaluation of a response. Contains values for
 **buttonText** and **ariaLabel**.  
