@@ -37,7 +37,7 @@ The `_buttons` object stores the label values for the template `buttons.hbs`. Bu
 
 ### Attributes  
 
-**_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in `theme/templates/partials/buttons.hbs`.
+**_buttons** (object): The object that stores multiple button objects and the properties that govern their use. Find the template for buttons in `theme/templates/partials/buttons.hbs`.
 
 >**_submit** (object): A button object that triggers the evaluation of a response. Contains values for
 `buttonText` and `ariaLabel`.  
