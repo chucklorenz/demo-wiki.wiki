@@ -15,7 +15,7 @@ As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-accordion`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-accordion": "*"`  
     Then running the command:  
     `adapt install`  
@@ -26,7 +26,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-The attributes listed below are used in components.json to configure **Accordion**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-accordion/blob/master/example.json). Visit the [**Accordion** wiki](accordion/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in components.json to configure **Accordion**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-accordion/blob/master/example.json). Visit the [**Accordion** wiki](accordion/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
@@ -51,7 +51,7 @@ guide the learner’s interaction with the component.
 
 >**_graphic** (object): An optional image inside of the item body which is displayed when the reader opens this accordion element. It contains values for **src** and **alt**.
 
->>**src** (string): File name (including path) of the image. Path should be relative to the `src` folder (e.g., `course/en/images/origami-menu-two.jpg`).
+>>**src** (string): File name (including path) of the image. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).
 
 >>**alt** (string): This text becomes the image’s `alt` attribute. 
 
