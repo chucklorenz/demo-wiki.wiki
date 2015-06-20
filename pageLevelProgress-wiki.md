@@ -29,7 +29,7 @@ The settings listed below are the properties that may be configured within the a
 
 The relationship between **Page Level Progress's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/properties.schema).
   
->**Is Enabled** (`_isEnabled`): Turns on and off **Page Level Progress**. Acceptable values are `true` and `false`. This `true`/`false` switch is available in course configuration, pages/sections, and components.
+**Is Enabled** (`_isEnabled`): Turns on and off **Page Level Progress**. Acceptable values are `true` and `false`. This `true`/`false` switch is available in course configuration, pages/sections, and components.
 
 **Is Optional** (`_isOptional`): This `true`/`false` switch is available on individual menus, pages, articles, blocks, and components. If set on an element that has "child" elements (e.g., blocks that contain components), all the "children" will inherit the setting from their parent element. **Is Optional** is a property that is utilized by several extensions. To **Page Level Progress** it signifies that the course element does not need to be included when calculating the percent of components that have been completed. Because this property is read by other extensions, the choices made for **Page Level Progress** will affect **Spoor**. [Provide an example of how these interact.]
 
