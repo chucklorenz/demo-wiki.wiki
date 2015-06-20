@@ -34,7 +34,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 >**_isEnabled** (boolean): Turns on and off **Page Level Progress**. Acceptable values are `true` and `false`. 
 
 ### Accessibility
-The progress bar of **Page Level Progress** is assigned an [Aria label in *course.json*](). The percent of child components that have been completed is calculated and appended to the default value. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers.  
+The progress bar of **Page Level Progress** is assigned an [Aria label in *course.json*](https://github.com/chucklorenz/demo-wiki/wiki/Global-Aria-Labels). The percent of child components that have been completed is calculated and appended to the default value. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers.  
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
