@@ -15,11 +15,11 @@ As Adapt's *[core theme](https://github.com/adaptlearning/adapt_framework/wiki/C
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-vanilla`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-vanilla": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Vanilla** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 
@@ -40,10 +40,10 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 | theme.json          | _Pixel values for_ `screenSize`(`small`, `medium`, and `large`)|
 | selection.json      | _File used for selecting icons at [IcoMoon.io](https://icomoon.io/) that are packaged in fonts/vanilla.*_ |
 | assets              | _Holds any static assets (for example: images, loading gif, etc.)_|
-| fonts/vanilla.*     | _Icon font referenced in the associated .less files_      |   
+| fonts/vanilla.*     | _Icon font referenced in the associated *.less* files_      |   
 | js                  | _JavaScript file on which the theme depends_      |
 | less                | _Location of any [LESS](http://lesscss.org/) based CSS files_ |
-| less/variables.less | _Significant values that are referenced in the associated .less files_   |
+| less/variables.less | _Significant values that are referenced in the associated *.less* files_   |
 | less/theme.less     | _Bespoke styles for the articles_   |
 | templates           | _Location of pre-defined HTML templates_ |
 | templates/partials  | _Location of pre-defined HTML templates required by other templates, specifically buttons.hbs and component.hbs_ |  
