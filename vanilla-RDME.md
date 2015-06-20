@@ -37,16 +37,16 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 
 | Folder/File         | Description  |
 | :-------------      |:-------------|
-| theme.json          | _Pixel values for_ `screenSize`(`small`, `medium`, and `large`)|
-| selection.json      | _File used for selecting icons at [IcoMoon.io](https://icomoon.io/) that are packaged in fonts/vanilla.*_ |
-| assets              | _Holds any static assets (for example: images, loading gif, etc.)_|
-| fonts/vanilla.*     | _Icon font referenced in the associated *.less* files_      |   
-| js                  | _JavaScript file on which the theme depends_      |
-| less                | _Location of any [LESS](http://lesscss.org/) based CSS files_ |
-| less/variables.less | _Significant values that are referenced in the associated *.less* files_   |
-| less/theme.less     | _Bespoke styles for the articles_   |
-| templates           | _Location of pre-defined HTML templates_ |
-| templates/partials  | _Location of pre-defined HTML templates required by other templates, specifically buttons.hbs and component.hbs_ |  
+| theme.json          | Pixel values for `screenSize`(`small`, `medium`, and `large`)|
+| selection.json      | File used for selecting icons at [IcoMoon.io](https://icomoon.io/) that are packaged in fonts/vanilla.* |
+| assets              | Holds any static assets (for example: images, loading gif, etc.)|
+| fonts/vanilla.*     | Icon font referenced in the associated *.less* files      |   
+| js                  | JavaScript file on which the theme depends      |
+| less                | Location of any [LESS](http://lesscss.org/) based CSS files |
+| less/variables.less | Significant values that are referenced in the associated *.less* files   |
+| less/theme.less     | Bespoke styles for the articles   |
+| templates           | Location of pre-defined HTML templates |
+| templates/partials  | Location of pre-defined HTML templates required by other templates, specifically buttons.hbs and component.hbs |  
 
 
 ## Limitations
