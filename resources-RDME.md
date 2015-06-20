@@ -15,18 +15,18 @@ As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-resources`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-resources": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Resources** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##Settings  
-The attributes listed below are used in course.json to configure **Resources**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/example.json). Visit the [**Resources** wiki](resources/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
+The attributes listed below are used in *course.json* to configure **Resources**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/example.json). Visit the [**Resources** wiki](resources/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
 
 **_resources** (object): The Resources object that contains values for **title**, **description**, **filterButtons**, **filterAria**, and **_resourcesItems**.  
 
@@ -62,7 +62,7 @@ The attributes listed below are used in course.json to configure **Resources**, 
 
 >>**description** (string):  This optional text appears (along with **title**) as a label on the button that links to the item.    
 
->>**_link** (string):  This value is the URI that accesses the resource item, e.g., `course/en/pdf/diagram.pdf`.
+>>**_link** (string):  This value is the URI that accesses the resource item, e.g., *course/en/pdf/diagram.pdf*.
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
