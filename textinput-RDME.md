@@ -81,7 +81,7 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 >>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
 
-[**core buttons**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons): Adapt *question components* extend *questionView.js* which in turn requires *buttonView.js*. The `_buttons` object is expected to be present in the component model (components.json). [Read more](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons).
+[**core buttons**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons): Adapt *question components* extend *questionView.js* which in turn requires *buttonView.js*. The `_buttons` object is expected to be present in the component model (*components.json*). [Read more](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons).
 
 >**Note to developers:**    
 > **Text Input** varies slightly from other Adapt *question components* in that the answer object does not have a **_isCorrect**. Only one answer object is supplied and its values determine which responses are correct.
