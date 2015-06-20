@@ -17,18 +17,18 @@ As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-media`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-media": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Media** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
-The attributes listed below are used in components.json to configure **Media**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json). Visit the [**Media** wiki](media/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in *components.json* to configure **Media**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json). Visit the [**Media** wiki](media/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
@@ -45,11 +45,11 @@ guide the learner’s interaction with the component.
 
 **_media** (object): It contains values for **mp4**, **ogy**, **poster**, **_useClosedCaptions**, **cc**, **transcriptLink**, and **transcriptText**. Both **mp4** and **ogy** are optional but at least one is required. (See below for alternate properties for YouTube video.)
 
->**mp4** (string): File name (including path) of the media file. Path should be relative to the `src` folder (e.g., `course/en/video/video-1.mp4`).
+>**mp4** (string): File name (including path) of the media file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.mp4*).
 
->**ogv** (string): File name (including path) of the media file. Path should be relative to the `src` folder (e.g., `course/en/video/video-1.ogy`).
+>**ogv** (string): File name (including path) of the media file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.ogy*).
 
->**poster** (string): File name (including path) of the optional image to be shown while the video is downloading, or until the user hits the play button. If this is not included, the first frame of the video will be used instead. Path should be relative to the `src` folder (e.g., `course/en/images/video-1.jpg`).
+>**poster** (string): File name (including path) of the optional image to be shown while the video is downloading, or until the user hits the play button. If this is not included, the first frame of the video will be used instead. Path should be relative to the *src* folder (e.g., *course/en/images/video-1.jpg*).
 
 >**_useClosedCaption** (boolean): If set to `true`, video will allow for Closed Captions and the **cc** object will be required. The default is `false`.
 
@@ -57,15 +57,15 @@ guide the learner’s interaction with the component.
 
 >>**srclang** (string): The language of the closed captions (e.g., `en` for English). Acceptable values can be found at http://www.w3schools.com/tags/ref_language_codes.asp.
 
->>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)). Path should be relative to the `src` folder (e.g., `course/en/pdf/video-1.pdf`).
+>>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)). Path should be relative to the *src* folder (e.g., *course/en/pdf/video-1.pdf*).
 
->**transcriptLink** (string): File name (including path) of the optional transcript. Path should be relative to the `src` folder (e.g., `course/en/pdf/video-1.pdf`).
+>**transcriptLink** (string): File name (including path) of the optional transcript. Path should be relative to the *src* folder (e.g., *course/en/pdf/video-1.pdf*).
 
 >**transcriptText** (string): Optional text that replaces the clickable `transcriptLink` URI.
 
 **_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).
 
-**_playerOptions** (object): This optional object can be used to customize the player. Visit the [MediaElement website](http://mediaelementjs.com/#options) for a list of what options are available. Options are configured in component.json. See [example.json](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) for a suggested configuration that has been confirmed as working on the full range of Adapt's supported devices. Currently, the Adapt authoring tool does not accommodate configuring these options; courses that require **_playerOptions** must be built directly in the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki).  
+**_playerOptions** (object): This optional object can be used to customize the player. Visit the [MediaElement website](http://mediaelementjs.com/#options) for a list of what options are available. Options are configured in component.json. See [*example.json*](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) for a suggested configuration that has been confirmed as working on the full range of Adapt's supported devices. Currently, the Adapt authoring tool does not accommodate configuring these options; courses that require **_playerOptions** must be built directly in the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki).  
 >**Note:**  
 >The **_playerOptions** feature is experimental. As these settings are not implemented by the Adapt community, there is no guarantee that all features and combinations thereof will be compatible with your device set up.    
 
@@ -74,7 +74,7 @@ guide the learner’s interaction with the component.
 
 ### JSON examples  
 
-The attributes described above focus on the component's use with standard video. They are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) The same model can be applied to the component's use with audio and YouTube videos.     
+The attributes described above focus on the component's use with standard video. They are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) The same model can be applied to the component's use with audio and YouTube videos.     
 
 **Standard video example:**
 ```json
