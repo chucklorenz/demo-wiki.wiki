@@ -1,11 +1,10 @@
 # adapt-contrib-mcq  
 
-**MCQ** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It is a **m**ultiple **c**hoice **q**uestion which presents possible answers. It can be configured with a single correct answer or multiple correct answers. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured. [**GMCQ**](https://github.com/adaptlearning/gmcq/wiki) is a variation that includes a graphic. 
+**Multiple Choice Question (MCQ)** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). Possible answers are presented to the learner accompanied by a radio button or checkbox, depending on whether a single answer or multiple answers are required. Upon submission, feedback is provided via the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers. The number of attempts allowed may be configured. [**GMCQ**](https://github.com/adaptlearning/gmcq/wiki) is a variation that includes a graphic. 
 
 [Visit the **MCQ** Wiki](mcq-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="MCQ in action">
+<img src="" alt="Multiple Choice Question in action">
 
 ##Installation
 
@@ -15,17 +14,17 @@ As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_fram
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-mcq`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-mcq": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **MCQ** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
 ## Settings overview
 
-The attributes listed below are used in components.json to configure **MCQ**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-mcq/blob/master/example.json). Visit the [**MCQ** wiki](mcq/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in *components.json* to configure **MCQ**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-mcq/blob/master/example.json). Visit the [**MCQ** wiki](mcq/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
@@ -33,7 +32,7 @@ The attributes listed below are used in components.json to configure **MCQ**, an
 
 **_component** (string): This value must be: `mcq`.
 
-**_classes** (string): CSS class name to be applied to **MCQ**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to **MCQ**’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
 **_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`.  
 
@@ -71,7 +70,7 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 >>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
 
-**_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in `theme/templates/partials/buttons.hbs`.
+**_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in *theme/templates/partials/buttons.hbs*.
 
 >**_submit** (object): A button object that triggers the evaluation of a response. Contains values for
 **buttonText** and **ariaLabel**.  
