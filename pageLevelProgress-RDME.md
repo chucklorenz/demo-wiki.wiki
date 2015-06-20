@@ -4,7 +4,7 @@
 
 [Visit the **Page Level Progress** Wiki](pageLevelProgress-wiki) for more information about its functionality and for explanations of key properties.  
 <img src="" alt="Progress bar clicked and drawer opening, showing completion status of components">  
-<img src="" alt="Progress bar on menu items showing percentage of components completed">   
+
 ##Installation
 
 As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions),* **Page Level Progress** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
