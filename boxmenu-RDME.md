@@ -1,9 +1,9 @@
 # adapt-contrib-boxMenu  
 
 **Box Menu** is a *menu* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+Menu choices are framed within a box element and arranged in a grid.
 
-[Visit the **BoxMenu** Wiki](boxMenu-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **BoxMenu** Wiki](boxMenu-wiki) for more information about its functionality and for explanations of key properties. Options include an estimated time for completion (duration) and a progress bar to indicate the percentage of components that have been completed.
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/boxMenu01.jpg" alt="image of two rectangular menu options produced by box menu">
 
@@ -15,11 +15,11 @@ As Adapt's *[core menu](https://github.com/adaptlearning/adapt_framework/wiki/Co
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-boxMenu`
 
-    Alternatively, this component can also be installed by adding the following line of code to the adapt.json file:  
+    Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
     `"adapt-contrib-boxMenu": "*"`  
     Then running the command:  
     `adapt install`  
-    (This second method will reinstall all plug-ins listed in adapt.json.)  
+    (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
 * If **Box Menu** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
@@ -27,13 +27,13 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-The attributes listed below are used in contentObjects.json to configure **BoxMenu**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-boxMenu/blob/master/example.json). Visit the [**BoxMenu** wiki](boxMenu/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in *contentObjects.json* to configure **BoxMenu**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-boxMenu/blob/master/example.json). Visit the [**BoxMenu** wiki](boxMenu/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
-**_id** (string): This is a unique identifier that establishes relationships with other content structures. It is referenced in articles.json as the `_parentid` of an article model.   
+**_id** (string): This is a unique identifier that establishes relationships with other content structures. It is referenced in *articles.json* as the `_parentid` of an article model.   
 
-**_parentId** (string): This value is taken from the `_id` found within course.json. It must match. 
+**_parentId** (string): This value is sourced from the parent element's `_id` found within *course.json*. It must match. 
 
 **_type** (string): This value determines what the learner will access by clicking the provided link/button. Acceptable values are `"page"` and `"menu"`. `"page"` will direct the learner to a page structured with articles, blocks, and components. `"menu"` will direct the learner to a page with more menus. 
 
@@ -49,7 +49,7 @@ The attributes listed below are used in contentObjects.json to configure **BoxMe
 
 >**alt** (string): This text becomes the image’s `alt` attribute.
 
->**src** (string): File name (including path) of the image. Path should be relative to the `src` folder (e.g., `"course/en/images/origami-menu-one.jpg"`).  
+>**src** (string): File name (including path) of the image. Path should be relative to the *src* folder (e.g., *"course/en/images/origami-menu-one.jpg"*).  
        
 **linkText** (string): This text is displayed on the menu item's link/button.  
 
