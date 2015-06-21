@@ -31,13 +31,13 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 **_trickle** (object): The Trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
 
->**_isEnabled** (string):  Can be set in course.json, page.json, article.json and block.json to disable trickle where not required.  
+>**_isEnabled** (string):  Can be set in *course.json*, *contentObjects.json*, *articles.json* and *blocks.json* to disable trickle where not required.  
   
 >**_scrollDuration** (string):  Specifies the duration of the scroll animation in milliseconds.  
-Default: **500**  
+Default: `500`.  
   
->**_autoScroll** (string):  If set to **true**, will automatically scroll according to the directions described in the **_scrollTo** attribute.  
-Default: **true**  
+>**_autoScroll** (string):  If set to `true`, will automatically scroll according to the directions described in the **_scrollTo** attribute.  
+Default: `true`.  
   
 >**_scrollTo** (string):  Signifies to where trickle should scroll when the relevant step is unlocked. 
 `"@block +1"` - scroll forward to the next block. 
@@ -45,12 +45,12 @@ Default: **true**
 `".className"` - scroll to the specified classname. 
 `"id"` - scroll to the give id. Default: `"@block +1"`.  
   
->**_onChildren** (string):  Used when an article should set trickle on all child blocks rather than trickle on the article. Set to **false** on the article to use trickle at article level.  
-Default: **true**   
+>**_onChildren** (string):  Used when an article should set trickle on all child blocks rather than trickle on the article. Set to `false` on the article to use trickle at article level.  
+Default: `true`.   
   
 >**_button** (): Button attributes group.  
   
->>**_isEnabled** (string):  If set to `false`, no button will be shown, step locking will work on component completion only and trickle will scroll to the relevant section if **_autoScroll** is set to `true`. Default:  `true`  
+>>**_isEnabled** (string):  If set to `false`, no button will be shown, step locking will work on component completion only and trickle will scroll to the relevant section if **_autoScroll** is set to `true`. Default:  `true`.  
   
 >>**_styleBeforeCompletion*** (string):  Acceptable values are `"hidden"` and `"visible"`. Default: `"hidden"`.  
 
@@ -59,7 +59,7 @@ Default: `"hidden"`.
   
 >>**_isFullWidth** (string):  Will position the button fixed to the bottom of the window. This option will force to `true`  **_isEnabled** in the **_stepLocking** attribute group (**_stepLocking._isEnabled: true**). When **_autoHide** is set to `true`, the button will fade-out when the learner scrolls up, away from the button. Default: `true`.  
   
->>**_autoHide** (string):  Will hide the button when it scrolls from view.  Will show the button when it scrolls into view. Default: `true` . 
+>>**_autoHide** (string):  Will hide the button when it scrolls from view.  Will show the button when it scrolls into view. Default: `true`. 
   
 >>**_className** (string):  Will add a class to the button container. Available option: `"trickle-round-arrow"`. `"trickle-round-arrow"` displays a round button with an arrow and no text instead of the classic square button with text. Default: `""`.  
   
