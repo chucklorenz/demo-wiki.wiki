@@ -1,31 +1,31 @@
-# adapt-contrib-XXXX  
+# adapt-contrib-trickle  
 
-**XXXX ** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a learner clicks on a hot spot within the image, a popup is displayed that consists of text with an image.
+**Trickle** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+When the article/block is complete, a button will appear containing the text specified in the text attribute. Clicking this button will show and scroll to the next block (configurable).
 
 [Visit the **Trickle** Wiki](trickle-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="XXXX in action">
+<img src="" alt="Trickle in action">
 
 ##Installation
 
-As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions),* **XXXX** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
+As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions),* **Trickle** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
-* If **XXXX** has been uninstalled from the Adapt framework, it may be reinstalled.
+* If **Trickle** has been uninstalled from the Adapt framework, it may be reinstalled.
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
-`adapt install adapt-contrib-RRRR`
+`adapt install adapt-contrib-trickle`
 
     Alternatively, this extension can also be installed by adding the following line of code to the *adapt.json* file:  
-    `"adapt-contrib-RRRR": "*"`  
+    `"adapt-contrib-trickle": "*"`  
     Then running the command:  
     `adapt install`  
     (This second method will reinstall all plug-ins listed in *adapt.json*.)  
 
-* If **XXXX** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
+* If **Trickle** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
 ## Settings overview
 
-The attributes listed below are used in *blockss.json* to configure **XXXX**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-RRRR/blob/master/example.json). Visit the [**XXXX** wiki](RRRR/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in *blocks.json* to configure **Trickle**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-trickle/blob/master/example.json). Visit the [**Trickle** wiki](trickle/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
