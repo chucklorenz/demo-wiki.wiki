@@ -31,51 +31,51 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 **_trickle** (object): The Trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
 
-**_isEnabled** (string):  Can be set in course.json, page.json, article.json and block.json to disable trickle where not required.  
+>**_isEnabled** (string):  Can be set in course.json, page.json, article.json and block.json to disable trickle where not required.  
   
-**_scrollDuration** (string):  Specifies the duration of the scroll animation in milliseconds.  
+>**_scrollDuration** (string):  Specifies the duration of the scroll animation in milliseconds.  
 Default: **500**  
   
-**_autoScroll** (string):  If set to **true**, will automatically scroll according to the directions described in the **_scrollTo** attribute.  
+>**_autoScroll** (string):  If set to **true**, will automatically scroll according to the directions described in the **_scrollTo** attribute.  
 Default: **true**  
   
-**_scrollTo** (string):  Signifies to where trickle should scroll when the relevant step is unlocked. 
+>**_scrollTo** (string):  Signifies to where trickle should scroll when the relevant step is unlocked. 
 `"@block +1"` - scroll forward to the next block. 
 `"@article +2"` - scroll forward two articles. 
 `".className"` - scroll to the specified classname. 
 `"id"` - scroll to the give id. Default: `"@block +1"`.  
   
-**_onChildren** (string):  Used when an article should set trickle on all child blocks rather than trickle on the article. Set to **false** on the article to use trickle at article level.  
+>**_onChildren** (string):  Used when an article should set trickle on all child blocks rather than trickle on the article. Set to **false** on the article to use trickle at article level.  
 Default: **true**   
   
-**_button** (): Button attributes group.  
+>**_button** (): Button attributes group.  
   
->**_isEnabled** (string):  If set to `false`, no button will be shown, step locking will work on component completion only and trickle will scroll to the relevant section if **_autoScroll** is set to `true`. Default:  `true`  
+>>**_isEnabled** (string):  If set to `false`, no button will be shown, step locking will work on component completion only and trickle will scroll to the relevant section if **_autoScroll** is set to `true`. Default:  `true`  
   
->**_styleBeforeCompletion*** (string):  Acceptable values are `"hidden"` and `"visible"`. Default: `"hidden"`.  
+>>**_styleBeforeCompletion*** (string):  Acceptable values are `"hidden"` and `"visible"`. Default: `"hidden"`.  
 
->**_styleAfterClick** (string): Acceptable values are `"hidden"`, `"disabled"`, and `"scroll"`.  
+>>**_styleAfterClick** (string): Acceptable values are `"hidden"`, `"disabled"`, and `"scroll"`.  
 Default: `"hidden"`.  
   
->**_isFullWidth** (string):  Will position the button fixed to the bottom of the window. This option will force to `true`  **_isEnabled** in the **_stepLocking** attribute group (**_stepLocking._isEnabled: true**). When **_autoHide** is set to `true`, the button will fade-out when the learner scrolls up, away from the button. Default: `true`.  
+>>**_isFullWidth** (string):  Will position the button fixed to the bottom of the window. This option will force to `true`  **_isEnabled** in the **_stepLocking** attribute group (**_stepLocking._isEnabled: true**). When **_autoHide** is set to `true`, the button will fade-out when the learner scrolls up, away from the button. Default: `true`.  
   
->**_autoHide** (string):  Will hide the button when it scrolls from view.  Will show the button when it scrolls into view. Default: `true` . 
+>>**_autoHide** (string):  Will hide the button when it scrolls from view.  Will show the button when it scrolls into view. Default: `true` . 
   
->**_className** (string):  Will add a class to the button container. Available option: `"trickle-round-arrow"`. `"trickle-round-arrow"` displays a round button with an arrow and no text instead of the classic square button with text. Default: `""`.  
+>>**_className** (string):  Will add a class to the button container. Available option: `"trickle-round-arrow"`. `"trickle-round-arrow"` displays a round button with an arrow and no text instead of the classic square button with text. Default: `""`.  
   
->**_text** (string):  Defines the default button text. Default: `"Continue"`.  
+>>**_text** (string):  Defines the default button text. Default: `"Continue"`.  
   
->**_finalText** (string):  Defines the last item button text when set on the article with **_onChildren** set to `true`. Default: `true`.  
+>>**_finalText** (string):  Defines the last item button text when set on the article with **_onChildren** set to `true`. Default: `true`.  
 
->**_component** (string):  Defines the Trickle plug-in which should handle the interaction. At present only `"trickle-button"` is available but it is possible to create new plug-ins. Default: `"trickle-button"`.  
+>>**_component** (string):  Defines the Trickle plug-in which should handle the interaction. At present only `"trickle-button"` is available but it is possible to create new plug-ins. Default: `"trickle-button"`.  
   
-**_stepLocking** (string):  Steplocking (section hiding) attributes group.  
+>**_stepLocking** (string):  Steplocking (section hiding) attributes group.  
   
->**_isEnabled** (string):  Will allow trickle to truncate the page at the step until the user is allowed to move forward. Default: `true`.  
+>>**_isEnabled** (string):  Will allow trickle to truncate the page at the step until the user is allowed to move forward. Default: `true`.  
   
->**_isCompletionRequired** (string):  Forces the user to complete the block/article before the step is unlocked. If the block/article is reset on a page revisit, the lock will be reapplied. Default: `true`.  
+>>**_isCompletionRequired** (string):  Forces the user to complete the block/article before the step is unlocked. If the block/article is reset on a page revisit, the lock will be reapplied. Default: `true`.  
   
->**_isLockedOnRevisit** (string):  On every page revisit the step will be relocked. Default: `false`.  
+>>**_isLockedOnRevisit** (string):  On every page revisit the step will be relocked. Default: `false`.  
 
 
 ## Limitations
