@@ -29,7 +29,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ### Attributes
 
-**_trickle** (object): The Trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
+**_trickle** (object): The trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
 
 >**_isEnabled** (boolean):  Turns on and off the **Trickle** extension. Can be set in *course.json*, *contentObjects.json*, *articles.json* and *blocks.json* to disable **Trickle** where not required. Also useful during course development. 
   
