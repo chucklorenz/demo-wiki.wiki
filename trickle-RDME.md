@@ -25,7 +25,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-**Trickle** may be configured on two levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): article (*articles.json*) and block (*blocks.json*). Attributes set in *articles.json* may be applied to the specific article or may be configured to apply to the article's blocks. **Trickle** properties set in *blocks.json* override settings in *articles.json*. The attributes listed below are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).
+**Trickle** may be configured on two levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): article (*articles.json*) and block (*blocks.json*). Attributes set in *articles.json* may be applied to the article alone or may be configured to apply to the article's blocks. **Trickle** properties set in *blocks.json* override settings in *articles.json*. The attributes listed below are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).
 
 ### Attributes
 
