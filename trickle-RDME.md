@@ -31,21 +31,21 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 **_trickle** (object): The Trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
 
->**_isEnabled** (boolean):  Can be set in *course.json*, *contentObjects.json*, *articles.json* and *blocks.json* to disable **Trickle** where not required (or during development).  
+>**_isEnabled** (boolean):  Turns on and off the **Trickle** extension. Can be set in *course.json*, *contentObjects.json*, *articles.json* and *blocks.json* to disable **Trickle** where not required. Also useful during course development. 
   
->**_scrollDuration** (string):  Specifies the duration of the scroll animation in milliseconds. The default is `500`.  
+>**_scrollDuration** (number):  This number specifies the duration of the scroll animation in milliseconds. The default is `500`.  
   
->**_autoScroll** (boolean):  If set to `true`, will automatically scroll according to the directions described in the **_scrollTo** attribute. The default is `true`.  
+>**_autoScroll** (boolean):  If set to `true`, the page will scroll automatically to the destination specified in **_scrollTo** when the button is clicked. The learner must manually scroll if this is set to `false`. The default is `true`.  
   
->**_scrollTo** (string):  Determines the destination to which **Trickle** should scroll when the relevant step is unlocked. Acceptable values must be formulated according to one of the models listed below. The default is `"@block +1"`.      
+>**_scrollTo** (string):  This value determines the destination to which **Trickle** should scroll when the relevant step is unlocked. Acceptable values must be formulated according to one of the models listed below. The default is `"@block +1"`.      
 - `"@block +1"` - Scroll forward to the next block. 
 - `"@article +2"` - Scroll forward two articles. 
 - `".className"` - Scroll to the specified classname. 
 - `"id"` - Scroll to the given ID.   
  
->**_onChildren** (boolean):  Used when an article should set trickle on all child blocks rather than trickle on the article. Set to `false` on the article to use trickle at article level. The default is `true`.   
+>**_onChildren** (boolean):  Determines whether the trickle settings should be applied to the subject element alone or if it should apply to its children. When set to `true` on an article, the article's Trickle settings do not apply to the article; rather, the settings act as the default Trickle settings for all the blocks contained by the article. When set to `false`, the settings act on the article itself. The default is `true`.   
   
->**_button** (object): Button attributes group.  
+>**_button** (object): The button attributes group that contain.  
   
 >>**_isEnabled** (boolean):  If set to `false`, no button will be shown, step locking will work on component completion only and trickle will scroll to the relevant section if **_autoScroll** is set to `true`. The default is `true`.  
   
