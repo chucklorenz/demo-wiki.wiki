@@ -1,7 +1,7 @@
 # adapt-contrib-trickle  
 
 **Trickle** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When the article/block is complete, a button will appear containing the text specified in the text attribute. Clicking this button will show and scroll to the next block (configurable).
+It prevents a learner from advancing past page elements (article or block). Clicking a button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, style of button and the text that labels it, and step-locking behavior upon revisit.
 
 [Visit the **Trickle** Wiki](trickle-wiki) for more information about its functionality and for explanations of key properties. 
 
