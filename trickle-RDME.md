@@ -29,6 +29,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ### Attributes
 
+**_trickle** (object): The Trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
+
 **_isEnabled** (string):  Can be set in course.json, page.json, article.json and block.json to disable trickle where not required.  
   
 **_scrollDuration** (string):  Specifies the duration of the scroll animation in milliseconds.  
@@ -37,12 +39,11 @@ Default: **500**
 **_autoScroll** (string):  If set to **true**, will automatically scroll according to the directions described in the **_scrollTo** attribute.  
 Default: **true**  
   
-**_scrollTo** (string):  Signifies to where trickle should scroll when the relevant step is unlocked.  
-**"@block +1"** - scroll forward to the next block.  
-**"@article +2"** - scroll forward two articles.  
-**".className"** - scroll to the specified classname.  
-**"id"** - scroll to the give id.   
-Default: **"@block +1"**  
+**_scrollTo** (string):  Signifies to where trickle should scroll when the relevant step is unlocked. 
+`"@block +1"` - scroll forward to the next block. 
+`"@article +2"` - scroll forward two articles. 
+`".className"` - scroll to the specified classname. 
+`"id"` - scroll to the give id. Default: `"@block +1"`.  
   
 **_onChildren** (string):  Used when an article should set trickle on all child blocks rather than trickle on the article. Set to **false** on the article to use trickle at article level.  
 Default: **true**   
