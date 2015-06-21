@@ -45,7 +45,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
   
 >**_onChildren** (string):  Used when an article should set trickle on all child blocks rather than trickle on the article. Set to `false` on the article to use trickle at article level. The default is `true`.   
   
->**_button** (): Button attributes group.  
+>**_button** (object): Button attributes group.  
   
 >>**_isEnabled** (string):  If set to `false`, no button will be shown, step locking will work on component completion only and trickle will scroll to the relevant section if **_autoScroll** is set to `true`. The default is `true`.  
   
