@@ -1,7 +1,7 @@
 # adapt-contrib-trickle  
 
 **Trickle** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It determines what portion of a page is presented to a learner and when the learner may advance to the next section. Using **Trickle** a course author may lock page elements (article or block), effectively hiding the portion of the page that follows. Clicking a button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, style of button and the text that labels it, and step-locking behavior upon revisit.
+It determines what portion of a course is presented to a learner and when the learner may advance to the next section. Using **Trickle** a course author may hide/lock the portion of a course that follows a page, an article, or a block. Clicking a button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, style of button and the text that labels it, and step-locking behavior upon revisit.
 
 [Visit the **Trickle** Wiki](trickle-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -25,57 +25,54 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings overview
 
-**Trickle** may be configured on two levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): article (*articles.json*) and block (*blocks.json*). Attributes set in *articles.json* may be applied to the article alone or may be configured to apply to the article's blocks. **Trickle** properties set in *blocks.json* override settings in *articles.json*. The attributes listed below are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).
+**Trickle** may be configured on all levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure) except component: course (*course.json*), contentObject (*contentObjects.json*), article (*articles.json*), and block (*blocks.json*). Attributes set at one level can be configured to apply to child elements. Attributes set in a child element override those set by its parents. The attributes listed below are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).
 
 ### Attributes
 
 **_trickle** (object): The Trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
 
->**_isEnabled** (string):  Can be set in *course.json*, *contentObjects.json*, *articles.json* and *blocks.json* to disable trickle where not required.  
+>**_isEnabled** (string):  Can be set in *course.json*, *contentObjects.json*, *articles.json* and *blocks.json* to disable **Trickle** where not required (or during development).  
   
->**_scrollDuration** (string):  Specifies the duration of the scroll animation in milliseconds.  
-Default: `500`.  
+>**_scrollDuration** (string):  Specifies the duration of the scroll animation in milliseconds. The default is `500`.  
   
->**_autoScroll** (string):  If set to `true`, will automatically scroll according to the directions described in the **_scrollTo** attribute.  
-Default: `true`.  
+>**_autoScroll** (string):  If set to `true`, will automatically scroll according to the directions described in the **_scrollTo** attribute. The default is `true`.  
   
 >**_scrollTo** (string):  Signifies to where trickle should scroll when the relevant step is unlocked. 
 `"@block +1"` - scroll forward to the next block. 
 `"@article +2"` - scroll forward two articles. 
 `".className"` - scroll to the specified classname. 
-`"id"` - scroll to the give id. Default: `"@block +1"`.  
+`"id"` - scroll to the give id. The default is `"@block +1"`.  
   
->**_onChildren** (string):  Used when an article should set trickle on all child blocks rather than trickle on the article. Set to `false` on the article to use trickle at article level.  
-Default: `true`.   
+>**_onChildren** (string):  Used when an article should set trickle on all child blocks rather than trickle on the article. Set to `false` on the article to use trickle at article level. The default is `true`.   
   
 >**_button** (): Button attributes group.  
   
->>**_isEnabled** (string):  If set to `false`, no button will be shown, step locking will work on component completion only and trickle will scroll to the relevant section if **_autoScroll** is set to `true`. Default:  `true`.  
+>>**_isEnabled** (string):  If set to `false`, no button will be shown, step locking will work on component completion only and trickle will scroll to the relevant section if **_autoScroll** is set to `true`. The default is `true`.  
   
->>**_styleBeforeCompletion*** (string):  Acceptable values are `"hidden"` and `"visible"`. Default: `"hidden"`.  
+>>**_styleBeforeCompletion*** (string):  Acceptable values are `"hidden"` and `"visible"`. The default is `"hidden"`.  
 
 >>**_styleAfterClick** (string): Acceptable values are `"hidden"`, `"disabled"`, and `"scroll"`.  
-Default: `"hidden"`.  
+The default is `"hidden"`.  
   
->>**_isFullWidth** (string):  Will position the button fixed to the bottom of the window. This option will force to `true`  **_isEnabled** in the **_stepLocking** attribute group (**_stepLocking._isEnabled: true**). When **_autoHide** is set to `true`, the button will fade-out when the learner scrolls up, away from the button. Default: `true`.  
+>>**_isFullWidth** (string):  Will position the button fixed to the bottom of the window. This option will force to `true`  **_isEnabled** in the **_stepLocking** attribute group (**_stepLocking._isEnabled: true**). When **_autoHide** is set to `true`, the button will fade-out when the learner scrolls up, away from the button. The default is `true`.  
   
->>**_autoHide** (string):  Will hide the button when it scrolls from view.  Will show the button when it scrolls into view. Default: `true`. 
+>>**_autoHide** (string):  Will hide the button when it scrolls from view.  Will show the button when it scrolls into view. The default is `true`. 
   
->>**_className** (string):  Will add a class to the button container. Available option: `"trickle-round-arrow"`. `"trickle-round-arrow"` displays a round button with an arrow and no text instead of the classic square button with text. Default: `""`.  
+>>**_className** (string):  Will add a class to the button container. Available option: `"trickle-round-arrow"`. `"trickle-round-arrow"` displays a round button with an arrow and no text instead of the classic square button with text. The default is `""`.  
   
->>**_text** (string):  Defines the default button text. Default: `"Continue"`.  
+>>**_text** (string):  Defines the default button text. The default is `"Continue"`.  
   
->>**_finalText** (string):  Defines the last item button text when set on the article with **_onChildren** set to `true`. Default: `true`.  
+>>**_finalText** (string):  Defines the last item button text when set on the article with **_onChildren** set to `true`. The default is `true`.  
 
->>**_component** (string):  Defines the Trickle plug-in which should handle the interaction. At present only `"trickle-button"` is available but it is possible to create new plug-ins. Default: `"trickle-button"`.  
+>>**_component** (string):  Defines the Trickle plug-in which should handle the interaction. At present only `"trickle-button"` is available but it is possible to create new plug-ins. The default is `"trickle-button"`.  
   
 >**_stepLocking** (string):  Steplocking (section hiding) attributes group.  
   
->>**_isEnabled** (string):  Will allow trickle to truncate the page at the step until the user is allowed to move forward. Default: `true`.  
+>>**_isEnabled** (string):  Will allow trickle to truncate the page at the step until the user is allowed to move forward. The default is `true`.  
   
->>**_isCompletionRequired** (string):  Forces the user to complete the block/article before the step is unlocked. If the block/article is reset on a page revisit, the lock will be reapplied. Default: `true`.  
+>>**_isCompletionRequired** (string):  Forces the user to complete the block/article before the step is unlocked. If the block/article is reset on a page revisit, the lock will be reapplied. The default is `true`.  
   
->>**_isLockedOnRevisit** (string):  On every page revisit the step will be relocked. Default: `false`.  
+>>**_isLockedOnRevisit** (string):  On every page revisit the step will be relocked. The default is `false`.  
 
 
 ## Limitations
