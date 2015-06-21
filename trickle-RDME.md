@@ -37,9 +37,10 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
   
 >**_autoScroll** (string):  If set to `true`, will automatically scroll according to the directions described in the **_scrollTo** attribute. The default is `true`.  
   
->**_scrollTo** (string):  Signifies to where trickle should scroll when the relevant step is unlocked. 
-- `"@block +1"` - scroll forward to the next block. 
-- `"@article +2"` - scroll forward two articles. 
+>**_scrollTo** (string):  Determines the destination to which **Trickle** should scroll when the relevant step is unlocked.  
+Models:
+- `"_scrollTo": "@block +1"` - Scroll forward to the next block. 
+- `"@article +2"`: Scroll forward two articles. 
 - `".className"` - scroll to the specified classname. 
 - `"id"` - scroll to the give id. The default is `"@block +1"`.  
   
