@@ -47,9 +47,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
   
 >**_button** (object): The button that releases the lock on hidden elements is commonly called the Trickle button. This button attributes group stores properties for the Trickle button. It contains values for **_isEnabled**, **_styleBeforeCompletion**, **_styleAfterClick**, **_isFullWidth**, **_autoHide**, **_className**, **_text**, **_finalText**, and **_component**.  
   
->>**_isEnabled** (boolean):  If set to `false`, no button will be shown, step locking will work on component completion only and trickle will scroll to the relevant section if **_autoScroll** is set to `true`. The default is `true`.  
+>>**_isEnabled** (boolean):  If set to `false`, no button is displayed, so step locking is triggered by component completion only. The page will scroll to the specified destination if **_autoScroll** is set to `true`. The default is `true`.  
   
->>**_styleBeforeCompletion** (string):  Acceptable values are `"hidden"` and `"visible"`. The default is `"hidden"`.  
+>>**_styleBeforeCompletion** (string):  Determines whether the Trickle button is visible even while subsequent sections of the page remain inaccessible. Acceptable values are `"hidden"` and `"visible"`. The default is `"hidden"`.  
 
 >>**_styleAfterClick** (string): Acceptable values are `"hidden"`, `"disabled"`, and `"scroll"`.  
 The default is `"hidden"`.  
