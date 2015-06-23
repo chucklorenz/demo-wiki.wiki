@@ -3,7 +3,7 @@
 **Resources** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 An Adapt core contributed extension which is passed some feedback data and displays a basic overlay for question components.
 
-[Visit the **Resources** Wiki](resources-wiki) for more information about its functionality. 
+[Visit the **Resources** wiki](resources-wiki) for more information about its functionality. 
 
 <img src="" alt="Resources in action">
 
@@ -70,7 +70,7 @@ The attributes listed below are used in *course.json* to configure **Resources**
  
 No known limitations.  
 
-## Browser spec
+## Browser Spec
 
 This extension has been tested to the standard Adapt browser specification.
 
