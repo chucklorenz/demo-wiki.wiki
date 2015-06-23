@@ -2,7 +2,7 @@
 
 **Page Level Progress** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). The learner's progress through a page (menu topic) is indicated by a progress bar displayed in the navigation bar. Progress is calculated as the percentage of child components that have been completed. Clicking on the progress bar opens the drawer to reveal completion status of individual components. Page progress may also be displayed on menu items representing the page.
 
-[Visit the **Page Level Progress** Wiki](pageLevelProgress-wiki) for more information about its functionality and for explanations of key properties.  
+[Visit the **Page Level Progress** wiki](pageLevelProgress-wiki) for more information about its functionality and for explanations of key properties.  
 <img src="" alt="Progress bar clicked and drawer opening, showing completion status of components">  
 
 ##Installation
@@ -23,7 +23,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-## Settings overview
+## Settings Overview
 
 **Page Level Progress** is configured with the attributes that follow. The same attributes are configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (*course.json*), contentObject (*contentObjects.json*), and component (*components.json*). Once enabled course-wide in *course.json*, it may be disabled for individual menu items in *contentsObjects.json* and for individual components in *components.json*. The attributes are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
@@ -43,7 +43,7 @@ The progress bar of **Page Level Progress** is assigned an [Aria label in *cours
 No known limitations.  
 
 
-## Browser spec
+## Browser Spec
 
 This extension has been tested to the standard Adapt browser specification.
 
