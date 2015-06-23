@@ -1,9 +1,9 @@
 # adapt-contrib-trickle  
 
-**Trickle** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+**Trickle** is an *core extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 It determines what portion of a course is presented to a learner and when the learner may advance to the next section. Using **Trickle**, a course author may hide/lock the portion of a course that follows a page, an article, or a block. A button is displayed at the end of the visible portion. Clicking the button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, style of button and the text that labels it, and step locking behavior upon revisit.
 
-[Visit the **Trickle** Wiki](trickle-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **Trickle** wiki](trickle-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="" alt="Trickle in action">
 
@@ -23,7 +23,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 * If **Trickle** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
-## Settings overview
+## Settings Overview
 
 **Trickle** may be configured on all levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure) except component: course (*course.json*), contentObject (*contentObjects.json*), article (*articles.json*), and block (*blocks.json*). Attributes set at one level can be configured to apply to child elements. Attributes set in a child element override those set by its parents. The attributes listed below are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).
 
@@ -79,7 +79,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 No known limitations.  
 
-## Browser spec
+## Browser Spec
 
 This extension has been tested to the standard Adapt browser specification.
 
