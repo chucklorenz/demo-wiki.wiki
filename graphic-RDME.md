@@ -3,7 +3,7 @@
 **Graphic** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 It displays graphic content that has been optimized for various devices. The **Graphic** component swaps out images based upon the devices's screen size. These device widths are specified in *less/variables.less* provided by the [Vanilla theme](https://github.com/adaptlearning/adapt-contrib-vanilla).
 
-[Visit the **Graphic** Wiki](graphic-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **Graphic** wiki](graphic-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="" alt="Graphic in action">
 
@@ -23,7 +23,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 * If **Graphic** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
-## Settings overview
+## Settings Overview
 
 The attributes listed below are used in *components.json* to configure **Graphic**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-graphic/blob/master/example.json). Visit the [**Graphic** wiki](graphic/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
@@ -58,7 +58,7 @@ guide the learner’s interaction with the component.
 No known limitations.  
 
 
-## Browser spec
+## Browser Spec
 
 This component has been tested to the standard Adapt browser specification.
 
