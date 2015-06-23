@@ -67,8 +67,8 @@ guide the learner’s interaction with the component.
 
 >**placeholder** (string): This text supplies a short hint describing the expected value of the input field.  
 
->**Note to developers:**    
-> **Text Input** varies slightly from other Adapt *question components* in that the answer object does not have a **_isCorrect**. Only one answer object is supplied and its values determine which responses are correct.
+**Note to developers:**    
+**Text Input** varies slightly from other Adapt *question components* in that the answer object does not have a **_isCorrect**. Only one answer object is supplied and its values determine which responses are correct.
 
 ## Limitations
  
