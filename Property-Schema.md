@@ -4,6 +4,6 @@
 
 ####Options for Input Types  
 
-[Notes for composition:  
-+ reference core plug-ins as models
-+ must address use with extensions]
+>Notes for composition:  
+>+ reference core plug-ins as models
+>+ must address use with extensions
