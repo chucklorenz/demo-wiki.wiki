@@ -5,7 +5,7 @@ It is a basic media component that plays audio and video. This component uses th
 
 The component uses [MediaElement.js (v2.13.2)](http://mediaelementjs.com/), a player with a number of useful features including subtitles and accessible (and CSS-skinnable) controls. [MediaElement.js](https://github.com/johndyer/mediaelement) carries the MIT license compatible with Adapt.  
 
-[Visit the **Media** Wiki](media-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **Media** wiki](media-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/media01.jpg" alt="image of media component">
 
@@ -26,9 +26,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 * If **Media** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-## Settings overview
+## Settings Overview
 
-The attributes listed below are used in *components.json* to configure **Media**, and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json). Visit the [**Media** wiki](media/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in *components.json* to configure **Media**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json). Visit the [**Media** wiki](media/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
@@ -72,7 +72,7 @@ guide the learner’s interaction with the component.
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
-### JSON examples  
+### JSON Examples  
 
 The attributes described above focus on the component's use with standard video. They are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) The same model can be applied to the component's use with audio and YouTube videos.     
 
@@ -107,7 +107,7 @@ The attributes described above focus on the component's use with standard video.
 No known limitations.  
 
 
-## Browser spec
+## Browser Spec
 
 This component has been tested to the standard Adapt browser specification.
 
