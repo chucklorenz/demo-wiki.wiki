@@ -30,9 +30,8 @@ The attributes listed below are used in *components.json* to configure **Text In
 ### Attributes
 
 In addition to the attributes specifically listed below, [*question components*](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) can implement the following sets of attributes:   
-+ [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. Like the attributes below, their values are assigned in *components.json*. 
-+ [**core buttons**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons): Default values are found in *course.json*, but may be overridden by **Text Input's** model in *components.json*. 
-+ [**core feedback**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Feedback): Default values are found in *course.json*, but may be overridden by **Text Input's** model in *components.json*.
++ [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. They have no default values. Like the attributes below, their values are assigned in *components.json*. 
++ [**core buttons**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons): Default values are found in *course.json*, but may be overridden by **Text Input's** model in *components.json*.  
 
 **_component** (string): This value must be: `textInput`. (One word, with uppercase "I".)
 
@@ -66,6 +65,55 @@ guide the learner’s interaction with the component.
 >**suffix** (string): Text entered in this setting will appear after the input area.  
 
 >**placeholder** (string): This text supplies a short hint describing the expected value of the input field.  
+
+**_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
+contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
+
+>**correct** (string): Text that will be displayed when the submitted answer is correct.  
+
+>**_incorrect** (object): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **final** and **notFinal**. 
+
+>>**final** (string): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
+
+>>**notFinal** (string): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
+
+>**_partlyCorrect** (object): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **final** and **notFinal**.  
+
+>>**final** (string): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
+
+>>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
+
+**_buttons** (object): Multiple button objects and the properties that govern their use. Find the template for buttons in *theme/templates/partials/buttons.hbs*.
+
+>**_submit** (object): A button object that triggers the evaluation of a response. Contains values for
+**buttonText** and **ariaLabel**.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+
+>**_reset** (object): A button object that clears the learner’s selection or input. Contains values for **buttonText** and **ariaLabel**.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+
+>**_showCorrectAnswer** (object): A button object that displays the correct answer. Contains values for
+**buttonText** and **ariaLabel**.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+  
+>**_hideCorrectAnswer** (object): A button object that removes the correct answer from view. The opposite
+behavior of **_showCorrectAnswer**. Contains values for **buttonText** and **ariaLabel**.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+
+>**_showFeedback** (object): A button object that displays the current feedback text. Contains values for
+**buttonText** and **ariaLabel**.  
 
 **Note to developers:**    
 **Text Input** varies slightly from other Adapt *question components* in that the answer object does not have a **_isCorrect**. Only one answer object is supplied and its values determine which responses are correct.
