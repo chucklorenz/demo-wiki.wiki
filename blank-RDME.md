@@ -1,7 +1,7 @@
 # adapt-contrib-blank  
 
 **Blank** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Its purpose is to maintain a blank area among other visible components. [Visit the **Blank** Wiki](blank-wiki) for more information about its functionality and for explanations of key properties.   
+Its purpose is to maintain a blank area among other visible components. [Visit the **Blank** wiki](blank-wiki) for more information about its functionality and for explanations of key properties.   
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/blank01.png" alt="sample blank component">  
 ##Installation
@@ -21,7 +21,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 * If **Blank** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-## Settings overview
+## Settings Overview
 
 The attributes listed below are used in *components.json* to configure **Blank**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-blank/blob/master/example.json). Visit the [**Blank** wiki](blank/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
@@ -41,7 +41,7 @@ The attributes listed below are used in *components.json* to configure **Blank**
 No known limitations.   
 
 
-## Browser spec
+## Browser Spec
 
 This component has been tested to the standard Adapt browser specification.
 
