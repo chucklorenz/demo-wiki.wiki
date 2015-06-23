@@ -6,7 +6,7 @@ It is a basic assessment for use with the Adapt framework. It is not a single [q
 >**Important:**  
 >The **Assessment** extension applies to the entire article. Since `_randomisation` may reorder blocks within the article, it is highly recommended to include only question components within the assessment article. The Results component should be placed in a separate article, *not* within the assessment article.  
 
-[Visit the **Assessment** Wiki](assessment-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **Assessment** wiki](assessment-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="" alt="Assessment in action">
 
@@ -28,7 +28,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-## Settings overview
+## Settings Overview
 
 **Assessment** is configured with the attributes that follow. It is configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (*course.json*), article (*articles.json*), and block (*blocks.json*). The attributes are so grouped below and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/example.json). Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).   
 
@@ -153,7 +153,7 @@ A description of the stateObject returned by the assessment:complete event is as
 No known limitations.  
 
 
-## Browser spec
+## Browser Spec
 
 This extension has been tested to the standard Adapt browser specification.
 
