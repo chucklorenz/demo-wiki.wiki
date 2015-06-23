@@ -3,7 +3,7 @@
 **Accordion** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 The component has collapsible content panels. Clickable titles toggle their visibility.
 
-[Visit the **Accordion** Wiki](accordion-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **Accordion** wiki](accordion-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="" alt="Accordion in action">
 
@@ -24,7 +24,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 * If **Accordion** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-## Settings overview
+## Settings Overview
 
 The attributes listed below are used in *components.json* to configure **Accordion**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-accordion/blob/master/example.json). Visit the [**Accordion** wiki](accordion/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
@@ -63,7 +63,7 @@ guide the learner’s interaction with the component.
 No known limitations.   
 
 
-## Browser spec
+## Browser Spec
 
 This component has been tested to the standard Adapt browser specification.
 
