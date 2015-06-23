@@ -27,6 +27,13 @@ Adapt CLI [RDME](adapt-cli-RDME)
 
 --------------  
 
+###v2.0 Misc  
+
+[Property Schemas]()
+
+--------------  
+
+\
 ###Resources
 * [Adapt Community Home](https://community.adaptlearning.org/)
 * [FAQ](FAQ)
