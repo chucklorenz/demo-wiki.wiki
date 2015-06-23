@@ -23,7 +23,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 * If **Text Input** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).
 
-## Settings overview
+## Settings Overview
 
 The attributes listed below are used in *components.json* to configure **Text Input**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-textInput/blob/master/example.json). Visit the [**TextInput** wiki](textInput/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
@@ -91,7 +91,7 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 No known limitations.  
 
 
-## Browser spec
+## Browser Spec
 
 This component has been tested to the standard Adapt browser specification.
 
