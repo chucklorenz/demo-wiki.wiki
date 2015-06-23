@@ -22,7 +22,8 @@ Resources [RDME](resources-RDME)  [Wiki](resources-wiki)
 Box Menu [RDME](boxmenu-RDME)  [Wiki](boxmenu-wiki)      
 Vanilla [RDME](vanilla-RDME)  [Wiki](vanilla-wiki)   
 Adapt CLI [RDME](adapt-cli-RDME)  
-[Core Buttons](Core-Buttons)    
+[Core Buttons](Core-Buttons)  
+[Core Feedback](Core-Feedback)  
 [Global Aria Labels](Global-Aria-Labels)
 
 --------------  
