@@ -3,7 +3,7 @@
 **Hot Graphic** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 When a learner clicks on a hot spot within the image, a pop-up is displayed that consists of text with an image.
 
-[Visit the **Hot Graphic** Wiki](hotgraphic-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **Hot Graphic** wiki](hotgraphic-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic01.gif" alt="Hot Graphic in action">
 
