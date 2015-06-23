@@ -3,7 +3,7 @@
 **Spoor** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 It provides an interface with the learning management system (LMS), reporting course completion data in accord with the SCORM specification. **Spoor** uses [pipwerks SCORM API Wrapper](https://github.com/pipwerks/scorm-api-wrapper/) for JavaScript.
 
-[Visit the **Spoor** Wiki](spoor-wiki) for more information about its functionality and for explanations of key properties.  
+[Visit the **Spoor** wiki](spoor-wiki) for more information about its functionality and for explanations of key properties.  
 
 ## Installation
 
@@ -22,7 +22,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 * If **Spoor** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>  
 
-## Usage instructions  
+## Usage Instructions  
 The following must be completed in no specific order:  
 - [Edit the manifest file, *imsmanifest.xml*.](#edit-the-manifest-file)  
 - [Add tracking IDs in *blocks.json*.](#add-tracking-ids)  
@@ -87,7 +87,7 @@ When **Spoor** is installed, *scorm_test_harness.html* can be used instead of *i
 Currently (officially) only supports SCORM 1.2
 
 
-## Browser spec
+## Browser Spec
 
 This extension has been tested to the standard Adapt browser specification.
 
