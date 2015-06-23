@@ -2,7 +2,7 @@ The Adapt framework provides a core set of buttons intended to be used with [que
 
 All question components are expected to extend [*questionView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/questionView.js). And *questionView.js* builds this core set of buttons using [*buttonView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/buttonsView.js). It, in turn, retrieves label text from the model supplied in *components.json* or, if not present there, from the defaults in *config.json*.  
 
-The `_buttons` object stores the label values for the template `buttons.hbs`. Buttons can then be referenced in templates using `{{{_buttons._submit}}}`
+The `_buttons` object stores the label values for the template `buttons.hbs`. Buttons can then be referenced in templates using this model: `{{{_buttons._submit}}}`
 
 ### Example JSON  
 
