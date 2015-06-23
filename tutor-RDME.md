@@ -31,7 +31,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
  
 No known limitations.  
 
-## Browser spec
+## Browser Spec
 
 This extension has been tested to the standard Adapt browser specification.
 
