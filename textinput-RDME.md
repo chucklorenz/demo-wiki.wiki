@@ -67,25 +67,6 @@ guide the learner’s interaction with the component.
 
 >**placeholder** (string): This text supplies a short hint describing the expected value of the input field.
 
-**_feedback** (object): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
-contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
-
->**correct** (string): Text that will be displayed when the submitted answer is correct.  
-
->**_incorrect** (object): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **final** and **notFinal**. 
-
->>**final** (string): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
-
->>**notFinal** (string): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
-
->**_partlyCorrect** (object): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **final** and **notFinal**.  
-
->>**final** (string): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
-
->>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
-
-[**core buttons**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons): Adapt *question components* extend *questionView.js* which in turn requires *buttonView.js*. The `_buttons` object is expected to be present in the component model (*components.json*). [Read more](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons).
-
 >**Note to developers:**    
 > **Text Input** varies slightly from other Adapt *question components* in that the answer object does not have a **_isCorrect**. Only one answer object is supplied and its values determine which responses are correct.
 
