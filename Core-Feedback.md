@@ -1,37 +1,21 @@
-The Adapt framework provides a core set of buttons intended to be used with [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components).   
-
-All question components are expected to extend [*questionView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/questionView.js). And *questionView.js* builds this core set of buttons using [*buttonView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/buttonsView.js). It, in turn, retrieves label text from the model supplied in *components.json* or, if not present there, from the defaults in *config.json*.  
+All [*question components*]() are expected to extend [*questionView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/questionView.js). And *questionView.js* builds this core set of buttons using [*buttonView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/buttonsView.js). It, in turn, retrieves label text from the model supplied in *components.json* or, if not present there, from the defaults in *config.json*.  
 
 The `_buttons` object stores the label values for the template `buttons.hbs`. Buttons can then be referenced in templates using this model: `{{{_buttons._submit}}}`
 
 ### Example JSON  
 
 ````
-"_buttons": {
-    "_submit": {
-        "buttonText": "Submit",
-        "ariaLabel": "Select here to submit your answer."
-    },
-    "_reset": {
-        "buttonText": "Reset",
-        "ariaLabel": ""
-    },
-    "_showCorrectAnswer": {
-        "buttonText": "Correct Answer",
-        "ariaLabel": ""
-    },
-    "_hideCorrectAnswer": {
-        "buttonText": "My Answer",
-        "ariaLabel": ""
-    },
-    "_showFeedback": {
-        "buttonText": "Show feedback",
-        "ariaLabel": ""
-    },
-    "remainingAttemptsText": "attempts remaining",
-    "remainingAttemptText": "final attempt",
-    "disabledAriaLabel": "This button is disabled at the moment"
-}
+"_feedback": {
+        "correct": "This feedback will appear if you answered the question correctly.",
+        "_incorrect": {
+            "notFinal": "",
+            "final": "This feedback will appear if you answered the question incorrectly."
+        },
+        "_partlyCorrect": {
+            "notFinal": "",
+            "final": "This feedback will appear if you answered part of the question correctly."
+        }
+    } 
 ````  
 <div float align=right><a href="#top">Back to Top</a></div>
 
