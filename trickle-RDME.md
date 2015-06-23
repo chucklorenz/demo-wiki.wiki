@@ -29,7 +29,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ### Attributes
 
-**_trickle** (object): The trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
+**_trickle** (object): The Trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
 
 >**_isEnabled** (boolean):  Turns on and off the **Trickle** extension. Can be set in *course.json*, *contentObjects.json*, *articles.json* and *blocks.json* to disable **Trickle** where not required. Also useful during course development. 
   
@@ -43,7 +43,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 - `".className"` - Scroll to the specified classname. 
 - `"id"` - Scroll to the given ID.   
  
->**_onChildren** (boolean):  Determines whether the trickle settings should be applied to the subject element alone or if it should apply to its children. When set to `true` on an article, the article's Trickle settings do not apply to the article; rather, the settings act as the default Trickle settings for all the blocks contained by the article. When set to `false`, the settings act on the article itself. The default is `true`.   
+>**_onChildren** (boolean):  Determines whether the Trickle settings should be applied to the subject element alone or if it should apply to its children. When set to `true` on an article, the article's Trickle settings do not apply to the article; rather, the settings act as the default Trickle settings for all the blocks contained by the article. When set to `false`, the settings act on the article itself. The default is `true`.   
   
 >**_button** (object): The button that releases the lock on hidden elements is commonly called the Trickle button. This button attributes group stores properties for the Trickle button. It contains values for **_isEnabled**, **_styleBeforeCompletion**, **_styleAfterClick**, **_isFullWidth**, **_autoHide**, **_className**, **_text**, **_finalText**, and **_component**.  
   
@@ -68,7 +68,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
   
 >**_stepLocking** (string):  Steplocking (section hiding) attributes group.  
   
->>**_isEnabled** (boolean):  Will allow trickle to truncate the page at the step until the user is allowed to move forward. The default is `true`.  
+>>**_isEnabled** (boolean):  Will allow Trickle to truncate the page at the step until the user is allowed to move forward. The default is `true`.  
   
 >>**_isCompletionRequired** (boolean):  Forces the user to complete the block/article before the step is unlocked. If the block/article is reset on a page revisit, the lock will be reapplied. The default is `true`.  
   
