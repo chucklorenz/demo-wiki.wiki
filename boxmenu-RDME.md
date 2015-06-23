@@ -3,7 +3,7 @@
 **Box Menu** is a *menu* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Menu choices are framed within a box element and arranged in a grid.
 
-[Visit the **Box Menu** Wiki](boxMenu-wiki) for more information about its functionality and for explanations of key properties. Options include an estimated time for completion (duration) and a progress bar to indicate the percentage of components that have been completed.
+[Visit the **Box Menu** wiki](boxMenu-wiki) for more information about its functionality and for explanations of key properties. Options include an estimated time for completion (duration) and a progress bar to indicate the percentage of components that have been completed.
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/boxMenu01.jpg" alt="image of two rectangular menu options produced by box menu">
 
@@ -29,7 +29,7 @@ The Adapt framework does not allow the installation of more than one menu at a t
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
-## Settings overview
+## Settings Overview
 
 The attributes listed below are used in *contentObjects.json* to configure **BoxMenu**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-boxMenu/blob/master/example.json). Visit the [**BoxMenu** wiki](boxMenu/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
@@ -68,7 +68,7 @@ The attributes listed below are used in *contentObjects.json* to configure **Box
 No known limitations.  
 
 
-## Browser spec
+## Browser Spec
 
 This menu has been tested to the standard Adapt browser specification.
 
