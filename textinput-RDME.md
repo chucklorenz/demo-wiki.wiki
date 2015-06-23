@@ -29,9 +29,9 @@ The attributes listed below are used in *components.json* to configure **Text In
 
 ### Attributes
 
-In addition to the attributes specifically listed below, [*question components*](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) will can implement the following sets of attributes:   
-+ [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. Like the attributes below, their values are assign in *components.json*. [Read more](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
-+ [**core buttons**](): Default values are found in *course.json*, but may be overridden by **Text Input's** model in *components.json*. 
+In addition to the attributes specifically listed below, [*question components*](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) can implement the following sets of attributes:   
++ [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. Like the attributes below, their values are assigned in *components.json*. 
++ [**core buttons**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons): Default values are found in *course.json*, but may be overridden by **Text Input's** model in *components.json*. 
 + [**core feedback**](): Default values are found in *course.json*, but may be overridden by **Text Input's** model in *components.json*.
 
 **_component** (string): This value must be: `textInput`. (One word, with uppercase "I".)
