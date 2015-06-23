@@ -3,7 +3,7 @@
 **Bookmarking** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Upon returning to the course, a prompt inquires whether the learner would like to continue where she or he left off. If the learner indicates "yes", the course navigates to the most recently visited structural element (page, block, or component) based on configuration.
 
-[Visit the **Bookmarking** Wiki](bookmarking-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **Bookmarking** wiki](bookmarking-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="" alt="Bookmarking in action">
 
@@ -24,7 +24,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 * If **Bookmarking** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-## Settings overview
+## Settings Overview
 
 **Bookmarking** is configured with the attributes that follow. It is configured on two levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (*course.json*) and contentObject (*contentObjects.json*). The attributes are so grouped below and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-bookmarking/blob/master/example.json). Visit the [**Bookmarking** wiki](bookmarking/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
@@ -63,7 +63,7 @@ The defaults set in *course.json* can be overridden for each contentObject of `"
 No known limitations.  
 
 
-## Browser spec
+## Browser Spec
 
 This extension has been tested to the standard Adapt browser specification.
 
