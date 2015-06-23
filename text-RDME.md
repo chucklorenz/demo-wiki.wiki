@@ -3,7 +3,7 @@
 **Text** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Its simple purpose is to present text. The text may include HTML.
 
-[Visit the **Text** Wiki](text-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **Text** wiki](text-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text01.gif" alt="sample text component">
 
