@@ -3,7 +3,7 @@
 **Assessment Results** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 It is used to display a single assessment's results. It can be used only in conjunction with [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment). Feedback and the opportunity to reattempt the assessment may be coordinated with range of scores, and most importantly, the `_scoreToPass` variable from **Assessment**. 
 
-[Visit the **Assessment Results** Wiki](assessmentResults-wiki) for more information about its functionality and for explanations of key properties. 
+[Visit the **Assessment Results** wiki](assessmentResults-wiki) for more information about its functionality and for explanations of key properties. 
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessmentResults01.gif" alt="sample assessment results component">
 
@@ -24,7 +24,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 * If **Assessment Results** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-## Settings overview
+## Settings Overview
 
 The attributes listed below are used in *components.json* to configure **Assessment Results**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-assessmentResults/blob/master/example.json). Visit the [**Assessment Results** wiki](assessmentResults/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
@@ -67,7 +67,7 @@ guide the learner’s interaction with the component.
 No known limitations.  
 
 
-## Browser spec
+## Browser Spec
 
 This component has been tested to the standard Adapt browser specification.
 
