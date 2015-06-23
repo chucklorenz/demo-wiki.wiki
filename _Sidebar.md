@@ -29,7 +29,7 @@ Adapt CLI [RDME](adapt-cli-RDME)
 
 ###v2.0 Misc  
 
-[Property Schemas](https://github.com/chucklorenz/demo-wiki/wiki/Property-Schema)
+[Properties Schema](https://github.com/chucklorenz/demo-wiki/wiki/Properties-Schema)
 
 --------------  
 
