@@ -22,20 +22,20 @@ Some systems may require elevated permissions in order to install a script globa
 #####Model:  
 `adapt create {type} {path} [{branch}]`
 
-**type**: What to create. Only the value "course" is currently supported.   
-**path**: The directory of the new course.  
-**branch**: Optional - The branch of the framework to be downloaded.  
+**type**: What to create. Acceptable values are `course` and `component`.   
+**path**: The directory of the new course. Enclose in quotes if the path/name includes spaces.  
+**branch**: The branch of the framework to be downloaded. This is optional. If not specified, the master branch will be used. 
 
 #####Examples:  
 
-1. To create an Adapt course (do not use in conjunction with the Adapt authoring tool):  
+1. To create an Adapt course *(do not use in conjunction with the Adapt authoring tool)*:  
 `adapt create course "My Course"`  
 This will create a new directory named "My Course" in your current working directory. It will download the Adapt framework from its master branch, including the default course, into the new directory. Before using, run:  
 `grunt build`  
 
 2. To create an Adapt course from a specific branch:  
 `adapt create course "My Course" develop`  
-This is the same as example 1. except that the framework will be downloaded from its develop branch. This may be useful for development purposes. It is not recommended for use in production. 
+This is the same as example 1 except that the framework will be downloaded from its develop branch. This can be useful for development. It is not recommended for use in production. 
 
 3. To create an empty component:  
 `adapt create component "test-component"`  
@@ -43,10 +43,17 @@ This command is useful for developing new components. It will create a new direc
 
 ### adapt search  
 
-Searching for an Adapt plugin.
+#####Model:  
+`adapt search {plug-in}`   
+**plug-in**: The name of the plug-in that you want to search for. Any part of the name may be used; multiple results may be returned if the part is not unique. The search will return the plug-in's complete name and its source repository if the plug-in is located within the registry. Search is conducted within the registry only. 
 
-    adapt search {name or partial name of plugin to search for}
-
+#####Examples:  
+1. To view the name and repository of all registered plug-ins:  
+`adapt search`  
+2. To locate the repository of a known plug-in that is registered:   
+`adapt search adapt-contrib-pageLevelProgress` OR    
+`adapt search contrib-pageLevelProgress` OR  
+`adapt search pageLevel`  
 
 ### adapt install 
 
