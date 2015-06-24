@@ -16,9 +16,11 @@ Visit the [wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full
 + Responsive e-Learning Forum  
 
 ## What Does It Do?  
-1. The Adapt framework creates e-learning courses that are compatible with SCORM conformant learning management systems but can also stand on their own.
-2. Adapt produces e-learning courses that are HTML5, responsive across devices, accessible (WAI AA), and FREE.   
-3. The Adapt framework powers the Adapt authoring tool, a graphical user interface used for creating Adapt courses.  
+The Adapt framework creates e-learning courses that are compatible with SCORM conformant learning management systems but can also stand on their own.  
+
+## Features  
++ Adapt produces e-learning courses that are HTML5, responsive across devices, accessible (WAI AA), and FREE.   
++ The Adapt framework powers the Adapt authoring tool, a graphical user interface used for creating Adapt courses.  
 
 If you would like to learn more or get involved with this project please visit [community.adaptlearning.org](http://community.adaptlearning.org/).
 
