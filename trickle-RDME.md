@@ -64,7 +64,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
   
 >>**_finalText** (string):  Defines the last item button text when set on the article with **_onChildren** set to `true`. The default is `true`.  
 
->>**_component** (string):  Defines the Trickle plug-in which should handle the interaction. At present only `"trickle-button"` is available but it is possible to create new plug-ins. The default is `"trickle-button"`.  
+>>**_component** (string):  Defines the Trickle plug-in which should handle the interaction. At present only `"trickle-button"` is available, but it is possible to create new plug-ins. The default is `"trickle-button"`.  
   
 >**_stepLocking** (string):  Steplocking (section hiding) attributes group.  
   
