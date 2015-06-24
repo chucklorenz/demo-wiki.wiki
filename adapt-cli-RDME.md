@@ -74,7 +74,7 @@ This command is useful for developing new components. It will create a new direc
 `adapt install contrib-pageLevelProgress#1.1.0`  
 
 3. To install a plug-in that is not registered:  
-    1. Copy the uncompressed folder to the proper location for the type of plug-in. Components: src/components. Extensions: src/extensions. Menu: src/menu. Theme: src/theme. Note: The Adapt framework allows only one theme and one menu at a time. Uninstall the current before replacing with an alternative.  
+    1. Copy the uncompressed folder to the proper location for the type of plug-in. Components: *src/components*. Extensions: *src/extensions*. Menu: *src/menu*. Theme: *src/theme*. Note: The Adapt framework allows only one theme and one menu at a time. Uninstall the current before replacing it with an alternative.  
     2. Open *adapt.json* in an editor and add the full name of the new component to the list.  
     3. Run the following command from the course root:  
     `adapt install`  
