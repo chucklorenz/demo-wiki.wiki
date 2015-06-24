@@ -5,8 +5,7 @@ Adapt Command Line Interface
 
 The **Adapt CLI** is a command line interface required to run the [Adapt Framework](https://github.com/adaptlearning/adapt_framework) and the [Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring).
 
-Installation
-------------
+## Installation
 
 Before installing the Adapt CLI, you must install [NodeJS](http://nodejs.org) and [git](http://git-scm.com/downloads).
 
@@ -17,10 +16,9 @@ To install the Adapt CLI globally, run the following command:
 Some systems may require elevated permissions in order to install a script globally.
 
 
-Commands
------
+## Commands  
 
-##### create  
+### create  
 
 `adapt create {type} {path} [{branch}]`
 
@@ -41,7 +39,9 @@ This will download the Adapt framework and create an new course in the directory
     adapt search {name or partial name of plugin to search for}
 
 
-##### Installing a plugin into your current directory
+### install 
+
+Installing a plugin into your current directory
 
     adapt install {name of plugin}
 
@@ -63,7 +63,9 @@ Installed plugins are saved to `adapt.json`.
     adapt install
 
 
-##### Uninstalling a plugin from your current directory
+### uninstall  
+
+Uninstalling a plugin from your current directory
 
     adapt uninstall {name of plugin}
 
@@ -77,7 +79,9 @@ The plugin system is powered by [Bower](http://bower.io/). Each plugin should be
 
 See [Developing plugins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plugins package.
 
-##### Registering a plugin
+### register  
+
+Registering a plugin
 
 From within a plugin directory
 
