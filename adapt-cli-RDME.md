@@ -7,8 +7,7 @@ The **Adapt CLI** is a command line interface required to run the [Adapt Framewo
 
 ## Installation
 
-Before installing the Adapt CLI, you must install [NodeJS](http://nodejs.org) and [git](http://git-scm.com/downloads).
-
+Before installing the Adapt CLI, you must install [NodeJS](http://nodejs.org) and [git](http://git-scm.com/downloads).  
 To install the Adapt CLI globally, run the following command:  
 
 `npm install -g adapt-cli`
@@ -18,7 +17,7 @@ Some systems may require elevated permissions in order to install a script globa
 
 ## Commands  
 
-### create  
+### adapt create  
 
 #####Model:  
 `adapt create {type} {path} [{branch}]`
@@ -29,20 +28,27 @@ Some systems may require elevated permissions in order to install a script globa
 
 #####Examples:  
 
-1. To create an Adapt course in the framework:  
+1. To create an Adapt course (do not use in conjunction with the Adapt authoring tool):  
 `adapt create course "My Course"`  
-This will download the Adapt framework and create an new course in the directory "My Course", in your current directory. During the 
+This will create a new directory named "My Course" in your current working directory. It will download the Adapt framework from its master branch, including the default course, into the new directory. Before using, run:  
+`grunt build`  
 
-2. To create an empty component in the framework:  
+2. To create an Adapt course from a specific branch:  
+`adapt create course "My Course" develop`  
+This is the same as example 1. except that the framework will be downloaded from its develop branch. This may be useful for development purposes. It is not recommended for use in production. 
+
+3. To create an empty component:  
 `adapt create component "test-component"`  
-This will create an new component in the directory "My Course", in your current directory. During the 
+This command is useful for developing new components. It will create a new directory named "test-component" in the current working directory. It will populate the directory with files required for an Adapt component and insert "test-component" into the code where required. 
 
-##### Searching for an Adapt plugin.
+### adapt search  
+
+Searching for an Adapt plugin.
 
     adapt search {name or partial name of plugin to search for}
 
 
-### install 
+### adapt install 
 
 Installing a plugin into your current directory
 
@@ -66,7 +72,7 @@ Installed plugins are saved to `adapt.json`.
     adapt install
 
 
-### uninstall  
+### adapt uninstall  
 
 Uninstalling a plugin from your current directory
 
@@ -82,7 +88,7 @@ The plugin system is powered by [Bower](http://bower.io/). Each plugin should be
 
 See [Developing plugins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plugins package.
 
-### register  
+### adapt register  
 
 Registering a plugin
 
