@@ -40,6 +40,7 @@ This is the same as example 1 except that the framework will be downloaded from 
 3. To create an empty component:  
 `adapt create component "test-component"`  
 This command is useful for developing new components. It will create a new directory named "test-component" in the current working directory. It will populate the directory with files required for an Adapt component and insert "test-component" into the code where required. 
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt search  
 
@@ -55,6 +56,7 @@ This command is useful for developing new components. It will create a new direc
 `adapt search adapt-contrib-pageLevelProgress` OR    
 `adapt search contrib-pageLevelProgress` OR  
 `adapt search pageLevel`  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt install 
 
@@ -81,8 +83,8 @@ This command is useful for developing new components. It will create a new direc
 
 4. To update plug-ins to their most recent public release:  
 `adapt install`  
-Since no plug-in name is specified in this command, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled.
-
+Since no plug-in name is specified in this command, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt uninstall  
 
