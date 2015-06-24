@@ -20,19 +20,22 @@ Some systems may require elevated permissions in order to install a script globa
 
 ### create  
 
+#####Model:  
 `adapt create {type} {path} [{branch}]`
 
 **type**: What to create. Only the value "course" is currently supported.   
 **path**: The directory of the new course.  
 **branch**: Optional - The branch of the framework to be downloaded.  
 
-Creating an Adapt course
+#####Examples:  
 
-For example...
+1. To create an Adapt course in the framework:  
+`adapt create course "My Course"`  
+This will download the Adapt framework and create an new course in the directory "My Course", in your current directory. During the 
 
-    adapt create course "My Course"
-
-This will download the Adapt framework and create an new course in the directory "My Course", in your current directory.
+2. To create an empty component in the framework:  
+`adapt create component "test-component"`  
+This will create an new component in the directory "My Course", in your current directory. During the 
 
 ##### Searching for an Adapt plugin.
 
