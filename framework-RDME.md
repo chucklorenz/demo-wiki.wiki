@@ -4,11 +4,9 @@ Adapt Framework
 ===============
 Adapt is a free and easy to use framework and authoring tool that creates fully responsive, multi-device, HTML5 e-learning content.
 
-Full Documentation  
-===============  
+##Full Documentation  
 
-Visit the [wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full documentation, examples, operational details and other information.
-
+Visit the [wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full documentation, examples, operational details and other information.  
 
 ## Communication  
 + Twitter: @AdaptLearning  
