@@ -8,10 +8,13 @@ The **Adapt CLI** is a command line interface required to run the [Adapt Framewo
 Installation
 ------------
 
-To install the Adapt CLI, first be sure to install [NodeJS](http://nodejs.org) and [git](http://git-scm.com/downloads), then from the command line run:-
+Before installing the Adapt CLI, you must install [NodeJS](http://nodejs.org) and [git](http://git-scm.com/downloads).
 
+To install the Adapt CLI globally, run the following command:  
 
-        npm install -g adapt-cli
+`npm install -g adapt-cli`
+
+Some systems may require elevated permissions in order to install a script globally.
 
 
 Usage
