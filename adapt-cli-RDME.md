@@ -98,6 +98,7 @@ Since no plug-in name is specified in this command, all plug-ins listed in *adap
 `adapt uninstall adapt-contrib-pageLevelProgress` OR  
 `adapt uninstall contrib-pageLevelProgress` 
 Because the registry is not referenced during the uninstall process, this command will work whether or not the plug-in is registered.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt register  
 
@@ -114,8 +115,8 @@ The plug-in system is powered by [Bower](http://bower.io/). Each plug-in should 
 
     http://adapt-bower-repository.herokuapp.com/packages/
 
-See [Developing plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plug-in's package.
-
+See [Developing plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plug-in's package.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 Release History
 ===============
