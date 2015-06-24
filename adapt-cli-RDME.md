@@ -58,12 +58,11 @@ This command is useful for developing new components. It will create a new direc
 
 ### adapt install 
 
-Installing a plugin into your current directory
 #####Model:  
 `adapt install {plug-in}[#{version}]`  
 
 **plug-in**: The name of the plug-in to be installed. The name may be fully qualified with "adapt-" or the prefix may be omitted. Parts of names are not acceptable.  
-**version**: A specific version number of the plug-in.  
+**version**: A specific version number of the plug-in. This is optional.  
 
 #####Examples:  
 1. To install a registered plug-in:  
@@ -82,14 +81,21 @@ Installing a plugin into your current directory
 
 4. To update plug-ins to their most recent public release:  
 `adapt install`  
-Since no plug-in name is specified, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled.
+Since no plug-in name is specified in this command, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled.
 
 
 ### adapt uninstall  
 
-Uninstalling a plugin from your current directory
+#####Model:  
+`adapt uninstall {plug-in}`  
 
-    adapt uninstall {name of plugin}
+**plug-in**: The name of the plug-in to be installed. The name may be fully qualified with "adapt-" or the prefix may be omitted. Parts of names are not acceptable. 
+
+#####Examples: 
+1. To install a plug-in:  
+`adapt uninstall adapt-contrib-pageLevelProgress` OR  
+`adapt uninstall contrib-pageLevelProgress` 
+Because the registry is not referenced during the uninstall process, this command will work whether or not the plug-in is registered.
 
 
 The Plugin Registry
