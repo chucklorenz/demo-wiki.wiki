@@ -1,14 +1,21 @@
+Adapt is a free and easy to use framework and authoring tool that creates fully responsive, multi-device, HTML5 e-learning content.
+
 Adapt Framework
 ===============
-The Adapt Learning project is an open-source effort to create a Framework and Authoring tool for Responsive E-Learning.
+Adapt is a free and easy to use framework and authoring tool that creates fully responsive, multi-device, HTML5 e-learning content.
 
-This repository holds the Adapt Framework codebase.
+Full Documentation  
+===============  
 
-This code is currently a developers release.
+Visit the [wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full documentation, examples, operational details and other information.
 
- [![Build Status](https://secure.travis-ci.org/adaptlearning/adapt_framework.png)](http://travis-ci.org/adaptlearning/adapt_framework)
 
-## Learn more about the Open Source Project
+## Communication  
++ Twitter: @AdaptLearning  
++ GitHub Issues  
++ Community Site  
++ Technical Forum  
++ Responsive e-Learning Forum  
 
 If you would like to learn more or get involved with this project please visit [community.adaptlearning.org](http://community.adaptlearning.org/).
 
