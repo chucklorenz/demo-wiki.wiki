@@ -28,4 +28,8 @@ If you would like to see what the Adapt Framework is capable of you can [view so
 
 We are publishing some developer specific information on the [wiki of this repository](https://github.com/adaptlearning/adapt_framework/wiki).
 
-To get started with this release please see [Setting up your development environment](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment).
+To get started with this release please see [Setting up your development environment](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment).  
+
+## Troubleshooting, Bugs, and Feedback  
++ For help with troubleshooting, visit the [Technical Discussion Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4).
++ To report bugs or to give feedback, please use the [GitHub Issues](https://github.com/adaptlearning/adapt_framework/issues).
