@@ -4,7 +4,7 @@
 
 ####How to Create a *properties.schema*  
 
-Who likes to start with a blank canvas?! Identify which [core plug-in]() has configuration needs most similar to your plug-in, copy it, and modify it.
+Who likes to start with a blank canvas?! Identify which [core plug-in](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework) has configuration needs most similar to your plug-in, copy it, and modify it.
 
 ####Options for Input Types  
 
