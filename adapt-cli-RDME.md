@@ -45,6 +45,7 @@ This command is useful for developing new components. It will create a new direc
 
 #####Model:  
 `adapt search {plug-in}`   
+
 **plug-in**: The name of the plug-in that you want to search for. Any part of the name may be used; multiple results may be returned if the part is not unique. The search will return the plug-in's complete name and its source repository if the plug-in is located within the registry. Search is conducted within the registry only. 
 
 #####Examples:  
@@ -58,14 +59,31 @@ This command is useful for developing new components. It will create a new direc
 ### adapt install 
 
 Installing a plugin into your current directory
+#####Model:  
+`adapt install {plug-in}[#{version}]`  
 
-    adapt install {name of plugin}
+**plug-in**: The name of the plug-in to be installed. The name may be fully qualified with "adapt-" or the prefix may be omitted. Parts of names are not acceptable.  
+**version**: A specific version number of the plug-in.  
+
+#####Examples:  
+1. To install a registered plug-in:  
+`adapt install adapt-contrib-pageLevelProgress` OR  
+`adapt install contrib-pageLevelProgress`  
+
+2. To install a plug-in that is not registered:  
+    1. Copy the uncompressed folder to the proper location for the type of plug-in. Components: src/components. Extensions: src/extensions. Menu: src/menu. Theme: src/theme. Note: The Adapt framework allows only one theme and one menu at a time. Uninstall the current before replacing with an alternative.  
+    2. Open *adapt.json* in an editor and add the full name of the new component to the list.  
+    3. Run the following command from the course root:  
+    `adapt install`  
+
+3. To update plug-ins to their most recent public release:  
+`adapt install`  
 
 Additionally you can install a specific version of a plugin.
 
     adapt install {name of plugin}#{version}
 
-Anywhere that you are required to provide a name of a plugin it can be either fully qualified with 'adapt-' or optionally you can omit the prefix an just use the plugin name.
+
 
 Therefore these commands are equivalent:
 
