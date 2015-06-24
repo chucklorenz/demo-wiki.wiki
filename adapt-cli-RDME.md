@@ -3,7 +3,7 @@ Adapt Command Line Interface
 
 [![Build Status](https://travis-ci.org/adaptlearning/adapt-cli.png?branch=master)](https://travis-ci.org/adaptlearning/adapt-cli)  
 
-The **Adapt Command Line Interface (CLI)** is required to run the [Adapt Framework](https://github.com/adaptlearning/adapt_framework) and the [Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring).
+The **Adapt CLI** is a command line interface required to run the [Adapt Framework](https://github.com/adaptlearning/adapt_framework) and the [Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring).
 
 Installation
 ------------
