@@ -95,29 +95,25 @@ Since no plug-in name is specified in this command, all plug-ins listed in *adap
 1. To install a plug-in:  
 `adapt uninstall adapt-contrib-pageLevelProgress` OR  
 `adapt uninstall contrib-pageLevelProgress` 
-Because the registry is not referenced during the uninstall process, this command will work whether or not the plug-in is registered.
+Because the registry is not referenced during the uninstall process, this command will work whether or not the plug-in is registered.  
+
+### adapt register  
+
+#####Command:  
+`adapt register`  
+
+The preceding command must be run from within the root directory of the plug-in you want to register. "name" and "repository" will be read from *bower.json* in the current directory. Plug-in names will be accepted by the registry on a "first come, first served" basis.  
 
 
-The Plugin Registry
+The Plug-in Registry
 -------------------
 
-The plugin system is powered by [Bower](http://bower.io/). Each plugin should be a valid bower package and they should be registered with the Adapt registry.
+The plug-in system is powered by [Bower](http://bower.io/). Each plug-in should be a valid bower package and registered with the Adapt registry.
 
     http://adapt-bower-repository.herokuapp.com/packages/
 
 See [Developing plugins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plugins package.
 
-### adapt register  
-
-Registering a plugin
-
-From within a plugin directory
-
-    adapt register
-
-`name` and `repository` will be read from `bower.json` in the current directory.
-
-The package will be registered with the registry on a first come first serve basis.
 
 Release History
 ===============
