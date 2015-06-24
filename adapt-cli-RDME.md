@@ -21,9 +21,9 @@ Usage
 
     adapt create {type} {path} [{branch}]
 
-type - What to create. Only the value "course" is currently supported. 
-path - The directory of the new course.
-branch - Optional - The branch of the framework to be downlaoded.
+type - What to create. Only the value "course" is currently supported.   
+path - The directory of the new course.  
+branch - Optional - The branch of the framework to be downloaded.  
 
 For example...
 
