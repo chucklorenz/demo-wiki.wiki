@@ -17,16 +17,18 @@ To install the Adapt CLI globally, run the following command:
 Some systems may require elevated permissions in order to install a script globally.
 
 
-Usage
+Commands
 -----
 
-##### Creating an Adapt course
+##### create  
 
-    adapt create {type} {path} [{branch}]
+`adapt create {type} {path} [{branch}]`
 
-type - What to create. Only the value "course" is currently supported.   
-path - The directory of the new course.  
-branch - Optional - The branch of the framework to be downloaded.  
+**type**: What to create. Only the value "course" is currently supported.   
+**path**: The directory of the new course.  
+**branch**: Optional - The branch of the framework to be downloaded.  
+
+Creating an Adapt course
 
 For example...
 
