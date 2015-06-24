@@ -74,32 +74,15 @@ Installing a plugin into your current directory
 `adapt install adapt-contrib-pageLevelProgress#1.1.0` OR  
 `adapt install contrib-pageLevelProgress#1.1.0`  
 
-
-2. To install a plug-in that is not registered:  
+3. To install a plug-in that is not registered:  
     1. Copy the uncompressed folder to the proper location for the type of plug-in. Components: src/components. Extensions: src/extensions. Menu: src/menu. Theme: src/theme. Note: The Adapt framework allows only one theme and one menu at a time. Uninstall the current before replacing with an alternative.  
     2. Open *adapt.json* in an editor and add the full name of the new component to the list.  
     3. Run the following command from the course root:  
     `adapt install`  
 
-3. To update plug-ins to their most recent public release:  
+4. To update plug-ins to their most recent public release:  
 `adapt install`  
-
-Additionally you can install a specific version of a plugin.
-
-    adapt install {name of plugin}#{version}
-
-
-
-Therefore these commands are equivalent:
-
-    adapt install adapt-my-plugin
-    adapt install my-plugin
-
-Installed plugins are saved to `adapt.json`. 
-
-##### Installing plugins previously saved in adapt.json
-
-    adapt install
+Since no plug-in name is specified, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled.
 
 
 ### adapt uninstall  
