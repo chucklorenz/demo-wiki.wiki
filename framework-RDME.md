@@ -33,3 +33,5 @@ To get started with this release please see [Setting up your development environ
 ## Troubleshooting, Bugs, and Feedback  
 + For help with troubleshooting, visit the [Technical Discussion Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4).
 + To report bugs or to give feedback, please use the [GitHub Issues](https://github.com/adaptlearning/adapt_framework/issues).
+
+## License   
