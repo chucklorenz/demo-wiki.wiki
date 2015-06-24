@@ -30,7 +30,7 @@ Some systems may require elevated permissions in order to install a script globa
 
 1. To create an Adapt course *(do not use in conjunction with the Adapt authoring tool)*:  
 `adapt create course "My Course"`  
-This will create a new directory named "My Course" in your current working directory. It will download the Adapt framework from its master branch, including the default course, into the new directory. Before using, run:  
+This will create a new directory named "My Course" in your current working directory. It will download the Adapt framework from its master branch, including the default course, into the new directory. Before using the course, run:  
 `grunt build`  
 
 2. To create an Adapt course from a specific branch:  
