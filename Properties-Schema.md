@@ -8,11 +8,30 @@ Who likes to start with a blank canvas?! Identify which [core plug-in](https://g
 
 ####Options for Input Types  
 
+"inputType": "Text"  
+"inputType": {"type": "Boolean", "options": [true, false]}  
+"inputType": "Asset:image"  
+"inputType": "TextArea"  
+"inputType": "Number"  
+
+
+"enum": ["full-width", "half-width", "both"],
+      "default": "full-width",
+      "editorOnly": true
+
+`"type": "boolean"` 
+`"type": "number"` 
+`"type": "array"` 
+`"type": "string"`  
+`"type": "object"` 
+
+####Options for Data Validation    
+
 >Notes for composition:  
 >+ reference core plug-ins as models
 >+ must address use with extensions
 
-```prettyprint lang-json linenums
+```JSON
 {
   "type":"object",
   "$schema": "http://json-schema.org/draft-04/schema",
