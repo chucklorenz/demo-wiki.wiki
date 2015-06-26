@@ -33,7 +33,7 @@ In addition to the attributes specifically listed below, [*question components*]
 + [**core model attributes**](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes): These are inherited by every Adapt component. They have no default values. Like the attributes below, their values are assigned in *components.json*. 
 + [**core buttons**](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons): Default values are found in *course.json*, but may be overridden by **Text Input's** model in *components.json*.  
 
-**_component** (string): This value must be: `textInput`. (One word, with uppercase "I".)
+**_component** (string): This value must be: `textinput`. (One word, all lowercase.)
 
 **_classes** (string): CSS class name to be applied to [core plug-in]’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
