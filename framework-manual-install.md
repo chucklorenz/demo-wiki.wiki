@@ -30,11 +30,11 @@ Install the following before proceeding:
 > **Tips:**  
 > + To verify if a requirement is already installed, [check for its version.](Just-Enough-Command-Line-for-Installing#check-version)  
 > + Windows users should run these commands in Git Bash if Git was installed using default settings.
-> + Mac and Linux users may need to prefix the commands with `sudo` or give yourself elevated permissions on the /usr/local directory as documented [here](http://foohack.com/2010/08/intro-to-npm/#what_no_sudo).
+> + Mac and Linux users may need to prefix the commands with `sudo` or give yourself elevated permissions on the /usr/local directory as documented <a href="http://foohack.com/2010/08/intro-to-npm/#what_no_sudo" target="_blank">here</a>.
 
 ##<a name="2"></a>2. Download the Framework.
 
-Download the Adapt framework as a ZIP and extract the files. (If you are a Windows user, you may need to [unblock the ZIP archive](http://answers.microsoft.com/en-us/windows/forum/windows_7-security/windows-found-that-this-file-is-potentially/cab2b576-2074-4b26-bf54-571fe03f9ef8) before you extract it.)
+Download the Adapt framework as a ZIP and extract the files. (If you are a Windows user, you may need to <a href="http://answers.microsoft.com/en-us/windows/forum/windows_7-security/windows-found-that-this-file-is-potentially/cab2b576-2074-4b26-bf54-571fe03f9ef8" target="_blank">unblock the ZIP archive</a> before you extract it.)
 
 Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe) and navigate to the extracted folder (typically adapt_framework-master, but you can safely rename this). 
 
@@ -43,7 +43,7 @@ Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe)
 With the extracted folder as your current working directory, run the following command.     
 `npm install`  
 
-This will install all of the package dependencies of the framework. Be patient. If any error occurs, read the output. Determine if a dependency failed to install properly, if you forgot to install one of the prerequisites, or if you require elevated permissions. If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>. If this command completes successfully, run the following command.  
+This will install all of the package dependencies of the framework. Be patient. If any error occurs, read the output. Determine if a dependency failed to install properly, if you forgot to install one of the prerequisites, or if you require elevated permissions. If you need assistance troubleshooting, consult the Adapt community's [Technical Discussion Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4). If this command completes successfully, run the following command.  
 `adapt install`  
 
 This will download all of the Adapt plug-ins to the correct locations in the framework.
