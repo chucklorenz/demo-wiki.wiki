@@ -1,4 +1,22 @@
-### Overview
+### Introduction  
+The [Adapt-CLI](/adaptlearning/adapt_framework/wiki/Adapt Command Line Interface) provides a command for creating a course. The command downloads and installs the latest public release of the Adapt framework. It is the easiest way for a developer/author to begin work with Adapt.  to set up an development environemtn
+
+There may be times when using the command line interface is unsuitable, for example, when installing the develop branch or when installing a fork or test package. Such situations require manual installation, and the following instructions aim to help.  
+
+##Installation Overview
+1. **<a href="#1">Install prerequisites.</a>**  
+Installation of the Adapt framework depends on node, git, grunt, and the Adapt-CLI.
+
+2. **<a href="#2">Download the framework.</a>**  
+Download the code from its repository on GitHub.
+
+3. **<a href="#3">Install module dependencies.</a>**  
+Use `npm` and `adapt` to install required packages and plug-ins.
+
+4. **<a href="#4">Run the application.</a>**  
+Build the supplied sample course and start a server.
+
+____________
 To manually install the Adapt framework you will first need to [download](/adaptlearning/adapt_framework/archive/master.zip) it as a ZIP and extract the files to your course folder.
 
 If you are a Windows user you may additionally need to unblock the zip archive before you extract it.
