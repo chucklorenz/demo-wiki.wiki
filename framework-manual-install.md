@@ -1,4 +1,4 @@
-### Introduction  
+## Introduction  
 The [Adapt-CLI](/adaptlearning/adapt_framework/wiki/Adapt Command Line Interface) provides a command for creating a course. The command downloads and installs the latest public release of the Adapt framework. It is the easiest way for a developer/author to begin work with Adapt.  to set up an development environemtn
 
 There may be times when using the command line interface is unsuitable, for example, when installing the develop branch or when installing a fork or test package. Such situations require manual installation, and the following instructions aim to help.  
@@ -17,40 +17,44 @@ Use `npm` and `adapt` to install required packages and plug-ins.
 Build the supplied sample course and start a server.
 
 ____________
-To manually install the Adapt framework you will first need to [download](/adaptlearning/adapt_framework/archive/master.zip) it as a ZIP and extract the files to your course folder.
-
-If you are a Windows user you may additionally need to unblock the zip archive before you extract it.
 
 Then from the course folder you can run ```npm install``` to download and install the framework dependencies, and ```adapt install``` to install the Adapt Core plugins.
 
-### Requirements
+##<a name="1"></a>1. Install Prerequisites
 
-Before you start, make sure that you have followed the initial steps in the [Setting up your development environment](/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment#installation) guide.
+Install the following before proceeding:
+* <a href="http://git-scm.com/downloads" target="_blank">git</a>
+* <a href="http://nodejs.org/" target="_blank">Node.js</a>
+* <a href="http://gruntjs.com/" target="_blank">grunt-cli</a>
+* <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">adapt-cli</a>  
 
-You should then have [node.js](http://nodejs.org/), [git](http://git-scm.com/book/en/Getting-Started-Installing-Git), [Adapt Command Line Interface](/adaptlearning/adapt_framework/wiki/Adapt Command Line Interface) and [Grunt](http://gruntjs.com/getting-started) installed.
+> **Tips:**  
+> + To verify if a requirement is already installed, [check for its version.](Just-Enough-Command-Line-for-Installing#check-version)  
+> + Windows users should run these commands in GIT Bash if git was installed using default settings.
+> + Mac and Linux users may need to prepend commands with `sudo` if elevated permissions are required.
 
-### Installation
+##<a name="2"></a>2. Download the Framework.
 
-[Download](/adaptlearning/adapt_framework/archive/master.zip) the framework as a ZIP and extract the files to your course folder. If you are a Windows user you may additionally need to unblock the zip archive before you extract it.
+Download the Adapt framework as a ZIP and extract the files to your course folder. If you are a Windows user, you may need to [unblock the ZIP archive](http://answers.microsoft.com/en-us/windows/forum/windows_7-security/windows-found-that-this-file-is-potentially/cab2b576-2074-4b26-bf54-571fe03f9ef8) before you extract it.
 
-Open the course folder in a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe) and navigate to your course folder where you extracted the framework files.
+Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe) and navigate to the extracted folder (typically adapt_framework-master, but you can safely rename this). 
 
-Run 
-```bash
-npm install
-```
-This will install all of the dependencies of the framework and get Adapt up and running.
+##<a name="3"></a>3. Install Module Dependencies.  
 
-Next run 
-```bash
-adapt install
-```
-This will download all of the adapt plugins to the correct locations in this course folder.
+With the extracted folder as your current working directory, run the following command.     
+`npm install`  
 
-Finally you can run  
+This will install all of the dependencies of the framework. Be patient. If any error occurs, read the output. Determine if a dependency failed to install properly, if you forgot to install one of the prerequisites, or if you require elevated permissions. If you need assistance troubleshooting, consult the Adapt community's <a href="" target="_blank">Technical Discussion Forum</a>. If this command completes successfully, run the following command. 
+`adapt install`  
 
-```bash
-grunt build
-grunt server
-```
-This will build the default course and compile the source files ready for viewing.
+This will download all of the Adapt plug-ins to the correct locations in the framework.
+
+##<a name="4"></a>4. Run the Application 
+
+Build the included sample course by running the following command:  
+`grunt build`  
+
+Start a server by running the following command: 
+`grunt server`  
+
+Open a browser with "localhost: 9001" to view the course. 
