@@ -1,14 +1,14 @@
 ## Introduction  
-The [Adapt-CLI](/adaptlearning/adapt_framework/wiki/Adapt Command Line Interface) provides a command for creating a course. The command downloads and installs the latest public release of the Adapt framework. It is the easiest way for a developer/author to begin work with Adapt.  to set up an development environemtn
+The [Adapt-CLI](/adaptlearning/adapt_framework/wiki/Adapt Command Line Interface) provides a command for creating a course. The command downloads and installs the latest public release of the Adapt framework. It is the easiest way for a developer/author to [set up a development environment](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment#installation).
 
 There may be times when using the command line interface is unsuitable, for example, when installing the develop branch or when installing a fork or test package. Such situations require manual installation, and the following instructions aim to help.  
 
 ##Installation Overview
 1. **<a href="#1">Install prerequisites.</a>**  
-Installation of the Adapt framework depends on node, git, grunt, and the Adapt-CLI.
+Installation of the Adapt framework depends on Node, Git, Grunt, and the Adapt-CLI.
 
 2. **<a href="#2">Download the framework.</a>**  
-Download the code from its repository on GitHub.
+Download the source code from its repository on GitHub.
 
 3. **<a href="#3">Install module dependencies.</a>**  
 Use `npm` and `adapt` to install required packages and plug-ins.
@@ -22,15 +22,15 @@ ____________
 ##<a name="1"></a>1. Install Prerequisites
 
 Install the following before proceeding:
-* <a href="http://git-scm.com/downloads" target="_blank">git</a>
+* <a href="http://git-scm.com/downloads" target="_blank">Git</a>
 * <a href="http://nodejs.org/" target="_blank">Node.js</a>
 * <a href="http://gruntjs.com/" target="_blank">grunt-cli</a>
 * <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">adapt-cli</a>  
 
 > **Tips:**  
 > + To verify if a requirement is already installed, [check for its version.](Just-Enough-Command-Line-for-Installing#check-version)  
-> + Windows users should run these commands in GIT Bash if git was installed using default settings.
-> + Mac and Linux users may need to prepend commands with `sudo` if elevated permissions are required.
+> + Windows users should run these commands in Git Bash if Git was installed using default settings.
+> + Mac and Linux users may need to prefix the commands with `sudo` or give yourself elevated permissions on the /usr/local directory as documented [here](http://foohack.com/2010/08/intro-to-npm/#what_no_sudo).
 
 ##<a name="2"></a>2. Download the Framework.
 
@@ -56,4 +56,6 @@ Build the included sample course by running the following command:
 Start a server by running the following command:   
 `grunt server`  
 
-Open a browser to "localhost: 9001" to view the course. 
+To view the course, open a browser to the following URL:
+[http://localhost:9001/](http://localhost:9001/)   
+To terminate the server, press ctrl+c .  
