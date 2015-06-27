@@ -18,7 +18,6 @@ Build the supplied sample course and start a server.
 
 ____________
 
-Then from the course folder you can run ```npm install``` to download and install the framework dependencies, and ```adapt install``` to install the Adapt Core plugins.
 
 ##<a name="1"></a>1. Install Prerequisites
 
@@ -35,7 +34,7 @@ Install the following before proceeding:
 
 ##<a name="2"></a>2. Download the Framework.
 
-Download the Adapt framework as a ZIP and extract the files. If you are a Windows user, you may need to [unblock the ZIP archive](http://answers.microsoft.com/en-us/windows/forum/windows_7-security/windows-found-that-this-file-is-potentially/cab2b576-2074-4b26-bf54-571fe03f9ef8) before you extract it.
+Download the Adapt framework as a ZIP and extract the files. (If you are a Windows user, you may need to [unblock the ZIP archive](http://answers.microsoft.com/en-us/windows/forum/windows_7-security/windows-found-that-this-file-is-potentially/cab2b576-2074-4b26-bf54-571fe03f9ef8) before you extract it.)
 
 Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe) and navigate to the extracted folder (typically adapt_framework-master, but you can safely rename this). 
 
@@ -44,7 +43,7 @@ Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe)
 With the extracted folder as your current working directory, run the following command.     
 `npm install`  
 
-This will install all of the dependencies of the framework. Be patient. If any error occurs, read the output. Determine if a dependency failed to install properly, if you forgot to install one of the prerequisites, or if you require elevated permissions. If you need assistance troubleshooting, consult the Adapt community's <a href="" target="_blank">Technical Discussion Forum</a>. If this command completes successfully, run the following command. 
+This will install all of the package dependencies of the framework. Be patient. If any error occurs, read the output. Determine if a dependency failed to install properly, if you forgot to install one of the prerequisites, or if you require elevated permissions. If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>. If this command completes successfully, run the following command.  
 `adapt install`  
 
 This will download all of the Adapt plug-ins to the correct locations in the framework.
@@ -54,7 +53,7 @@ This will download all of the Adapt plug-ins to the correct locations in the fra
 Build the included sample course by running the following command:  
 `grunt build`  
 
-Start a server by running the following command: 
+Start a server by running the following command:   
 `grunt server`  
 
-Open a browser with "localhost: 9001" to view the course. 
+Open a browser to "localhost: 9001" to view the course. 
