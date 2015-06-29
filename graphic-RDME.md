@@ -40,11 +40,9 @@ The attributes listed below are used in *components.json* to configure **Graphic
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_graphic** (object): The image that constitutes the component. It contains values for **alt**, **title**, **large**, and **small**.
+**_graphic** (object): The image that constitutes the component. It contains values for **alt**, **large**, and **small**.
 
->**alt** (string): This text becomes the image’s `alt` attribute.  
-
->**title** (string): This text becomes the image’s `title` attribute. 
+>**alt** (string): This text becomes the image’s `alt` attribute. 
 
 >**large** (string): File name (including path) of the image used with large device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).  
 
