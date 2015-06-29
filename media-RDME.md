@@ -43,9 +43,9 @@ The attributes listed below are used in *components.json* to configure **Media**
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_media** (object): It contains values for **mp4**, **ogy**, **poster**, **_useClosedCaptions**, **cc**, **transcriptLink**, and **transcriptText**. Both **mp4** and **ogy** are optional but at least one is required. (See below for alternate properties for YouTube video.)  
-
 **_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).
+
+**_media** (object): It contains values for **mp4**, **ogy**, **poster**, **_useClosedCaptions**, **cc**, **transcriptLink**, and **transcriptText**. Both **mp4** and **ogy** are optional but at least one is required. (See below for alternate properties for YouTube video.)  
 
 >**mp4** (string): File name (including path) of the media file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.mp4*).
 
