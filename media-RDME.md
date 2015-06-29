@@ -47,7 +47,7 @@ guide the learner’s interaction with the component.
 
 **_useClosedCaption** (boolean): If set to `true`, video will allow for Closed Captions and the **cc** object will be required. The default is `false`.  
 
-**_media** (object): It contains values for **mp4**, **ogy**, **poster**, **_useClosedCaptions**, **cc**, **transcriptLink**, and **transcriptText**. Both **mp4** and **ogy** are optional but at least one is required. (See below for alternate properties for YouTube video.)  
+**_media** (object): It contains values for **mp4**, **ogy**, **poster**, and **cc**. Both **mp4** and **ogy** are optional, but at least one is required. (See below for alternate properties for YouTube video.)  
 
 >**mp4** (string): File name (including path) of the media file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.mp4*).
 
