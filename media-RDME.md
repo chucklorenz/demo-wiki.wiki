@@ -43,7 +43,9 @@ The attributes listed below are used in *components.json* to configure **Media**
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_media** (object): It contains values for **mp4**, **ogy**, **poster**, **_useClosedCaptions**, **cc**, **transcriptLink**, and **transcriptText**. Both **mp4** and **ogy** are optional but at least one is required. (See below for alternate properties for YouTube video.)
+**_media** (object): It contains values for **mp4**, **ogy**, **poster**, **_useClosedCaptions**, **cc**, **transcriptLink**, and **transcriptText**. Both **mp4** and **ogy** are optional but at least one is required. (See below for alternate properties for YouTube video.)  
+
+**_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).
 
 >**mp4** (string): File name (including path) of the media file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.mp4*).
 
@@ -62,8 +64,6 @@ guide the learner’s interaction with the component.
 >**transcriptLink** (string): File name (including path) of the optional transcript. Path should be relative to the *src* folder (e.g., *course/en/pdf/video-1.pdf*).
 
 >**transcriptText** (string): Optional text that replaces the clickable `transcriptLink` URI.
-
-**_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).
 
 **_playerOptions** (object): This optional object can be used to customize the player. Visit the [MediaElement website](http://mediaelementjs.com/#options) for a list of what options are available. Options are configured in component.json. See [*example.json*](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) for a suggested configuration that has been confirmed as working on the full range of Adapt's supported devices. Currently, the Adapt authoring tool does not accommodate configuring these options; courses that require **_playerOptions** must be built directly in the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki).  
 >**Note:**  
