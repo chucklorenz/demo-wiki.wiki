@@ -51,7 +51,7 @@ guide the learner’s interaction with the component.
 **_allowsPunctuation** (boolean): This setting determines whether the learner's input may include punctuation characters listed below. The default is `true`.  
 `) ( ~ _ - = } { : ; * & ^ % £ $ ! # - / , . ` `
 
-**_answers**  (object array):  An optional two-dimensional array of answers that, if provided, eliminates a required ordering. Used with questions of this model: "List the names of seven continents" where order among the seven responses is irrelevant. May be used in combination with **_items** in order to provide **prefixes**, **suffixes**, and **placeholders**, but not **_answers**.   Example:  
+**_answers**  (object array):  An optional two-dimensional array of answers that, if provided, eliminates a required ordering. Used with questions of this model: "List the names of seven continents" where order among the seven responses is irrelevant. May be used in combination with **_items** in order to provide **prefixes**, **suffixes**, and **placeholders**, but **_answers** should not be provided a second time.   Example:  
 ````
     “_answers”: [
        [“Asia”],
