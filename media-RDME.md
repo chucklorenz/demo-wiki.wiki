@@ -61,9 +61,21 @@ guide the learner’s interaction with the component.
 
 >>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)). Path should be relative to the *src* folder (e.g., *course/en/pdf/video-1.pdf*).
 
->**transcriptLink** (string): File name (including path) of the optional transcript. Path should be relative to the *src* folder (e.g., *course/en/pdf/video-1.pdf*).
+**_transcript** (string):  The transcript attributes group contains values for **_inlineTranscript**, **_externalTranscript**, **inlineTranscriptButton**, **inlineTranscriptCloseButton**, **inlineTranscriptBody**, **transcriptLinkButton**, and **transcriptLink**
 
->**transcriptText** (string): Optional text that replaces the clickable `transcriptLink` URI.
+>**_inlineTranscript** (boolean): Determines whether the inline transcript button (and inline transcript) will be displayed. 
+
+>**_externalTranscript** (boolean:  
+
+>**inlineTranscriptButton** (string): This text appears on the button that toggles visibility of the inline transcript. It is displayed when the inline transcript is hidden. If no text is provided, the **transcriptLink** will be displayed on the button.
+
+>**inlineTranscriptCloseButton** (string): This text appears on the button that toggles visibility of the inline transcript. It is displayed when the inline transcript is visible. 
+
+>**inlineTranscriptBody** (string): This optional text appears below the video. If provided, its visibility is toggled by clicking the transcript button.
+
+>**transcriptLinkButton** (string): This text appears on the button that links to the optional external transcript.
+
+>**transcriptLink** (string): File name (including path) of the optional external transcript. Path should be relative to the *src* folder (e.g., *course/en/pdf/video01_transcript.pdf*).  
 
 **_playerOptions** (object): This optional object can be used to customize the player. Visit the [MediaElement website](http://mediaelementjs.com/#options) for a list of what options are available. Options are configured in component.json. See [*example.json*](https://github.com/adaptlearning/adapt-contrib-media/blob/master/example.json) for a suggested configuration that has been confirmed as working on the full range of Adapt's supported devices. Currently, the Adapt authoring tool does not accommodate configuring these options; courses that require **_playerOptions** must be built directly in the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki).  
 >**Note:**  
