@@ -25,7 +25,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings Overview
 
-The attributes listed below are used in *components.json* to configure **Text Input**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-textInput/blob/master/example.json). Visit the [**TextInput** wiki](textInput/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
+The attributes listed below are used in *components.json* to configure **Text Input**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-textInput/blob/master/example.json). Visit the [**Text Input** wiki](textInput/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
 ### Attributes
 
@@ -51,7 +51,18 @@ guide the learner’s interaction with the component.
 **_allowsPunctuation** (boolean): This setting determines whether the learner's input may include punctuation characters listed below. The default is `true`.  
 `) ( ~ _ - = } { : ; * & ^ % £ $ ! # - / , . ` `
 
-**_answers**  (object array):  
+**_answers**  (object array):  An optional two-dimensional array of answers that, if provided, eliminates a required ordering. Used with questions of this model: "List the names of seven continents" where order among the seven responses is irrelevant. May be used in combination with **_items** in order to provide **prefixes**, **suffixes**, and **placeholders**, but not **_answers**.   Example:  
+````
+    “_answers”: [
+       [“Asia”],
+       [“Africa”],
+       [“North America”,"N America", "N. America"],  
+       [“South America”,"S America", "S. America"],
+       [Europe],
+       [Antartica],
+       [Australia]
+    ]
+````
 
 **_items** (object array): Each item represents one one text input box for this question and contains values for **_answers**, **prefix**, **suffix**, and **placeholder**.  
 
