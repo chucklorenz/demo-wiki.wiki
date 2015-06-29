@@ -49,7 +49,7 @@ guide the learner’s interaction with the component.
 
 >**body** (string): This content will be displayed when the learner opens this accordion element. It may contain HTML.  
 
->**_graphic** (object): An optional image inside of the item body which is displayed when the reader opens this accordion element. It contains values for **src** and **alt**.
+>**_graphic** (object): An optional image which is displayed below the item body when the reader opens this accordion element. It contains values for **src** and **alt**.
 
 >>**src** (string): File name (including path) of the image. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).
 
