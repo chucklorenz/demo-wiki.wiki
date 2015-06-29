@@ -64,7 +64,7 @@ guide the learner’s interaction with the component.
     ]
 ````
 
-**_items** (object array): Each item represents one one text input box for this question and contains values for **_answers**, **prefix**, **suffix**, and **placeholder**.  
+**_items** (object array): Each item represents one text input box for this question and contains values for **_answers**, **prefix**, **suffix**, and **placeholder**.  
 
 >**_answers** (string array): Text value/s that must be matched by the learner's input. Multiple answers can be created to accommodate, for example, variations in spelling.  Example:  
 ````
