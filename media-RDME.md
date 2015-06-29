@@ -65,7 +65,7 @@ guide the learner’s interaction with the component.
 
 >**_inlineTranscript** (boolean): Determines whether the inline transcript button (and inline transcript) will be displayed. 
 
->**_externalTranscript** (boolean:  
+>**_externalTranscript** (boolean): Determines whether the button that is linked to the optional external transcript will be displayed.   
 
 >**inlineTranscriptButton** (string): This text appears on the button that toggles visibility of the inline transcript. It is displayed when the inline transcript is hidden. If no text is provided, the **transcriptLink** will be displayed on the button.
 
@@ -73,7 +73,7 @@ guide the learner’s interaction with the component.
 
 >**inlineTranscriptBody** (string): This optional text appears below the video. If provided, its visibility is toggled by clicking the transcript button.
 
->**transcriptLinkButton** (string): This text appears on the button that links to the optional external transcript.
+>**transcriptLinkButton** (string): This text appears on the button that links to the optional external transcript. If no text is provided, the **transcriptLink** will be displayed on the button.
 
 >**transcriptLink** (string): File name (including path) of the optional external transcript. Path should be relative to the *src* folder (e.g., *course/en/pdf/video01_transcript.pdf*).  
 
