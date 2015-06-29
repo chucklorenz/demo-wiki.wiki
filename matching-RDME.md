@@ -43,9 +43,11 @@ In addition to the attributes specifically listed below, [*question components*]
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+**_attempts** (number): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
 
 **_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
+
+**_questionWeight** (number): 
 
 **placeholder** (string): This text is displayed as input before a learner interacts with the element.  
 
@@ -83,11 +85,12 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 >>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
 
->**disabledAriaLabel** (string): This text labels a disabled (“greyed-out”) element that has no visible text label. The text is read aloud by screen readers.  
-
 >**remainingAttemptsText** (string): This text is concatenated to the number of times a learner may submit an answer.  
 
 >**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.  
+
+>**disabledAriaLabel** (string): This text labels a disabled (“greyed-out”) element that has no visible text label. The text is read aloud by screen readers.  
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations  
