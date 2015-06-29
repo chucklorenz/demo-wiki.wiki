@@ -43,7 +43,9 @@ The attributes listed below are used in *components.json* to configure **Media**
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).
+**_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).  
+
+**_useClosedCaption** (boolean): If set to `true`, video will allow for Closed Captions and the **cc** object will be required. The default is `false`.  
 
 **_media** (object): It contains values for **mp4**, **ogy**, **poster**, **_useClosedCaptions**, **cc**, **transcriptLink**, and **transcriptText**. Both **mp4** and **ogy** are optional but at least one is required. (See below for alternate properties for YouTube video.)  
 
@@ -52,8 +54,6 @@ guide the learner’s interaction with the component.
 >**ogv** (string): File name (including path) of the media file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.ogy*).
 
 >**poster** (string): File name (including path) of the optional image to be shown while the video is downloading, or until the user hits the play button. If this is not included, the first frame of the video will be used instead. Path should be relative to the *src* folder (e.g., *course/en/images/video-1.jpg*).
-
->**_useClosedCaption** (boolean): If set to `true`, video will allow for Closed Captions and the **cc** object will be required. The default is `false`.
 
 >**cc** (array):  Closed captions in multiple languages may be provided. Each object in this list contains values for **srclang** and **src**.
 
