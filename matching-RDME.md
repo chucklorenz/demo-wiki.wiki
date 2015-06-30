@@ -47,11 +47,11 @@ guide the learner’s interaction with the component.
 
 **_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
 
-**_questionWeight** (number): 
+**_questionWeight** (number): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
 
 **placeholder** (string): This text is displayed as input before a learner interacts with the element.  
 
-**_items** (array): Multiple items may be created. Each _item_ represents one question and its possible answers. It contains values for **text** and multiple **_options**.  
+**_items** (array): Multiple items may be created. Each *item* represents one question and its possible answers. It contains values for **text** and multiple **_options**.  
 
 >**text** (string): Text that functions as the question.  
 
