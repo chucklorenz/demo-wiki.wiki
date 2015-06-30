@@ -45,6 +45,8 @@ guide the learner’s interaction with the component.
 
 **_attempts** (integer): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.  
 
+**_questionWeight** (number): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
+
 **labelStart** (string): Text/characters that appear at the start of the slider scale.    
 
 **labelEnd** (string): Text/characters that appear at the end of the slider scale.   
