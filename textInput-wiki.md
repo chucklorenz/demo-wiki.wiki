@@ -55,8 +55,11 @@ Further settings for this component are:
 
 **Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
 
- 
-<div float align=right><a href="#top">Back to Top</a></div>
+<div float align=right><a href="#top">Back to Top</a></div>  
+
+## Usage  
+
+[Explanation is required of how to use generic answers and their interaction with specific answers.]
 
 
 ##Limitations
