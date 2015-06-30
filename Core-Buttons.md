@@ -29,8 +29,7 @@ The `_buttons` object stores the label values for the template `buttons.hbs`. Bu
         "ariaLabel": ""
     },
     "remainingAttemptsText": "attempts remaining",
-    "remainingAttemptText": "final attempt",
-    "disabledAriaLabel": "This button is disabled at the moment"
+    "remainingAttemptText": "final attempt"
 }
 ````  
 <div float align=right><a href="#top">Back to Top</a></div>
@@ -75,7 +74,8 @@ behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`
 
 >**remainingAttemptsText** (string): This text is concatenated to the number of times a learner may submit an answer.  
 
->**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.    
+>**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.     
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### Button Labels  
