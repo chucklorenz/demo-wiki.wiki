@@ -74,11 +74,26 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 >>**notFinal** (string): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
 
->**_partlyCorrect** (object): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **final** and **notFinal**.    
+>**_partlyCorrect** (object): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **final** and **notFinal**.  
 
 >>**final** (string): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
 
 >>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
+
+>**_showFeedback** (object): A button object that displays the current feedback text. Contains values for
+**buttonText** and **ariaLabel**.  
+
+>>**buttonText** (string): Text that is used to label the button.  
+
+>>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
+
+>**remainingAttemptsText** (string): This text is concatenated to the number of times a learner may submit an answer.  
+
+>**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.  
+
+>**disabledAriaLabel** (string): This text labels a disabled (“greyed-out”) element that has no visible text label. The text is read aloud by screen readers.  
+
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
  
