@@ -73,8 +73,6 @@ behavior of _showCorrectAnswer. Contains values for `buttonText` and `ariaLabel`
 
 >>**ariaLabel** (string): This text labels an element that has no visible text label. The text is read aloud by screen readers.  
 
->**disabledAriaLabel** (string): This text labels a disabled (“greyed-out”) element that has no visible text label. The text is read aloud by screen readers.  
-
 >**remainingAttemptsText** (string): This text is concatenated to the number of times a learner may submit an answer.  
 
 >**remainingAttemptText** (string): This text is displayed when the learner is permitted to submit an answer once.    
