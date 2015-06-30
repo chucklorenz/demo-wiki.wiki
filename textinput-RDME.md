@@ -48,6 +48,8 @@ guide the learner’s interaction with the component.
 
 **_allowsAnyCase** (boolean): This setting determines whether or not the learner's input must match the uppercase and lowercase letters of the supplied answer/s. Set to `false` if case-sensitivity is required for a correct answer. The default is `true`.  
 
+**_questionWeight** (number): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.  
+
 **_allowsPunctuation** (boolean): This setting determines whether the learner's input may include punctuation characters listed below. The default is `true`.  
 `) ( ~ _ - = } { : ; * & ^ % £ $ ! # - / , . ` `
 
