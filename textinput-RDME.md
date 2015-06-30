@@ -98,6 +98,8 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 >>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
 
+<div float align=right><a href="#top">Back to Top</a></div>
+
 **Note to developers:**    
 **Text Input** varies slightly from other Adapt *question components* in that the answer object does not have a **_isCorrect**. Only one answer object is supplied and its values determine which responses are correct.
 
