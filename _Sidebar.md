@@ -34,7 +34,6 @@ Adapt CLI [RDME](adapt-cli-RDME)
 
 --------------  
 
-\
 ###Resources
 * [Adapt Community Home](https://community.adaptlearning.org/)
 * [FAQ](FAQ)
