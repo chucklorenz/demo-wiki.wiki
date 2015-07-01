@@ -43,9 +43,9 @@ The attributes listed below are used in *components.json* to configure **Media**
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_setCompletionOn** (string): This determines when SCORM will register the completion of this component. Acceptable values are `inview`, `play`, or `ended`. This property is required only on courses that have enabled [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor).  
+**_setCompletionOn** (string): This determines when Adapt will register this component as having been completed by the user. Acceptable values are `inview` (when the component is scrolled into view), `play` (when playback is initiated), or `ended` (when the video has reached the end of playback). 
 
-**_useClosedCaption** (boolean): If set to `true`, video will allow for Closed Captions and the **cc** object will be required. The default is `false`.  
+**_useClosedCaptions** (boolean): If set to `true`, video will allow for Closed Captions and the **cc** object will be required. The default is `false`.  
 
 **_media** (object): It contains values for **mp4**, **ogv**, **poster**, and **cc**. Both **mp4** and **ogv** are optional, but at least one is required. (See below for alternate properties for YouTube video.)  
 
@@ -61,7 +61,7 @@ guide the learner’s interaction with the component.
 
 >>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)). Path should be relative to the *src* folder (e.g., *course/en/video/big_buck_bunny_sub.vtt*).
 
-**_transcript** (string):  The transcript attributes group contains values for **_inlineTranscript**, **_externalTranscript**, **inlineTranscriptButton**, **inlineTranscriptCloseButton**, **inlineTranscriptBody**, **transcriptLinkButton**, and **transcriptLink**.
+**_transcript** (object):  The transcript attributes group contains values for **_inlineTranscript**, **_externalTranscript**, **inlineTranscriptButton**, **inlineTranscriptCloseButton**, **inlineTranscriptBody**, **transcriptLinkButton**, and **transcriptLink**.
 
 >**_inlineTranscript** (boolean): Determines whether the inline transcript button (and inline transcript) will be displayed. 
 
