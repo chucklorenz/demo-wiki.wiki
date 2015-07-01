@@ -45,14 +45,13 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
  
 >**_onChildren** (boolean):  Determines whether the Trickle settings should be applied to the subject element alone or if it should apply to its children. When set to `true` on an article, the article's Trickle settings do not apply to the article; rather, the settings act as the default Trickle settings for all the blocks contained by the article. When set to `false`, the settings act on the article itself. The default is `true`.   
   
->**_button** (object): The button that releases the lock on hidden elements is commonly called the Trickle button. This button attributes group stores properties for the Trickle button. It contains values for **_isEnabled**, **_styleBeforeCompletion**, **_styleAfterClick**, **_isFullWidth**, **_autoHide**, **_className**, **_text**, **_finalText**, and **_component**.  
+>**_button** (object): The button that releases the lock on hidden elements is commonly called the Trickle button. This button attributes group stores properties for the Trickle button. It contains values for **_isEnabled**, **_styleBeforeCompletion**, **_styleAfterClick**, **_isFullWidth**, **_autoHide**, **_className**, **text**, **finalText**, and **_component**.  
   
 >>**_isEnabled** (boolean):  If set to `false`, no button is displayed, so step locking is triggered by component completion only. The page will scroll to the specified destination if **_autoScroll** is set to `true`. The default is `true`.  
   
 >>**_styleBeforeCompletion** (string):  Determines whether the Trickle button is visible even while subsequent sections of the page remain inaccessible. Acceptable values are `"hidden"` and `"visible"`. The default is `"hidden"`.  
 
->>**_styleAfterClick** (string): Determines the visible properties of the Trickle button after it has been clicked. Acceptable values are `"hidden"`, `"disabled"`, and `"scroll"`. `"hidden"` hides the button. `"disabled"` applies the 
-`"hidden"` The default is `"hidden"`.  
+>>**_styleAfterClick** (string): Determines the properties of the Trickle button after it has been clicked. Acceptable values are `"hidden"`, `"disabled"`, and `"scroll"`. `"hidden"` hides the button. `"disabled"` applies the "disabled" CSS class. And `"scroll"` maintains its visibility. The default is `"hidden"`.  
   
 >>**_isFullWidth** (boolean):  Will position the button fixed to the bottom of the window. This option will force to `true`  **_isEnabled** in the **_stepLocking** attribute group (**_stepLocking._isEnabled: true**). When **_autoHide** is set to `true`, the button will fade-out when the learner scrolls up, away from the button. The default is `true`.  
   
@@ -62,11 +61,11 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
   
 >>**text** (string):  Defines the default button text. The default is `"Continue"`.  
   
->>**finalText** (string):  Defines the last item button text when set on the article with **_onChildren** set to `true`. The default is `true`.  
+>>**finalText** (string):  Defines the last item button text when set on the article with **_onChildren** set to `true`. The default is `"Finish"`.  
 
 >>**_component** (string):  Defines the Trickle plug-in which should handle the interaction. At present only `"trickle-button"` is available, but it is possible to create new plug-ins. The default is `"trickle-button"`.  
   
->**_stepLocking** (string):  Step locking (section hiding) attributes group contains values for **_isEnabled**, **_isCompletionRequired**, and **_isLockedOnRevisit**.  
+>**_stepLocking** (object):  Step locking (section hiding) attributes group contains values for **_isEnabled**, **_isCompletionRequired**, and **_isLockedOnRevisit**.  
   
 >>**_isEnabled** (boolean):  Will allow Trickle to truncate the page at the step until the user is allowed to move forward. The default is `true`.  
   
