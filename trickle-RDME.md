@@ -60,9 +60,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
   
 >>**_className** (string):  Will add a class to the button container. Available option: `"trickle-round-arrow"`. `"trickle-round-arrow"` displays a round button with an arrow and no text instead of the classic square button with text. The default is `""`.  
   
->>**_text** (string):  Defines the default button text. The default is `"Continue"`.  
+>>**text** (string):  Defines the default button text. The default is `"Continue"`.  
   
->>**_finalText** (string):  Defines the last item button text when set on the article with **_onChildren** set to `true`. The default is `true`.  
+>>**finalText** (string):  Defines the last item button text when set on the article with **_onChildren** set to `true`. The default is `true`.  
 
 >>**_component** (string):  Defines the Trickle plug-in which should handle the interaction. At present only `"trickle-button"` is available, but it is possible to create new plug-ins. The default is `"trickle-button"`.  
   
