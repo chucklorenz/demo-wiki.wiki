@@ -3,6 +3,7 @@
 **Page Level Progress** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). The learner's progress through a page (menu topic) is indicated by a progress bar displayed in the navigation bar. Progress is calculated as the percentage of child components that have been completed. Clicking on the progress bar opens the drawer to reveal completion status of individual components. Page progress may also be displayed on menu items representing the page.
 
 [Visit the **Page Level Progress** wiki](pageLevelProgress-wiki) for more information about its functionality and for explanations of key properties.  
+
 <img src="" alt="Progress bar clicked and drawer opening, showing completion status of components">  
 
 ##Installation
