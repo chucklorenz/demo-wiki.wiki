@@ -87,6 +87,10 @@ Text values for button labels can be set in two places:
 * **components.json:** When button values are provided in _components.json_, they will override what is provided in _course.json_.  
 
 For ease of maintenance, it is recommended that default values be set in *course.json* and that values be set in *components.json* only for those components that require different labels. Components that will use the default values in *course.json* do not need to provide button properties in *components.json*.    
+
+#### Remaining Attempts  
+
+Text indicating the remaining attempts is displayed by setting `_shouldDisplayAttempts` to `true`. `_shouldDisplayAttempts` is an attribute that is configured for each question component in *components.json*.
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### Button Templates and Styling
