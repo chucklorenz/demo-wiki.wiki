@@ -43,7 +43,9 @@ In addition to the attributes specifically listed below, [*question components*]
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_attempts** (number): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+**_attempts** (number): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.   
+
+**_shouldDisplayAttempts** (boolean): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
 
 **_isRandom** (boolean): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
 
