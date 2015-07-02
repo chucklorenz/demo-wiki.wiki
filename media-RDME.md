@@ -47,11 +47,11 @@ guide the learner’s interaction with the component.
 
 **_useClosedCaptions** (boolean): If set to `true`, video will allow for Closed Captions and the **cc** object will be required. The default is `false`.  
 
-**_media** (object): It contains values for **mp4**, **ogv**, **poster**, and **cc**. Both **mp4** and **ogv** are optional, but at least one is required. (See below for alternate properties for YouTube video.)  
+**_media** (object): The media attributes group will contain different values depending on the type of media: video or audio. For video it contains values for **mp4**, **ogv**, **poster**, and **cc**. Both **mp4** and **ogv** are optional, but at least one is required. (See below for alternate properties for YouTube video.) For audio it contains **mp3** and **ogg**. Both are optional, but at least one is required. The decision to include more than one file format is typically based on the browser/s used by the targeted audience. 
 
->**mp4** (string): File name (including path) of the media file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.mp4*).
+>**mp4** (string): File name (including path) of the video file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.mp4*).
 
->**ogv** (string): File name (including path) of the media file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.ogv*).
+>**ogv** (string): File name (including path) of the video file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.ogv*).
 
 >**poster** (string): File name (including path) of the optional image to be shown while the video is downloading, or until the user hits the play button. If this is not included, the first frame of the video will be used instead. Path should be relative to the *src* folder (e.g., *course/en/images/video-1.jpg*).
 
@@ -60,6 +60,10 @@ guide the learner’s interaction with the component.
 >>**srclang** (string): The language of the closed captions (e.g., `en` for English). Acceptable values can be found at http://www.w3schools.com/tags/ref_language_codes.asp.
 
 >>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)). Path should be relative to the *src* folder (e.g., *course/en/video/big_buck_bunny_sub.vtt*).
+
+>**mp3** (string): File name (including path) of the audio file. Path should be relative to the *src* folder (e.g., *course/en/video/audio-1.mp3*).
+
+>**ogg** (string): File name (including path) of the audio file. Path should be relative to the *src* folder (e.g., *course/en/video/audio-1.ogg*).
 
 **_transcript** (object):  The transcript attributes group contains values for **_inlineTranscript**, **_externalTranscript**, **inlineTranscriptButton**, **inlineTranscriptCloseButton**, **inlineTranscriptBody**, **transcriptLinkButton**, and **transcriptLink**.
 
