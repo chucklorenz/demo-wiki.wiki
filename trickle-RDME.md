@@ -1,7 +1,7 @@
 # adapt-contrib-trickle  
 
 **Trickle** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It determines what portion of a course is presented to a learner and when the learner may advance to the next section. Using **Trickle**, a course author may hide/lock the portion of a course that follows a page, an article, or a block. A button is displayed at the end of the visible portion. Clicking the button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, style of button and the text that labels it, and step locking behavior upon revisit.
+It determines what portion of a course is presented to a learner and when the learner may advance to the next section. Using **Trickle**, a course author may hide/lock the portion of a course that follows an article or a block. A button is displayed at the end of the visible portion. Clicking the button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, style of button and the text that labels it, and step locking behavior upon revisit.
 
 [Visit the **Trickle** wiki](trickle-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -25,7 +25,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings Overview
 
-**Trickle** may be configured on all levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure) except component: course (*course.json*), contentObject (*contentObjects.json*), article (*articles.json*), and block (*blocks.json*). Attributes set at one level can be configured to apply to child elements. Attributes set in a child element override those set by its parents. The attributes listed below are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).
+**Trickle** may be configured on two levels: article (*articles.json*) and block (*blocks.json*). The **_onChildren** attribute determines whether the configuration applies only to the article or to the article's blocks. Attributes set in a child block override those set by its parent article. The attributes listed below are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). _(**Trickle** may also be added to_ course.json _as a simple switch to enable/disable **Trickle** during development. Its attributes will not be inherited by its child elements.)_ Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).
 
 ### Attributes
 
@@ -43,7 +43,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 - `".className"` - Scroll to the specified classname. 
 - `"id"` - Scroll to the given ID.   
  
->**_onChildren** (boolean):  Determines whether the Trickle settings should be applied to the subject element alone or if it should apply to its children. When set to `true` on an article, the article's Trickle settings do not apply to the article; rather, the settings act as the default Trickle settings for all the blocks contained by the article. When set to `false`, the settings act on the article itself. The default is `true`.   
+>**_onChildren** (boolean):  Determines whether the Trickle settings should be applied to the article alone or if it should apply to its blocks. When set to `true` on an article, the article's Trickle settings do not apply to the article; rather, the settings act as the default Trickle settings for all the blocks contained by the article. When set to `false`, the settings act on the article itself. The default is `true`. (This attribute is ignored if set on a block.)   
   
 >**_button** (object): The button that releases the lock on hidden elements is commonly called the Trickle button. This button attributes group stores properties for the Trickle button. It contains values for **_isEnabled**, **_styleBeforeCompletion**, **_styleAfterClick**, **_isFullWidth**, **_autoHide**, **_className**, **text**, **finalText**, and **_component**.  
   
