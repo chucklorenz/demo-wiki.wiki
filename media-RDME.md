@@ -61,9 +61,9 @@ guide the learner’s interaction with the component.
 
 >>**src** (string): File name (including path) of the closed captions resource accepted by `<track>` (i.e., [the VTT file](https://developer.mozilla.org/en-US/docs/Web/API/Web_Video_Text_Tracks_Format)). Path should be relative to the *src* folder (e.g., *course/en/video/big_buck_bunny_sub.vtt*).
 
->**mp3** (string): File name (including path) of the audio file. Path should be relative to the *src* folder (e.g., *course/en/video/audio-1.mp3*).
+>**mp3** (string): File name (including path) of the audio file. Path should be relative to the *src* folder (e.g., *course/en/audio/audio-1.mp3*).
 
->**ogg** (string): File name (including path) of the audio file. Path should be relative to the *src* folder (e.g., *course/en/video/audio-1.ogg*).
+>**ogg** (string): File name (including path) of the audio file. Path should be relative to the *src* folder (e.g., *course/en/audio/audio-1.ogg*).
 
 **_transcript** (object):  The transcript attributes group contains values for **_inlineTranscript**, **_externalTranscript**, **inlineTranscriptButton**, **inlineTranscriptCloseButton**, **inlineTranscriptBody**, **transcriptLinkButton**, and **transcriptLink**.
 
