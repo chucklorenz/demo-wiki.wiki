@@ -48,7 +48,7 @@ guide the learner’s interaction with the component.
 
 **_useClosedCaptions** (boolean): If set to `true`, video will allow for Closed Captions and the **cc** object will be required. The default is `false`.  
 
-**_media** (object): The media attributes group will contain different values depending on the type of media: video or audio. For video it contains values for **mp4**, **ogv**, **poster**, and **cc**. Both **mp4** and **ogv** are optional, but at least one is required. (See below for alternate properties for YouTube video.) For audio it contains **mp3** and **ogg**. Both are optional, but at least one is required. The decision to include more than one file format is typically based on the browser/s used by the targeted audience. 
+**_media** (object): The media attributes group will contain different values depending on the type of media: video or audio. For video it contains values for **mp4**, **ogv**, **poster**, and **cc**. Both **mp4** and **ogv** are optional, but at least one is required. (See below for alternate properties for YouTube video.) For audio it contains **mp3** and **ogg**. Both are optional, but at least one is required. The decision to include more than one file format is typically based on the browser/s used by the targeted audience. For reference: http://caniuse.com/#feat=mpeg4
 
 >**mp4** (string): File name (including path) of the video file. Path should be relative to the *src* folder (e.g., *course/en/video/video-1.mp4*).
 
