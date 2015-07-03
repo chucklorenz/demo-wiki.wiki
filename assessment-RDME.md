@@ -150,7 +150,8 @@ A description of the stateObject returned by the assessment:complete event is as
 
 ## Limitations
  
-No known limitations.  
+**Assessment** must be used with [question components]() that extend and implement Adapt's `questionView`. 
+If data is required to be passed to a SCORM conformant LMS, the [Spoor]() extension must be enabled. If question components are required to display feedback after attempts, the [Tutor]() extension must be enabled.
 
 
 ## Browser Spec
