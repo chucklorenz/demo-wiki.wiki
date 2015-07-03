@@ -16,7 +16,7 @@ Secondary description.
 
 ###Dependencies  
 
-**Assessment** is dependent only on the presence of [question components](). But most often it is used with the following:
+**Assessment** is dependent only on the presence of [question components](). But it is commonly used with all the following:
 + [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components): to measure performance  
 + [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor): to enable feedback from the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components)
 + [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor): to transmit performance data to an LMS
