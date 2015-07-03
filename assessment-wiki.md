@@ -19,6 +19,7 @@ Secondary description.
 **Assessment** is dependent only on the presence of [question components](). But it is commonly used with all the following:
 + [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components): to measure performance  
 + [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor): to enable feedback from the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components)
++ [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle): to prevent the learner from advancing until a block of questions has been completed
 + [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor): to transmit performance data to an LMS
 + [Assessment Results](https://github.com/adaptlearning/adapt-contrib-assessmentResults): to display performance data to the learner
 
