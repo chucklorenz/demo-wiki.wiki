@@ -1,6 +1,7 @@
 # adapt-contrib-text  
 
 **Text** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+
 Its simple purpose is to present text. The text may include HTML.
 
 [Visit the **Text** wiki](text-wiki) for more information about its functionality and for explanations of key properties. 
