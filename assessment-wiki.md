@@ -12,6 +12,17 @@ Secondary description.
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessment02.gif" alt="Assessment" alt="assessment ">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+##Usage  
+
+###Dependencies  
+
+**Assessment** is dependent only on the presence of [question components](). But most often it is used with the following:
++ [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components): to measure performance  
++ [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor): to enable feedback from the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components)
++ [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor): to transmit performance data to an LMS
++ [Assessment Results](https://github.com/adaptlearning/adapt-contrib-assessmentResults): to display performance data to the learner
+
+<div float align=right><a href="#top">Back to Top</a></div>  
 
 ##Installation
 
