@@ -84,6 +84,7 @@ attribute. It is displayed in a “tool tip” when the cursor hovers over the i
 >**Pin Position - Left** (`_left`): The position of each hot spot on the hot graphic is determined by coordinates. Enter the number of pixels this pin should be from the left border of the main graphic.
 
 >**Pin Position - Top** (`_top`): The position of each hot spot on the hot graphic is determined by coordinates. Enter the number of pixels this pin should be from the top border of the main graphic.  
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##Usage  
@@ -93,6 +94,7 @@ Should something be said about moving the placement of straplines via classes?
 ##Limitations
  
 When viewport size changes to the smallest range this component will behave like the **Narrative** component. All information will be available but as a narrative rather than as hot spots on a graphic.  
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
