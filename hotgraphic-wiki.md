@@ -30,12 +30,9 @@ The settings listed below are the properties that may be configured within the a
 The relationship between **Hot Graphic's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-hotgraphic/blob/develop/properties.schema).
 
 
-**Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a
-shortened form in tighter spaces, such as in a menu or in the drawer.
+**Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a shortened form in tighter spaces, such as in a menu or in the drawer.
 
-**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be
-used as a headline. In the authoring tool, Title and Display Title may be linked for easy input. Click the
-chain icon to toggle linking.
+**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be used as a headline. In the authoring tool, Title and Display Title may be linked for easy input. Click the chain icon to toggle linking.
 
 **Body** (`body`): Optional text that appears above the component. It can be used in a variety of ways,
 including as an introduction to the content in the component. HTML is permitted.
@@ -47,9 +44,7 @@ guide the learner’s interaction with the component.
 component. To do this, enter the name of the CSS class. If using more than one class, separate each with a
 space.
 
-**Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it.
-Choose from `left`, `right`, or `full`. When `left` or `right` is selected, another component can occupy
-the space next to it. If `full` is selected, the component spans the width of the containing block.
+**Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. Choose from `left`, `right`, or `full`. When `left` or `right` is selected, another component can occupy the space next to it. If `full` is selected, the component spans the width of the containing block.
 
 Further settings for this component are:
 
@@ -61,7 +56,7 @@ Further settings for this component are:
 
 **Cycle through item pagination** (`_canCycleThroughPagination`): Enables the pop-ups to be cycled through endlessly using either the "previous" or "next" icon. When set to `true`, clicking "next" on the final stage will display the very first stage. When set to `false`, the final stage will display only a "previous" icon.
 
-**Main hotgraphic** (`_graphic`): The component's main image upon which the pins are positioned. It has three properties: alt, src, and title.
+**Main hotgraphic** (`_graphic`): The component's main image upon which the pins are positioned. It has three properties: src, alt, and title.
 
 >**Select graphic:** (`src`): File name (including path) of the image. This text will be set when you upload an image or select one from the Asset Manager.
 
@@ -70,7 +65,7 @@ Further settings for this component are:
 >**Graphic title:** (`title`): This text becomes the image’s title attribute. It should complement the alt
 attribute. It is displayed in a “tool tip” when the cursor hovers over the image. 
 
-**Hot Graphic Pins** (`_items`): Multiple items can be created. Each item represents one clickable hot spot and contains values for `title`, `body` and `_graphic`. Within _graphic, 'src', 'title', 'alt' and '_classes' can be set.
+**Hot Graphic Pins** (`_items`): Multiple items can be created. Each item represents one clickable hot spot and contains values for **Hotspot title**, **Hotspot main body text**, **Strapline**, and **Item Graphic**.  
 
 >**Hotspot title** (`title`): This is the main title for a hot spot popup.
 
@@ -84,8 +79,7 @@ attribute. It is displayed in a “tool tip” when the cursor hovers over the i
 
 >>**Select graphic** (`src`): File name (including path) of the image. This text will be set when you upload an image or select one from the Asset Manager.
 
->>**Graphic title** (`title`): This text becomes the image’s `title` attribute. It should complement the `alt`
-attribute. It is displayed in a “tool tip” when the cursor hovers over the image.
+>>**Graphic title** (`title`): This text becomes the image’s `title` attribute. It should complement the `alt` attribute. It is displayed in a “tool tip” when the cursor hovers over the image.
 
 >**Pin Position - Left** (`_left`): The position of each hot spot on the hot graphic is determined by coordinates. Enter the number of pixels this pin should be from the left border of the main graphic.
 
