@@ -57,6 +57,10 @@ Further settings for this component are:
 
 **Mobile only instruction text** (`mobileInstruction`): This text is displayed on mobile devices when this component turns into a Narrative. It replaces Instruction.
 
+**Hide pagination** (`_hidePagination`): When set to `true`, hides the "previous" and "next" icons and progress indicator (e.g., "1/5", meaning "first out of five") on the pop-up's toolbar.  
+
+**Cycle through item pagination** (`_canCycleThroughPagination`): Enables the pop-ups to be cycled through endlessly using either the "previous" or "next" icon. When set to `true`, clicking "next" on the final stage will display the very first stage. When set to `false`, the final stage will display only a "previous" icon.
+
 **Main hotgraphic** (`_graphic`): The component's main image upon which the pins are positioned. It has three properties: alt, src, and title.
 
 >**Select graphic:** (`src`): File name (including path) of the image. This text will be set when you upload an image or select one from the Asset Manager.
@@ -66,7 +70,7 @@ Further settings for this component are:
 >**Graphic title:** (`title`): This text becomes the image’s title attribute. It should complement the alt
 attribute. It is displayed in a “tool tip” when the cursor hovers over the image. 
 
-**Hotspots** (`_items`): Multiple itemss can be created. Each item represents one clickable hot spot and contains values for `title`, `body` and `_graphic`. Within _graphic, 'src', 'title', 'alt' and '_classes' can be set.
+**Hot Graphic Pins** (`_items`): Multiple items can be created. Each item represents one clickable hot spot and contains values for `title`, `body` and `_graphic`. Within _graphic, 'src', 'title', 'alt' and '_classes' can be set.
 
 >**Hotspot title** (`title`): This is the main title for a hot spot popup.
 
@@ -74,7 +78,7 @@ attribute. It is displayed in a “tool tip” when the cursor hovers over the i
 
 >**Strapline** (`strapline`): Enter text for a strapline (header). This will be displayed when viewport size changes to the smallest range and is shown as a title above the image.
 
->**Hotspot graphic** (`_graphic`): Each hotspot can contain an image. Details for the image are entered within this setting.
+>**Item Graphic** (`_graphic`): Each hotspot can contain an image. Details for the image are entered within this setting.
 
 >>**Alternative text** (`alt`): This text becomes the image’s `alt` attribute. It is intended to be a text equivalent of the information conveyed by the image. It is read by assistive technology such as screen readers.
 
@@ -83,9 +87,9 @@ attribute. It is displayed in a “tool tip” when the cursor hovers over the i
 >>**Graphic title** (`title`): This text becomes the image’s `title` attribute. It should complement the `alt`
 attribute. It is displayed in a “tool tip” when the cursor hovers over the image.
 
->**Hotspot left positioning** (`_left`): Each hot spot must contain `_top` and `_left` coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the left border of the main graphic.
+>**Pin Position - Left** (`_left`): The position of each hot spot on the hot graphic is determined by coordinates. Enter the number of pixels this pin should be from the left border of the main graphic.
 
->**Hotspot top positioning** (`_top`): Each hot spot must contain `_top` and `_left` coordinates to position them on the hot graphic. Enter the number of pixels this hot spot should be from the top border of the main graphic.  
+>**Pin Position - Top** (`_top`): The position of each hot spot on the hot graphic is determined by coordinates. Enter the number of pixels this pin should be from the top border of the main graphic.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##Usage  
