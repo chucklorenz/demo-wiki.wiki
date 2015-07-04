@@ -130,59 +130,6 @@ values for [list of object properties].
 **_quizBankID** (string): Add the `_quizBankID` attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-### Events
-
-**assessments:register** 
-Triggered when an assessment is registered, between app:dataReady and adapt:initialize events. Returns `stateObject`, `assessmentModel`  
-
-**assessments:reset**  
-Triggered when an assessment is reset. Returns `stateObject`, `assessmentModel`  
-
-**assessments:complete** 
-Triggered when the user submits the last question of an assessment. Returns `stateObject`, `assessmentModel`  
-
-**assessment:complete** 
-Triggered when the user submits the last question of the last assessment and the score is to be posted back to the LMS. Returns `stateObject`  
-<div float align=right><a href="#top">Back to Top</a></div>
-
-####stateObject
-
-A description of the stateObject returned by the assessments:events is as follows:
-
-| Attribute                 | Type         | Description|
-| :-------------------------|:-------------|:-----|
-| id                        | string       | The unique id of the assessment |
-| type                      | string       | The assessment type (to allow for future assessment types, currently 'article-assessment' only) |
-| pageId                    | string       | The page to which the assessment belongs (used to reset the assessment before a pageView:preRender event) |
-| isEnabled                 | bool         | Returns a boolean signifying if the assessment is enabled |
-| isComplete                | bool         | Returns a boolean signifying if the assessment is complete |
-| isPercentageBased         | bool         | Returns a boolean signifying if the assessment scoreToPass is percentage based |
-| scoreToPass               | int          | Defines the threshold score to signify a pass |
-| score                     | int          | Returns the current score of the assessment |
-| scoreAsPercent            | int          | Returns the current score of the assessment as a percentage, (maxScore/score) * 100 |
-| maxScore                  | int          | Returns the maximum attainable score |
-| isPass                    | bool         | Returns a boolean signifying if the assessment is passed |
-| postScoreToLms            | bool         | Signifys that the assessment score will be posted to the Lms |
-| assessmentWeight          | int          | Signifys the portion of the total Lms score which is derived from this assessment, (1 = 100%) |
-| attempts                  | int          | The total number of attempts specified by the configuration (0 = infinite) |
-| attemptsSpent             | int          | The total number of attempts spent by the user |
-| attemptsLeft              | int / bool   | The total number of attempts remaining for the user or true if attempts=infinite |
-| lastAttemptScoreAsPercent | int          | Returns the last attempt score |
-| questions                 | object array | Contains an array of question objects { _id: string, _isCorrect: bool, title: string, displayTitle: string } |
-  
-  
-A description of the stateObject returned by the assessment:complete event is as follows:  
-  
-| Attribute                 | Type         | Description|
-| :-------------------------|:-------------|:-----|
-| isPercentageBased         | bool         | Returns a boolean signifying if the assessment scoreToPass is percentage based |
-| scoreToPass               | int          | Defines the threshold score to signify a pass |
-| score                     | int          | Returns the current score of the assessment |
-| scoreAsPercent            | int          | Returns the current score of the assessment as a percentage, (maxScore/score) * 100 |
-| maxScore                  | int          | Returns the maximum attainable score |
-| isPass                    | bool         | Returns a boolean signifying if the assessment is passed |
-| assessments               | int          | Signifies the number of assessments passed to post back to the Lms |
-
 ## Limitations
  
 
