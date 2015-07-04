@@ -30,9 +30,9 @@ Secondary description.
 
 + While measuring performance as percentage value is very common, it is not the only method. Scoring bands and pass mark can be configured to use question points. This is can be achieved by allocating a score value per question in the assessment and then setting the pass to occur once a predetermined score is achieved.  
 For example, assume we decide to allocate questions the following points depending on the complexity:  
-&#9675;&nbsp;&nbsp;simple questions might be allocated 0.5 points   
-&#9675;&nbsp;&nbsp;normal questions 1 point  
-&#9675;&nbsp;&nbsp;complex questions 2 points  
+&nbsp;&nbsp;&#9675;&nbsp;&nbsp;simple questions might be allocated 0.5 points   
+&nbsp;&nbsp;&#9675;&nbsp;&nbsp;normal questions 1 point  
+&nbsp;&nbsp;&#9675;&nbsp;&nbsp;complex questions 2 points  
 Let's say there are 10 questions per level of complexity, and the pass mark is set to 20 points. Achieving a pass now involves two factors: the number of questions answered correctly and the complexity of the question. A pass may be achieved by correctly answering a high number of the more simple questions or a lower number of the more complex questions. 
 
 <div float align=right><a href="#top">Back to Top</a></div>  
