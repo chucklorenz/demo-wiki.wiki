@@ -29,11 +29,11 @@ Secondary description.
 + Sometimes, it's not enough to just set pass or fail assessment feedback&mdash;a learner who's scored 79% might need different advice compared to a learner who's scored 35%. Use the scoring bands in [Assessment Results](https://github.com/chucklorenz/demo-wiki/wiki/assessmentResults-RDME) to associate particular feedback with certain performance ranges. You can set as many bands of feedback as you wish.
 
 + While measuring performance as percentage value is very common, it is not the only method. Scoring bands and pass mark can be configured to use question points. This is can be achieved by allocating a score value per question in the assessment and then setting the pass to occur once a predetermined score is achieved.  
-For example, assume we decide to allocate questions the following points depending on the complexity:
-<ul><li>simple questions might be allocated 0.5 points</li>  
-<li>normal questions 1 point</li>   
-<li>complex questions 2 points</li></ul>
-Let's say there are 10 questions per level of complexity, and the pass mark is set to 20 points. The number of questions a learner answers correctly is no longer the sole factor in calculating a pass. The complexity of the question is weighed. A pass may be achieved by correctly answering a higher number of the more basic questions or a lower number if the questions are more complex. 
+For example, assume we decide to allocate questions the following points depending on the complexity:  
+&#9675; simple questions might be allocated 0.5 points   
+&#9675; normal questions 1 point  
+&#9675; complex questions 2 points  
+Let's say there are 10 questions per level of complexity, and the pass mark is set to 20 points. Achieving a pass now involves two factors: the number of questions answered correctly and the complexity of the question. A pass may be achieved by correctly answering a high number of the more basic questions or a lower number of the more complex questions. 
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
