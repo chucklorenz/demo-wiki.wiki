@@ -3,18 +3,11 @@
 **Assessment** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 It is not a single [question component](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components). It is an extension that provides a score for all the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) contained within a single [article](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure) and that communicates the score to the LMS if so configured. It does not display results. Results are presented with the [Assessment Results](https://github.com/adaptlearning/adapt-contrib-assessmentResults) component (for the results from a single assessment) or the [Assessment Results Total](https://github.com/adaptlearning/adapt-contrib-assessmentResultsTotal) component (for the results from multiple assessments).
 
-[Question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) normally work independently of one another. They are sources for immediate feedback during the learning process. There are times, however, when question components are required to work together to test a learner's knowledge. The **Assessment** extension keeps track of performance across question components and displays it in the **Assessment Results** component and, if desired, transmits it to the learning management system (LMS). 
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessment01.gif" alt="Assessment in action" alt="Assessment in action">
-
-Secondary description.
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessment02.gif" alt="Assessment" alt="assessment ">  
-<div float align=right><a href="#top">Back to Top</a></div>
+[Question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) normally work independently of one another. They are sources for immediate feedback during the learning process. There are times, however, when question components are required to work together to test a learner's knowledge. The **Assessment** extension keeps track of performance across question components and displays it in the **Assessment Results** component and, if desired, transmits it to the learning management system (LMS).  
 
 ##Dependencies  
 
-**Assessment** is dependent only on the presence of [question components](). But it is commonly used with all the following:
+**Assessment** is dependent only on the presence of [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components). But it is commonly used with all the following:
 + [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components): to measure performance  
 + [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor): to enable feedback from the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components)
 + [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle): to prevent the learner from advancing until a block of questions has been completed
@@ -49,7 +42,7 @@ In Adapt an assessment is a group of questions resulting in a single score. It d
 To set up **Assessment**,  
 1. Plan    
   1. Determine what performance factors need to be assessed and which question components are best suited for measuring them.  
-  2. Keeping in mind that randomisation works by shuffling blocks, assign question components (and any presentation components such as Graphic needed for reference) to blocks.   
+  2. Keeping in mind that randomisation works by shuffling blocks, assign question components (and any presentation components such as Graphic needed for reference) to blocks. 
 2. Implement Assessment   
   1. Create an article dedicated to the assessment. If you are working the framework, add the **Assessment** JSON attributes.   
   2. Add your blocks & components to the article.  
@@ -59,7 +52,7 @@ To set up **Assessment**,
   2. Configure the reporting bands and feedback.  
 
 
-establish an article that will be used to contain the blocks and their question components. It is recommended that you avoid including any presentation components. 
+It is recommended that you avoid including any presentation components. 
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
@@ -76,7 +69,7 @@ Let's say there are 10 questions per level of complexity, and the pass mark is s
 + We’ve also added question banks and randomisation into the assessment. You can have as many question banks as you need and these can hold as many questions as needed. You can then configure the assessment to take, at random, any number of questions from each bank. The order of these questions can then be randomised before being presented to the learner (you can even randomise the order of the question options as well).<br><br>
 You might have a bank of questions for each learning objective within your course or perhaps you’re using banks to hold and then randomly serve up a variety of simple, normal and complex questions as per the point’s example above. If you wanted an even more advanced assessment you might have three banks per learning objective to house the different question levels, configuring the difficulty of the assessment by both the pass mark and the mix of question difficulties being taken from each pot.  
 
-+ Randomisation is done at the block level so keep this in mind when structuring your assessment. If you want to present randomised individual questions then keep them to one per block. If you need to present a graphic along with a question for it to make sense then again, find a way to ensure that all the information can be contained within a single block.
++ Randomisation is done at the block level so keep this in mind when structuring your assessment. If you want to present randomised individual questions then keep them to one per block. If you need to present a graphic along with a question for it to make sense, assign them to the same block. It is the only way to guarantee that the two will always be presented together. 
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
