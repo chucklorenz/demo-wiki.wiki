@@ -1,18 +1,18 @@
 #adapt-contrib-assessment
 
-**Assessment** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It is not a single [question component](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components). It is an extension that provides a score for all the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) contained within a single [article](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure) and that communicates the score to the LMS if so configured. It does not display results. Results are presented with the [Assessment Results](https://github.com/adaptlearning/adapt-contrib-assessmentResults) component (for the results from a single assessment) or the [Assessment Results Total](https://github.com/adaptlearning/adapt-contrib-assessmentResultsTotal) component (for the results from multiple assessments).
+**Assessment** is an *extension* bundled with the [Adapt framework][1].  
+It is not a single [question component][3]. It is an extension that provides a score for all the [question components][3] contained within a single [article](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure) and that communicates the score to the learning management system (LMS) if so configured. It does not display results. Results are presented with the [Assessment Results][5] component (for the results from a single assessment) or the [Assessment Results Total](https://github.com/adaptlearning/adapt-contrib-assessmentResultsTotal) component (for the results from multiple assessments).
 
-[Question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) normally work independently of one another. They are sources for immediate feedback during the learning process. There are times, however, when question components are required to work together to test a learner's knowledge. The **Assessment** extension keeps track of performance across question components and displays it in the **Assessment Results** component and, if desired, transmits it to the learning management system (LMS).  
+[Question components][3] normally work independently of one another. They are sources for immediate feedback during the learning process. There are times, however, when question components are required to work together to test a learner's knowledge. The **Assessment** extension keeps track of performance across question components and displays it in the **Assessment Results** component and, if desired, transmits it to the LMS.  
 
 ##Dependencies  
 
-**Assessment** is dependent only on the presence of [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components). But it is commonly used with all the following:
-+ [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components): to measure performance  
-+ [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor): to enable feedback from the [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components)
+**Assessment** is dependent only on the presence of [question components][3]. But it is commonly used with all the following:
++ [question components][3]: to measure performance  
++ [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor/wiki): to enable feedback from the [question components][3]
 + [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle): to prevent the learner from advancing until a block of questions has been completed
 + [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor): to transmit performance data to an LMS
-+ [Assessment Results](https://github.com/adaptlearning/adapt-contrib-assessmentResults): to display performance data to the learner
++ [Assessment Results][5]: to display performance data to the learner
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
@@ -55,7 +55,7 @@ To set up **Assessment**,
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ###Tips
-+ Sometimes, it's not enough to just set pass or fail assessment feedback&mdash;a learner who's scored 79% might need different advice compared to a learner who's scored 35%. Use the scoring bands in [Assessment Results](https://github.com/chucklorenz/demo-wiki/wiki/assessmentResults-RDME) to associate particular feedback with certain performance ranges. You can set as many bands of feedback as you wish.
++ Sometimes, it's not enough to just set pass or fail assessment feedback&mdash;a learner who's scored 79% might need different advice compared to a learner who's scored 35%. Use the scoring bands in [Assessment Results][5] to associate particular feedback with certain performance ranges. You can set as many bands of feedback as you wish.
 
 + While measuring performance as percentage value is very common, it is not the only method. Scoring bands and pass mark can be configured to use question points. This is can be achieved by allocating a score value per question in the assessment and then setting the pass to occur once a predetermined score is achieved.  
 For example, assume we decide to allocate questions the following points depending on the complexity:  
@@ -67,13 +67,15 @@ Let's say there are 10 questions per level of complexity, and the pass mark is s
 + We’ve also added question banks and randomisation into the assessment. You can have as many question banks as you need and these can hold as many questions as needed. You can then configure the assessment to take, at random, any number of questions from each bank. The order of these questions can then be randomised before being presented to the learner (you can even randomise the order of the question options as well).<br><br>
 You might have a bank of questions for each learning objective within your course or perhaps you’re using banks to hold and then randomly serve up a variety of simple, normal and complex questions as per the point’s example above. If you wanted an even more advanced assessment you might have three banks per learning objective to house the different question levels, configuring the difficulty of the assessment by both the pass mark and the mix of question difficulties being taken from each pot.  
 
-+ Randomisation is done at the block level so keep this in mind when structuring your assessment. If you want to present randomised individual questions then keep them to one per block. If you need to present a graphic along with a question for it to make sense, assign them to the same block. It is the only way to guarantee that the two will always be presented together. 
++ Randomisation is done at the block level so keep this in mind when structuring your assessment. If you want to present randomised individual questions then keep them to one per block. If you need to present a graphic along with a question for it to make sense, assign them to the same block. It is the only way to guarantee that the two will always be presented together.  
+
++ See the documentation on [Trickle](https://github.com/adaptlearning/trickle/wiki) for some tips on how you can add this plugin to **Assessment** to good effect.
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ### Settings overview
 
-**Assessment** is configured in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki) with the attributes that follow. Configuration within the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki) can be found in the [**Assessment** README](https://github.com/chucklorenz/demo-wiki/wiki/assessmentResults-RDME).  
+**Assessment** is configured in the [authoring tool][7] with the attributes that follow. Configuration within the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki) can be found in the [**Assessment** README][6].  
 
 #### Attributes  
 
@@ -148,3 +150,11 @@ values for [list of object properties].
 This component has been tested to the standard Adapt browser specification.
 
 <div float align=right><a href="#top">Back to Top</a></div>
+
+[1]: https://github.com/adaptlearning/adapt_framework  
+[2]: https://github.com/adaptlearning/adapt_authoring  
+[3]: https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components  
+[4]: https://github.com/adaptlearning/adapt-contrib-assessmentResults
+[5]: https://github.com/adaptlearning/adapt-contrib-assessmentResults/wiki
+[6]: https://github.com/adaptlearning/adapt-contrib-assessment
+[7]: https://github.com/adaptlearning/adapt_authoring/wiki
