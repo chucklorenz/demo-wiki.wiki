@@ -73,7 +73,7 @@ You might have a bank of questions for each learning objective within your cours
 
 ### Settings overview
 
-**Assessment** is configured in the [authoring tool(https://github.com/adaptlearning/adapt_authoring/wiki) with the attributes that follow. Configuration within the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki) can be found in the [**Assessment** README](https://github.com/chucklorenz/demo-wiki/wiki/assessmentResults-RDME).  
+**Assessment** is configured in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki) with the attributes that follow. Configuration within the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki) can be found in the [**Assessment** README](https://github.com/chucklorenz/demo-wiki/wiki/assessmentResults-RDME).  
 
 #### Attributes  
 
