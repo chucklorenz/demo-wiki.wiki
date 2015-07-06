@@ -52,8 +52,6 @@ To set up **Assessment**,
   2. Configure the reporting bands and feedback.  
 
 
-It is recommended that you avoid including any presentation components. 
-
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ###Tips
