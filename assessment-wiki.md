@@ -63,7 +63,13 @@ In Adapt an assessment is a group of questions resulting in a single score. It d
 - "banks" may be established from which questions are drawn  
 - randomisation may be introduced to the selection of questions  
 
-To set up **Assessment**, determine what questions will be included and which question components will be used  
+To set up **Assessment**,  
+1. Plan  
+    1. Determine what performance factors need to be assessed and which question components are best suited for measuring them.  
+    2. Keeping in mind that randomisation works by shuffling blocks, assign question components (and any presentation components such as Graphic needed for reference) to blocks.  
+2. Implement  
+    3. Create an article dedicated to the assessment. If you are working the framework, add the **Assessment** JSON attributes.  
+    4. Add your question components to the 
 
 establish an article that will be used to contain the blocks and their question components. It is recommended that you avoid including any presentation components. 
 
