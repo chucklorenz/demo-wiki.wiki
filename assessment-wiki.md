@@ -35,6 +35,11 @@ For example, assume we decide to allocate questions the following points dependi
 &nbsp;&nbsp;&#9675;&nbsp;&nbsp;complex questions 2 points  
 Let's say there are 10 questions per level of complexity, and the pass mark is set to 20 points. Achieving a pass now involves two factors: the number of questions answered correctly and the complexity of the question. A pass may be achieved by correctly answering a high number of the more simple questions or a lower number of the more complex questions. 
 
++ We’ve also added question banks and randomisation into the assessment. You can have as many question banks as you need and these can hold as many questions as needed. You can then configure the assessment to take, at random, any number of questions from each bank. The order of these questions can then be randomised before being presented to the learner (you can even randomise the order of the question options as well).<br><br>
+You might have a bank of questions for each learning objective within your course or perhaps you’re using banks to hold and then randomly serve up a variety of simple, normal and complex questions as per the point’s example above. If you wanted an even more advanced assessment you might have three banks per learning objective to house the different question levels, configuring the difficulty of the assessment by both the pass mark and the mix of question difficulties being taken from each pot.  
+
++ Randomisation is done at the block level so keep this in mind when structuring your assessment. If you want to present randomised individual questions then keep them to one per block. If you need to present a graphic along with a question for it to make sense then again, find a way to ensure that all the information can be contained within a single block.
+
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ##Installation
@@ -51,7 +56,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Configuration  
 
-In Adapt an assessment is a group of questions resulting in a single score. It differs from several question components merely arranged in proximity to each other in that it offers additional functionality:  
+In Adapt an assessment is a group of questions resulting in a single score. It differs from a mere group of several question components in that it offers additional functionality:  
 - the scores from the separate questions are combined  
 - a passing score is specified  
 - the assessment score may be passed to the LMS  
