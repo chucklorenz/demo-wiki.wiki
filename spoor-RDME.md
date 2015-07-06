@@ -76,7 +76,17 @@ The attributes listed below are used in *config.json* to configure **Spoor**, an
 
 >>**_comment** (string): This text is a developer's note to you the user. It is not used by **Spoor**.
 
->>**_scormVersion** (string): This text defines what version of SCORM is targeted. Only SCORM 1.2 is officially supported by Adapt. SCORM 2004 should work, but Adapt doesn't include this version in testing. To enable SCORM 2004 support, change this value to `"2004"` and include the relevant SCORM 2004 packaging files (*imsmanifest.xml* and others). The default is `"1.2"`.
+>>**_scormVersion** (string): This text defines what version of SCORM is targeted. Only SCORM 1.2 is officially supported by Adapt. SCORM 2004 should work, but Adapt doesn't include this version in testing. To enable SCORM 2004 support, change this value to `"2004"` and include the relevant SCORM 2004 packaging files (*imsmanifest.xml* and others). The default is `"1.2"`.  
+
+>>**_showDebugWindow** (boolean): If set to `true`, a pop-up window will be shown on course launch that gives detailed information about what SCORM calls are being made. This can be very useful for debugging SCORM issues. Note that this pop-up window will appear automatically if the SCORM code encounters an error, even if this is set to `false`. The default is `false`.  
+
+>>**_commitOnStatusChange** (boolean): Determines whether a "commit" call should be made automatically every time the SCORM *lesson_status* is changed. The default is `true`.  
+
+>>**_timedCommitFrequency** (number): Specifies the frequency in minutes at which a "commit" call will be made. Set this value to `0` to disable automatic commits. The default is `10`.  
+
+>>**_maxCommitRetries** (number): If a "commit" call fails, this setting specifies how many more times the "commit" call will be attempted before giving up and throwing an error. The default is `5`.  
+
+>>**_commitRetryDelay** (number): Specifies the interval in milliseconds between commit retries. The default is `2000`.
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
