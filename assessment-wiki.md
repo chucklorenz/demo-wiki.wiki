@@ -65,12 +65,8 @@ In Adapt an assessment is a group of questions resulting in a single score. It d
 
 To set up **Assessment**,  
 1. Plan    
-1. Implement Assessment   
-1. Display Assessment Results  
-
   1. Determine what performance factors need to be assessed and which question components are best suited for measuring them.  
-  2. Keeping in mind that randomisation works by shuffling blocks, assign question components (and any
-    presentation components such as Graphic needed for reference) to blocks.   
+  2. Keeping in mind that randomisation works by shuffling blocks, assign question components (and any presentation components such as Graphic needed for reference) to blocks.   
 2. Implement Assessment   
   1. Create an article dedicated to the assessment. If you are working the framework, add the **Assessment** JSON attributes.   
   2. Add your blocks & components to the article.  
