@@ -33,7 +33,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 #### *course.json*  
 The following attributes, set within *course.json*, configure the defaults for **Bookmarking**.  
 
-**_bookmarking** (object): The Bookmarking object that contains values for **_isEnabled**, **_level**, **title**, **body**, and **_buttons**.
+**_bookmarking** (object): The bookmarking object that contains values for **_isEnabled**, **_level**, **title**, **body**, and **_buttons**.
 
 >**_isEnabled** (boolean): Turns on and off the bookmarking extension. Acceptable values are `true` and `false`.
 
@@ -43,7 +43,11 @@ The following attributes, set within *course.json*, configure the defaults for *
 
 >**body** (string): Text that inquires whether the learner would like to return to where they left off in their last visit. 
 
->**_buttons** (object):  This object retains the labels to be used on the "yes" and "no" buttons. It contains values for `yes` and `no'.  
+>**_buttons** (object):  The buttons attribute group retains the labels to be used on the "yes" and "no" buttons. It contains values for **yes** and **no**.  
+
+>>**yes** (string): This text labels the button that returns the learner to the point of their last visit.
+
+>>**no** (string): This text labels the button that cancels the jump. 
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
