@@ -52,7 +52,7 @@ The attributes listed below are used in *config.json* to configure **Spoor**, an
 
 #### Attributes
 
-**_spoor**: (object): The Spoor object that contains values for **_isEnabled**, **_tracking**, and **_reporting**.
+**_spoor**: (object): The Spoor object that contains values for **_isEnabled**, **_tracking**, **_reporting**, and **_advancedSettings**.
  
 >**_isEnabled** (boolean): Turns on and off the **Spoor** extension. Most useful during course development. Acceptable values are `true` and `false`. If set to `true`, the plugin will try to connect to a SCORM conformant LMS on course launch. If one is not available, a debug pop-up will display with SCORM data. This pop-up may be ignored, or it may be avoided entirely by setting this to `false`.
 
@@ -71,6 +71,12 @@ The attributes listed below are used in *config.json* to configure **Spoor**, an
 >>**_onTrackingCriteriaMet** (string): Specifies the status that is reported to the LMS when the tracking criteria are met. Acceptable values are: `"completed"`, `"passed"`, `"failed"`, and `"incomplete"`. If you are tracking a course by assessment, you would typically set this to `"passed"`. Otherwise, `"completed"` is the usual value.
 
 >>**_onAssessmentFailure** (string): Specifies the status that is reported to the LMS when the assessment is failed. Acceptable values are `"failed"` and `"incomplete"`. Some Learning Management Systems will prevent the user from making further attempts at the course after status has been set to `"failed"`. Therefore, it is common to set this to `"incomplete"` to allow the user more attempts to pass an assessment.  
+
+>**_advancedSettings** (object): The advance settings attribute group contains values for **_comment**, **_scormVersion**, **_showDebugWindow**, **_commitOnStatusChange**, **_timedCommitFrequency**, **_maxCommitRetries**, and **_commitRetryDelay**.
+
+>>**_comment** (string): This text is a developer's note to you the user. It is not used by **Spoor**.
+
+>>**_scormVersion** (string): This text defines what version of SCORM is targeted. Only SCORM 1.2 is officially supported by Adapt. SCORM 2004 should work, but Adapt doesn't include this version in testing. To enable SCORM 2004 support, change this value to `"2004"` and include the relevant SCORM 2004 packaging files (*imsmanifest.xml* and others). The default is `"1.2"`.
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
