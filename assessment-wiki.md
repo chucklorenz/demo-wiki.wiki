@@ -10,8 +10,8 @@ It is not a single [question component][3]. It is an extension that provides a s
 **Assessment** is dependent only on the presence of [question components][3]. But it is commonly used with all the following:
 + [question components][3]: to measure performance  
 + [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor/wiki): to enable feedback from the [question components][3]
-+ [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle): to prevent the learner from advancing until a block of questions has been completed
-+ [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor): to transmit performance data to an LMS
++ [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle/wiki): to prevent the learner from advancing until a block of questions has been completed
++ [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor/wiki): to transmit performance data to an LMS
 + [Assessment Results][5]: to display performance data to the learner
 
 <div float align=right><a href="#top">Back to Top</a></div>  
@@ -69,7 +69,7 @@ You might have a bank of questions for each learning objective within your cours
 
 + Randomisation is done at the block level so keep this in mind when structuring your assessment. If you want to present randomised individual questions then keep them to one per block. If you need to present a graphic along with a question for it to make sense, assign them to the same block. It is the only way to guarantee that the two will always be presented together.  
 
-+ See the documentation on [Trickle](https://github.com/adaptlearning/trickle/wiki) for some tips on how you can add this plugin to **Assessment** to good effect.
++ See the documentation on [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle/wiki) for some tips on how you can add this plugin to **Assessment** to good effect.
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
