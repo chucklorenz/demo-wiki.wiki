@@ -73,7 +73,7 @@ You might have a bank of questions for each learning objective within your cours
 
 ### Settings overview
 
-**Assessment** is configured with the attributes that follow. It is configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (course.json), article (articles.json), and block (blocks.json). The attributes are so grouped below and are properly formatted as JSON in [example.json](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/example.json). Visit the [**Assessment** wiki](assessment/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).   
+**Assessment** is configured in the [authoring tool(https://github.com/adaptlearning/adapt_authoring/wiki) with the attributes that follow. Configuration within the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki) can be found in the [**Assessment** README](https://github.com/chucklorenz/demo-wiki/wiki/assessmentResults-RDME).  
 
 #### Attributes  
 
