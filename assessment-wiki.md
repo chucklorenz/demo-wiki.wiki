@@ -40,18 +40,21 @@ In Adapt an assessment is a group of questions resulting in a single score. It d
 - randomisation may be introduced to the selection of questions  
 
 To set up **Assessment**,  
-1. Plan    
-  1. Determine what performance factors need to be assessed and which question components are best suited for measuring them.  
-  2. Keeping in mind that randomisation works by shuffling blocks, assign question components (and any presentation components such as Graphic needed for reference) to blocks. 
-2. Implement Assessment   
-  1. Create an article dedicated to the assessment. If you are working the framework, add the **Assessment** JSON attributes.   
-  2. Add your blocks & components to the article.  
-  3. Configure options: feedback, quiz banks, randomisation.  
-3. Display Assessment Results  
-  1. Add **Assessment Results** to a block that is *not* assigned to the same article as the assessment.  
-  2. Configure the reporting bands and feedback.  
-
-
+<ol>
+<li>Plan<ol>
+<li>Determine what performance factors need to be assessed and which question components are best suited for measuring them.</li>
+<li>Keeping in mind that randomisation works by shuffling blocks, assign question components (and any presentation components such as Graphic needed for reference) to blocks. </li>
+</ol></li>
+<li>Implement Assessment<ol>
+<li>Create an article dedicated to the assessment. If you are working the framework, add the **Assessment** JSON attributes.</li>
+<li>Add your blocks & components to the article.</li>
+<li>Configure options: feedback, quiz banks, randomisation.</li>
+</ol></li>
+<li>Display Assessment Results<ol>
+<li>Add <strong>Assessment Results</strong> to a block that is *not* assigned to the same article as the assessment.</li>
+<li>Configure the reporting bands and feedback.</li>
+</ol></li>
+</ol>  
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ###Tips
