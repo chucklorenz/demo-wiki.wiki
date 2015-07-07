@@ -46,7 +46,7 @@ To set up **Assessment**,
 <li>Keeping in mind that randomisation works by shuffling blocks, assign question components (and any presentation components such as Graphic needed for reference) to blocks. </li>
 </ol></li>
 <li>Implement Assessment<ol>
-<li>Create an article dedicated to the assessment. If you are working the framework, add the <strong>Assessment</strong> JSON attributes.</li>
+<li>Create an article dedicated to the assessment. If you are working with the framework, add the <strong>Assessment</strong> JSON attributes.</li>
 <li>Add your blocks & components to the article.</li>
 <li>Configure options: feedback, quiz banks, randomisation.</li>
 </ol></li>
