@@ -45,8 +45,8 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 | less                | Location of any [LESS](http://lesscss.org/) based CSS files |
 | less/variables.less | Significant values that are referenced in the associated *.less* files   |
 | less/theme.less     | Bespoke styles for the articles   |
-| templates           | Location of pre-defined HTML templates |
-| templates/partials  | Location of pre-defined HTML templates required by other templates, specifically buttons.hbs, component.hbs, and state.hbs |  
+| templates           | Location of pre-defined HTML (.hbs) templates |
+| templates/partials  | Location of pre-defined HTML (.hbs) templates required by other templates, specifically buttons.hbs, component.hbs, and state.hbs |  
 
 ##Templates  
 
