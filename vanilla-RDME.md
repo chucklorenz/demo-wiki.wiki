@@ -38,7 +38,7 @@ Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are req
 
 >**_minimumHeights** (object): The minimum heights attribute group specifies the minimum height of the block at different device widths (`_large`, `_medium`, and `_small`).   
 
->>**_large** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize' evaluates to `"_large"`.  
+>>**_large** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_large"`.  
         
 >>**_medium" (number): 500,  
         
