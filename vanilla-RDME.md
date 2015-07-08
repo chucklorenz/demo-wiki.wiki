@@ -29,9 +29,25 @@ The Adapt framework does not allow the installation of more than one theme at a 
 
 ## Settings overview
 
-Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are configured in the course JSON files.  
+Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are required to be configured in the course JSON files. There is, however, an option to alter the background color of blocks as desired. Configure the attributes highlighted below in *blocks.json*. These attributes are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/example.json).
 
-Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).  
+#### **blocks.json**
+**_theme** (object): The theme attributes group contains attributes that override those set in **Vanilla**. These include **_backgroundColor**, **_minimumHeights**, and **_isDividerBlock**.
+
+>**_backgroundColor** (string): This value is the name of a color variable that has been defined in  *less/colors.less*. Omit the initial `@` that is a part of the variable declaration. For example, an acceptable value is `"background-color-inverted"`.  
+
+>**_minimumHeights** (object): The minimum heights attribute group specifies the minimum height of the block at different device widths (`_large`, `_medium`, and `_small`).   
+
+>>**_large** (number): This value specifies the CSS minimum height when `"_deviceSize": "_large"`.  
+        
+>>**_medium" (number): 500,  
+        
+>>**_small" (number): 300  
+ 
+    // Divider Block - break up page content by overriding block content style
+    "_isDividerBlock": true  
+
+Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how to use and manipulate the theme.  
 
 ## Structure  
 
