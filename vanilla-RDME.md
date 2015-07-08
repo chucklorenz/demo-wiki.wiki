@@ -40,9 +40,9 @@ Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are req
 
 >>**_large** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_large"`.  
         
->>**_medium" (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_medium"`.   
+>>**_medium** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_medium"`.   
         
->>**_small" (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_small"`.   
+>>**_small** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_small"`.   
  
 >**_isDividerBlock** (boolean): - break up page content by overriding block content style
     "_isDividerBlock": true  
