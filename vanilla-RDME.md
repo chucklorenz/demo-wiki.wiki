@@ -43,8 +43,8 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 | fonts/vanilla.*     | Icon font referenced in the associated *.less* files      |   
 | js                  | JavaScript files on which the theme depends      |
 | less                | Location of any [LESS](http://lesscss.org/) based CSS files |
-| less/variables.less | Significant values that are referenced in the associated *.less* files   |
-| less/theme.less     | Bespoke styles for the articles   |
+| less/generic.less   | Variables that are not covered by those defined in colors.less, fonts.less, and paddings.less   |
+| less/src            | Location of LESS files for various Adapt elements |
 | templates           | Location of pre-defined HTML (.hbs) templates |
 | templates/partials  | Location of pre-defined HTML (.hbs) templates required by other templates, specifically buttons.hbs, component.hbs, and state.hbs |  
 
