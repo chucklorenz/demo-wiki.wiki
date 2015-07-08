@@ -39,15 +39,23 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how they a
 | :-------------      |:-------------|
 | theme.json          | Pixel values for `screenSize`(`small`, `medium`, and `large`)|
 | selection.json      | File used for selecting icons at [IcoMoon.io](https://icomoon.io/) that are packaged in fonts/vanilla.* |
-| assets              | Holds any static assets (for example: images, loading gif, etc.)|
+| assets              | Location of theme assets (for example: images, loading gif, etc.)|
 | fonts/vanilla.*     | Icon font referenced in the associated *.less* files      |   
-| js                  | JavaScript file on which the theme depends      |
+| js                  | JavaScript files on which the theme depends      |
 | less                | Location of any [LESS](http://lesscss.org/) based CSS files |
 | less/variables.less | Significant values that are referenced in the associated *.less* files   |
 | less/theme.less     | Bespoke styles for the articles   |
 | templates           | Location of pre-defined HTML templates |
-| templates/partials  | Location of pre-defined HTML templates required by other templates, specifically buttons.hbs and component.hbs |  
+| templates/partials  | Location of pre-defined HTML templates required by other templates, specifically buttons.hbs, component.hbs, and state.hbs |  
 
+##Templates  
+
+**Vanilla** supports customisation for the rendering of various Adapt elements through the use of [Handlebars](http://handlebarsjs.com/) templates.  The file name of the template indicates the element it affects. Among the available templates are:
+* article.hbs
+* block.hbs
+* loading.hbs 
+* navigation.hbs
+* page.hbs
 
 ## Limitations
  
