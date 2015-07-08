@@ -36,7 +36,7 @@ Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more inform
 
 **_pageLevelProgress** (object):  The Page Level Progress object that contains a value for **_isEnabled**.  
 
->**_isEnabled** (boolean): Turns on and off **Page Level Progress**. Acceptable values are `true` and `false`. 
+>**_isEnabled** (boolean): Turns **Page Level Progress** on and off. Acceptable values are `true` and `false`. 
 
 ### Accessibility
 The progress bar of **Page Level Progress** is assigned an [Aria label in *course.json*](https://github.com/chucklorenz/demo-wiki/wiki/Global-Aria-Labels). The percent of child components that have been completed is calculated and appended to this default value. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers.  
