@@ -2,7 +2,7 @@
 
 **Trickle** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
-It determines what portion of a course is presented to a learner and when the learner may advance to the next section. Using **Trickle**, a course author may hide/lock the portion of a course that follows an article or a block. A button is displayed at the end of the visible portion. Clicking the button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, style of button and the text that labels it, and step locking behavior upon revisit.
+It determines what portion of a page is presented to a learner and when the learner may advance to the next section. Using **Trickle**, a course author may hide/lock the portion of a page that follows an article or a block. A button is displayed at the end of the visible portion. Clicking the button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, the style of button and the text that labels it, and step locking behavior upon revisit.
 
 [Visit the **Trickle** wiki](trickle-wiki) for more information about its functionality and for explanations of key properties. 
 
@@ -32,7 +32,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 **_trickle** (object): The Trickle attributes group. It contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
 
->**_isEnabled** (boolean):  Turns on and off the **Trickle** extension. Can be set in *course.json*, *contentObjects.json*, *articles.json* and *blocks.json* to disable **Trickle** where not required. Also useful during course development. 
+>**_isEnabled** (boolean):  Turns on and off the **Trickle** extension. Can be set in *course.json*, *articles.json* and *blocks.json* to disable **Trickle** where not required. Also useful during course development. 
   
 >**_scrollDuration** (number):  This number specifies the duration of the scroll animation in milliseconds. The default is `500`.  
   
