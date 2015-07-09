@@ -1,4 +1,7 @@
 ## Introduction  
+Installing the Adapt framework also installs within it a sample e-learning course.  
+The framework may be installed with assistance from the Adapt-CLI or it may be installed manually. The CLI downloads and installs the latest public release of the Adapt framework. If you need a different branch, you'll need to install it manually.
+
 The [Adapt-CLI](/adaptlearning/adapt_framework/wiki/Adapt Command Line Interface) provides a command for creating a course. The command downloads and installs the latest public release of the Adapt framework. It is the easiest way for a developer/author to [set up a development environment](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment#installation).
 
 There may be times when using the command line interface is unsuitable, for example, when installing the develop branch or when installing a fork or test package. Such situations require manual installation, and the following instructions aim to help.  
