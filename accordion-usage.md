@@ -9,7 +9,7 @@
 Single or spanned (full width).
 
 ###Mobile fall-back
-If spanned it will resize to a single width
+If spanned, it will resize to a single width
 
 ##Tips
 
