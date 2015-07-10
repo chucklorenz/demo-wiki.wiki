@@ -47,11 +47,6 @@ The progress bar of **Page Level Progress** is assigned an [Aria label in *cours
  
 No known limitations.  
 
-
-## Browser Spec
-
-This extension has been tested to the standard Adapt browser specification.
-
 ----------------------------
 **Version number:**  2.0  
 **Framework versions:**  2.0     
