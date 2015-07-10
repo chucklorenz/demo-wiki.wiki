@@ -100,12 +100,7 @@ When **Spoor** is installed, *scorm_test_harness.html* can be used instead of *i
 
 ## Limitations
  
-Currently (officially) only supports SCORM 1.2
-
-
-## Browser Spec
-
-This extension has been tested to the standard Adapt browser specification.
+Currently (officially) only supports SCORM 1.2  
 
 ----------------------------
 **Version number:**  2.0  
