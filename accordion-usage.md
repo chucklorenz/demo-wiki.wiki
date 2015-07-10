@@ -5,7 +5,7 @@
   + are summarisations of a more detailed exploration which has already been presented (see point above)
 + The manner in which the Accordion expands to reveal display text can have a significant effect on the look of a page. Accordions which either contain lots of headings and/large amounts of display text will mean that:
   + Your block heights will be need to change to accommodate the Accordion and this may have an impact if your using Block and Article background graphics which will be definition be of a fixed height.
-  + If you’re using a single width Accordion the component that shares the block will potentially have a lot of wasted space below it.
+  + If you’re using a single width Accordion the component that shares the block will potentially have a lot of wasted space below it.  
 You can limit the impact of these constraints by either using spanned Accordions when you want to present lots of display text (but remember that spanned becomes single on mobile) or if using single width then limit both the number of headings and the amount of display text.  
 + Single width Accordions will also limit the amount of space each item has for titles so keep headings relatively short (Verification of text wrapping behavior is needed).
 + Too many Accordion items can also mean that the entire component will not display within the viewport, again, this issue is exacerbated when single width and particularly so when being viewed on a mobile. A maximum of six headings is a good guideline to keep in mind
