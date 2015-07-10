@@ -77,11 +77,6 @@ Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how to use
  
 No known limitations.  
 
-
-## Browser Spec
-
-This theme has been tested to the standard Adapt browser specification.
-
 ----------------------------
 **Version number:**  2.0  
 **Framework versions:**  2.0     
