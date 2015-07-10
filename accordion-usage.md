@@ -1,3 +1,7 @@
+##Usage
+
+##Tips
+
 + If you need to present a list which in itself is informative, but which can be explored in more detail then the Accordion is a good choice. For example, you might wish to summarise the key learning points at the end of an Adapt page with an Accordion. The list of headings acts as a useful reminder of what was important on the page, with the added advantage that upon selection the reader can read a short summary of the key learning point.
 + As similar approach can be employed for describing steps within a process. Each Accordion heading provides the overview of the entire process, upon selection of a stage heading a more detailed overview can be read. This approach lends itself more towards:
   + simple processes which aren’t reliant on accompanying visuals to comprehend
