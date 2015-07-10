@@ -83,9 +83,6 @@ guide the learner’s interaction with the component.
  
 When viewport size changes to the smallest range, this component will behave like a [**Narrative** component](https://github.com/adaptlearning/adapt-contrib-narrative). All information will remain available but formatted as a narrative rather than as hot spots on a graphic.  
 
-## Browser Spec
-
-This component has been tested to the standard Adapt browser specification.
 
 ----------------------------
 **Version number:**  2.0  
