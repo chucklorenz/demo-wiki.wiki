@@ -10,6 +10,7 @@ Secondary description.
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/media02.gif" alt="Media operating as a Narrative component" alt="Media operating as a Narrative component">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/media-usage)
 
 ##Installation
 
