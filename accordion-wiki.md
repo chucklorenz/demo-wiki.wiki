@@ -10,6 +10,8 @@ Secondary description.
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/accordion02.gif" alt="Accordion operating as a Narrative component" alt="Accordion operating as a Narrative component">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/accordion-usage)
+
 ##Usage
 
 ###Installation
