@@ -104,8 +104,3 @@ When viewport size changes to the smallest range this component will behave like
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-
-##Browser spec
-
-This component has been tested to the standard Adapt browser specification.   
-<div float align=right><a href="#top">Back to Top</a></div>
