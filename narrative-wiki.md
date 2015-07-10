@@ -10,6 +10,7 @@ Secondary description.
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/narrative02.gif" alt="Narrative operating as a Narrative component" alt="Narrative operating as a Narrative component">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/narrative-usage)
 
 ##Installation
 
@@ -66,10 +67,4 @@ Should something be said about moving the placement of straplines via classes?
 ##Limitations
  
 No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
-
-
-##Browser spec
-
-This component has been tested to the standard Adapt browser specification.   
 <div float align=right><a href="#top">Back to Top</a></div>
