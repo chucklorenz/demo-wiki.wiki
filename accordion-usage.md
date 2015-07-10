@@ -5,7 +5,11 @@
 + You can display ordered processes, providing more information about each stage for interested learners.
 + **Accordions** work well as learning introductions or summaries&mdash;use the headings to introduce a topic, then give more detail on selection.  
 
+###Layouts
+Single or spanned (full width).
 
+###Mobile fall-back
+If spanned it will resize to a single width
 
 ##Tips
 
