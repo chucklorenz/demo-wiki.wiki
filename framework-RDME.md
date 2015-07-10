@@ -1,12 +1,20 @@
 Adapt is a free and easy to use framework and authoring tool that creates fully responsive, multi-device, HTML5 e-learning content.
 
-Adapt Framework
-===============
+#Adapt Framework  
+[![Build Status](https://secure.travis-ci.org/adaptlearning/adapt_framework.png)](http://travis-ci.org/adaptlearning/adapt_framework)  
 Adapt is a free and easy to use framework and authoring tool that creates fully responsive, multi-device, HTML5 e-learning content.
 
-##New Release v2.0 Approaching; Testers Needed  
+## What Does It Do?  
+The Adapt framework creates HTML5 e-learning courses. They may be delivered with a web server or a with SCORM conformant learning management system. [View a demo.](https://community.adaptlearning.org/demo/index.html)
 
-We are nearing the release of version 2.0 and need your help. A [repository has been established](https://github.com/adaptlearning/adapt-test-package) with v2.0 source code. It includes instructions about how to test this coming version, how to report bugs, and even how to contribute bug fixes (but that's optional). 
+## Features  
++ Adapt produces e-learning courses that are HTML5, responsive across devices, accessible (WAI AA), and FREE.   
++ The Adapt framework powers the Adapt authoring tool, a graphical user interface used for creating Adapt courses.  
++ WAI AA accessibility
++ RTL compatibility
++ Better assessment (question banks, etc)
++ better theme (nice and easy to band yourself)
++ generally much more stable and better performing
 
 ##Full Documentation  
 Visit the [wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full documentation, examples, operational details and other information.  
@@ -17,13 +25,7 @@ Visit the [wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full
 + Community Site  
 + Technical Forum  
 + Responsive e-Learning Forum  
-
-## What Does It Do?  
-The Adapt framework creates e-learning courses that are compatible with SCORM conformant learning management systems but can also stand on their own. [View a demo.](https://community.adaptlearning.org/demo/index.html)
-
-## Features  
-+ Adapt produces e-learning courses that are HTML5, responsive across devices, accessible (WAI AA), and FREE.   
-+ The Adapt framework powers the Adapt authoring tool, a graphical user interface used for creating Adapt courses.  
++ Get in touch with the core team!
 
 ## Contributing to Adapt  
 
