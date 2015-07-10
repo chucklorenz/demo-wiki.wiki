@@ -44,3 +44,4 @@ To get started with this release please see [Setting up your development environ
 + To report bugs or to give feedback, please use the [GitHub Issues](https://github.com/adaptlearning/adapt_framework/issues).
 
 ## License   
+Adapt is licensed under the GNU General Public License, Version 3.
