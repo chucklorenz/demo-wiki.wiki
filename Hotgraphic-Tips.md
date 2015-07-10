@@ -1,6 +1,11 @@
 ##Usage  
-
-Hot Graphic is used in these situations to achieve these kinds of things.  
+ 
+The Hot Graphic is great for revealing information which is relates to :
++ a process, procedure or diagram 
++ locations shown on a map
++ a range of products
++ the views of a group of individuals.
++ a timeline
 
 ##Tips  
 
