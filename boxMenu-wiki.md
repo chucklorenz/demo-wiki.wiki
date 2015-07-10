@@ -10,7 +10,7 @@ Secondary description.
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/rrrr02.gif" alt="XXXX operating as..." alt="XXXX operating as...">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-
+Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/boxMenu-usage)
 ##Installation
 
 As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **XXXX** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
