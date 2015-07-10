@@ -10,6 +10,7 @@ Secondary description.
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/rrrr02.gif" alt="XXXX operating as..." alt="XXXX operating as...">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/resources-usage)
 
 ##Installation
 
