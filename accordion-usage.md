@@ -1,10 +1,13 @@
 ##Usage  
+**Accordion** is great for revealing information which is related to:  
 
-The Accordion works really well for displaying lists that learners can explore. Your heading works as the list item, and when it’s selected learners find out more detail.
++ The **Accordion** works really well for displaying lists that learners can explore. Your heading works as the list item, and when it’s selected, learners find out more detail.
 + You can display ordered processes, providing more information about each stage for interested learners.
-+ Accordions work well as learning introductions or summaries – use the headings to introduce a topic, then give more detail on selection.
++ Accordions work well as learning introductions or summaries–use the headings to introduce a topic, then give more detail on selection.
 
 ##Tips
+
+Here are some techniques for getting the most from **Accordion**:  
 
 + If you need to present a list which in itself is informative, but which can be explored in more detail then the Accordion is a good choice. For example, you might wish to summarise the key learning points at the end of an Adapt page with an Accordion. The list of headings acts as a useful reminder of what was important on the page, with the added advantage that upon selection the reader can read a short summary of the key learning point.
 + As similar approach can be employed for describing steps within a process. Each Accordion heading provides the overview of the entire process, upon selection of a stage heading a more detailed overview can be read. This approach lends itself more towards:
