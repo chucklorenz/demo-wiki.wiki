@@ -1,6 +1,6 @@
 ##Usage  
  
-The Hot Graphic is great for revealing information which is relates to :
+**Hot Graphic** is great for revealing information which is related to:
 + a process, procedure or diagram 
 + locations shown on a map
 + a range of products
@@ -9,7 +9,7 @@ The Hot Graphic is great for revealing information which is relates to :
 
 ##Tips  
 
-Here are some techniques for getting the most from Hot Graphic.  
+Here are some techniques for getting the most from **Hot Graphic**.  
 
 + There is no limit to the number of items that can be added to the Hot Graphic but obviously the greater the number the more icons need to be displayed, obscuring main image upon which they’re placed. We recommend a maximum of six if placing over a more complex hot graphic image to avoid obscuring it. You can look to add more on a more basic Hot Graphic image, for example a simple timeline. 
 
