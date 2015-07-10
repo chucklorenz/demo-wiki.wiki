@@ -13,8 +13,8 @@ When the viewport size changes to the smallest range (e.g, smart phone), this co
 * [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/Hotgraphic-Tips)
 * [Installation](#Installation)
 * [Settings](#Settings)
-* [Limitations](#Limitations)
-
+* [Limitations](#Limitations)  
+----------------------------  
 
 ##Installation
 
