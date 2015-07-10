@@ -70,10 +70,6 @@ The attributes listed below are used in *course.json* to configure **Resources**
  
 No known limitations.  
 
-## Browser Spec
-
-This extension has been tested to the standard Adapt browser specification.
-
 ----------------------------
 **Version number:**  2.0  
 **Framework versions:**  2.0     
