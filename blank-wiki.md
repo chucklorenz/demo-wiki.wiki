@@ -10,6 +10,8 @@ Secondary description.
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/blank02.gif" alt="Blank operating as a Narrative component" alt="Blank operating as a Narrative component">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/blank-usage)
+
 
 ##Installation
 
