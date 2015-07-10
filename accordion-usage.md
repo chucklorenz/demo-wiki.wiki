@@ -1,4 +1,8 @@
-##Usage
+##Usage  
+
+The Accordion works really well for displaying lists that learners can explore. Your heading works as the list item, and when it’s selected learners find out more detail.
++ You can display ordered processes, providing more information about each stage for interested learners.
++ Accordions work well as learning introductions or summaries – use the headings to introduce a topic, then give more detail on selection.
 
 ##Tips
 
