@@ -12,14 +12,6 @@ Secondary description.
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/accordion-usage)
 
-##Usage  
-
-###Layouts
-Single or spanned (full width).
-
-###Mobile fall-back
-If spanned it will resize to a single width
-
 ###Settings  
 
 The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **Accordion** source code. Finally, an explanation is provided to help the course author better utilize the property.
