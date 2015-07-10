@@ -88,12 +88,7 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 ## Limitations
  
-No known limitations.  
-
-
-## Browser Spec
-
-This component has been tested to the standard Adapt browser specification.
+No known limitations.   
 
 ----------------------------
 **Version number:** 2.0   
