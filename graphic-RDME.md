@@ -57,10 +57,6 @@ guide the learner’s interaction with the component.
 No known limitations.  
 
 
-## Browser Spec
-
-This component has been tested to the standard Adapt browser specification.
-
 ----------------------------
 **Version number:** 2.0   
 **Framework versions:** 2.0  
