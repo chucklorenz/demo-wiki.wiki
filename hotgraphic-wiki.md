@@ -8,7 +8,7 @@ When a user clicks on a hot spot within the image, a popup is displayed that con
 When the viewport size changes to the smallest range (e.g, smart phone), this component behaves like Adapt's [**Narrative** component (adapt-contrib-narrative)](https://github.com/adaptlearning/adapt-contrib-narrative). All information remains available but is formatted as a narrative rather than triggered by hot spots.
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic02.gif" alt="Hot Graphic operating as a Narrative component" alt="Hot Graphic operating as a Narrative component">  
-<div float align=right><a href="#top">Back to Top</a></div>
+----------------------------  
 
 * [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/Hotgraphic-Tips)
 * [Installation](#Installation)
