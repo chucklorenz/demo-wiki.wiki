@@ -8,6 +8,8 @@ It displays graphic content that has been optimized for various devices. The **G
 
 <img src="" alt="Graphic in action">
 
+Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/media-usage)
+
 ##Installation
 
 As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Graphic** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
