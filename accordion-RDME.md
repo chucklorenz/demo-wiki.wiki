@@ -1,7 +1,7 @@
 # adapt-contrib-accordion  
 
 **Accordion** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-The component has collapsible content panels. Clickable titles toggle their visibility.
+The component displays a vertically stacked list of headings. Each heading is associated with a collapsible content panel. Clicking a heading toggles the visibility of its content panel. Content panels may contain text and/or an image. 
 
 [Visit the **Accordion** wiki](accordion-wiki) for more information about its functionality and for explanations of key properties. 
 
