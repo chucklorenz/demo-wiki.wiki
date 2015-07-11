@@ -68,7 +68,7 @@ The attributes listed below are used in *contentObjects.json* to configure **Box
 No known limitations.  
 
 ----------------------------
-**Version number:**  2.0  
+**Version number:**  2.0   <a href="https://community.adaptlearning.org/ target="_blank"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo" align="right"></a> 
 **Framework versions:**  2.0     
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
