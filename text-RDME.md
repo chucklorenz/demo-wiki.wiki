@@ -2,11 +2,11 @@
 
 **Text** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text01.png" alt="sample text component">
+
 Its simple purpose is to present text. The text may include HTML.
 
 [Visit the **Text** wiki](text-wiki) for more information about its functionality and for explanations of key properties. 
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text01.png" alt="sample text component">
 
 ##Installation
 
@@ -55,7 +55,7 @@ No known limitations.
 
 
 ----------------------------
-**Version number:** 2.0   
+**Version number:** 2.0   <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo" align="right">  
 **Framework versions:** 2.0  
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
