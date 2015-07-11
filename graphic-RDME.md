@@ -2,11 +2,12 @@
 
 **Graphic** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
-It displays graphic content that has been optimized for various devices. The **Graphic** component swaps out images based upon the device's screen size. These device widths are specified in *less/variables.less* provided by the [Vanilla theme](https://github.com/adaptlearning/adapt-contrib-vanilla).
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/graphic01.png" alt="sample graphic component" align="center">
+
+**Graphic** displays graphic content that has been optimized for various devices. The component swaps out images based upon the device's screen size. These device widths are specified in *less/variables.less* provided by the [Vanilla theme](https://github.com/adaptlearning/adapt-contrib-vanilla).
 
 [Visit the **Graphic** wiki](graphic-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/graphic01.png" align="center" alt="sample graphic component">
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/media-usage)
 
