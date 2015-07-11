@@ -60,7 +60,7 @@ No known limitations.
 
 
 ----------------------------
-**Version number:** 2.0   <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-learning-logo.jpg" alt="adapt learning logo" align="right">
+**Version number:** 2.0   <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-learning-logo.jpg" alt="adapt learning logo" align="right">  
 **Framework versions:** 2.0  
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
