@@ -66,7 +66,7 @@ The attributes listed below are used in *components.json* to configure **Narrati
 On mobile devices, the narrative text is collapsed above the image. It is accessed by clicking an icon (+) next the to strapline.
 
 ----------------------------
-**Version number:** 2.0   
+**Version number:** 2.0   <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo" align="right">  
 **Framework versions:** 2.0  
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
