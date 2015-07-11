@@ -4,7 +4,7 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text01.png" alt="sample text component">
 
-Its simple purpose is to present text. The text may include HTML.
+**Text**'s simple purpose is to present text. The text may include HTML.
 
 [Visit the **Text** wiki](text-wiki) for more information about its functionality and for explanations of key properties. 
 
