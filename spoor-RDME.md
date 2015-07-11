@@ -69,17 +69,13 @@ The attributes listed below are used in *config.json* to configure **Spoor**, an
 
 >>**_shouldSubmitScore** (boolean): Determines whether the numeric scores attained in assessments will be reported to the LMS. Acceptable values are `true` or `false`.  
 		
->**_reporting** (object): This object defines what status to report back to the LMS. Contains values for **_comment**, **_onTrackingCriteriaMet**, **_onAssessmentFailure**.  
-
->>**_comment** (string): Acceptable values are `"completed"`, `"passed"`, `"failed"`, and `"incomplete"`.  
+>**_reporting** (object): This object defines what status to report back to the LMS. Contains values for **_onTrackingCriteriaMet**, **_onAssessmentFailure**.  
 
 >>**_onTrackingCriteriaMet** (string): Specifies the status that is reported to the LMS when the tracking criteria are met. Acceptable values are: `"completed"`, `"passed"`, `"failed"`, and `"incomplete"`. If you are tracking a course by assessment, you would typically set this to `"passed"`. Otherwise, `"completed"` is the usual value.
 
 >>**_onAssessmentFailure** (string): Specifies the status that is reported to the LMS when the assessment is failed. Acceptable values are `"failed"` and `"incomplete"`. Some Learning Management Systems will prevent the user from making further attempts at the course after status has been set to `"failed"`. Therefore, it is common to set this to `"incomplete"` to allow the user more attempts to pass an assessment.  
 
->**_advancedSettings** (object): The advance settings attribute group contains values for **_comment**, **_scormVersion**, **_showDebugWindow**, **_commitOnStatusChange**, **_timedCommitFrequency**, **_maxCommitRetries**, and **_commitRetryDelay**.
-
->>**_comment** (string): This text is a developer's note to you the user. It is not used by **Spoor**.
+>**_advancedSettings** (object): The advance settings attribute group contains values for **_scormVersion**, **_showDebugWindow**, **_commitOnStatusChange**, **_timedCommitFrequency**, **_maxCommitRetries**, and **_commitRetryDelay**.
 
 >>**_scormVersion** (string): This text defines what version of SCORM is targeted. Only SCORM 1.2 is officially supported by Adapt. SCORM 2004 should work, but Adapt doesn't include this version in testing. To enable SCORM 2004 support, change this value to `"2004"` and include the relevant SCORM 2004 packaging files (*imsmanifest.xml* and others). The default is `"1.2"`.  
 
@@ -87,7 +83,7 @@ The attributes listed below are used in *config.json* to configure **Spoor**, an
 
 >>**_commitOnStatusChange** (boolean): Determines whether a "commit" call should be made automatically every time the SCORM *lesson_status* is changed. The default is `true`.  
 
->>**_timedCommitFrequency** (number): Specifies the frequency in minutes at which a "commit" call will be made. Set this value to `0` to disable automatic commits. The default is `10`.  
+>>**_timedCommitFrequency** (number): Specifies the frequency - in minutes - at which a "commit" call will be made. Set this value to `0` to disable automatic commits. The default is `10`.  
 
 >>**_maxCommitRetries** (number): If a "commit" call fails, this setting specifies how many more times the "commit" call will be attempted before giving up and throwing an error. The default is `5`.  
 
