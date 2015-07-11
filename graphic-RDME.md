@@ -6,7 +6,7 @@ It displays graphic content that has been optimized for various devices. The **G
 
 [Visit the **Graphic** wiki](graphic-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="Graphic in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/graphic01.png" alt="sample graphic component">
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/media-usage)
 
