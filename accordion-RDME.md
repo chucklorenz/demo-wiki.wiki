@@ -60,7 +60,7 @@ guide the learner’s interaction with the component.
 
 ## Limitations
 
-No known limitations.   
+Body graphics are displayed only when `"layout": "full"`. On a mobile device, a fully spanned **Accordion** will be reduced to single-width. At this size the graphic will not be displayed.  
 
 
 ----------------------------
