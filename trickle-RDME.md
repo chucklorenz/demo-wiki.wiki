@@ -80,7 +80,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 No known limitations.  
 
 ----------------------------
-**Version number:**  2.0  
+**Version number:**  2.0   <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo" align="right">  
 **Framework versions:**  2.0     
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
