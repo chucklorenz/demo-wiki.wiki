@@ -132,7 +132,7 @@ Release History
 - 0.0.14 - fixed Issue #15
 - 0.0.13 - Added support for versions of plugins (#14) and --version command
 - 0.0.12 - fixed Issue #13
-- 0.0.11 - fixed Issue #12
+- 0.0.11 - fixed Issue #12  <a href="https://community.adaptlearning.org/ target="_blank"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo" align="right"></a>  
 - 0.0.10 - fixed Issue #2 & #8
 - 0.0.9  - fixed Issue #7
 - 0.0.8  - Added 'create' command, fixed Issue #6
