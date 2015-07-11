@@ -42,7 +42,7 @@ There are many other ways the manifest can be set up and populated to your advan
 
 ### Add tracking IDs  
 
-Each block in *blocks.json* must include the following attribute:  
+Each block in *blocks.json* **must** include the following attribute:  
 `"_trackingId": `  
 Its value must be a unique number. There is no requirement that these values be sequential, but it is recommended as it can aid in debugging tracking issues if they are. Best practice begins the sequence of tracking IDs with `0`.  
 
