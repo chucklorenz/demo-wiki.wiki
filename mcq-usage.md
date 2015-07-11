@@ -23,13 +23,13 @@ Here are some techniques for getting the most from **Multiple Choice Question**:
 
 + Where possible use the question stem to carry the bulk of the meaning, rather than duplicating information within the individual options.  
 
-  + **_Poor example:_**
+  + **_Poor example:_**  
 Which of the following statements is true?  
 Mars has an average distance of 142 million miles from the sun  
 Earth has an average distance of 142 million miles from the sun  
 Saturn has an average distance of 142 million miles from the sun  
 Neptune has an average distance of 142 million miles from the sun  
-  + **_Better example:_**
+  + **_Better example:_**  
 ‘Which planet has an average distance from the sun of 142 million miles?’   
 Mars (Correct)  
 Earth  
