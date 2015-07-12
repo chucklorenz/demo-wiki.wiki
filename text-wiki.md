@@ -1,13 +1,11 @@
 #adapt-contrib-text
 
 **Text** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text01.png" alt="Text component">
+
 Primary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text01.gif" alt="Text in action" alt="Text in action">
-
-Secondary description.
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text02.gif" alt="Text operating as a Narrative component" alt="Text operating as a Narrative component">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/text-usage)
