@@ -1,0 +1,1 @@
+Trickle allows you to give your page a step-by-step approach by locking down stages of content.
