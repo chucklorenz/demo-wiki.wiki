@@ -16,3 +16,11 @@ On mobile it resizes to a single width span, so keep headings relatively short: 
 
 Here are some techniques for getting the most from **Media**:  
 
++ Have you got a message that should be delivered by a key member of your organisation? You can use the Media component to show a talking head video or a narrated slideshow.  
+
++ Sometimes processes are best understood if they’re shown, so use a video to walk learners through.  
+
++ Think about combining a video or audio case study with an assessment component. Perhaps a call centre colleague is giving an answer over the phone to customer&mdash;how would you rate their call? If you’ve got a video scenario, you can identify behaviours or body language.  
+
++ Media components are also useful for showing animations created in another tool and then exported as video&mdash;see the demo for an example of this.
+
