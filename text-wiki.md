@@ -4,7 +4,7 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text01.png" alt="Text component">
 
-Primary description.
+**Text**'s simple purpose is to present text. The text may include HTML.
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
