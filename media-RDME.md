@@ -1,14 +1,14 @@
 # adapt-contrib-media  
 
 **Media** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). 
+
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/media01.jpg" alt="image of media component">
  
 It is a media playback component for audio and video. It uses HTML5 audio and video for browsers that support it and Flash/Silverlight fallbacks for browsers that don't.  
 
 The component uses [MediaElement.js (v2.13.2)](http://mediaelementjs.com/), a player with a number of useful features including subtitles and accessible (and CSS-skinnable) controls. [MediaElement.js](https://github.com/johndyer/mediaelement) carries the MIT license compatible with Adapt.  
 
-[Visit the **Media** wiki](media-wiki) for more information about its functionality and for explanations of key properties. 
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/media01.jpg" alt="image of media component">
+[Visit the **Media** wiki](media-wiki) for more information about its functionality and for explanations of key properties.  
 
 ##Installation
 
