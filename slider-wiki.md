@@ -1,13 +1,11 @@
 #adapt-contrib-slider
 
 **Slider** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Primary description.
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/slider01.gif" alt="Slider in action" alt="Slider in action">
 
-Secondary description.
+This component allows learners to position a slider on a scale from 1 to 10. The correct answer can be a single point on the scale or any point on a given range, for example any number between 5-7 could be marked as a correct option or you could be more accurate and require just a single number be chosen.   
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/slider02.gif" alt="Slider operating as a Narrative component" alt="Slider operating as a Narrative component">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/slider-usage)
