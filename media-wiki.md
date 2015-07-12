@@ -4,7 +4,7 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/media01.jpg" alt="Media in action" alt="Media in action">
 
-The Media component is used to present learners with a short video or audio clip. Video formats are MP4, with older versions of Firefox requiring files in the OGV format. IE8 does require Adobe Flash to be installed in order to play audio/video content.
+The **Media** component is used to present learners with a short video or audio clip. Video formats are MP4, with older versions of Firefox requiring files in the OGV format. IE8 does require Adobe Flash to be installed in order to play audio/video content.
  
 <div float align=right><a href="#top">Back to Top</a></div>
 
