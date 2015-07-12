@@ -1,14 +1,7 @@
 #adapt-contrib-rrrr
 
 **XXXX** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Primary description.
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/rrrr01.gif" alt="XXXX in action" alt="XXXX in action">
-
-Secondary description.
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/rrrr02.gif" alt="XXXX operating as..." alt="XXXX operating as...">  
-<div float align=right><a href="#top">Back to Top</a></div>
+Primary description.  
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/tutor-usage)  
 
@@ -29,27 +22,6 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **XXXX** source code. Finally, an explanation is provided to help the course author better utilize the property.
 
 The relationship between **XXXX's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-rrrr/blob/develop/properties.schema).
-
-
-**Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a shortened form in tighter spaces, such as in a menu or in the drawer.
-
-**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be used as a headline. In the authoring tool, Title and Display Title may be linked for easy input. Click the chain icon to toggle linking.
-
-**Body** (`body`): Optional text that appears above the component. It can be used in a variety of ways,
-including as an introduction to the content in the component. HTML is permitted.
-
-**Instruction** (`instruction`): This optional text appears above the component. It is frequently used to
-guide the learner’s interaction with the component.
-
-**Classes** (`_classes`): Custom classes predefined in the theme's Less files may be applied to this
-component. To do this, enter the name of the CSS class. If using more than one class, separate each with a
-space.
-
-**Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. Choose from `left`, `right`, or `full`. When `left` or `right` is selected, another component can occupy the space next to it. If `full` is selected, the component spans the width of the containing block.
-
-Further settings for this component are:
-
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
 
  
 <div float align=right><a href="#top">Back to Top</a></div>
