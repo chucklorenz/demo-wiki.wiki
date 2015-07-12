@@ -1,11 +1,12 @@
 # adapt-contrib-narrative  
 
 **Narrative** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+
+<img src="" alt="Narrative in action">
+
 It displays items (or slides) that present an image and text side-by-side. Left and right navigation controls allow the learner to progress horizontally through the items. Optional text may precede it. Useful for detailing a sequential process. On mobile devices, the narrative text is collapsed above the image.
 
 [Visit the **Narrative** wiki](narrative-wiki) for more information about its functionality and for explanations of key properties. 
-
-<img src="" alt="Narrative in action">
 
 ##Installation
 
