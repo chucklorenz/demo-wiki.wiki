@@ -11,6 +11,8 @@
 
 Here are some techniques for getting the most from **Hot Graphic**.  
 
+**_NOTE:_** *Address use of graphics as pins.*
+
 + There is no limit to the number of items that can be added to the Hot Graphic but obviously the greater the number the more icons need to be displayed, obscuring main image upon which they’re placed. We recommend a maximum of six if placing over a more complex hot graphic image to avoid obscuring it. You can look to add more on a more basic Hot Graphic image, for example a simple timeline. 
 
 + Avoid adding too much copy to each display item– Aim for one or two short paragraphs. If you need to say more, think about your component choice.
