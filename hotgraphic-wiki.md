@@ -29,6 +29,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 * If **Hot Graphic** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+**_NOTE:_** *Address use of graphics as pins.*
 
 ##Settings  
 
