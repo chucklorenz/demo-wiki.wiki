@@ -8,7 +8,7 @@ The **Graphical Multiple Choice Question (GMCQ)** is a component that lets learn
 
 Each option not only contains an image but also option title and an option indicator, these cannot be disabled. There is also the option to offer multiple attempts, provide feedback and display an indication of whether the answers given we correct, incorrect or partially correct. 
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/gmcq02.gif" alt="GMCQ operating as a Narrative component" alt="GMCQ operating as a Narrative component">  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/gmcq02.gif" alt="another image of GMCQ">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/gmcq-usage)
