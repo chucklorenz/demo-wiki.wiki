@@ -1,11 +1,12 @@
 #adapt-contrib-gmcq
 
-**GMCQ** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Primary description.
+**Graphical Multiple Choice Qusetion** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/gmcq01.gif" alt="GMCQ in action" alt="GMCQ in action">
 
-Secondary description.
+The **Graphical Multiple Choice Question (GMCQ)** is a component that lets learners select the correct answer or answers by selecting one or more images. There is no limit to the number of options but presentation of images must be configured to display as a row containing either 2,3 or 4 images for spanned or 1 or 2 for single width. If there are more images that that specified in the config they will wrap onto a new row and should this second row contain less images than the first you can chose whether the images are centre, left or right aligned.  
+
+Each option not only contains an image but also option title and an option indicator, these cannot be disabled. There is also the option to offer multiple attempts, provide feedback and display an indication of whether the answers given we correct, incorrect or partially correct. 
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/gmcq02.gif" alt="GMCQ operating as a Narrative component" alt="GMCQ operating as a Narrative component">  
 <div float align=right><a href="#top">Back to Top</a></div>
