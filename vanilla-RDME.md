@@ -1,11 +1,9 @@
 # adapt-contrib-vanilla  
 
 **Vanilla** is a *theme* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-It provides specific values to styles, including colors, padding, margins, and assets such as fonts and background images.
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla01.jpg" alt="sample colors from the vanilla theme">  
 
-[Visit the **Vanilla** wiki](vanilla-wiki) for more information about its functionality and for explanations of key properties. 
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla02.jpg" alt="sample colors from the vanilla theme">
+It provides specific values to styles, including colors, padding, margins, and assets such as fonts and background images. [Visit the **Vanilla** wiki](vanilla-wiki) for more information about its functionality and for explanations of key properties. 
 
 ##Installation
 
