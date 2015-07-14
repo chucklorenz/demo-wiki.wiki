@@ -52,7 +52,7 @@ guide the learner’s interaction with the component.
 component. To do this, enter the name of the CSS class. If using more than one class, separate each with a
 space.
 
-**Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. Choose from `Add to left`, `Add`, or `Add to right`. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
+**Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
 Further settings for this component are:
 
