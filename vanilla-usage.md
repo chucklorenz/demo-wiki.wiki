@@ -1,11 +1,6 @@
 ##Usage  
-Bullets describing situations **Vanilla* is good at addressing. 
+Bullets describing situations **Vanilla** is good at addressing. 
 
-###Layouts
-Single or spanned (full width).
-
-###Mobile fall-back
-If spanned, it will resize to a single width
 
 ##Tips
 
