@@ -21,6 +21,6 @@ Here are some techniques for getting the most from **Matching**:
 
 + Look to match dropdowns with an accompanying graphic to create rich, engaging question sequences.  
 *Example:*  
-In the following picture, there are three pairs of **Matching** and **Graphic** components. The question in each **Matching** references the **Graphic** to its left.
+In the following picture, there are three pairs of **Matching** and **Graphic** components. The learner must answer the question in each **Matching** by referring to the **Graphic** to its left.
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/matching05.jpg" alt="Matching components each paired with a graphic component">
