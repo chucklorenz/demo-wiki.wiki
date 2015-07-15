@@ -29,4 +29,5 @@ Here are some techniques for getting the most from **Hot Graphic**.
 
 + Remember that **Hot Graphic's** main image will not be shown when the component falls back to **Narrative** on a mobile. One workaround is to include the main hot graphic image as an inline in the body of the narrative fall-back. This ensures that the learner can see any wider contextual information that will allow them to understand each of the display items. You do need to be mindful of the amount of scrolling to fully interact with the component when viewed on mobile. ,   
 *Example:*  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic05.png" alt="Narrative component displayed in the viewport of a mobile device">
 
