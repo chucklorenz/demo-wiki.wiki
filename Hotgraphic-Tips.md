@@ -27,7 +27,21 @@ Here are some techniques for getting the most from **Hot Graphic**.
 
 + You need to provide two instruction texts: one for mobile, and one for desktop. Remember to fill out the title field for each stage – this won’t make much difference to the desktop display but it’s crucial for mobile when the component falls back to narrative.  
 
-+ Remember that **Hot Graphic's** main image will not be shown when the component falls back to **Narrative** on a mobile. One workaround is to include the main hot graphic image as an inline in the body of the narrative fall-back. This ensures that the learner can see any wider contextual information that will allow them to understand each of the display items. You do need to be mindful of the amount of scrolling to fully interact with the component when viewed on mobile. ,   
++ Remember that **Hot Graphic's** main image will not be shown when the component falls back to **Narrative** on a mobile. One workaround is to include the main hot graphic image as an inline in the body of the narrative fall-back. This ensures that the learner can see any wider contextual information that will allow them to understand each of the display items. You do need to be mindful of the amount of scrolling to fully interact with the component when viewed on mobile.     
 *Example:*  
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic05.png" alt="Narrative component displayed in the viewport of a mobile device">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic05.jpg" alt="Narrative component displayed in the viewport of a mobile device">  
+[Describe how to do this.]  
 
++ Think about how you can use the image for each display item to enhance the learner experience.  
+*Example:*  
+You are using a Hot Graphic to present key political events in U.S. history between the years 1960 to 1969. The Hot Graphic image is a line broken up into 10 equal divisions (each representing a year in the decade, and labelled accordingly). There is an icon for each year in the decade. The icon for 1962 on the timeline is titled the Cuban missile crisis.   
+
+<table>
+<tr><th>Display Text</th><th>Display Image</th></tr>
+<tr><td><strong>Title:</strong><br> 
+October 1962 The Cuban Missile Crisis<br><br>  
+<strong>Body:</strong><br> 
+Soviet long range nuclear missiles are discovered in Cuba, just 90 miles off the coast of North America, and the Cold War very nearly becomes a lot hotter! Thankfully, after 13 days of tension nuclear war is averted when the missiles are removed after secret negotiations between Khrushchev and Kennedy.<br><br>  
+Did you know?<br> 
+As part of these negotiations the U.S. agreed to remove their own nuclear missiles from bases in Italy and Turkey.</td><td><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic06.png" alt="Map of North America depicting the range of short range and long range missiles if fired from Cuba"></td></tr>
+</table>
