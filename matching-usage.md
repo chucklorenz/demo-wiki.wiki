@@ -19,4 +19,7 @@ Here are some techniques for getting the most from **Matching**:
 
 + If asking for statements to be completed then do ensure all options run on and are grammatically correct. Those that don’t are often incorrect options so you’re unintentionally providing clues for the learner.  
 
-+ Look to match dropdowns with an accompanying graphic to create rich, engaging question sequences. 
++ Look to match dropdowns with an accompanying graphic to create rich, engaging question sequences.  
+*Example:*  
+
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/matching05.jpg" alt="Matching components each paired with a graphic component">
