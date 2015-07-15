@@ -12,7 +12,7 @@ Mobile fall-back for desktop defaults to a stacked single image option, but this
 
 Here are some techniques for getting the most from **GMCQ**:  
 
-+ Remember the size of the image is limited so make sure the learner can discern enough detail to actually answer the question. If you do need to show a lot of detail in the images, consider using rows containing 2 large images. In our experience **GMCQs** work best when spanned.  
++ Remember the size of the image is limited so make sure the learner can discern enough detail to actually answer the question. If you do need to show a lot of detail in the images, consider using rows containing 2 large images. **GMCQs** work best when spanned.  
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/gmcq05.png" alt="GMCQ showing a variety of fire extinguishers, each labeled ">  
 
