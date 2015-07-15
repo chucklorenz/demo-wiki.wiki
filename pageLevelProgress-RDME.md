@@ -30,9 +30,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 The attributes listed below are used in components.json to configure **Page Level Progress**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). The absence of the **_pageLevelProgress** object in a component model is interpreted as having **Page Level Progress** disabled (`"_isEnabled": false`).  Calculation of the percentage of child components that have been completed includes all components, even those that have pageLevelProgress disabled and those with no **_pageLevelProgress** object in the component model. In order to have a component ignored in this calculation, you must set `_isOptional` to `true` in the component model (*components.json*).
 
-The same attributes are configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (*course.json*), contentObject (*contentObjects.json*), and component (*components.json*). Once enabled course-wide in *course.json*, it may be disabled for individual menu items in *contentsObjects.json* and for individual components in *components.json*. The attributes are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json).  
+The same **_pageLevelProgress** object may be added to contentObjects (*contentObjects.json*). At this level `"_isEnabled"` governs whether a progress bar will be displayed on the menu item. It does not act to provide defaults for its child components. It does not override their settings.
 
-
+The same **_pageLevelProgress** object may be added to the course (*course.json*). At this level `"_isEnabled"` can be used to disable **Page Level Progress** on components that have `"_isEnabled": true`. **Important:** This does not provide defaults for components. It cannot be used to enable **Page Level Progress** on components that have `"_isEnabled": false` or that do not have the _pageLevelProgress object in their model json.
 
 Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
