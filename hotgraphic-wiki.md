@@ -10,14 +10,7 @@ When the viewport size changes to the smallest range (e.g, smart phone), this co
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic02.gif" alt="Hot Graphic operating as a Narrative component" alt="Hot Graphic operating as a Narrative component">  
 
-----------------------------  
-
-* [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/Hotgraphic-Tips)  
-* [Installation](#Installation)  
-* [Settings](#Settings)  
-* [Limitations](#Limitations)  
-
-----------------------------  
+Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/hotgraphic-usage)
 
 ##Installation
 
