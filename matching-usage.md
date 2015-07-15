@@ -10,3 +10,13 @@ If spanned, it will resize to a single width
 ##Tips
 
 Here are some techniques for getting the most from **Matching**:  
+
++ This works really well when asking a series of ‘True/False’ questions to grab learners’ attention at the start of a course. Provide learners with several statements and see if they know whether they’re true. It’s great for myth busting!  
+
++ If a case study contains multiple characters or situations, you can ask about all of them in one question.  
+
++ Don’t ask too many questions – we recommend keeping it to six, otherwise they’ll be pushed below the fold.  
+
++ If asking for statements to be completed then do ensure all options run on and are grammatically correct. Those that don’t are often incorrect options so you’re unintentionally providing clues for the learner.  
+
++ Look to match dropdowns with an accompanying graphic to create rich, engaging question sequences. 
