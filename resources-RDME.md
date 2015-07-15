@@ -2,7 +2,7 @@
     
 **Resources** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
-<img src="" alt="Resources in action">  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/resources01.gif" alt="Resources in action">    
 
 An Adapt core contributed extension which is passed some feedback data and displays a basic overlay for question components. [Visit the **Resources** wiki](resources-wiki) for more information about its functionality. 
 
