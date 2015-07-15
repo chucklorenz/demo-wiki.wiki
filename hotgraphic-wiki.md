@@ -1,9 +1,10 @@
 #adapt-contrib-hotgraphic
 
 **Hot Graphic** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-When a user clicks on a hot spot within the image, a popup is displayed that consists of text with an image.  Controls are provided to move between the next and previous hot spots within the pop-up window.
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic01.gif" alt="Hot Graphic in action" alt="Hot Graphic in action">
+
+When a user clicks on a hot spot within the image, a popup is displayed that consists of text with an image.  Controls are provided to move between the next and previous hot spots within the pop-up window.
 
 When the viewport size changes to the smallest range (e.g, smart phone), this component behaves like Adapt's [**Narrative** component (adapt-contrib-narrative)](https://github.com/adaptlearning/adapt-contrib-narrative). All information remains available but is formatted as a narrative rather than triggered by hot spots.
 
@@ -104,4 +105,3 @@ Should something be said about moving the placement of straplines via classes?
 When viewport size changes to the smallest range this component will behave like the **Narrative** component. All information will be available but as a narrative rather than as hot spots on a graphic.  
 
 <div float align=right><a href="#top">Back to Top</a></div>
-
