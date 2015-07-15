@@ -12,9 +12,6 @@ If all answers are correct, no further learner interaction is available.
 
 If one or more answers are incorrect, the user may reset their submission, and try again. The amount of times they can do this is determined by the `_attempts` setting. Subsequent submissions are treated as before, until the maximum number of attempts is reached. At this point, the user is presented with the opportunity to view the model answer, and compare this with their own submission. Further submission is not available.  
 
-Secondary description.
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/matching02.gif" alt="Matching operating as a Narrative component" alt="Matching operating as a Narrative component">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/matching-usage)
