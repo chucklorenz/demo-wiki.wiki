@@ -11,7 +11,7 @@
 Spanned (full width)  
 
 ###Mobile fall-back  
-The **Hot Graphic** is replaced by a [**Narrative**]() component.
+The **Hot Graphic** is replaced by a [**Narrative**](https://github.com/adaptlearning/adapt-contrib-narrative/wiki) component.
 
 ##Tips  
 
@@ -25,4 +25,8 @@ Here are some techniques for getting the most from **Hot Graphic**.
 
 + The pop-up showing the display text automatically increases its size to accommodate the character account. So if you intend to err on the side of more copy increase the depth of the hot graphic image to ensure the larger display pop-up still sits over the base image. NB: keep in mind that an image which is too large won’t all be able to fit on the screen.
 
-+ You need to provide two instruction texts: one for mobile, and one for desktop. Remember to fill out the title field for each stage – this won’t make much difference to the desktop display but it’s crucial for mobile when the component falls back to narrative.
++ You need to provide two instruction texts: one for mobile, and one for desktop. Remember to fill out the title field for each stage – this won’t make much difference to the desktop display but it’s crucial for mobile when the component falls back to narrative.  
+
++ Remember that **Hot Graphic's** main image will not be shown when the component falls back to **Narrative** on a mobile. One workaround is to include the main hot graphic image as an inline in the body of the narrative fall-back. This ensures that the learner can see any wider contextual information that will allow them to understand each of the display items. You do need to be mindful of the amount of scrolling to fully interact with the component when viewed on mobile. ,   
+*Example:*  
+
