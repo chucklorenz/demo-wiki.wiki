@@ -5,7 +5,13 @@
 + locations shown on a map
 + a range of products
 + the views of a group of individuals.
-+ a timeline
++ a timeline  
+
+### Layouts  
+Spanned (full width)  
+
+###Mobile fall-back  
+The **Hot Graphic** is replaced by a [**Narrative**]() component.
 
 ##Tips  
 
