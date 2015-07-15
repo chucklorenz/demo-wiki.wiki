@@ -47,5 +47,7 @@ As part of these negotiations the U.S. agreed to remove their own nuclear missil
 </table>  
 
 + It’s possible to change the icons from the default dropper to any contained within the [**Vanilla**]() theme. The Sprite sheet shows all available icons. If you’re creating a new theme then it’s possible to create new sets of icons.  
+
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic07.png" alt="Map of North America depicting the range of short range and long range missiles if fired from Cuba">  
+
 It’s also possible to vary the icons used in different instances of **Hot Graphic** components within a course, or even between different hot spots within a single **Hot Graphic** component. [Describe how this can be done.]
