@@ -28,9 +28,11 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings Overview
 
-**Page Level Progress** is configured with the attributes that follow. The same attributes are configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (*course.json*), contentObject (*contentObjects.json*), and component (*components.json*). Once enabled course-wide in *course.json*, it may be disabled for individual menu items in *contentsObjects.json* and for individual components in *components.json*. The attributes are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json).  
+The attributes listed below are used in components.json to configure **Page Level Progress**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json). The absence of the **_pageLevelProgress** object in a component model is interpreted as having **Page Level Progress** disabled (`"_isEnabled": false`).  Calculation of the percentage of child components that have been completed includes all components, even those that have pageLevelProgress disabled and those with no **_pageLevelProgress** object in the component model. In order to have a component ignored in this calculation, you must set `_isOptional` to `true` in the component model (*components.json*).
 
-Calculation of the percentage of child components that have been completed includes the components that have pageLevelProgress disabled (`"_isEnabled": false`). In order to have a component ignored in this calculation, you must set `_isOptional` to `true` in the component model (*components.json*).
+The same attributes are configured on three levels of the [content structure](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#content-structure): course (*course.json*), contentObject (*contentObjects.json*), and component (*components.json*). Once enabled course-wide in *course.json*, it may be disabled for individual menu items in *contentsObjects.json* and for individual components in *components.json*. The attributes are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json).  
+
+
 
 Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
