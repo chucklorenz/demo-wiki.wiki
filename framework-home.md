@@ -1,3 +1,4 @@
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-learning-logo_640x200.jpg" alt="">
 # Adapt Learning Framework
 Welcome to the developer documentation for the Adapt Learning Framework! 
 
