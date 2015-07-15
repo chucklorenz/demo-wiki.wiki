@@ -32,7 +32,7 @@ The attributes listed below are used in *components.json* to configure **Page Le
 
 The same **_pageLevelProgress** object may be added to contentObjects (*contentObjects.json*). At this level `"_isEnabled"` governs whether a progress bar will be displayed on the menu item. It does not act to provide defaults for its child components. It does not override their settings.
 
-The same **_pageLevelProgress** object may be added to the course (*course.json*). At this level `"_isEnabled"` can be used to disable **Page Level Progress** on components that have `"_isEnabled": true`. **Important:** This does not provide defaults for components. It cannot be used to enable **Page Level Progress** on components that have `"_isEnabled": false` or that do not have the _pageLevelProgress object in their model json.
+The same **_pageLevelProgress** object may be added to the course (*course.json*). At this level, `"_isEnabled"` can be used to disable **Page Level Progress** on components that have `"_isEnabled": true`. **Important:** This does not provide defaults for components. It cannot be used to enable **Page Level Progress** on components that have `"_isEnabled": false` or that do not have the _pageLevelProgress object in their model json.
 
 Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
