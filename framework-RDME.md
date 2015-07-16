@@ -13,7 +13,7 @@ The Adapt framework creates HTML5 e-learning courses. They may be delivered with
 + WAI AA accessibility
 + RTL compatibility
 + Better assessment (question banks, etc)
-+ better theme (nice and easy to band yourself)
++ better theme (nice and easy to brand yourself)
 + generally much more stable and better performing
 
 ##Full Documentation  
