@@ -2,11 +2,13 @@
 
 **Trickle** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
+<img src="" alt="Trickle in action">
+
 It determines what portion of a page is presented to a learner and when the learner may advance to the next section. Using **Trickle**, a course author may hide/lock the portion of a page that follows an article or a block. A button is displayed at the end of the visible portion. Clicking the button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, the style of button and the text that labels it, and step locking behavior upon revisit.
 
 [Visit the **Trickle** wiki](trickle-wiki) for more information about its functionality and for explanations of key properties. 
 
-<img src="" alt="Trickle in action">
+
 
 ##Installation
 
