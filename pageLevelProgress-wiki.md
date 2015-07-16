@@ -1,13 +1,13 @@
 #adapt-contrib-pageLevelProgress
 
-**Page Level Progress** is a *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/plp01.gif" alt="Progress bar clicked and drawer opening, showing completion status of components"> **Page Level Progress** is a *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Primary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/pageLevelProgress01.jpg" alt="Progress bar on menu items showing percentage of components completed">    
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/plp02.gif" alt="Progress bar on menu items showing percentage of components completed">    
 
 Secondary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/pageLevelProgress02.gif" alt="Progress bar clicked and drawer opening, showing completion status of components">  
+  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/pageLevelProgress-usage)  
