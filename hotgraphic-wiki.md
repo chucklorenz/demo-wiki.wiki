@@ -6,7 +6,7 @@
 
 The **Hot Graphic** component allows you to place one or more pins (hot spots) over an image. When a user clicks on a hot spot within the image, a popup is displayed that consists of text with an optional image.  Controls are provided to move between the next and previous hot spots within the pop-up window. Controls may be removed through configuration in order to force a learner to click each hot spot in order to reveal its content.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic02.gif" alt="Hot Graphic operating as a Narrative component" align="left"> When the viewport size changes to the smallest range (e.g, smart phone), this component behaves like Adapt's [**Narrative** component (adapt-contrib-narrative)](https://github.com/adaptlearning/adapt-contrib-narrative). All information remains available but is formatted as a narrative rather than triggered by hot spots.
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/hotgraphic02.gif" alt="Hot Graphic operating as a Narrative component" align="right"> When the viewport size changes to the smallest range (e.g, smart phone), this component behaves like Adapt's [**Narrative** component (adapt-contrib-narrative)](https://github.com/adaptlearning/adapt-contrib-narrative). All information remains available but is formatted as a narrative rather than triggered by hot spots.
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/hotgraphic-usage)  
 
