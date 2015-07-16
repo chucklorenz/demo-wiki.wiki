@@ -5,7 +5,7 @@ Adapt is a free and easy to use framework and authoring tool that creates fully 
 Adapt is a free and easy to use framework and authoring tool that creates fully responsive, multi-device, HTML5 e-learning content.
 
 ## What Does It Do?  
-The Adapt framework creates HTML5 e-learning courses. They may be delivered with a web server or a with SCORM conformant learning management system. The Adapt framework powers the Adapt authoring tool, a graphical user interface used for creating Adapt courses.[See what Adapt can do.](https://community.adaptlearning.org/demo/index.html)
+The Adapt framework creates HTML5 e-learning courses. They may be delivered with a web server or a with SCORM conformant learning management system. The Adapt framework powers the Adapt authoring tool, a graphical user interface used for creating Adapt courses. [See what Adapt can do.](https://community.adaptlearning.org/demo/index.html)
 
 ## Features  
 + Open source, published under the GNU General Public License, and FREE
