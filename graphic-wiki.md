@@ -3,7 +3,7 @@
 **Graphic** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Primary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/graphic01.gif" alt="Graphic in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/graphic01.png" alt="Graphic in action">
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
