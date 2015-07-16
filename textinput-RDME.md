@@ -1,11 +1,12 @@
 # adapt-contrib-textInput  
 
 **Text Input** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+
+<img src="" alt="Text Input in action">
+
 It allows the user to input a free-form answer in response to an initial question. The author may supply multiple correct answers to accommodate, for example, variations in spelling. The author may also supply a suffix and prefix to be added to the text field.
 
 [Visit the **Text Input** wiki](textInput-wiki) for more information about its functionality and for explanations of key properties. 
-
-<img src="" alt="Text Input in action">
 
 ##Installation
 
