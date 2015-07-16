@@ -28,7 +28,6 @@ Visit the [wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full
 + [Community Site](https://community.adaptlearning.org/)  
 + [Technical Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4)  
 + [Responsive e-Learning Forum](https://community.adaptlearning.org/mod/forum/view.php?id=56)  
-+ Get in touch with the core team!
 
 ## Contributing to Adapt  
 
