@@ -24,7 +24,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ##Settings  
 
-The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **Hot Graphic** source code. Finally, an explanation is provided to help the course author better utilize the property.
+The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the [**Hot Graphic** source code](https://github.com/adaptlearning/adapt-contrib-hotgraphic). Finally, an explanation is provided to help the course author better utilize the property.
 
 The relationship between **Hot Graphic's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-hotgraphic/blob/develop/properties.schema).
 
