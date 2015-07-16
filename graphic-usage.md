@@ -1,5 +1,8 @@
 ##Usage  
-Bullets describing situations **Graphic** is good at addressing. 
+
++ A picture can be worth a thousand words, so use **Graphic** when you need to convey body language or to provide a visual metaphor.  
+
++ **Graphic** is great for breaking up text-heavy sections of a course and adding visual interest alongside a text component.  
 
 ###Layouts
 Single or spanned (full width).
@@ -8,15 +11,11 @@ Single or spanned (full width).
 If spanned, it will resize to a single width.  
 
 ###Accessibility  
-Remember to include alt text for all your images, and don’t use the Graphic component to deliver textual information.
+Screen readers don't "read" the pixels in your image, so don’t use the **Graphic** component to deliver textual information. Remember to include alt text for all your images.
 
 ##Tips
 
 Here are some techniques for getting the most from **Graphic**:  
-
-+ A picture can be worth a thousand words, so use it when you need to convey body language or provide a visual metaphor.  
-
-+ It’s great for breaking up text-heavy sections of a course and adding visual interest to a text component.  
 
 + Don’t add images simply for decoration&mdash;make sure that the images add value to the course.  
 
