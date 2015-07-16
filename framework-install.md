@@ -1,8 +1,8 @@
 ## Introduction  
-* The framework may be installed with assistance from the Adapt-CLI or it may be installed manually. The CLI downloads and installs the latest public release of the Adapt framework obtained from adaptlearning/adapt_framework. If you are installing code obtained from a different repository, install it manually.  
+* The framework may be installed manually, or it may be installed with assistance from the Adapt-CLI. The CLI downloads and installs the latest public release of the Adapt framework obtained from adaptlearning/adapt_framework. If you are installing code obtained from a different repository, install it manually.  
 * Installing the Adapt framework also installs within it a sample e-learning course.  
 
-##Install Manually  
+##To Install Manually  
 
 ###1. Install Prerequisites
 
@@ -45,7 +45,7 @@ To view the course, open a browser to the following URL:
 [http://localhost:9001/](http://localhost:9001/)   
 To terminate the server, press ctrl+C .  
 
-##Install with Adapt-CLI  
+##To Install with Adapt-CLI  
 
 ###1. Install Prerequisites  
 
