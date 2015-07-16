@@ -50,7 +50,7 @@ guide the learner’s interaction with the component.
 
 >**_graphic** (object): An optional image which is displayed below the item body when the reader opens this accordion element. It contains values for **src** and **alt**.
 
->>**src** (string): File name (including path) of the image. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).
+>>**src** (string): File name (including path) of the image. Path should be relative to the *src* folder (e.g., *course/en/images/c-45-1.jpg*).
 
 >>**alt** (string): This text becomes the image’s `alt` attribute. 
 
