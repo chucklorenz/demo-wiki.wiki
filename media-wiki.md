@@ -1,5 +1,7 @@
 #adapt-contrib-media
 
+:exclamation: Do not edit here. Edit the wiki in the repo. :exclamation: 
+
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/media02.gif" alt="Media in action" align="right"> **Media** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
 The **Media** component is used to present learners with a short video or audio clip. Video formats are MP4, with older versions of Firefox requiring files in the OGV format. IE8 does require Adobe Flash to be installed in order to play audio/video content.
