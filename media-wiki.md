@@ -48,17 +48,6 @@ Further settings for this component are:
 
 **Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
 
- 
-<div float align=right><a href="#top">Back to Top</a></div>
-
-
 ##Limitations
  
-No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
-
-
-##Browser spec
-
-This component has been tested to the standard Adapt browser specification.   
-<div float align=right><a href="#top">Back to Top</a></div>
+Flash Player 10 is required for use with IE8.   
