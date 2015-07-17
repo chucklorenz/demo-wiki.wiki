@@ -1,5 +1,6 @@
 # adapt-contrib-pageLevelProgress  
-:exclamation: Do not edit here. Edit the README in the repo.
+:exclamation: Do not edit here. Edit the README in the repo. :exclamation:  
+
 **Page Level Progress** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/plp01.gif" alt="page level progress bar clicked and drawer opening, showing completion status of components"> 
