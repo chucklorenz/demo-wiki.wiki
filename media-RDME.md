@@ -1,5 +1,7 @@
 # adapt-contrib-media  
 
+:exclamation: Do not edit here. Edit the README in the repo. :exclamation: 
+
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/media02.gif" alt="image of media component" align="right">  
 
 **Media** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). 
