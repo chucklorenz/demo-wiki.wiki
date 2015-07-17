@@ -1,3 +1,5 @@
+:exclamation: Do not edit here. Edit the README in the repo. :exclamation: 
+
 ##Usage  
 The simple text component can often be the best choice for imparting information, particularly when used in conjunction with a complementary image, presented via a Graphic component or making use of a blank component to create window through to the block or article background graphic.  
 
