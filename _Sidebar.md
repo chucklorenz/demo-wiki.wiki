@@ -33,7 +33,7 @@
   * Text [RDME](text-RDME)  [Wiki](text-wiki)    
   * Text Input [RDME](textinput-RDME)  [Wiki](textinput-wiki)    
   * Trickle [RDME](trickle-RDME)  [Wiki](trickle-wiki)     
-  * Tutor [RDME](tutor-RDME)  [Wiki](tutor-wiki)    
+  * Tutor [RDME](tutor-RDME)    
   * Vanilla [RDME](vanilla-RDME)  [Wiki](vanilla-wiki)   
   * Adapt CLI [RDME](adapt-cli-RDME)  
   * [Core Buttons](Core-Buttons)  
