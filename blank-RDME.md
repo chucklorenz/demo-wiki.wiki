@@ -1,3 +1,5 @@
+:exclamation: Do not edit here. Edit the README in the repo. :exclamation: 
+
 # adapt-contrib-blank  
 
 **Blank** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
