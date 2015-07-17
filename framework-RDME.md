@@ -20,7 +20,7 @@ The Adapt framework creates HTML5 e-learning courses. They may be delivered with
 
 
 ##Full Documentation  
-Visit the [wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full documentation, including installation, course authoring, developer guides and other information.  
+Visit the [wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full documentation, including **installation**, course authoring, developer guides, and other information.  
 
 ## Communication  
 + Twitter: @AdaptLearning  
