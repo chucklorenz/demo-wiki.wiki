@@ -1,3 +1,5 @@
+:exclamation: Do not edit here. Edit the wiki in the repo. :exclamation: 
+
 ##Usage  
 
 + A picture can be worth a thousand words, so use **Graphic** when you need to convey body language or to provide a visual metaphor.  
