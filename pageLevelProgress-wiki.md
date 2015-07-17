@@ -1,6 +1,6 @@
 #adapt-contrib-pageLevelProgress  
 
-:exclamation: Do not edit here. Edit the README in the repo. :exclamation:  
+:exclamation: Do not edit here. Edit the wiki in the repo. :exclamation:  
 
 **Page Level Progress** is a *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
