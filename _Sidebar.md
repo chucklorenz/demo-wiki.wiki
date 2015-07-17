@@ -16,7 +16,7 @@
   * Accordion [RDME](accordion-RDME)  [Wiki](accordion-wiki)      
   * Assessment [RDME](assessment-RDME)  [Wiki](assessment-wiki)    
   * Assessment Results [RDME](assessmentResults-RDME)  [Wiki](assessmentResults-wiki)  
-  * Blank [RDME](blank-RDME)  [Wiki](blank-wiki)      
+  * Blank [RDME](https://github.com/adaptlearning/adapt-contrib-blank)  [Wiki](https://github.com/adaptlearning/adapt-contrib-blank/wiki)      
   * Bookmarking [RDME](bookmarking-RDME)  [Wiki](bookmarking-wiki)    
   * Box Menu [RDME](boxmenu-RDME)  [Wiki](boxmenu-wiki)      
   * Graphic [RDME](https://github.com/adaptlearning/adapt-contrib-graphic/tree/develop)  [Wiki](https://github.com/adaptlearning/adapt-contrib-graphic/wiki)      
