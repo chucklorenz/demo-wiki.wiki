@@ -1,5 +1,7 @@
 # adapt-contrib-text  
 
+:exclamation: Do not edit here. Edit the README in the repo. :exclamation: 
+
 **Text** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/text01.png" alt="sample text component">
