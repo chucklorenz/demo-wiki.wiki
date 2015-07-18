@@ -1,3 +1,5 @@
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo">
+
 * [Framework Home](framework-home)  
 
 ###Getting Started
