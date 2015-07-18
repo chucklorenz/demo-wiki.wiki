@@ -31,7 +31,7 @@
   * Page Level Progress [RDME](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress)  [Wiki](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/wiki)    
   * Resources [RDME](resources-RDME)  [Wiki](resources-wiki)    
   * Slider [RDME](slider-RDME)  [Wiki](slider-wiki)  
-  * Spoor [RDME](spoor-RDME)  [Wiki](spoor-wiki)   
+  * Spoor [RDME](https://github.com/adaptlearning/adapt-contrib-spoor)  [Wiki](spoor-wiki)   
   * Text [RDME](https://github.com/adaptlearning/adapt-contrib-text)  [Wiki](https://github.com/adaptlearning/adapt-contrib-text/wiki)    
   * Text Input [RDME](textinput-RDME)  [Wiki](textinput-wiki)    
   * Trickle [RDME](trickle-RDME)  [Wiki](trickle-wiki)     
