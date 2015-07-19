@@ -43,10 +43,9 @@ Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are req
         
 >>**_small** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_small"`.   
  
->**_isDividerBlock** (boolean): - break up page content by overriding block content style
-    "_isDividerBlock": true  
+>**_isDividerBlock** (boolean): - Determines whether the CSS class `divider-block` *(less/src/theme-extras.less)* will be applied. Acceptable values are `true` and `false`.
 
-Visit the [**Vanilla** wiki](vanilla/wiki) for more information about how to use and manipulate the theme.  
+Visit the [**Vanilla** wiki](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki) for more information about how to use and manipulate the theme.  
 
 ## Structure  
 
