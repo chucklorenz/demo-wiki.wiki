@@ -62,6 +62,11 @@ The attributes listed below are used in *contentObjects.json* to configure **Box
 
 **duration** (string): Optional text which follows **durationLabel** (e.g., `"2 mins"`).  
        
+<div float align=right><a href="#top">Back to Top</a></div>  
+
+### Accessibility
+Several menu-related elements are assigned an [Aria label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels) in *course.json*: menu, menuItem, menuViewButton, and menuLoaded. They are customizable. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers.  
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
