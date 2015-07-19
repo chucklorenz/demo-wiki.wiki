@@ -23,10 +23,7 @@ The Adapt framework and authoring tool do not allow the installation of more tha
 * To uninstall **Vanilla** when working with the framework standalone, make the root of your framework installation your current working directory and run the following command:  
 `adapt uninstall adapt-contrib-vanilla`  
 
- 
-
-<div float align=right><a href="#top">Back to Top</a></div>
-
+ <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Settings overview
 
@@ -49,35 +46,10 @@ The relationship between **Vanilla's** properties and the way they are presented
 >>**_small** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_small"`.   
  
 >**_isDividerBlock** (boolean): - Determines whether the CSS class `divider-block` *(less/src/theme-extras.less)* will be applied. Acceptable values are `true` and `false`.
-
-
-Further settings for this component are:
-
-*more blah blah*  
  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-
-##Usage  
-
-###Misc:    
-
-####Loading####
-less/theme.less, templates/loading.hbs, assets/ajax-loader.gif  
-
-####Fonts####
-less/variables.less, less/fonts.less, 
-
-####Icons####
-less/variables.less, selection.json, fonts/vanilla.*
 
 ##Limitations
  
 No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
-
-
-##Browser spec
-
-This component has been tested to the standard Adapt browser specification.   
-<div float align=right><a href="#top">Back to Top</a></div>
