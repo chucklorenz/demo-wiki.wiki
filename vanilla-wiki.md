@@ -15,6 +15,16 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 `adapt install adapt-contrib-vanilla`
 
 * If **Vanilla** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+
+##Uninstallation  
+The Adapt framework and authoring tool do not allow the installation of more than one theme at a time. In order to replace **Vanilla**, it must be uninstalled.   
+* To uninstall **Vanilla** from the Adapt authoring tool, use the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).   
+
+* To uninstall **Vanilla** when working with the framework standalone, make the root of your framework installation your current working directory and run the following command:  
+`adapt uninstall adapt-contrib-vanilla`  
+
+ 
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
