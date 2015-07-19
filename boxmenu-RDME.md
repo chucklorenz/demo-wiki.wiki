@@ -42,13 +42,15 @@ The attributes listed below are used in *contentObjects.json* to configure **Box
 
 **_type** (string): This value determines what the learner will access by clicking the provided link/button. Acceptable values are `"page"` and `"menu"`. `"page"` will direct the learner to a page structured with articles, blocks, and components. `"menu"` will direct the learner to a page with more menus. 
 
-**_classes** (string): CSS class name to be applied to menu item's `page` element. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to menu item's `page` element (*src/core/js/views/pageView.js*). The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
 **title** (string): This text is a reference title for the content object.
 
 **displayTitle** (string):  This text is displayed on the menu item.
 
-**body** (string):  Optional text that appears on the menu item. Often used to inform the learner about the menu choice.
+**body** (string):  Optional text that appears on the menu item. Often used to inform the learner about the menu choice. If no **pageBody** is supplied, this text will also appear as the body text of the page header.
+
+**pageBody** (string): Optional text that appears as the body text of the page header. If this text is not provided, the **body** text will be used (if it is supplied). Reference [*adapt-contrib-vanilla/templates/page.hbs*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/templates/page.hbs).
 
 **_graphic** (object): The image that appears on the menu item. It contains values for **alt** and **src**.
 
