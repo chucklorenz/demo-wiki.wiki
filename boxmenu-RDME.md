@@ -42,7 +42,7 @@ The attributes listed below are used in *contentObjects.json* to configure **Box
 
 **_type** (string): This value determines what the learner will access by clicking the provided link/button. Acceptable values are `"page"` and `"menu"`. `"page"` will direct the learner to a page structured with articles, blocks, and components. `"menu"` will direct the learner to a page with more menus. 
 
-**_classes** (string): CSS class name to be applied to **Box Menu**’s containing `div`. The class must be predefined in one of the Less files. Separate multiple classes with a space.
+**_classes** (string): CSS class name to be applied to menu item's `page` element. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
 **title** (string): This text is a reference title for the content object.
 
