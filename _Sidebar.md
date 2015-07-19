@@ -1,6 +1,6 @@
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-learning-logo.jpg" alt="adapt learning logo">
 
-[###Framework Home](framework-home)  
+###[Framework Home](framework-home)  
 
 ###Getting Started
 * [Framework in Five Minutes](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes)
