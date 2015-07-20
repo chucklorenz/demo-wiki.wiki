@@ -7,7 +7,7 @@ The component displays a vertically stacked list of headings. Each heading is as
 
 ###Usage  
 
-[A page dedicated to Usage and Tips is available.](https://github.com/chucklorenz/demo-wiki/wiki/accordion-usage)
+[Visit the page dedicated to Usage and Tips.](https://github.com/chucklorenz/demo-wiki/wiki/accordion-usage)
 
 ###Settings  
 
