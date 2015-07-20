@@ -18,7 +18,9 @@ It has been structured with the expectation that it will be modified. Colors and
 
 **Vanilla's** variables and its Less files have been structured to facilitate incremental modifications. Look at [*less/color.less*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/less/colors.less). Notice that comments separate it into three sections: Custom Colors, Main Colors, and Detailed Color Setup.
 
-In Custom Colors, variables are assigned the six-digit hex representation of a color. This assignment attaches a human-readable name to a nearly indecipherable hex code. It is simply for convenience, but it tends to decrease mistakes. 
+In Custom Colors, variables are assigned the six-digit hex representation of a color. This assignment attaches a human-readable name to a nearly indecipherable hex code. It is simply for convenience, but it tends to decrease mistakes. In the next section, these color variables are assigned to different color roles.
+
+
 
 ####The Templates  
 
