@@ -1,14 +1,10 @@
-#adapt-contrib-rrrr
+#adapt-contrib-boxMenu
 
-**XXXX** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+**Box Menu** is a *menu* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Primary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/rrrr01.gif" alt="XXXX in action" alt="XXXX in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/boxMenu01.png" alt="box menu">
 
-Secondary description.
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/rrrr02.gif" alt="XXXX operating as..." alt="XXXX operating as...">  
-<div float align=right><a href="#top">Back to Top</a></div>
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/boxMenu-usage)
 ##Installation
