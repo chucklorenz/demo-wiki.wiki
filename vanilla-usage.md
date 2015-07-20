@@ -9,7 +9,7 @@
 
 ####Overview  
 
-**Vanilla** is a combination of HTML templates built in Handlebars and CSS facilitated by the Less preprocessor. Icons are supplied through an icon font (*fonts/vanilla*). Some graphics are provided in *assets/*, but **Vanilla* is not characterized by its images. It has been structured with the expectation that it will be modified. Colors and paddings are easily adjusted with knowledge of CSS alone. Templates that govern the HTML structure of various elements (for example, the navigation bar, the drawer, buttons, and notify) are easily accessible. Modifying the templates, however, is best left to those with some knowledge of Handlebars and who have become acquainted with the structure of Adapt content. 
+**Vanilla** is a combination of HTML templates built in Handlebars and CSS facilitated by the Less preprocessor. Icons are supplied through an icon font (*fonts/vanilla*). Some graphics are provided in *assets/*, but **Vanilla** is not characterized by its images. It has been structured with the expectation that it will be modified. Colors and paddings are easily adjusted with knowledge of CSS alone. Templates that govern the HTML structure of various elements (for example, the navigation bar, the drawer, buttons, and notify) are easily accessible. Modifying the templates, however, is best left to those with some knowledge of Handlebars and who have become acquainted with the structure of Adapt content. 
 
 ####The Less  
 [Less](http://lesscss.org/) is a CSS preprocessor. It permits the use of variables inside style rules. While **Vanilla* does not contain a single *.css* file, all the *.less* files are converted to standard CSS during the build process.
