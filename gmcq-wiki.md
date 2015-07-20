@@ -49,11 +49,11 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
-**Attempts** (`_attempts`): TThis specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+**Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
 
-**_shouldDisplayAttempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
+**Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
 
-**_isRandom** (`_isRandom): Setting this value to `true` will cause the **_items** to appear in a random order each time the component is loaded. The default is `true`.   
+**Randomised Items** (`_isRandom): Setting this value to `true` will cause the **_items** to appear in a random order each time the component is loaded. The default is `true`.   
 
 **_questionWeight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
 
