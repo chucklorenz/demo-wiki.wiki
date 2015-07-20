@@ -9,21 +9,21 @@ Primary description.
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/boxMenu-usage)
 ##Installation
 
-As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **XXXX** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
+As Adapt's *[core menu](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Box Menu** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
-* If **XXXX** has been uninstalled from the Adapt framework, it may be reinstalled.
+* If **Box Menu** has been uninstalled from the Adapt framework, it may be reinstalled.
 With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
-`adapt install adapt-contrib-rrrr`
+`adapt install adapt-contrib-boxMenu`
 
-* If **XXXX** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+* If **Box Menu** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
 ##Settings  
 
-The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **XXXX** source code. Finally, an explanation is provided to help the course author better utilize the property.
+The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **Box Menu** source code. Finally, an explanation is provided to help the course author better utilize the property.
 
-The relationship between **XXXX's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-rrrr/blob/develop/properties.schema).
+The relationship between **Box Menu's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-boxMenu/blob/develop/properties.schema).
 
 
 **Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a shortened form in tighter spaces, such as in a menu or in the drawer.
@@ -42,21 +42,9 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. Choose from `left`, `right`, or `full`. When `left` or `right` is selected, another component can occupy the space next to it. If `full` is selected, the component spans the width of the containing block.
 
-Further settings for this component are:
 
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
-
- 
 <div float align=right><a href="#top">Back to Top</a></div>
-
 
 ##Limitations
  
-No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
-
-
-##Browser spec
-
-This component has been tested to the standard Adapt browser specification.   
-<div float align=right><a href="#top">Back to Top</a></div>
+No known limitations.  
