@@ -2,7 +2,7 @@
 
 **Slider** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/slider01.gif" alt="Slider in action" alt="Slider in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/slider01.gif" alt="Slider in action" align="right">
 
 This component allows learners to position a slider on a scale from 1 to 10. The correct answer can be a single point on the scale or any point on a given range, for example any number between 5-7 could be marked as a correct option or you could be more accurate and require just a single number be chosen.   
 
@@ -52,17 +52,8 @@ Further settings for this component are:
 
 **Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
 
- 
 <div float align=right><a href="#top">Back to Top</a></div>
-
 
 ##Limitations
  
 No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
-
-
-##Browser spec
-
-This component has been tested to the standard Adapt browser specification.   
-<div float align=right><a href="#top">Back to Top</a></div>
