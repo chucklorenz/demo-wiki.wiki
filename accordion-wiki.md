@@ -43,7 +43,7 @@ Further settings for this component are:
 
 >**Item Body** (`body`): This content will be displayed when the learner opens this collapsible panel. It may contain HTML.  
 
->**Graphic** (`_graphic`): An optional image which is displayed below the **Item Body** when the learner opens this collapsible panel. It contains values for **src** and **alt**.
+>**Graphic** (`_graphic`): An optional image which is displayed below the **Item Body** when the learner opens this collapsible panel. It contains values for **src** and **alt**. The **Graphic** is not displayed when the course is viewed on small device such as a mobile phone.
 
 >>**src** (`src`): File name (including path) of the image. This text will be set when you upload an image or select one from the Asset Manager.
 
@@ -65,5 +65,5 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ##Limitations
  
-No known limitations. 
+The optional **Graphic** is not displayed when the course is viewed on small device such as a mobile phone.
 <div float align=right><a href="#top">Back to Top</a></div>
