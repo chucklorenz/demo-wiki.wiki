@@ -1,14 +1,8 @@
 #adapt-contrib-mcq
 
-**MCQ** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/mcq01.gif" alt="Multiple Choice Question in action" align="right"> **Multiple Choice Question (MCQ)** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+
 Primary description.
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/mcq01.gif" alt="MCQ in action" alt="MCQ in action">
-
-Secondary description.
-
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/mcq02.gif" alt="MCQ operating as a Narrative component" alt="MCQ operating as a Narrative component">  
-<div float align=right><a href="#top">Back to Top</a></div>
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/mcq-usage)
 
@@ -54,17 +48,8 @@ Further settings for this component are:
 
 **Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
 
- 
 <div float align=right><a href="#top">Back to Top</a></div>
-
 
 ##Limitations
  
 No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
-
-
-##Browser spec
-
-This component has been tested to the standard Adapt browser specification.   
-<div float align=right><a href="#top">Back to Top</a></div>
