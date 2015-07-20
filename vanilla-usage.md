@@ -1,9 +1,6 @@
 ##Usage  
 
-**Vanilla** was created to be
-+ good-looking;  
-+ easily modifiable;  
-+ a model for other themes.
+**Vanilla** was created to be aesthetically pleasing, easily modifiable, and a model for other themes.
 
 ###Structure  
 
