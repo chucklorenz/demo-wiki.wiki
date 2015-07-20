@@ -39,6 +39,12 @@ Further settings for this component are:
 
 **Items** (`_items`): Each _item_ represents one collapsible content panel and contains values for **Item Title**, **Item Body**, and **Graphic**. You may create as many as you need.  
 
+>**Item Title** (`title`):  
+
+>**Item Body** (`body`): 
+
+>**Graphic** (`_graphic`):  
+
 >>**src** (`src`): File name (including path) of the image. This text will be set when you upload an image or select one from the Asset Manager.
 
 >>**alt** (`alt`): This text becomes the image’s HTML `alt` attribute. It is intended to be a text equivalent of the information conveyed by the image. It is read by assistive technology such as screen readers. 
