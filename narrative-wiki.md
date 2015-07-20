@@ -7,7 +7,7 @@ Primary description.
 
 Secondary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/narrative02.gif" alt="Narrative operating as a Narrative component" alt="Narrative operating as a Narrative component">  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/narrative02.gif" alt="Narrative operating as a Narrative component" alt="Narrative operating on a mobile device">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/narrative-usage)
