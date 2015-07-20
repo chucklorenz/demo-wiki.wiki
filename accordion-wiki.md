@@ -37,7 +37,11 @@ space.
 
 Further settings for this component are:
 
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
+**Items** (`_items`): Each _item_ represents one collapsible content panel and contains values for **Item Title**, **Item Body**, and **Graphic**. You may create as many as you need.  
+
+>>**src** (`src`): File name (including path) of the image. Path should be relative to the *src* folder (e.g., *course/en/images/c-45-1.jpg*).
+
+>>**alt** (`alt`): This text becomes the image’s HTML `alt` attribute. 
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
