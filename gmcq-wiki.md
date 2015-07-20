@@ -49,13 +49,48 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
-Further settings for this component are:
+**Attempts** (`_attempts`): TThis specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
 
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
+**_shouldDisplayAttempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
 
+**_isRandom** (`_isRandom): Setting this value to `true` will cause the **_items** to appear in a random order each time the component is loaded. The default is `true`.   
+
+**_questionWeight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
+
+**_selectable** (`_selectable`): Defines the number of **_items**, or answers, that can be selected. If the value of **_selectable** is `1`, **_items** will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of **_items** whose **_shouldBeSelected** is set to `true`. The default is `1`.
+
+**_items** (`_items`): Each *item* represents one choice for the multiple choice question and contains values for **_graphic**, **text**, and **_shouldBeSelected**.  
+
+>**text** (`text`): Optional text that is displayed as part of the multiple choice option.  
+
+>**_shouldBeSelected** (`_shouldBeSelected`): Value can be `true` or `false`. Use `true` for items that must be selected for a correct answer. The value of **_selectable** must correspond to the number of **_items** where **_shouldBeSelected** is set to `true`. 
+
+>**_graphic** (`_graphic`): The image that appears as a possible answer. It contains values for **large**, **small**, **alt**, and **title**. 
+
+>>**large** (`large`): File name (including path) of the image used with large device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).  
+
+>>**small** (`small`): File name (including path) of the image used with small device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).
+
+>>**alt** (`alt`): This text becomes the image’s `alt` attribute.  
+
+**_feedback** (`_feedback`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
+contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
+
+>**correct** (`correct`): Text that will be displayed when the submitted answer is correct.  
+
+>**_incorrect** (`_incorrect`): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **final** and **notFinal**. 
+
+>>**final** (`final`): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
+
+>>**notFinal** (`notFinal`): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
+
+>**_partlyCorrect** (`_partlyCorrect`): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **final** and **notFinal**.  
+
+>>**final** (`final`): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
+
+>>**notFinal** (`notFinal`): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.   
  
 <div float align=right><a href="#top">Back to Top</a></div>
-
 
 ##Limitations
  
