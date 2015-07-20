@@ -39,11 +39,11 @@ Further settings for this component are:
 
 **Items** (`_items`): Each _item_ represents one collapsible content panel and contains values for **Item Title**, **Item Body**, and **Graphic**. You may create as many as you need.  
 
->**Item Title** (`title`):  
+>**Item Title** (`title`): This text is displayed as the element's header. It is displayed at all times, even when the **Item Body** has been collapsed.
 
->**Item Body** (`body`): 
+>**Item Body** (`body`): This content will be displayed when the learner opens this collapsible panel. It may contain HTML.  
 
->**Graphic** (`_graphic`):  
+>**Graphic** (`_graphic`): An optional image which is displayed below the **Item Body** when the learner opens this collapsible panel. It contains values for **src** and **alt**.
 
 >>**src** (`src`): File name (including path) of the image. This text will be set when you upload an image or select one from the Asset Manager.
 
