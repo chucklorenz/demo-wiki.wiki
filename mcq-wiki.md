@@ -47,23 +47,23 @@ space.
 **instruction** (string): This optional text appears above the component. It is frequently used to
 guide the learner’s interaction with the component.  
 
-**_attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+**Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
 
-**_shouldDisplayAttempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
+**Should Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
 
-**_isRandom** (`_isRandom`): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.   
+**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.   
 
-**_questionWeight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.  
+**Question Weight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.  
 
-**_selectable** (`_selectable`): Defines the number of **_items**, or answers, that can be selected. If the value of **_selectable** is `1`, **_items** will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of **_items** whose **_shouldBeSelected** is set to `true`. The default is `1`.
+**Selectable Items** (`_selectable`): Defines the number of **_items**, or answers, that can be selected. If the value of **_selectable** is `1`, **_items** will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of **_items** whose **_shouldBeSelected** is set to `true`. The default is `1`.
 
-**_items** (`_items`): Each *item* represents one choice for the multiple choice question and contains values for **text** and **_shouldBeSelected**.
+**Items** (`_items`): Each *item* represents one choice for the multiple choice question and contains values for **text** and **_shouldBeSelected**.
 
->**text** (`text`): Text that comprises the multiple choice option.  
+>**Item Text** (`text`): Text that comprises the multiple choice option.  
 
->**_shouldBeSelected** (`_shouldBeSelected`): Determines whether the *item* must be selected for the answer to be correct. Value can be `true` or `false`. The value of **_selectable** must correspond to the total number of **_items** where **_shouldBeSelected** is set to `true`.  
+>**Should Be Selected** (`_shouldBeSelected`): Determines whether the *item* must be selected for the answer to be correct. Value can be `true` or `false`. The value of **_selectable** must correspond to the total number of **_items** where **_shouldBeSelected** is set to `true`.  
 
->**feedback** (`feedback`): This attribute is used only when the value for **_selectable** is set to `1` (i.e., radio button style questions). This text will be shown if the learner selects this item, and it is an incorrect answer. 
+>**Option Specific Feedback** (`feedback`): This attribute is used only when the value for **_selectable** is set to `1` (i.e., radio button style questions). This text will be shown if the learner selects this item, and it is an incorrect answer. 
 
 **Feedback** (`_feedback`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
 contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
