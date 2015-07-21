@@ -4,7 +4,7 @@
 
 <img src="" alt="Trickle in action">
 
-It determines what portion of a page is presented to a learner and when the learner may advance to the next section. Using **Trickle**, a course author may hide/lock the portion of a page that follows an article or a block. A button is displayed at the end of the visible portion. Clicking the button releases the lock and scrolls the page to the next portion. Properties that can be configured include requiring completion of components before advancing, the style of button and the text that labels it, and step locking behavior upon revisit.
+The **Trickle** extension determines what portion of a page is presented to a learner and when the learner may advance to the next section. Using **Trickle**, a course author may hide/lock the portion of a page that follows an article or a block. A button may be displayed at the end of the visible portion; clicking this button releases the lock and scrolls the page to the next portion. If no button is displayed, the next section will unlock automatically once the current section has been completed by the user. Properties that can be configured include requiring completion of components before advancing, whether a button should be shown or not, the style of button and the text that labels it, whether the user is scrolled to the next section automatically or not and step-locking behaviour upon revisit.
 
 [Visit the **Trickle** wiki](trickle-wiki) for more information about its functionality and for explanations of key properties. 
 
