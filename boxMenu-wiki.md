@@ -1,12 +1,12 @@
-#adapt-contrib-boxMenu
+#adapt-contrib-boxmenu
 
 **Box Menu** is a *menu* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 Primary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/boxMenu01.png" alt="box menu">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/boxmenu01.png" alt="box menu">
 
 
-Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/boxMenu-usage)
+Link to [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-boxmenu/wiki/Usage-and-Tips)
 ##Installation
 
 As Adapt's *[core menu](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Box Menu** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
@@ -22,13 +22,13 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 ##Uninstallation  
 
 The Adapt framework does not allow the installation of more than one menu at a time. In order to replace **Box Menu** it must be uninstalled. With the root of your framework installation as your current working directory, run the following command:  
-`adapt uninstall adapt-contrib-boxMenu`  
+`adapt uninstall adapt-contrib-boxmenu`  
 
 ##Settings  
 
 The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **Box Menu** source code. Finally, an explanation is provided to help the course author better utilize the property.
 
-The relationship between **Box Menu's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-boxMenu/blob/develop/properties.schema).
+The relationship between **Box Menu's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-boxMenu/blob/master/properties.schema).
 
 
 **Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a shortened form in tighter spaces, such as in a menu or in the drawer.
