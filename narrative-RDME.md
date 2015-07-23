@@ -37,13 +37,13 @@ The attributes listed below are used in *components.json* to configure **Narrati
 
 **_classes** (string): CSS class name to be applied to **Narrative**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`.  
+**_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`, however, `full` is typically the only option used as `left` or `right` do not allow much room for the component to display.
 
 **instruction** (string): This optional text appears above the component. It is frequently used to guide the learner’s interaction with the component.   
 
 **mobileInstruction** (string): This is optional instruction text that will be shown when viewed on mobile. It may be used to guide the learner’s interaction with the component.   
 
-**_hasNavigationInTextArea** (boolean): Determines the location of the arrows (icons) used to navigate from stage to stage. Navigation can overlay the image or the text. Set to `true` to have the navigation appear in the text region.
+**_hasNavigationInTextArea** (boolean): Determines the location of the arrows (icons) used to navigate from slide to slide. Navigation can overlay the image or the text. Set to `true` to have the navigation controls appear in the text region.
 
 **_items** (array): Multiple items may be created. Each item represents one slide and contains values for the narrative (**title**, **body**), the image (**_graphic**), and the slide's header when viewed on a mobile device (**_strapLine**).
 
@@ -72,4 +72,4 @@ On mobile devices, the narrative text is collapsed above the image. It is access
 **Author / maintainer:** Adapt Core Team  
 **Accessibility support:** WAI AA   
 **RTL support:** yes  
-**Cross-platform coverage:** Chrome, Chrome for Android, Firefox (ESR + latest version), IE 11, IE10, IE9, IE8, IE Mobile 11, iPhone (iOS 7+8), Safari iPad (iOS 7+8), Safari 8, Opera    
+**Cross-platform coverage:** Chrome, Chrome for Android, Firefox (ESR + latest version), IE 11, IE10, IE9, IE8, IE Mobile 11, Safari for iPhone (iOS 7+8), Safari for iPad (iOS 7+8), Safari 8, Opera    
