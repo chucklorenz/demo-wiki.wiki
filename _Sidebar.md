@@ -15,7 +15,7 @@
 * [Creating Your First Course](https://github.com/adaptlearning/adapt_framework/wiki/Creating-your-first-course)
 * [Styling Your Course](https://github.com/adaptlearning/adapt_framework/wiki/Styling-your-course)
 * [Core Plugins in the Adapt Learning Framework](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework)
-  * Accordion [RDME](accordion-RDME)  [Wiki](accordion-wiki)      
+  * Accordion [RDME](https://github.com/adaptlearning/adapt-contrib-accordion/blob/develop/README.md)  [Wiki](accordion-wiki)      
   * Assessment [RDME](assessment-RDME)  [Wiki](assessment-wiki)    
   * Assessment Results [RDME](assessmentResults-RDME)  [Wiki](assessmentResults-wiki)  
   * Blank [RDME](https://github.com/adaptlearning/adapt-contrib-blank)  [Wiki](https://github.com/adaptlearning/adapt-contrib-blank/wiki)      
