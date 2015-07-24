@@ -40,20 +40,30 @@ chain icon to toggle linking.
 **Body** (`body`): Optional text that appears above the component. It can be used in a variety of ways,
 including as an introduction to the content in the component. HTML is permitted.
 
-**Instruction** (`instruction`): This optional text appears above the component. It is frequently used to
-guide the learner’s interaction with the component.
+**Classes** (`_classes`): Custom classes predefined in the theme's Less files may be applied to **Narrative**’s containing div. To do this, enter the name of the CSS class. If using more than one class, separate each with a space.
 
-**Classes** (`_classes`): Custom classes predefined in the theme's Less files may be applied to this
-component. To do this, enter the name of the CSS class. If using more than one class, separate each with a
-space.
+**Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block. Use caution when selecting `Add to left` or `Add to right` as these do not allow much room for the component to display.  
 
-**Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
+**Instruction** (`instruction`): This optional text appears above the component. It is frequently used to guide the learner’s interaction with the component.   
 
-Further settings for this component are:
+**Mobile Instruction** (`mobileInstruction`): This is optional instruction text that will be shown when viewed on mobile. It may be used to guide the learner’s interaction with the component.   
 
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
+**Move navigation to text area** (`_hasNavigationInTextArea`): Determines the location of the arrows (icons) used to navigate from slide to slide. Navigation can overlay the image or the text. Set to `true` to have the navigation controls appear in the text region.
 
- 
+**Narrative items** (`_items`): Multiple items may be created. Each item represents one slide and contains values for the narrative (**title**, **body**), the image (**_graphic**), and the slide's header when viewed on a mobile device (**_strapLine**).
+
+>**Narrative display title** (`title`): This value is the title for this narrative element.
+
+>**Narrative main text** (`body`): This is the main text for this narrative element.
+
+>**Narrative graphic** (`_graphic`): The image that appears next to the narrative text. It contains values for **src** and **alt**.
+
+>>**Select Graphic** (`src`): File name (including path) of the image. Path should be relative to the *src* folder (e.g.,*course/en/images/origami-menu-two.jpg*).
+
+>>**Alternative Text** (`alt`): This text becomes the image’s `alt` attribute.
+
+>**Narrative strapline** (`strapline`): This text is displayed as a title above the image when `Adapt.device.screenSize` is `small` (i.e., when viewed on mobile devices).  
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##Usage  
