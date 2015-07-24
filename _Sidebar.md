@@ -27,7 +27,7 @@
   * Matching [RDME](matching-RDME)  [Wiki](matching-wiki)  
   * Media [RDME](https://github.com/adaptlearning/adapt-contrib-media)  [Wiki](https://github.com/adaptlearning/adapt-contrib-media/wiki)     
   * Multiple Choice Question [RDME](mcq-RDME)  [Wiki](mcq-wiki)       
-  * Narrative [RDME](narrative-RDME)  [Wiki](narrative-wiki)      
+  * Narrative [RDME](https://github.com/adaptlearning/adapt-contrib-narrative)  [Wiki](narrative-wiki)      
   * Page Level Progress [RDME](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress)  [Wiki](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/wiki)    
   * Resources [RDME](resources-RDME)  [Wiki](resources-wiki)    
   * Slider [RDME](slider-RDME)  [Wiki](slider-wiki)  
