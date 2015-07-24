@@ -1,3 +1,5 @@
+:exclamation: Do not edit this page. Edit README in repo. :exclamation:
+
 # adapt-contrib-narrative  
 
 **Narrative** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
