@@ -29,12 +29,9 @@ The settings listed below are the properties that may be configured within the a
 
 The relationship between **Narrative's** properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-narrative/blob/master/properties.schema).
 
-
 **Title** (`title`): A reference title for the component. **Title** is distinct from the **Display Title** which, if present, appears above the component. If **Display Title** is rather long, **Title** provides the opportunity to use a shortened form in tighter spaces, such as in a menu or in the drawer.
 
-**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be
-used as a headline. In the authoring tool, **Title** and **Display Title** may be linked for easy input. Click the
-chain icon to toggle linking.
+**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be used as a headline. In the authoring tool, **Title** and **Display Title** may be linked for easy input. Click the chain icon to toggle linking.
 
 **Body** (`body`): Optional text that appears above the component. It can be used in a variety of ways,
 including as an introduction to the content in the component. HTML is permitted.
@@ -57,22 +54,16 @@ including as an introduction to the content in the component. HTML is permitted.
 
 >**Narrative main text** (`body`): This is the main text for this narrative element.
 
->**Narrative graphic** (`_graphic`): The image that appears next to the narrative text. It contains values for **src** and **alt**.
+>**Narrative graphic** (`_graphic`): The image that appears next to the narrative text. This group contains values for **Select Graphic** and **Alternative Text**.
 
->>**Select Graphic** (`src`): File name (including path) of the image. Path should be relative to the *src* folder (e.g.,*course/en/images/origami-menu-two.jpg*).
+>>**Select Graphic** (`src`): File name (including path) of the image. This text is set when you click the icon to select the graphic asset.  
 
 >>**Alternative Text** (`alt`): This text becomes the image’s `alt` attribute.
 
->**Narrative strapline** (`strapline`): This text is displayed as a title above the image when `Adapt.device.screenSize` is `small` (i.e., when viewed on mobile devices).  
+>**Narrative strapline** (`strapline`): This text is displayed as a title above the image when the screen size is small, such as when viewed on a mobile device.  
 
 <div float align=right><a href="#top">Back to Top</a></div>
-
-##Usage  
-
-Should something be said about moving the placement of straplines via classes?  
-
 
 ##Limitations
  
 No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
