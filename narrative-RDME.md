@@ -51,7 +51,7 @@ The attributes listed below are used in *components.json* to configure **Narrati
 
 >**body** (string): This is the main text for this narrative element.
 
->**_graphic** (object): The image that appears next to the narrative text. It contains values for **src**, **alt**, and **title**.
+>**_graphic** (object): The image that appears next to the narrative text. It contains values for **src** and **alt**.
 
 >>**src** (string): File name (including path) of the image. Path should be relative to the *src* folder (e.g.,*course/en/images/origami-menu-two.jpg*).
 
