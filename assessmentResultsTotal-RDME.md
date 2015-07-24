@@ -2,8 +2,6 @@
 
 **Assessment Results Total** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessmentResults01.gif" alt="sample assessment results component">
-
 It is used to display the results of multiple assessment's results. It can be used only in conjunction with [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment). Feedback may be coordinated with a range of scores. 
 
 [Visit the **Assessment Results Total** wiki](assessmentResultsTotal-wiki) for more information about its functionality and for explanations of key properties. 
