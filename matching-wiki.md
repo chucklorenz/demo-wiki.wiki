@@ -56,40 +56,40 @@ space.
 
 **Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.   
 
-**_shouldDisplayAttempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
+**Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
 
-**_isRandom** (`_isRandom`): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
+**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
 
-**_questionWeight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
+**Question Weight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
 
-**placeholder** (`placeholder`): This text is displayed as input before a learner interacts with the element.  
+**Placeholder** (`placeholder`): This text is displayed as input before a learner interacts with the element.  
 
-**_items** (`_items`): Multiple items may be created. Each *item* represents one question and its possible answers. It contains values for **text** and multiple **_options**.  
+**Matching Items** (`_items`): Multiple items may be created. Each *item* represents one question and its possible answers. It contains values for **text** and multiple **_options**.  
 
->**text** (`text`): Text that functions as the question.  
+>**Text** (`text`): Text that functions as the question.  
 
->**_options** (`_options`): Multiple options may be created. Each *option* functions as a possible answer to the question text. It contains values for **text** and **isCorrect**.  
+>**Matching Options** (`_options`): Multiple options may be created. Each *option* functions as a possible answer to the question text. It contains values for **text** and **isCorrect**.  
 
->>**text** (`text`): This is the value of the dropdown. It is the text of a possible answer.  
+>>**Option Text** (`text`): This is the value of the dropdown. It is the text of a possible answer.  
 
->>**_isCorrect** (`_isCorrect`): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this *option* is a correct answer. The default is `false`.  
+>>**Is correct option** (`_isCorrect`): This value determines whether the dropdown must be selected for a correct answer. Set to `true` if this *option* is a correct answer. The default is `false`.  
 
-**_feedback** (`_feedback`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
-contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
+**Feedback** (`_feedback`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **Feedback**
+contains values for three types of answers: **Correct**, **Incorrect**, and **Partly Correct**.
 
->**correct** (`correct`): Text that will be displayed when the submitted answer is correct.  
+>**Correct** (`correct`): Text that will be displayed when the submitted answer is correct.  
 
->**_incorrect** (`_incorrect`): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **final** and **notFinal**. 
+>**Incorrect Feedback** (`_incorrect`): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **Incorrect Final** and **Incorrect Not Final**. 
 
->>**final** (`final`): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
+>>**Incorrect Final** (`final`): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
 
->>**notFinal** (`notFinal`): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
+>>**Incorrect Not Final** (`notFinal`): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
 
->**_partlyCorrect** (`_partlyCorrect`): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **final** and **notFinal**.  
+>**Partly Correct Feedback** (`_partlyCorrect`): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **Partly Correct Final** and **Partly Correct Not Final**.  
 
->>**final** (`final`): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
+>>**Partly Correct Final** (`final`): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
 
->>**notFinal** (`notFinal`): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.   
+>>**Partly Correct Not Final** (`notFinal`): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.   
  
 <div float align=right><a href="#top">Back to Top</a></div>
 
