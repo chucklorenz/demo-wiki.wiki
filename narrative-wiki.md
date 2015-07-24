@@ -1,16 +1,15 @@
 #adapt-contrib-narrative
 
 **Narrative** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Primary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/narrative01.gif" alt="Narrative in action" alt="Narrative in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/narrative01.gif" alt="Narrative in action">
 
-Secondary description.
+**Narrative** displays items (or slides) that present an image and text side-by-side. Left and right navigation controls allow the learner to progress horizontally through the items. Optional text may precede it. Useful for detailing a sequential process. On mobile devices, the narrative text is collapsed above the image.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/narrative02.gif" alt="Narrative operating as a Narrative component" alt="Narrative operating on a mobile device">  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/narrative02.gif" alt="Narrative operating on a mobile device">  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/narrative-usage)
+Link to [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-narrative/wiki/Usage-and-Tips)
 
 ##Installation
 
@@ -28,7 +27,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **Narrative** source code. Finally, an explanation is provided to help the course author better utilize the property.
 
-The relationship between **Narrative's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-narrative/blob/develop/properties.schema).
+The relationship between **Narrative's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-narrative/blob/master/properties.schema).
 
 
 **Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a
