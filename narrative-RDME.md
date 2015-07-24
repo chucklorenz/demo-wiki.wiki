@@ -37,7 +37,7 @@ The attributes listed below are used in *components.json* to configure **Narrati
 
 **_classes** (string): CSS class name to be applied to **Narrative**’s containing div. The class must be predefined in one of the Less files. Separate multiple classes with a space.
 
-**_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`, however, `full` is typically the only option used as `left` or `right` do not allow much room for the component to display.
+**_layout** (string): This defines the horizontal position of the component in the block. Acceptable values are `full`, `left` or `right`; however, `full` is typically the only option used as `left` or `right` do not allow much room for the component to display.
 
 **instruction** (string): This optional text appears above the component. It is frequently used to guide the learner’s interaction with the component.   
 
