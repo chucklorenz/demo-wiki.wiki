@@ -8,7 +8,7 @@ Spanned (full width).
 On mobile it resizes to a single width span. Remember to fill out the title field for each stage&mdash;this won’t make much difference to the desktop display but it’s crucial for mobile.  
 
 ###Accessibility  
-Remember to include alt text for all your images.
+Remember to include alt text for all your images.   
 
 ##Tips
 
@@ -27,3 +27,5 @@ Here are some techniques for getting the most from **Narrative**:
 + Try not to use this component right next to a Hot Graphic component, as **Narrative** is its standard mobile fall-back.  
 
 + Keep in the mind the level of detail you plan to show in the **Narrative** images. When viewed on a smartphone the image size is quite small, making overly complex images difficult to make out. Keep the images clean and simple if you can.  
+
+[To Do: Add information about repositioning the strapline.]
