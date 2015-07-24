@@ -50,6 +50,8 @@ including as an introduction to the content in the component. HTML is permitted.
 
 **Move navigation to text area** (`_hasNavigationInTextArea`): Determines the location of the arrows (icons) used to navigate from slide to slide. Navigation can overlay the image or the text. Set to `true` to have the navigation controls appear in the text region.
 
+**Set Completion of Narrative on** (`_setCompletionOn`): Because **Narrative** contains slides that are hidden from view, there can be different interpretations of when a learner has completed this component. **Narrative** accommodates two interpretations: `inview` and `allItems`. When `inview` is selected, the component will be flagged as complete when the component is wholly visible, top and bottom. `inview` does not account for interaction with the slides. If it is important that the learner navigates to each slide before the component is flagged as completed, then select `allItems`. Completion status is used by various modules, including **Page Level Progress** and **Spoor**.  
+
 **Narrative items** (`_items`): Multiple items may be created. Each item represents one slide and contains values for the narrative (**title**, **body**), the image (**_graphic**), and the slide's header when viewed on a mobile device (**_strapLine**).
 
 >**Narrative display title** (`title`): This value is the title for this narrative element.
