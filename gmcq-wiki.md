@@ -46,15 +46,15 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
-**Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.    
+**Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer.      
 
-**Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
+**Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group.    
 
-**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the items to appear in a random order each time the component is loaded. The default is `true`.   
+**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the items to appear in a random order each time the component is loaded.    
 
 **Question Weight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
 
-**Selectable Items** (`_selectable`): Defines the number of items, or answers, that can be selected. If the value of **Selectable Items** is `1`, the items will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of items whose **Should Be Selected** is set to `true`. The default is `1`.
+**Selectable Items** (`_selectable`): Defines the number of items, or answers, that can be selected. If the value of **Selectable Items** is `1`, the items will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of items whose **Should Be Selected** is set to `true`. 
 
 **Items** (`_items`): Each *item* represents one choice for the multiple choice question and contains values for **Item Text**, **Should Be Selected**, and **Graphic**.  
 
