@@ -1,3 +1,5 @@
+:exclamation: Do not edit this page. Edit the wiki in the repo. :exclamation: 
+
 #adapt-contrib-gmcq
 
 **Graphical Multiple Choice Question** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
