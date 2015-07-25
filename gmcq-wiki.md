@@ -48,7 +48,7 @@ space.
 
 **Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer.      
 
-**Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group.    
+**Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **Remaining Attempt Text** and **Remaining Attempts Text** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group.    
 
 **Randomised Items** (`_isRandom`): Setting this value to `true` will cause the items to appear in a random order each time the component is loaded.    
 
