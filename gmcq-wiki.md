@@ -4,7 +4,7 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/gmcq01.gif" alt="GMCQ in action" alt="GMCQ in action">
 
-The **Graphical Multiple Choice Question (GMCQ)** is a component that lets learners select the correct answer or answers by selecting one or more images. There is no limit to the number of options but presentation of images must be configured to display as a row containing either 2,3 or 4 images for spanned or 1 or 2 for single width. If there are more images that that specified in the config they will wrap onto a new row and should this second row contain less images than the first you can chose whether the images are centre, left or right aligned.  
+The **Graphical Multiple Choice Question (GMCQ)** is a component that lets learners select the correct answer or answers by selecting one or more images. There is no limit to the number of options but presentation of images must be configured to display as a row containing either 2, 3 or 4 images for spanned or 1 or 2 for single width. If there are more images that that specified in the config they will wrap onto a new row and should this second row contain less images than the first you can chose whether the images are centre, left or right aligned.  
 
 Each option not only contains an image but also option title and an option indicator, these cannot be disabled. There is also the option to offer multiple attempts, provide feedback and display an indication of whether the answers given we correct, incorrect or partially correct.   
 <div float align=right><a href="#top">Back to Top</a></div>
@@ -30,12 +30,9 @@ The settings listed below are the properties that may be configured within the a
 The relationship between **GMCQ's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-gmcq/blob/develop/properties.schema).
 
 
-**Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a
-shortened form in tighter spaces, such as in a menu or in the drawer.
+**Title** (`title`): A reference title for the component. **Title** is distinct from the **Display Title** which, if present, appears above the component. If **Display Title** is rather long, **Title** provides the opportunity to use a shortened form in tighter spaces, such as in a menu or in the drawer.
 
-**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be
-used as a headline. In the authoring tool, Title and Display Title may be linked for easy input. Click the
-chain icon to toggle linking.
+**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be used as a headline. In the authoring tool, **Title** and **Display Title** may be linked for easy input. Click the chain icon to toggle linking.
 
 **Body** (`body`): Optional text that appears above the component. It can be used in a variety of ways,
 including as an introduction to the content in the component. HTML is permitted.
