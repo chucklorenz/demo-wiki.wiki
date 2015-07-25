@@ -14,7 +14,7 @@ If one or more answers are incorrect, the user may reset their submission, and t
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/matching-usage)
+[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-matching/wiki/Usage-and-Tips)
 
 ##Installation
 
