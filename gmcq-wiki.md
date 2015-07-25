@@ -53,19 +53,19 @@ space.
 
 **Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
 
-**Randomised Items** (`_isRandom): Setting this value to `true` will cause the **_items** to appear in a random order each time the component is loaded. The default is `true`.   
+**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the items to appear in a random order each time the component is loaded. The default is `true`.   
 
 **Question Weight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
 
-**Selectable Items** (`_selectable`): Defines the number of **_items**, or answers, that can be selected. If the value of **_selectable** is `1`, **_items** will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of **_items** whose **_shouldBeSelected** is set to `true`. The default is `1`.
+**Selectable Items** (`_selectable`): Defines the number of items, or answers, that can be selected. If the value of **Selectable Items** is `1`, the items will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of items whose **Should Be Selected** is set to `true`. The default is `1`.
 
-**Items** (`_items`): Each *item* represents one choice for the multiple choice question and contains values for **_graphic**, **text**, and **_shouldBeSelected**.  
+**Items** (`_items`): Each *item* represents one choice for the multiple choice question and contains values for **Item Text**, **Should Be Selected**, and **Graphic**.  
 
 >**Item Text** (`text`): Optional text that is displayed as part of the multiple choice option.  
 
->**Should Be Selected** (`_shouldBeSelected`): Value can be `true` or `false`. Use `true` for items that must be selected for a correct answer. The value of **_selectable** must correspond to the number of **_items** where **_shouldBeSelected** is set to `true`. 
+>**Should Be Selected** (`_shouldBeSelected`): Value can be `true` or `false`. Use `true` for items that must be selected for a correct answer. The value of **Selectable Items** must correspond to the number of **Items** where **Should Be Selected** is set to `true`. 
 
->**Graphic** (`_graphic`): The image that appears as a possible answer. It contains values for **large**, **small**, **alt**, and **title**. 
+>**Graphic** (`_graphic`): The image that appears as a possible answer. It contains values for **large**, **small**, and **alt**. 
 
 >>**large** (`large`): File name (including path) of the image used with large device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).  
 
@@ -73,18 +73,18 @@ space.
 
 >>**alt** (`alt`): This text becomes the image’s `alt` attribute.  
 
-**Feedback** (`_feedback`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
-contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
+**Feedback** (`_feedback`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **Feedback**
+contains values for three types of answers: **Correct**, **Incorrect**, and **Partly Correct**.
 
 >**Correct** (`correct`): Text that will be displayed when the submitted answer is correct.  
 
->**Incorrect Feedback** (`_incorrect`): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **final** and **notFinal**. 
+>**Incorrect Feedback** (`_incorrect`): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **Final** and **Not Final**. 
 
 >>**Incorrect Final** (`final`): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
 
 >>**Incorrect Not Final** (`notFinal`): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
 
->**Partly Correct Feedback** (`_partlyCorrect`): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **final** and **notFinal**.  
+>**Partly Correct Feedback** (`_partlyCorrect`): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **Final** and **Not Final**.  
 
 >>**Partly Correct Final** (`final`): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
 
@@ -94,11 +94,4 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 
 ##Limitations
  
-No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
-
-
-##Browser spec
-
-This component has been tested to the standard Adapt browser specification.   
-<div float align=right><a href="#top">Back to Top</a></div>
+No known limitations.   
