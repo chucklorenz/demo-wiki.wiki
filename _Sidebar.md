@@ -22,7 +22,7 @@
   * Bookmarking [RDME](bookmarking-RDME)  [Wiki](bookmarking-wiki)    
   * Box Menu [RDME](https://github.com/adaptlearning/adapt-contrib-boxmenu/blob/develop/README.md)  [Wiki](https://github.com/adaptlearning/adapt-contrib-boxmenu/wiki)      
   * Graphic [RDME](https://github.com/adaptlearning/adapt-contrib-graphic/tree/develop)  [Wiki](https://github.com/adaptlearning/adapt-contrib-graphic/wiki)      
-  * Graphical Multiple Choice Question [RDME](gmcq-RDME)  [Wiki](gmcq-wiki)       
+  * Graphical Multiple Choice Question [RDME](gmcq-RDME)  [Wiki](https://github.com/adaptlearning/adapt-contrib-gmcq/wiki)       
   * Hot Graphic [RDME](hotgraphic-RDME)  [Wiki](hotgraphic-wiki)      
   * Matching [RDME](matching-RDME)  [Wiki](matching-wiki)  
   * Media [RDME](https://github.com/adaptlearning/adapt-contrib-media)  [Wiki](https://github.com/adaptlearning/adapt-contrib-media/wiki)     
