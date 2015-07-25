@@ -64,9 +64,9 @@ space.
 
 >**Graphic** (`_graphic`): The image that appears as a possible answer. It contains values for **large**, **small**, and **alt**. 
 
->>**large** (`large`): File name (including path) of the image used with large device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).  
+>>**large** (`large`): File name (including path) of the image used with large device width. This text is set when you click the icon to select the graphic asset.    
 
->>**small** (`small`): File name (including path) of the image used with small device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-two.jpg*).
+>>**small** (`small`): File name (including path) of the image used with small device width. This text is set when you click the icon to select the graphic asset.    
 
 >>**alt** (`alt`): This text becomes the image’s `alt` attribute.  
 
