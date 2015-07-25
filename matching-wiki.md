@@ -10,7 +10,7 @@ Upon submission, feedback is provided via the [tutor extension](https://github.c
 
 If all answers are correct, no further learner interaction is available.
 
-If one or more answers are incorrect, the user may reset their submission, and try again. The amount of times they can do this is determined by the `_attempts` setting. Subsequent submissions are treated as before, until the maximum number of attempts is reached. At this point, the user is presented with the opportunity to view the model answer, and compare this with their own submission. Further submission is not available.  
+If one or more answers are incorrect, the user may reset their submission, and try again. The amount of times they can do this is determined by the **Attempts** setting. Subsequent submissions are treated as before, until the maximum number of attempts is reached. At this point, the user is presented with the opportunity to view the model answer, and compare this with their own submission. Further submission is not available.  
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
