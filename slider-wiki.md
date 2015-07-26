@@ -5,8 +5,7 @@
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/slider01.gif" alt="Slider in action" align="right">
 
 This component allows learners to position a slider on a scale from 1 to 10. The correct answer can be a single point on the scale or any point on a given range, for example any number between 5-7 could be marked as a correct option or you could be more accurate and require just a single number be chosen.   
-
-<div float align=right><a href="#top">Back to Top</a></div>
+<div float align=right><a href="#top">Back to Top</a></div>  
 
 [Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-slider/wiki/Usage-and-Tips)
 
