@@ -8,7 +8,7 @@ This component allows learners to position a slider on a scale from 1 to 10. The
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/slider-usage)
+[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-slider/wiki/Usage-and-Tips)
 
 ##Installation
 
@@ -29,11 +29,11 @@ The settings listed below are the properties that may be configured within the a
 The relationship between **Slider's** properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-blank/blob/develop/properties.schema).
 
 
-**Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a
+**Title** (`title`): A reference title for the component. **Title** is distinct from the **Display Title** which, if present, appears above the component. If **Display Title** is rather long, **Title** provides the opportunity to use a
 shortened form in tighter spaces, such as in a menu or in the drawer.
 
 **Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be
-used as a headline. In the authoring tool, Title and Display Title may be linked for easy input. Click the
+used as a headline. In the authoring tool, **Title** and **Display Title** may be linked for easy input. Click the
 chain icon to toggle linking.
 
 **Body** (`body`): Optional text that appears above the component. It can be used in a variety of ways,
@@ -48,9 +48,9 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
-**_attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. The default is `1`.  
+**Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. 
 
-**_shouldDisplayAttempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
+**Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **Final Attempt Text** and **Attempts Remaining Text** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group. The default is `false`.  
 
 **_questionWeight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
 
