@@ -1,3 +1,5 @@
+:exclamation: Do Not edit this page. Edit the repo wiki. :exclamation: 
+
 #adapt-contrib-textInput
 
 **Text Input** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
