@@ -44,9 +44,6 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.  
 
-**Instruction** (`instruction`): This optional text appears above the component. It is frequently used to
-guide the learner’s interaction with the component.  
-
 **Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. 
 
 **Should Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **Final Attempt Text** and **Attempts Remaining Text** will be displayed. These two attributes are part of the [core buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons) attribute group.
