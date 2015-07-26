@@ -1,3 +1,5 @@
+:exclamation: Do not edit this page. Edit the wiki in the repo. :exclamation: 
+
 #adapt-contrib-trickle
 
 **Trickle** is a *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).   
