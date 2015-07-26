@@ -2,6 +2,8 @@
 
 **Trickle** is a *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).   
 
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/trickle01.gif" alt="trickle in action">
+
 **Trickle** allows you to give your page a step-by-step approach by locking down stages of content.
 
 [Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-trickle/wiki/Usage-and-Tips)  
