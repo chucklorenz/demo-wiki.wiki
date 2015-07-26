@@ -70,7 +70,7 @@ space.
     ]
 ````
 
-**Items** (`_items`): Each item represents one text input box for this question and contains values for **_answers**, **Prefix**, **Suffix**, and **Placeholder**.  
+**Items** (`_items`): Each item represents one text input box for this question and contains values for **Answers**, **Prefix**, **Suffix**, and **Placeholder**.  
 
 >**Answers** (`_answers`): Text value/s that must be matched by the learner's input. Multiple answers can be created to accommodate, for example, variations in spelling.  Example:  
 ````
