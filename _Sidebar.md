@@ -34,7 +34,7 @@
   * Spoor [RDME](https://github.com/adaptlearning/adapt-contrib-spoor)  [Wiki](spoor-wiki)   
   * Text [RDME](https://github.com/adaptlearning/adapt-contrib-text)  [Wiki](https://github.com/adaptlearning/adapt-contrib-text/wiki)    
   * Text Input [RDME](textinput-RDME)  [Wiki](https://github.com/adaptlearning/adapt-contrib-textInput/wiki)  
-  * Trickle [RDME](trickle-RDME)  [Wiki](trickle-wiki)     
+  * Trickle [RDME](trickle-RDME)  [Wiki](https://github.com/adaptlearning/adapt-contrib-trickle/wiki)        
   * Tutor [RDME](tutor-RDME)    
   * Vanilla [RDME](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/develop/README.md)  [Wiki](vanilla-wiki)   
   * Adapt CLI [RDME](adapt-cli-RDME)  
