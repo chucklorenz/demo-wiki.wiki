@@ -98,7 +98,8 @@ Text indicating the remaining attempts is displayed by setting `_shouldDisplayAt
 Themes are expected to provide a template and CSS/Less for the buttons (typically named *buttons.hbs* and *buttons.less*, respectively). If a component provides its own *buttons.hbs,* it will be overridden by the theme's *buttons.hbs.*   
 
 To style buttons:  
-* Directly modify the theme's *buttons.hbs* and *buttons.less*, **OR**  
+* Directly modify the theme's *buttons.hbs* and *buttons.less*,  
+**OR**  
 * Add a custom/bespoke class to the theme that includes the buttons' containing `div` among the selectors. Then add the class name to the component's `_classes` property. *Avoid class names already in use by the theme.*     
 
 -----------------  
