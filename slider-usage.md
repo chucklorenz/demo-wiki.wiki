@@ -1,3 +1,5 @@
+:exclamation: Do not edit this page. Edit the page in the repo wiki. :exclamation: 
+
 ##Usage  
 Bullets describing situations **Slider** is good at addressing. 
 
