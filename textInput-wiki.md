@@ -8,7 +8,7 @@ This component asks the learner to answer a question by typing a correct phrase,
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/textInput-usage)
+[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-textInput/wiki/Usage-and-Tips)
 
 ##Installation
 
