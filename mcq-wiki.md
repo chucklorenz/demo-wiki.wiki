@@ -54,15 +54,15 @@ space.
 
 **Selectable Items** (`_selectable`): Defines the number of **Items**, or answers, that can be selected. If the value of **Selectable Items** is `1`, **Items** will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of **Items** whose **Should Be Selected** is set to `true`.  
 
-**Items** (`_items`): Each *item* represents one choice for the multiple choice question and contains values for **Item Text**, **Should Be Selected**, and **Option Specific Feedback**.
+**Items** (`_items`): Each item represents one choice for the multiple choice question and contains values for **Item Text**, **Should Be Selected**, and **Option Specific Feedback**.
 
 >**Item Text** (`text`): Text that comprises the multiple choice option.  
 
->**Should Be Selected** (`_shouldBeSelected`): Determines whether the *Item* must be selected for the answer to be correct. Value can be `true` or `false`. The value of **Selectable Items** must correspond to the total number of **Items** where **Should Be Selected** is set to `true`.  
+>**Should Be Selected** (`_shouldBeSelected`): Determines whether the item must be selected for the answer to be correct. Value can be `true` or `false`. The value of **Selectable Items** must correspond to the total number of **Items** where **Should Be Selected** is set to `true`.  
 
 >**Option Specific Feedback** (`feedback`): This attribute is used only when the value for **Selectable Items** is set to `1` (i.e., questions that require radio buttons not checkboxes). This text will be shown if the learner selects this item, and it is an incorrect answer. 
 
-**Feedback** (`_feedback`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback**
+**Feedback** (`_feedback`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **Feedback**
 contains values for three types of answers: **Correct**, **Incorrect**, and **Partly Correct**.
 
 >**Correct** (`correct`): Text that will be displayed when the submitted answer is correct.  
