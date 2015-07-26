@@ -4,7 +4,7 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/textInput01.gif" alt="TextInput in action" alt="TextInput in action">
 
-This component asks the learner to answer a question by typing a correct phrase, or word or number. 
+This component asks the learner to answer a question by typing a correct phrase, word, or number. 
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
