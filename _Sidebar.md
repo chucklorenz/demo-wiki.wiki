@@ -38,7 +38,7 @@
   * Tutor [RDME](tutor-RDME)    
   * Vanilla [RDME](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/develop/README.md)  [Wiki](vanilla-wiki)   
   * Adapt CLI [RDME](adapt-cli-RDME)  
-  * [Core Buttons](Core-Buttons)  
+  * [Core Buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons)  
   * [Global Aria Labels](Global-Aria-Labels)  
   * Framework [RDME](https://github.com/chucklorenz/demo-wiki/wiki/framework-RDME)  
   * Framework [Install](https://github.com/chucklorenz/demo-wiki/wiki/framework-install)
@@ -82,4 +82,3 @@
 ###v2.0 Misc  
 
 [Properties Schema](https://github.com/chucklorenz/demo-wiki/wiki/Properties-Schema)
-
