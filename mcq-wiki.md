@@ -1,3 +1,5 @@
+:exclamation: Do not edit this page. Edit the page in the repo wiki. :exclamation:   
+
 #adapt-contrib-mcq
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/mcq01.gif" alt="Multiple Choice Question in action" align="right"> **Multiple Choice Question (MCQ)** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
