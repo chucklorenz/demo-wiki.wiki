@@ -44,20 +44,20 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
-**_attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer.
+**Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer.
 
-**_shouldDisplayAttempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons) attribute group. The default is `false`.  
+**Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **Final Attempt Text** and **Attempts Remaining Text** will be displayed. These two attributes are part of the [core buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons) attribute group.
 
-**_isRandom** (`_isRandom`): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.   
+**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the *Items** to appear in a random order each time the component is loaded.  
 
-**_allowsAnyCase** (`_allowsAnyCase`): This setting determines whether or not the learner's input must match the uppercase and lowercase letters of the supplied answer/s. Set to `false` if case-sensitivity is required for a correct answer. The default is `true`.  
+**Allow Any Case Answers** (`_allowsAnyCase`): This setting determines whether or not the learner's input must match the uppercase and lowercase letters of the supplied answer/s. Set to `false` if case-sensitivity is required for a correct answer.  
 
-**_questionWeight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.  
+**Question Weight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.  
 
-**_allowsPunctuation** (`_allowsPunctuation`): This setting determines whether the learner's input may include punctuation characters listed below. The default is `true`.  
+**Allow Punctuation** (`_allowsPunctuation`): This setting determines whether the learner's input may include punctuation characters listed below.    
 `) ( ~ _ - = } { : ; * & ^ % £ $ ! # - / , . ` `
 
-**_answers**  (`_answers`):  An optional two-dimensional array of answers that, if provided, eliminates a required ordering. Used with questions of this model: "List the names of seven continents" where order among the seven responses is irrelevant. May be used in combination with **_items** in order to provide **prefixes**, **suffixes**, and **placeholders**, but **_answers** should not be provided a second time.   Example:  
+**_answers**  (`_answers`):  An optional two-dimensional array of answers that, if provided, eliminates a required ordering. Used with questions of this model: "List the names of seven continents" where order among the seven responses is irrelevant. May be used in combination with **Items** in order to provide **Prefix**, **Suffix**, and **Placeholder**, but **_answers** should not be provided a second time.   Example:  
 ````
     “_answers”: [
        [“Asia”],
@@ -70,36 +70,36 @@ space.
     ]
 ````
 
-**_items** (`_items`): Each item represents one text input box for this question and contains values for **_answers**, **prefix**, **suffix**, and **placeholder**.  
+**Items** (`_items`): Each item represents one text input box for this question and contains values for **_answers**, **Prefix**, **Suffix**, and **Placeholder**.  
 
->**_answers** (`_answers`): Text value/s that must be matched by the learner's input. Multiple answers can be created to accommodate, for example, variations in spelling.  Example:  
+>**Answers** (`_answers`): Text value/s that must be matched by the learner's input. Multiple answers can be created to accommodate, for example, variations in spelling.  Example:  
 ````
     "_answers": [  
         "2",
         "two"
     ]
 ````
->**prefix**  (`prefix`): Text entered in this setting will appear before the input area.  
+>**Prefix**  (`prefix`): Text entered in this setting will appear before the input area.  
 
->**suffix** (`suffix`): Text entered in this setting will appear after the input area.  
+>**Suffix** (`suffix`): Text entered in this setting will appear after the input area.  
 
->**placeholder** (string): This text supplies a short hint describing the expected value of the input field.  
+>**Placeholder** (`placeholder`): This text supplies a short hint describing the expected value of the input field.  
 
-**_feedback** (`placeholder`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **_feedback** contains values for three types of answers: **correct**, **_incorrect**, and **_partlyCorrect**.
+**Feedback** (`_feedback`): If the [**Tutor** extension](https://github.com/adaptlearning/adapt-contrib-tutor) is enabled, these various texts will be displayed depending on the submitted answer. **Feedback** contains values for three types of answers: **Correct**, **Incorrect**, and **Partly Correct**.
 
->**correct** (`correct`): Text that will be displayed when the submitted answer is correct.  
+>**Correct** (`correct`): Text that will be displayed when the submitted answer is correct.  
 
->**_incorrect** (object): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **final** and **notFinal**. 
+>**Incorrect** (`_incorrect`): Texts that will be displayed when the submitted answer is incorrect. It contains values that are displayed under differing conditions: **Final** and **Not Final**. 
 
->>**final** (`_incorrect`): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
+>>**Incorrect Final** (`final`): Text that will be displayed when the submitted answer is incorrect and no more attempts are permitted. 
 
->>**notFinal** (`notFinal`): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
+>>**Incorrect Not Final** (`notFinal`): Text that will be displayed when the submitted answer is incorrect while more attempts are permitted.  
 
->**_partlyCorrect** (`_partlyCorrect`): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **final** and **notFinal**.  
+>**Partly Correct** (`_partlyCorrect`): Texts that will be displayed when the submitted answer is partially correct. It contains values that are displayed under differing conditions: **Final** and **Not Final**.  
 
->>**final** (`final`): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
+>>**Partly Correct Final** (`final`): Text that will be displayed when the submitted answer is partly correct and no more attempts are permitted. 
 
->>**notFinal** (`notFinal`): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
+>>**Partly Correct Not Final** (`notFinal`): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.  
 
 <div float align=right><a href="#top">Back to Top</a></div>  
 
