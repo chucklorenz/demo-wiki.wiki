@@ -48,7 +48,7 @@ space.
 
 **Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **Final Attempt Text** and **Attempts Remaining Text** will be displayed. These two attributes are part of the [core buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons) attribute group.
 
-**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the *Items** to appear in a random order each time the component is loaded.  
+**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the **Items** to appear in a random order each time the component is loaded.  
 
 **Allow Any Case Answers** (`_allowsAnyCase`): This setting determines whether or not the learner's input must match the uppercase and lowercase letters of the supplied answer/s. Set to `false` if case-sensitivity is required for a correct answer.  
 
