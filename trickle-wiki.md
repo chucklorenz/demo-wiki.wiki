@@ -4,7 +4,7 @@
 
 **Trickle** allows you to give your page a step-by-step approach by locking down stages of content.
 
-Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/trickle-usage)  
+[Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-trickle/wiki/Usage-and-Tips)  
 
 ##Installation
 
