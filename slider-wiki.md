@@ -8,7 +8,7 @@ This component allows learners to position a slider on a scale from 1 to 10. The
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-slider/wiki/Usage-and-Tips)
+[Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-slider/wiki/Usage-and-Tips)
 
 ##Installation
 
