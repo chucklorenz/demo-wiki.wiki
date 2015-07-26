@@ -1,5 +1,5 @@
-##Usage  
-Bullets describing situations **Matching** is good at addressing. 
+##Usage   
+To Do: Add bullets describing situations **Matching** is good at addressing. 
 
 ###Layouts
 Single or spanned (full width).
@@ -15,9 +15,9 @@ Here are some techniques for getting the most from **Matching**:
 
 + If a case study contains multiple characters or situations, you can ask about all of them in one question.  
 
-+ Don’t ask too many questions – we recommend keeping it to six, otherwise they’ll be pushed below the fold.  
++ Don’t ask too many questions&mdashwe recommend keeping it to six; otherwise. they’ll be pushed below the fold.  
 
-+ If asking for statements to be completed then do ensure all options run on and are grammatically correct. Those that don’t are often incorrect options so you’re unintentionally providing clues for the learner.  
++ If asking for statements to be completed, ensure all options run on and are grammatically correct. Those that don’t are often incorrect options, so you’re unintentionally providing clues for the learner.  
 
 + Look to match dropdowns with an accompanying graphic to create rich, engaging question sequences.  
 *Example:*  
