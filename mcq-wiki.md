@@ -49,7 +49,7 @@ guide the learner’s interaction with the component.
 
 **Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. 
 
-**Should Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **Attempt Remaining Text** and **Attempts Remaining Text** will be displayed. These two attributes are part of the [core buttons](https://github.com/chucklorenz/demo-wiki/wiki/Core-Buttons) attribute group.
+**Should Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **Attempt Remaining Text** and **Attempts Remaining Text** will be displayed. These two attributes are part of the [core buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons) attribute group.
 
 **Randomised Items** (`_isRandom`): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded.     
 
@@ -57,7 +57,7 @@ guide the learner’s interaction with the component.
 
 **Selectable Items** (`_selectable`): Defines the number of **Items**, or answers, that can be selected. If the value of **Selectable Items** is `1`, **Items** will be presented with HTML radio buttons. If the value is greater than `1`, they will be presented with HTML checkboxes. This number must match the number of **Items** whose **Should Be Selected** is set to `true`.  
 
-**Items** (`_items`): Each *item* represents one choice for the multiple choice question and contains values for **Item Text** and **Should Be Selected**.
+**Items** (`_items`): Each *item* represents one choice for the multiple choice question and contains values for **Item Text**, **Should Be Selected**, and **Option Specific Feedback**.
 
 >**Item Text** (`text`): Text that comprises the multiple choice option.  
 
