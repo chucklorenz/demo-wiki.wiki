@@ -1,8 +1,8 @@
 #adapt-contrib-textInput
 
-**TextInput** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+**Text Input** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/textInput01.gif" alt="TextInput in action" alt="TextInput in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/textInput01.gif" alt="Text Input in action" alt="Text Input in action">
 
 This component asks the learner to answer a question by typing a correct phrase, word, or number. 
 
