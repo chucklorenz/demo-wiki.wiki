@@ -49,7 +49,7 @@ guide the learner’s interaction with the component.
 
 **Attempts** (`_attempts`): This specifies the number of times a learner is allowed to submit an answer. 
 
-**Should Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **Attempt Remaining Text** and **Attempts Remaining Text** will be displayed. These two attributes are part of the [core buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons) attribute group.
+**Should Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **Final Attempt Text** and **Attempts Remaining Text** will be displayed. These two attributes are part of the [core buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons) attribute group.
 
 **Randomised Items** (`_isRandom`): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded.     
 
