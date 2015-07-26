@@ -1,6 +1,7 @@
+:exclamation: Do Not edit this page. Edit the page in the repo wiki. :exclamation: 
+
 ##Usage  
 To Do: Add bullets describing situations **Text Input** is good at addressing. 
-
 
 ###Layouts
 Single or spanned (full width).
