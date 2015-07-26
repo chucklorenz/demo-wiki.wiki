@@ -1,3 +1,5 @@
+:exclamation: Do not edit this page. Edit [this one](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons) in the framework repo. :exclamation: 
+
 The Adapt framework provides a core set of buttons intended to be used with [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components).   
 
 All question components are expected to extend [*questionView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/questionView.js). And *questionView.js* builds this core set of buttons using [*buttonView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/buttonsView.js). It, in turn, retrieves label text from the model supplied in *components.json* or, if not present there, from the defaults in *course.json*.  
