@@ -24,7 +24,7 @@
   * Graphic [RDME](https://github.com/adaptlearning/adapt-contrib-graphic/tree/develop)  [Wiki](https://github.com/adaptlearning/adapt-contrib-graphic/wiki)      
   * Graphical Multiple Choice Question [RDME](gmcq-RDME)  [Wiki](https://github.com/adaptlearning/adapt-contrib-gmcq/wiki)       
   * Hot Graphic [RDME](hotgraphic-RDME)  [Wiki](hotgraphic-wiki)      
-  * Matching [RDME](matching-RDME)  [Wiki](matching-wiki)  
+  * Matching [RDME](matching-RDME)  [Wiki](https://github.com/adaptlearning/adapt-contrib-matching/wiki) 
   * Media [RDME](https://github.com/adaptlearning/adapt-contrib-media)  [Wiki](https://github.com/adaptlearning/adapt-contrib-media/wiki)     
   * Multiple Choice Question [RDME](mcq-RDME)  [Wiki](mcq-wiki)       
   * Narrative [RDME](https://github.com/adaptlearning/adapt-contrib-narrative)  [Wiki](narrative-wiki)      
