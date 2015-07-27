@@ -15,6 +15,11 @@ Below is a selection of code from *course.json*. We'll see how it controls the v
 "displayTitle": "Results",
 "body": "",
 "instruction": "",
+"_retry": {
+    "button": "Retry Assessment",
+    "_comment": "use {{attempts}}, {{attemptsSpent}} and {{attemptsLeft}} to display attempts",
+    "feedback": ""
+    },
 "_comment": "use {{score}}, {{maxScore}} and {{scoreAsPercent}} to display score and percentage",
 "_completionBody": "{{{feedback}}}",
 "_bands": [
