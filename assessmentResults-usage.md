@@ -51,7 +51,9 @@ In the image to the right, numbers are paired with the text's source attributes 
 1. _displayTitle  
 2. _bands.feedback  
 3. {{scoreAsPercent}}  
-4. _retry.button
+4. _retry.button  
+
+The `body` attribute is only useful if you choose to display the component (`"_isVisibleBeforeCompletion": true`) before the learner has completed the assessment. This might be helpful in some courses, but it is not common. Once the assessment has been completed, the `body` attribute will be replaced by the `_completionBody`.
 
 ##Tips
 
