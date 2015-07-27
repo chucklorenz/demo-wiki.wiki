@@ -61,7 +61,9 @@ When the variable `{{{feedback}}}` is assigned to `_completionBody`, Adapt locat
 
 You can set as many `_bands` as you need, but each will have the same three attributes: `_score`, `feedback`, and `_allowRetry`. `_score` indicates the upper limit of the range and is inclusive. Whether the `_score` represents the raw score or a percentile is determined by how the [assessment](https://github.com/adaptlearning/adapt-contrib-assessment) was configured.   
 
-`_allowRetry` determines whether performance at this level permits the learner to attempt the assessment again. The number of attempts that is allowed is set in the **Assessment**, not in **Assessment Results**. However, if the learner's performance matches a `_band` configured with `"_allowRetry": false`, no further attempts will be permitted. This setting will override the number of attempts configured in **Assessment**.
+`_allowRetry` determines whether performance at this level permits the learner to attempt the assessment again. The number of attempts that is allowed is set in the **Assessment**, not in **Assessment Results**. However, if the learner's performance matches a `_band` configured with `"_allowRetry": false`, no further attempts will be permitted. This setting will override the number of attempts configured in **Assessment**.  
+
+`feedback`, although invoked by the variable `{{{feedback}}}`, can itself utilize some variables. `{{score}}`, `{{maxScore}}`, and `{{scoreAsPercent}}` make an appearance in the sample JSON in the value of `_comment` to remind you they are available for your use. You can use them as you construct your feedback texts. Just as `{{{feedback}}}` is replaced by the value of `feedback`, `{{score}}` will be replaced by the learner's raw score; `{{maxScore}}` will be replaced by the maximum score achievable; and `{{scoreAsPercent}}` will be replaced by the learner's raw score converted to a percentage of the max score possible.   
 
  
 
