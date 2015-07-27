@@ -9,7 +9,7 @@ If spanned, it will resize to a single width
 
 ###Configuration in the Adapt Framework  
 
-Below is a selection of code from *course.json*. We'll see how it controls the values displayed in the component.
+Below is a selection of code from *course.json*. We'll see how it controls the values displayed in the component. Please note that the texts assigned to `_comment` are meant to guide you; they are not used by the Adapt framework.
 
 ```json
 "displayTitle": "Results",
@@ -53,7 +53,9 @@ In the image to the right, numbers are paired with the text's source attributes 
 3. {{scoreAsPercent}}  
 4. _retry.button  
 
-The `body` attribute is only useful if you choose to display the component (`"_isVisibleBeforeCompletion": true`) before the learner has completed the assessment. This might be helpful in some courses, but it is not common. Once the assessment has been completed, the `body` attribute will be replaced by the `_completionBody`.
+The `body` attribute is only useful if you choose to display the component (`"_isVisibleBeforeCompletion": true`) before the learner has completed the assessment. This might be helpful in some courses, but it is not common. Once the assessment has been completed, the `body` attribute will be replaced by the `_completionBody`.  
+
+`_completionBody` should always be supplied. There are two techniques for using it. The first way is to supply static text, for example, "Thank you for completing the assessment." This text will be displayed no matter the score. The second technique employs a variable associated with scoring bands to present different texts to different range of scores.
 
 ##Tips
 
