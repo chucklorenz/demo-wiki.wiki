@@ -53,7 +53,7 @@ space.
 
 >**Retry Text** (`feedback`): This text is displayed only when both **Allow Retry** is `true` and more attempts remain ([configured in adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment#attributes)). It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. These values are populated with data supplied by [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment#attributes). `{{{feedback}}}`, representing the feedback assigned to the appropriate band within this component, is also allowed.  
   
-**Feedback Text** (`_completionBody`): This text overwrites the standard **Body** attribute upon completion of the assessment. It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. `{{{feedback}}}`, representing the feedback assigned to the appropriate band, is also allowed.  
+**Feedback Text** (`_completionBody`): This text overwrites the standard **Body** attribute upon completion of the assessment. It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. The variable `{{{feedback}}}`, representing the feedback assigned to the appropriate band, is also allowed.  
 
 **Bands** (`_bands`): Multiple items may be created. Each item represents the feedback and opportunity to retry for the appropriate range of scores. **Bands** contains values for **Score**, **feedback**, and **Allow Retry**.
 
