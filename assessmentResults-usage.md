@@ -7,6 +7,41 @@ Single or spanned (full width).
 ###Mobile fall-back
 If spanned, it will resize to a single width
 
+###Configuration  
+
+A selection from *course.json*:
+
+```json
+"displayTitle": "Results",
+"body": "",
+"instruction": "",
+"_comment": "use {{score}}, {{maxScore}} and {{scoreAsPercent}} to display score and percentage",
+"_completionBody": "{{{feedback}}}",
+"_bands": [
+   {
+	"_score": 0,
+	"feedback": "You didn’t pass, achieving a score of {{scoreAsPercent}}%.<br><br>You didn’t do so well in the Adapt assessment demo, but don’t worry. There’s lots of information about the Adapt basics on our site. We’d also suggest you pay a visit to the forums and ask our ever helpful community to answer any questions that you might have.",
+	"_allowRetry": true
+    },
+    {
+	"_score": 40,
+	"feedback": "You didn’t pass, achieving a score of {{scoreAsPercent}}%.<br><br>You already know some of the Adapt basics but please explore our site for more information. Also pay a visit to the forums and ask our ever helpful community to answer any questions that you might have.",
+	"_allowRetry": true
+    },
+    {
+	"_score": 70,
+	"feedback": "You passed, achieving a score of {{scoreAsPercent}}%.<br><br>You’re clearly already pretty knowledgeable about Adapt so, if you haven’t already, please consider sharing your expertise on the Adapt community forums.",
+	"_allowRetry": true
+    },
+    {
+	"_score": 100,
+	"feedback": "You passed, achieving a score of {{scoreAsPercent}}%.<br><br>You’re clearly already a black belt in Adapt! If you haven’t already, please consider sharing your expertise on the Adapt community forums.",
+	"_allowRetry": false
+    }
+],
+```
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessmentResults02.png" alt="sample assessment results component" align="right">
+
 ##Tips
 
 Here are some techniques for getting the most from **Assessment Results**:  
