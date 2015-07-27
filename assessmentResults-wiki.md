@@ -55,7 +55,7 @@ space.
   
 **Feedback Text** (`_completionBody`): This text overwrites the standard **Body** attribute upon completion of the assessment. It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. `{{{feedback}}}`, representing the feedback assigned to the appropriate band, is also allowed.  
 
-**Bands** (`_bands`: Multiple items may be created. Each item represents the feedback and opportunity to retry for the appropriate range of scores. **Bands** contains values for **Score**, **feedback**, and **Allow Retry**.
+**Bands** (`_bands`): Multiple items may be created. Each item represents the feedback and opportunity to retry for the appropriate range of scores. **Bands** contains values for **Score**, **feedback**, and **Allow Retry**.
 
 >**Score** (`_score`):  This numeric value represents the raw score or percentile (as determined by the configuration of adapt-contrib-assessment) that indicates the low end or start of the range. The range continues to the next highest **Score** of another band.
 
