@@ -75,6 +75,7 @@ In the image to the right, numbers are paired with the text's source attributes 
 3. {{scoreAsPercent}}  
 4. _retry.button
 
+[Visit the **Usage and Tips** page of the wiki](assessmentResults/wiki/Usage-and-Tips) for more information about configuring **Assessment Results**.
 
 ## Limitations
  
