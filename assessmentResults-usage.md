@@ -61,7 +61,7 @@ When the variable `{{{feedback}}}` is assigned to `_completionBody`, Adapt locat
 
 You can set as many `_bands` as you need, but each will have the same three attributes: `_score`, `feedback`, and `_allowRetry'. `_score` indicates the upper limit of the range and is inclusive. Whether the `_score` represents the raw score or a percentile is determined by how the [assessment](https://github.com/adaptlearning/adapt-contrib-assessment) was configured.   
 
-`_allowRetry` determines whether performance at this level permits the learner to attempt the assessment again. The number of attempts that is allowed is set in the *Assessment**, not in **Assessment Results**. However, if the learner's performance matches a `_band` configured with `"_allowRetry": false`, no further attempts will be permitted. This setting will override the number of attempts configured in **Assessment**.
+`_allowRetry` determines whether performance at this level permits the learner to attempt the assessment again. The number of attempts that is allowed is set in the **Assessment**, not in **Assessment Results**. However, if the learner's performance matches a `_band` configured with `"_allowRetry": false`, no further attempts will be permitted. This setting will override the number of attempts configured in **Assessment**.
 
  
 
