@@ -45,6 +45,8 @@ Below is a selection of code from *course.json*. We'll see how it controls the v
     }
 ],
 ```
+
+[To Do: Compare feedback with no `_bands` to feedback with `_bands`.]  
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessmentResults02.png" alt="sample assessment results component" align="right">  
 
 In the image to the right, numbers are paired with the text's source attributes as follows:  
@@ -63,8 +65,10 @@ You can set as many `_bands` as you need, but each will have the same three attr
 
 `_allowRetry` determines whether performance at this level permits the learner to attempt the assessment again. The number of attempts that is allowed is set in the **Assessment**, not in **Assessment Results**. However, if the learner's performance matches a `_band` configured with `"_allowRetry": false`, no further attempts will be permitted. This setting will override the number of attempts configured in **Assessment**.  
 
-`feedback`, although invoked by the variable `{{{feedback}}}`, can itself utilize some variables. `{{score}}`, `{{maxScore}}`, and `{{scoreAsPercent}}` make an appearance in the sample JSON in the value of `_comment` to remind you they are available for your use. You can use them as you construct your feedback texts. Just as `{{{feedback}}}` is replaced by the value of `feedback`, `{{score}}` will be replaced by the learner's raw score; `{{maxScore}}` will be replaced by the maximum score achievable; and `{{scoreAsPercent}}` will be replaced by the learner's raw score converted to a percentage of the max score possible.   
+`feedback`, although invoked by the variable `{{{feedback}}}`, can itself utilize some variables. `{{score}}`, `{{maxScore}}`, and `{{scoreAsPercent}}` make an appearance in the sample JSON in the value of `_comment` to remind you they are available for your use. You can use them as you construct your feedback texts. Just as `{{{feedback}}}` is replaced by the value of `feedback`, `{{score}}` will be replaced by the learner's raw score; `{{maxScore}}` will be replaced by the maximum score achievable; and `{{scoreAsPercent}}` will be replaced by the learner's raw score converted to a percentage of the max score possible. 
 
+
+And notice in the JSON sample that it was necessary to append `%` to `{{scoreAsPercent}}` since the variable presents the number exclusively.
  
 
 ##Tips
