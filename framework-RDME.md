@@ -15,7 +15,7 @@ The Adapt framework creates HTML5 e-learning courses. They may be delivered with
 + 22 bundled plug-ins, more available through the community    
 + Meets WAI AA accessibility standards
 + Right-To-Left compatibility
-+ Assessments with support for question banks, randomisation, and customisable feedback.
++ Assessments with support for question banks, randomisation, and customisable feedback
 + Customisable theme
 
 
