@@ -7,9 +7,9 @@ Single or spanned (full width).
 ###Mobile fall-back
 If spanned, it will resize to a single width
 
-###Configuration  
+###Configuration in the Adapt Framework  
 
-A selection from *course.json*:
+Below is a selection of code from *course.json*. We'll see how it controls the values displayed in the component.
 
 ```json
 "displayTitle": "Results",
