@@ -57,7 +57,7 @@ space.
 
 **Bands** (`_bands`): Multiple items may be created. Each item represents the feedback and opportunity to retry for the appropriate range of scores. **Bands** contains values for **Score**, **feedback**, and **Allow Retry**.
 
->**Score** (`_score`):  This numeric value represents the raw score or percentile (as determined by the configuration of adapt-contrib-assessment) that indicates the low end or start of the range. The range continues to the next highest **Score** of another band.
+>**Score** (`_score`):  This numeric value represents the raw score or percentile (as determined by the configuration of [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment#attributes)) that indicates the low end or start of the range. The range continues to the next highest **Score** of another band.
 
 >**feedback** (`feedback`): This text will be displayed to the learner when the learner's score falls within this band's range. It replaces the `{{{feedback}}}` variable when the variable is used within **Feedback Text**.
 
