@@ -66,6 +66,15 @@ guide the learner’s interaction with the component.
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessmentResults02.png" alt="sample assessment results component" align="right"> 
+
+In the image to the right, numbers are paired with the text's source attributes as follows:  
+
+1. _displayTitle  
+2. _bands.feedback  
+3. {{scoreAsPercent}}  
+4. _retry.button
+
 
 ## Limitations
  
