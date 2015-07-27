@@ -45,7 +45,13 @@ Below is a selection of code from *course.json*. We'll see how it controls the v
     }
 ],
 ```
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessmentResults02.png" alt="sample assessment results component" align="right">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/assessmentResults02.png" alt="sample assessment results component" align="right">  
+
+In the image to the right, numbers are paired with the text's source attributes as follows:  
+1. _displayTitle  
+2. _bands.feedback  
+3. {{scoreAsPercent}}  
+4. _retry.button
 
 ##Tips
 
