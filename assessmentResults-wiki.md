@@ -24,7 +24,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **Assessment Results** source code. Finally, an explanation is provided to help the course author better utilize the property.
 
-The relationship between **Assessment Results's** properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-blank/blob/develop/properties.schema).
+The relationship between **Assessment Results's** properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-blank/blob/master/properties.schema).
 
 **Title** (`title`): A reference title for the component. **Title** is distinct from the **Display Title** which, if present, appears above the component. If **Display Title** is rather long, **Title** provides the opportunity to use a shortened form in tighter spaces, such as in a menu or in the drawer.
 
@@ -42,7 +42,7 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
-**Assessment** (`_assessmentId`): This value must match the [`_id` of the assessment](https://github.com/adaptlearning/adapt-contrib-assessment#attributes) for which results should be displayed.  
+**Assessment** (`_assessmentId`): This value must match the [`_id` of the assessment](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/README.md#attributes) for which results should be displayed.  
 
 **Show before assessment completion** (`_isVisibleBeforeCompletion`): Determines whether this component will be visible as the learner enters the assessment article or if it will be displayed only after the learner completes all question components. Acceptable values are `true` or `false`.
 
@@ -50,13 +50,13 @@ space.
 
 >**Retry Button Text** (`button`): Text that appears on the retry button.
 
->**Retry Text** (`feedback`): This text is displayed only when both **Allow Retry** is `true` and more attempts remain ([configured in adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment#attributes)). It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. These values are populated with data supplied by [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment#attributes). `{{{feedback}}}`, representing the feedback assigned to the appropriate band within this component, is also allowed.  
+>**Retry Text** (`feedback`): This text is displayed only when both **Allow Retry** is `true` and more attempts remain ([configured in adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/README.md##attributes)). It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. These values are populated with data supplied by [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment). `{{{feedback}}}`, representing the feedback assigned to the appropriate band within this component, is also allowed.  
   
 **Feedback Text** (`_completionBody`): This text overwrites the standard **Body** attribute upon completion of the assessment. It may make use of the following variables: `{{attemptsSpent}}`, `{{attempts}}`, `{{attemptsLeft}}`, `{{{score}}}`, `{{{maxScore}}}`. The variable `{{{feedback}}}`, representing the feedback assigned to the appropriate band, is also allowed.  
 
 **Bands** (`_bands`): Multiple items may be created. Each item represents the feedback and opportunity to retry for the appropriate range of scores. **Bands** contains values for **Score**, **feedback**, and **Allow Retry**.
 
->**Score** (`_score`):  This numeric value represents the raw score or percentile (as determined by the configuration of [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment#attributes)) that indicates the low end or start of the range. The range continues to the next highest **Score** of another band.
+>**Score** (`_score`):  This numeric value represents the raw score or percentile (as determined by the configuration of [adapt-contrib-assessment](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/README.md##attributes)) that indicates the low end or start of the range. The range continues to the next highest **Score** of another band.
 
 >**feedback** (`feedback`): This text will be displayed to the learner when the learner's score falls within this band's range. It replaces the `{{{feedback}}}` variable when the variable is used within **Feedback Text**.
 
