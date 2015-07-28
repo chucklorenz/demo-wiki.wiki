@@ -76,11 +76,13 @@ The following attributes are appended to a particular article within *articles.j
 
 >>**_blockCount** (number): The number of blocks to present to the learner. (Questions are presented by blocks. If one component occupies a block, it will be presented alone. If multiple components occupy a block, they will always appear together.) 
 
->**_questions** (object): Contains attributes for overriding question component behaviours. Contains values for **_resetType** and **_canShowFeedback**.  
+>**_questions** (object): Contains attributes for overriding question component behaviours. Contains values for **_resetType**, **_canShowFeedback** and **_canShowMarking**.
 
->>**_resetType** (string): Determines whether the question component will register as completed when reset. When assigned a value of `soft`, the learner may continue to interact with it, but the component's `_isComplete` attribute remains set to `true`. When assigned `hard`, `_isComplete` is set to `false`, and the learner will be forced to complete it again if it is reset. Other plug-ins, such as [Page Level  Progress](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress) and [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle), base their behavior on the value of a component's `_isComplete` attribute. Acceptable values are `hard` or `soft`.  
+>>**_resetType** (string): Determines whether the question component will register as completed when reset. When assigned a value of `soft`, the learner may continue to interact with it, but the component's `_isComplete` attribute remains set to `true`. When assigned `hard`, `_isComplete` is set to `false`, and the learner will be forced to complete it again if it is reset. Other plug-ins, such as [Page Level  Progress](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress) and [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle), base their behavior on the value of a component's `_isComplete` attribute. Acceptable values are `hard` or `soft`.
 
->>**_canShowFeedback** (boolean): Determines whether a question component within the assessment will be permitted to show its feedback. Acceptable values are `true` or `false`. 
+>>**_canShowFeedback** (boolean): Determines whether a question component within the assessment will be permitted to show its feedback. Acceptable values are `true` or `false`.
+
+>>**_canShowMarking** (boolean): Determines whether a question component within the assessment will show the marking after the user has answered. Acceptable values are `true` or `false`.
 
 >**_assessmentWeight** (number): If there are multiple assessments in the course, this value controls the proportion of the LMS score which is attributed to this assessment. 1 = 100%.    
 
