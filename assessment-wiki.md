@@ -42,13 +42,13 @@ The following attributes, set within *course.json*, configure the defaults for a
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##### articles.json  
-The following attributes are appended to a particular article within articles.json. Multiple assessments may be used within a course, but they must be configured in separate articles.
+The following attributes are appended to a particular article within *articles.json*. Multiple assessments may be used within a course, but they must be configured in separate articles.
 
-**_assessment** (`_assessment`): The Assessment object that contains values for `_isEnabled`, `_id`, `_isPercentageBased`, `_scoreToPass`, `_banks`, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
+**Assessment** (`_assessment`): The Assessment object that contains values for **Enabled**, **Assessment ID**, `_isPercentageBased`, `_scoreToPass`, **Question Banks**, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
 
 >**Enabled** (`_isEnabled`): Turns the assessment on or off.  
 
->**_id** (`_id`): This is a unique name for the assessment.  
+>**Assessment ID** (`_id`): This is a unique name for the assessment.  
 
 >**PercentageBased** (`_isPercentageBased`): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`.   
 
@@ -56,38 +56,37 @@ The following attributes are appended to a particular article within articles.js
 
 >**_postScoreToLms** (`_postScoreToLms`): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
 
->**_banks** (`_banks`): Contains attributes for controlling which questions the user should receive based on a series of question banks/buckets. Contains values for `_isEnabled`, `_split`, and `_randomisation`.   (Use either `_banks` or `_randomisation`; the value of their `_isEnabled` attributes must be opposite booleans.)
+>**Question Banks** (`_banks`): Contains attributes for controlling which questions the user should receive based on a series of question banks/buckets. Contains values for **Enabled**, **Split**, and **Randomised Banks**.   (Use either **Question Banks** or **Randomised Blocks**; the value of their **Enabled** attributes must be opposite booleans.)
 
->>**_isEnabled** (`_isEnabled): Turns on or off the ability to use `_banks`.  
+>>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Question Banks**.  
 
->>**_split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. a value of '2,1' in _assessment._banks._split would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.
+>>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. a value of '2,1' in _assessment._banks._split would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.
 
->>**_randomisation** (`_randomisation`): true  
+>>**Randomised Banks** (`_randomisation`): true  
 
->**_randomisation** (object): Contains attributes for controlling how many random questions the user should receive (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
+>**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
 
->>**_isEnabled** (boolean): Turns on or off the ability to use `_randomisation`.      
+>>**Enabled** (`_isEnabled`): Turns on or off the ability to use `_randomisation`.      
 
->>**_blockCount** (number): 1  
+>>**Block Count** (`_blockCount`): 1  
 
->**_questions** (object): Contains attributes for overriding question component behaviours. Each item represents one [plug-in specific noun] and contains
-values for [list of object properties].  
+>**Question Behaviour** (`_questions`): Contains attributes for overriding question component behaviours. Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
 
->>**_resetType** (string): "hard",  
+>>**Rest Type** (`_resetType`): "hard",  
 
->>**_canShowFeedback** (boolean): false  
+>>**Show Feedback** (`_canShowFeedback`): false  
 
->**_assessmentWeight** (number): If there are multiple assessments in the course, this value controls the proportion of the Lms score which is attributed to this assessment. 1 = 100%.    
+>**Assessment Weight** (`_assessmentWeight`): If there are multiple assessments in the course, this value controls the proportion of the Lms score which is attributed to this assessment. 1 = 100%.    
 
->**_isResetOnRevisit** (boolean): Controls if the assessment should automatically reset (up to the number of available attempts) when a user revisits the page.  
+>**Reset on Revisit** (`_isResetOnRevisit`): Controls if the assessment should automatically reset (up to the number of available attempts) when a user revisits the page.  
 
->**_attempts** (number): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.  
+>**Attempts Allowed** (`_attempts`): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##### blocks.json  
 
 
-**_quizBankID** (string): Add the `_quizBankID` attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.  
+**Quiz Bank ID** (`_quizBankID`): Add the **Quiz Bank ID** attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. **Quiz Bank ID**s are a 1 index string value.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ###Installation
