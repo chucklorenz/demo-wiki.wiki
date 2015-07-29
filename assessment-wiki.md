@@ -103,13 +103,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Limitations
  
-
-
-## Browser spec
-
-This component has been tested to the standard Adapt browser specification.
-
-<div float align=right><a href="#top">Back to Top</a></div>
+When enabled, randomisation will treat blocks independently of each other. Presentation content, such as a graphic, that a question depends on must be assigned to the same block to ensure that it remains in proximity.  
 
 [1]: https://github.com/adaptlearning/adapt_framework  
 [2]: https://github.com/adaptlearning/adapt_authoring  
