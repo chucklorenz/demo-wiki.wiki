@@ -56,11 +56,11 @@ The following properties can be configured for an article. Multiple assessments 
 
 >>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Question Banks**.  
 
->>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. The *position* of the numeral in the list corresponds to the **_quizBankID** assigned to a block. The *value* of the numeral determines how many questions to retrieve from that particular quiz bank. For example, a **_split** with a value of "2,1" would pick 2 questions from the first bank (`"_quizBankID": "1"`) and 1 question from the second bank (`"_quizBankID": "2"`).
+>>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. The *position* of the numeral in the list corresponds to the **Quiz Bank ID** assigned to a block. The *value* of the numeral determines how many questions to retrieve from that particular quiz bank. For example, a **Split** with a value of "2,1" would pick 2 questions from the first bank (`"_quizBankID": "1"`) and 1 question from the second bank (`"_quizBankID": "2"`).
 
 >>**Randomised Banks** (`_randomisation`): Determines whether the questions will appear in a random order each time the component is loaded.  
 
->**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive. Questions and the order in which they are presented are maintained throughout an attempt, should a learner leave the assessment incomplete and return later. (Use either **_randomisation** or **_banks**; the value of their **_isEnabled** attributes must be opposite booleans.)
+>**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive. Questions and the order in which they are presented are maintained throughout an attempt, should a learner leave the assessment incomplete and return later. (Use either **Randomised Blocks** or **Question Banks**; the value of their **Enabled** attributes must be opposite booleans.)
 
 >>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Randomised Banks**.      
 
