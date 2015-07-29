@@ -24,8 +24,8 @@ It is not a single [question component][3]. It is an extension that provides a s
 
 ### Attributes  
 
-#### *course.json*  
-The following attributes, set within *course.json*, configure the defaults for all assessments in the course. These attributes can be overridden on a per assessment basis by setting attributes of the same names in *articles.json*.
+#### Project Settings  
+The following properties, set in **Global Settings > Project Settings** within the authoring tool, configure the defaults for all assessments in the course. These properties can be overridden on a per assessment basis by setting properties of the same names in the article (**Article Edit**).
 
 **Assessment** (`_assessment`): The Assessment properties group contains values for **Pass mark**, **Percentage based**, and **Send Total Score to LMS**. 
 
@@ -37,8 +37,8 @@ The following attributes, set within *course.json*, configure the defaults for a
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-#### *articles.json*  
-The following attributes are appended to a particular article within *articles.json*. Multiple assessments may be used within a course, but they must be configured in separate articles.
+#### Article Edit  
+The following properties can be configured for an article. Multiple assessments may be used within a course, but they must be configured in separate articles.
 
 **Assessment** (`_assessment`): The Assessment object that contains values for **Enabled**, **Assessment ID**, **PercentageBased**, **Pass Mark**, **Include in Total Score**, **Question Banks**, **Randomised Blocks**,  **Question Behaviour**, **Assessment Weight**, **Reset on Revisit**, and **Attempts Allowed**.  
 
@@ -79,9 +79,9 @@ The following attributes are appended to a particular article within *articles.j
 >**Attempts Allowed** (`_attempts`): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-#### *blocks.json*  
+#### Block Edit  
 
-**Quiz Bank ID** (`_quizBankID`): Add the **Quiz Bank ID** attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. **Quiz Bank ID**s are a 1 index string value.  
+**Quiz Bank ID** (`_quizBankID`): Add a number to the **Quiz Bank ID** property of your blocks in order to organize the assessment article's blocks into banks. Start with `1` and increment by `1` for each subsequent bank/block. Although the actual ID does not appear in the **Split** property, its value is correlated to the position of a number in the list. Quiz Bank ID 1 is associated with the first number in the list; Quiz Bank ID 2 is associated with the second number; and so on. So a value of '2,1' in **Split**` would pick 2 questions from bank 1 and and one question from bank 2.
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##Installation
