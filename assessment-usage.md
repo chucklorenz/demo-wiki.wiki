@@ -46,3 +46,11 @@ You might have a bank of questions for each learning objective within your cours
 + See the documentation on [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle/wiki) for some tips on how you can add this plugin to **Assessment** to good effect.
 
 <div float align=right><a href="#top">Back to Top</a></div>  
+
+[1]: https://github.com/adaptlearning/adapt_framework  
+[2]: https://github.com/adaptlearning/adapt_authoring  
+[3]: https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components  
+[4]: https://github.com/adaptlearning/adapt-contrib-assessmentResults
+[5]: https://github.com/adaptlearning/adapt-contrib-assessmentResults/wiki
+[6]: https://github.com/adaptlearning/adapt-contrib-assessment
+[7]: https://github.com/adaptlearning/adapt_authoring/wiki
