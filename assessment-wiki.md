@@ -44,17 +44,17 @@ The following attributes, set within *course.json*, configure the defaults for a
 ##### articles.json  
 The following attributes are appended to a particular article within *articles.json*. Multiple assessments may be used within a course, but they must be configured in separate articles.
 
-**Assessment** (`_assessment`): The Assessment object that contains values for **Enabled**, **Assessment ID**, `_isPercentageBased`, `_scoreToPass`, **Question Banks**, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
+**Assessment** (`_assessment`): The Assessment object that contains values for **Enabled**, **Assessment ID**, **PercentageBased**, **Pass Mark**, **Question Banks**, **Randomised Blocks**,  **Question Behaviour**, **Include in Total Score**, **Assessment Weight**, **Reset on Revisit**, and **Attempts Allowed**.  
 
 >**Enabled** (`_isEnabled`): Turns the assessment on or off.  
 
 >**Assessment ID** (`_id`): This is a unique name for the assessment.  
 
->**PercentageBased** (`_isPercentageBased`): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`.   
+>**PercentageBased** (`_isPercentageBased`): Determines whether the value of **Pass Mark** should be treated as a percentage or as the raw score. For example, if **PercentageBased** is set to `true`, a **Pass Mark** value of `60` will be treated as `60%`.   
 
 >**Pass Mark** (`_scoreToPass`): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.    
 
->**_postScoreToLms** (`_postScoreToLms`): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
+>**Include in Total Score** (`_includeInTotalScore`): Specifies whether the total score (as a percentage) should be sent to the LMS.  
 
 >**Question Banks** (`_banks`): Contains attributes for controlling which questions the user should receive based on a series of question banks/buckets. Contains values for **Enabled**, **Split**, and **Randomised Banks**.   (Use either **Question Banks** or **Randomised Blocks**; the value of their **Enabled** attributes must be opposite booleans.)
 
