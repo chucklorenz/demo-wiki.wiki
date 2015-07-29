@@ -48,7 +48,7 @@ The following properties can be configured for an article. Multiple assessments 
 
 >**PercentageBased** (`_isPercentageBased`): Determines whether the value of **Pass Mark** should be treated as a percentage or as the raw score. For example, if **PercentageBased** is set to `true`, a **Pass Mark** value of `60` will be treated as `60%`.   
 
->**Pass Mark** (`_scoreToPass`): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.    
+>**Pass Mark** (`_scoreToPass`): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless **PercentageBased** is set to `true`.    
 
 >**Include in Total Score** (`_includeInTotalScore`): Specifies whether the total score (as a percentage) should be sent to the LMS.  
 
@@ -60,19 +60,21 @@ The following properties can be configured for an article. Multiple assessments 
 
 >>**Randomised Banks** (`_randomisation`): Determines whether the questions will appear in a random order each time the component is loaded.  
 
->**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive (use either **Question Banks** or **Randomised Banks**). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
+>**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive. Questions and the order in which they are presented are maintained throughout an attempt, should a learner leave the assessment incomplete and return later. (Use either **_randomisation** or **_banks**; the value of their **_isEnabled** attributes must be opposite booleans.)
 
 >>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Randomised Banks**.      
 
->>**Block Count** (`_blockCount`): 1  
+>>**Block Count** (`_blockCount`): The number of blocks to present to the learner. Questions are presented by blocks. If one component occupies a block, it will be presented alone. If multiple components occupy a block, they will always appear together. 
 
->**Question Behaviour** (`_questions`): Contains attributes for overriding question component behaviours. Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
+>**Question Behaviour** (`_questions`): Contains attributes for overriding question component behaviours:  **Reset Type**, **Show Feedback**, and **Show Marking**. 
 
->>**Rest Type** (`_resetType`): "hard",  
+>>**Reset Type** (`_resetType`): Determines whether the question component will register as completed when reset. When assigned a value of `soft`, the learner may continue to interact with it, but the component is counted as completed. When assigned `hard`, resetting the component removes its completed status, forcing  the learner to complete it once again. Other plug-ins, such as [Page Level  Progress](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress) and [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle), base their behavior on the completion status of components. 
 
->>**Show Feedback** (`_canShowFeedback`): false  
+>>**Show Feedback** (`_canShowFeedback`): Determines whether a question component within the assessment will be permitted to show its feedback. 
 
->**Assessment Weight** (`_assessmentWeight`): If there are multiple assessments in the course, this value controls the proportion of the Lms score which is attributed to this assessment. 1 = 100%.    
+>>**Show Marking** (`_canShowMarking`): Determines whether a question component within the assessment will show the marking (typically a green tick or red 'x') after the user has answered. 
+
+>**Assessment Weight** (`_assessmentWeight`): If there are multiple assessments in the course, this value controls the proportion of the LMS score which is attributed to this assessment. 0.5 = 50% and 1 = 100%.    
 
 >**Reset on Revisit** (`_isResetOnRevisit`): Controls if the assessment should automatically reset (up to the number of available attempts) when a user revisits the page.  
 
