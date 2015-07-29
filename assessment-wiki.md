@@ -81,7 +81,8 @@ The following properties can be configured for an article. Multiple assessments 
 
 #### Block Edit  
 
-**Quiz Bank ID** (`_quizBankID`): Add a number to the **Quiz Bank ID** property of your blocks in order to organize the assessment article's blocks into banks. Start with `1` and increment by `1` for each subsequent bank/block. Although the actual ID does not appear in the **Split** property, its value is correlated to the position of a number in the list. Quiz Bank ID 1 is associated with the first number in the list; Quiz Bank ID 2 is associated with the second number; and so on. So a value of '2,1' in **Split**` would pick 2 questions from bank 1 and and one question from bank 2.
+**Quiz Bank ID** (`_quizBankID`): Add a number to the **Quiz Bank ID** property of your blocks in order to organize the assessment article's blocks into banks. Start with `1` and increment by `1` for each subsequent bank/block. Although the actual ID does not appear in the **Split** property, its value is correlated to the position of a number in the list. Quiz Bank ID 1 is associated with the first number in the list; Quiz Bank ID 2 is associated with the second number; and so on. So a value of "2,1" in **Split** would pick 2 questions from bank 1 and and one question from bank 2.  
+
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##Installation
