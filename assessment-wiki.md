@@ -7,7 +7,7 @@ It is not a single [question component][3]. It is an extension that provides a s
 
 ##Dependencies  
 
-**Assessment** is dependent only on the presence of [question components][3]. But it is commonly used with all the following:
+**Assessment** is dependent only on the presence of [question components][3]. But it is commonly used with all of the following:
 + [question components][3]: to measure performance  
 + [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor/wiki): to enable feedback from the [question components][3]
 + [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle/wiki): to prevent the learner from advancing until a block of questions has been completed
