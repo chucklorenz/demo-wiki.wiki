@@ -20,15 +20,13 @@ It is not a single [question component][3]. It is an extension that provides a s
 
 [Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-assessment/wiki/Usage-and-Tips)
 
-
-
 ### Settings overview
 
 **Assessment** is configured in the [authoring tool][7] with the attributes that follow. Configuration within the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki) can be found in the [**Assessment** README][6].  
 
 #### Attributes  
 
-##### course.json  
+##### *course.json*  
 The following attributes, set within *course.json*, configure the defaults for all assessments in the course. These attributes can be overridden on a per assessment basis by setting attributes of the same names in *articles.json*.
 
 **Assessment** (`_assessment`): The Assessment properties group contains values for **Pass mark**, **Percentage based**, and **Send Total Score to LMS**. 
@@ -41,7 +39,7 @@ The following attributes, set within *course.json*, configure the defaults for a
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-##### articles.json  
+##### *articles.json*  
 The following attributes are appended to a particular article within *articles.json*. Multiple assessments may be used within a course, but they must be configured in separate articles.
 
 **Assessment** (`_assessment`): The Assessment object that contains values for **Enabled**, **Assessment ID**, **PercentageBased**, **Pass Mark**, **Include in Total Score**, **Question Banks**, **Randomised Blocks**,  **Question Behaviour**, **Assessment Weight**, **Reset on Revisit**, and **Attempts Allowed**.  
@@ -60,7 +58,7 @@ The following attributes are appended to a particular article within *articles.j
 
 >>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Question Banks**.  
 
->>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. The *position* of the number in the list corresponds to the **_quizBankID** assigned to a block. The *value* of the number determines how many questions to retrieve from that particular quiz bank. For example, a **_split** with a value of "2,1" would pick 2 questions from the first bank (`"_quizBankID": "1"`) and 1 question from the second bank (`"_quizBankID": "2"`).
+>>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. The *position* of the numeral in the list corresponds to the **_quizBankID** assigned to a block. The *value* of the numeral determines how many questions to retrieve from that particular quiz bank. For example, a **_split** with a value of "2,1" would pick 2 questions from the first bank (`"_quizBankID": "1"`) and 1 question from the second bank (`"_quizBankID": "2"`).
 
 >>**Randomised Banks** (`_randomisation`): true  
 
@@ -83,8 +81,7 @@ The following attributes are appended to a particular article within *articles.j
 >**Attempts Allowed** (`_attempts`): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-##### blocks.json  
-
+##### *blocks.json*  
 
 **Quiz Bank ID** (`_quizBankID`): Add the **Quiz Bank ID** attribute to your blocks in order to organize the assessment article's blocks into banks. According to the `_assessment._banks._split` attribute from the assessment's article, a value of '2,1' in `_assessment._banks._split` would pick 2 questions from bank 1 and and one question from bank 2. **Quiz Bank ID**s are a 1 index string value.  
 <div float align=right><a href="#top">Back to Top</a></div>
