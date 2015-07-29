@@ -44,7 +44,7 @@ The following attributes, set within *course.json*, configure the defaults for a
 ##### articles.json  
 The following attributes are appended to a particular article within *articles.json*. Multiple assessments may be used within a course, but they must be configured in separate articles.
 
-**Assessment** (`_assessment`): The Assessment object that contains values for **Enabled**, **Assessment ID**, **PercentageBased**, **Pass Mark**, **Question Banks**, **Randomised Blocks**,  **Question Behaviour**, **Include in Total Score**, **Assessment Weight**, **Reset on Revisit**, and **Attempts Allowed**.  
+**Assessment** (`_assessment`): The Assessment object that contains values for **Enabled**, **Assessment ID**, **PercentageBased**, **Pass Mark**, **Include in Total Score**, **Question Banks**, **Randomised Blocks**,  **Question Behaviour**, **Assessment Weight**, **Reset on Revisit**, and **Attempts Allowed**.  
 
 >**Enabled** (`_isEnabled`): Turns the assessment on or off.  
 
