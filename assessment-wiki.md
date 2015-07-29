@@ -60,13 +60,13 @@ The following attributes are appended to a particular article within *articles.j
 
 >>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Question Banks**.  
 
->>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. a value of '2,1' in _assessment._banks._split would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.
+>>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. The *position* of the number in the list corresponds to the **_quizBankID** assigned to a block. The *value* of the number determines how many questions to retrieve from that particular quiz bank. For example, a **_split** with a value of "2,1" would pick 2 questions from the first bank (`"_quizBankID": "1"`) and 1 question from the second bank (`"_quizBankID": "2"`).
 
 >>**Randomised Banks** (`_randomisation`): true  
 
->**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
+>**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive (use either **Question Banks** or **Randomised Banks**). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
 
->>**Enabled** (`_isEnabled`): Turns on or off the ability to use `_randomisation`.      
+>>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Randomised Banks**.      
 
 >>**Block Count** (`_blockCount`): 1  
 
