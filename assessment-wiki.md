@@ -52,7 +52,7 @@ The following properties can be configured for an article. Multiple assessments 
 
 >**Include in Total Score** (`_includeInTotalScore`): Specifies whether the total score (as a percentage) should be sent to the LMS.  
 
->**Question Banks** (`_banks`): Contains attributes for controlling which questions the user should receive based on a series of question banks/buckets. Contains values for **Enabled**, **Split**, and **Randomised Banks**.   (Use either **Question Banks** or **Randomised Blocks**; the value of their **Enabled** attributes must be opposite booleans.)
+>**Question Banks** (`_banks`): Contains attributes for controlling which questions the learner should receive based on a series of question banks/buckets. Contains values for **Enabled**, **Split**, and **Randomised Banks**. (Use either **Question Banks** or **Randomised Blocks**; the value of their **Enabled** attributes must be opposite booleans&mdash; one `true`, the other `false`.)
 
 >>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Question Banks**.  
 
@@ -60,7 +60,7 @@ The following properties can be configured for an article. Multiple assessments 
 
 >>**Randomised Banks** (`_randomisation`): Determines whether the questions will appear in a random order each time the component is loaded.  
 
->**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive. Questions and the order in which they are presented are maintained throughout an attempt, should a learner leave the assessment incomplete and return later. (Use either **Randomised Blocks** or **Question Banks**; the value of their **Enabled** attributes must be opposite booleans.)
+>**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive. Questions and the order in which they are presented are maintained throughout an attempt, should a learner leave the assessment incomplete and return later. (Use either **Randomised Blocks** or **Question Banks**; the value of their **Enabled** attributes must be opposite booleans&mdash; one `true`, the other `false`.)
 
 >>**Enabled** (`_isEnabled`): Turns on or off the ability to use **Randomised Banks**.      
 
@@ -72,13 +72,13 @@ The following properties can be configured for an article. Multiple assessments 
 
 >>**Show Feedback** (`_canShowFeedback`): Determines whether a question component within the assessment will be permitted to show its feedback. 
 
->>**Show Marking** (`_canShowMarking`): Determines whether a question component within the assessment will show the marking (typically a green tick or red 'x') after the user has answered. 
+>>**Show Marking** (`_canShowMarking`): Determines whether a question component within the assessment will show the marking (typically a green tick or red 'x') after the learner has answered. 
 
 >**Assessment Weight** (`_assessmentWeight`): If there are multiple assessments in the course, this value controls the proportion of the LMS score which is attributed to this assessment. 0.5 = 50% and 1 = 100%.    
 
->**Reset on Revisit** (`_isResetOnRevisit`): Controls if the assessment should automatically reset (up to the number of available attempts) when a user revisits the page.  
+>**Reset on Revisit** (`_isResetOnRevisit`): Controls if the assessment should automatically reset (up to the number of available attempts) when a learner revisits the page.  
 
->**Attempts Allowed** (`_attempts`): Controls the number of attempts available to the user. If you do not want to limit the number of attempts, use any single one of the following values:  `-1`, `0`, `null`, `undefined`, `"infinite"`    
+>**Attempts Allowed** (`_attempts`): Controls the number of attempts available to the learner. If you do not want to limit the number of attempts, use any single one of the following values:  `-1`, `0`, `null`, `undefined`, `"infinite"`    
 <div float align=right><a href="#top">Back to Top</a></div>
 
 #### Block Edit  
