@@ -78,7 +78,7 @@ The following properties can be configured for an article. Multiple assessments 
 
 >**Reset on Revisit** (`_isResetOnRevisit`): Controls if the assessment should automatically reset (up to the number of available attempts) when a user revisits the page.  
 
->**Attempts Allowed** (`_attempts`): Controls the number of attempts available to the user. -1/0/null/undefined/"infinite" = infinite attempts.  
+>**Attempts Allowed** (`_attempts`): Controls the number of attempts available to the user. If you do not want to limit the number of attempts, use any single one of the following values:  `-1`, `0`, `null`, `undefined`, `"infinite"`    
 <div float align=right><a href="#top">Back to Top</a></div>
 
 #### Block Edit  
