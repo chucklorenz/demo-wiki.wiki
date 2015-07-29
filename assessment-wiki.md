@@ -1,3 +1,5 @@
+:exclamation: Do not edit this page. Edit the repo wiki. :exclamation: 
+
 #adapt-contrib-assessment
 
 **Assessment** is an *extension* bundled with the [Adapt framework][1].  
