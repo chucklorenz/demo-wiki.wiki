@@ -58,7 +58,7 @@ The following properties can be configured for an article. Multiple assessments 
 
 >>**Split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. The *position* of the numeral in the list corresponds to the **_quizBankID** assigned to a block. The *value* of the numeral determines how many questions to retrieve from that particular quiz bank. For example, a **_split** with a value of "2,1" would pick 2 questions from the first bank (`"_quizBankID": "1"`) and 1 question from the second bank (`"_quizBankID": "2"`).
 
->>**Randomised Banks** (`_randomisation`): true  
+>>**Randomised Banks** (`_randomisation`): Determines whether the questions will appear in a random order each time the component is loaded.  
 
 >**Randomised Blocks** (`_randomisation`): Contains attributes for controlling how many random questions the user should receive (use either **Question Banks** or **Randomised Banks**). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
 
