@@ -29,40 +29,40 @@ It is not a single [question component][3]. It is an extension that provides a s
 #### Attributes  
 
 ##### course.json  
-The following attributes, set within course.json, configure the defaults for all assessments in the course. These attributes can be overridden on a per assessment basis by setting attributes of the same names in articles.json.
+The following attributes, set within *course.json*, configure the defaults for all assessments in the course. These attributes can be overridden on a per assessment basis by setting attributes of the same names in *articles.json*.
 
-**_assessment** (object): The Assessment object that contains values for `_scoreToPass`, `_isPercentageBased`, and `_postTotalScoreToLms`. 
+**Assessment** (`_assessment`): The Assessment properties group contains values for **Pass mark**, **Percentage based**, and **Send Total Score to LMS**. 
 
->**Pass Mark** (_scoreToPass): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.
+>**Pass mark** (`_scoreToPass`): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless **Percentage based** is set to `true`.
 
->**PercentageBased** (_isPercentageBased): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`. 
+>**Percentage based** (`_isPercentageBased`): Determines whether the value of **Pass mark** should be treated as a percentage or as the raw score. For example, if **Percentage based** is set to `true`, a **Pass mark** value of `60` will be treated as `60%`. 
 
->**_postTotalScoreToLms** (boolean): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
+>**Send Total Score to LMS** (`_postTotalScoreToLms`): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##### articles.json  
 The following attributes are appended to a particular article within articles.json. Multiple assessments may be used within a course, but they must be configured in separate articles.
 
-**_assessment** (object): The Assessment object that contains values for `_isEnabled`, `_id`, `_isPercentageBased`, `_scoreToPass`, `_banks`, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
+**_assessment** (`_assessment`): The Assessment object that contains values for `_isEnabled`, `_id`, `_isPercentageBased`, `_scoreToPass`, `_banks`, `_randomisation`,  `_questions`, `_postScoreToLms`, `_assessmentWeight`, `_isResetOnRevisit`, and `_attempts`.  
 
->**Enabled** (_isEnabled): Turns the assessment on or off.  
+>**Enabled** (`_isEnabled`): Turns the assessment on or off.  
 
->**_id** (string): This is a unique name for the assessment.  
+>**_id** (`_id`): This is a unique name for the assessment.  
 
->**PercentageBased** (_isPercentageBased): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`.   
+>**PercentageBased** (`_isPercentageBased`): Determines whether the value of `_scoreToPass` should be treated as a percentage or as the raw score. For example, if `_isPercentageBased` is set to `true`, a `_scoreToPass` value of `60` will be treated as `60%`.   
 
->**Pass Mark** (_scoreToPass): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.    
+>**Pass Mark** (`_scoreToPass`): This is the achievement score required to pass the assessment. The learner's score must be greater than or equal to this score. It is the cumulative raw score needed to pass unless `_isPercentageBased` is set to `true`.    
 
->**_postScoreToLms** (boolean): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
+>**_postScoreToLms** (`_postScoreToLms`): Specifies whether the total score (as a percentage) should be sent to the LMS. Acceptable values are `true` or `false`.   
 
->**_banks** (object): Contains attributes for controlling which questions the user should receive based on a series of question banks/buckets. Contains values for `_isEnabled`, `_split`, and `_randomisation`.   (Use either `_banks` or `_randomisation`; the value of their `_isEnabled` attributes must be opposite booleans.)
+>**_banks** (`_banks`): Contains attributes for controlling which questions the user should receive based on a series of question banks/buckets. Contains values for `_isEnabled`, `_split`, and `_randomisation`.   (Use either `_banks` or `_randomisation`; the value of their `_isEnabled` attributes must be opposite booleans.)
 
->>**_isEnabled** (boolean): Turns on or off the ability to use `_banks`.  
+>>**_isEnabled** (`_isEnabled): Turns on or off the ability to use `_banks`.  
 
->>**_split** (string): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. a value of '2,1' in _assessment._banks._split would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.
+>>**_split** (`_split`): This is a comma-separated list of numbers corresponding to the number of questions to be drawn from each identified block. a value of '2,1' in _assessment._banks._split would pick 2 questions from bank 1 and and one question from bank 2. Quiz bank id's are a 1 index string value.
 
->>**_randomisation** (boolean): true  
+>>**_randomisation** (`_randomisation`): true  
 
 >**_randomisation** (object): Contains attributes for controlling how many random questions the user should receive (use either _banks or _randomisation). Each item represents one [plug-in specific noun] and contains values for [list of object properties].  
 
