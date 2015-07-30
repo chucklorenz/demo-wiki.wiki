@@ -52,6 +52,8 @@ guide the learner’s interaction with the component.
 
 >>**alt** (string): This text becomes the image’s `alt` attribute. 
 
+### Accessibility
+**Accordion** has been assigned an [Aria label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels): **ariaRegion**. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers. Should the region's text need to be customised, it can be found within the **globals** object in [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-accordion/blob/master/properties.schema).   
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
