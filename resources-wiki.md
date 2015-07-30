@@ -1,67 +1,69 @@
-#adapt-contrib-rrrr
+#Resources  
 
-**XXXX** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Primary description.
+**Resources** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/rrrr01.gif" alt="XXXX in action" alt="XXXX in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/resources01.gif" alt="Resources in action">   
 
-Secondary description.
+**Resources** provides a way to present extra materials to the learner that is outside of content flow. **Resources** takes advantage of the Drawer&mdash;a panel that slides out from the right-hand side of the page. It is always accessible to the learner through an icon in the navigation bar. **Resources** organises links to documents such as PDFs, links to media, and links to other web resources.  
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/rrrr02.gif" alt="XXXX operating as..." alt="XXXX operating as...">  
-<div float align=right><a href="#top">Back to Top</a></div>
-
-Link to [Usage and Tips](https://github.com/chucklorenz/demo-wiki/wiki/resources-usage)
+[Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-resources/wiki/Usage-and-Tips)  
 
 ##Installation
 
-As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **XXXX** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
+As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Resources** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
-* If **XXXX** has been uninstalled from the Adapt framework, it may be reinstalled.
-With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
-`adapt install adapt-contrib-rrrr`
+* If **Resources** has been uninstalled from the Adapt framework, it may be reinstalled.
+With the [Adapt CLI](https://github.com/adaptlearning/adapt-cli) installed, run the following from the command line:  
+`adapt install adapt-contrib-resources`
 
-* If **XXXX** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
+* If **Resources** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
 ##Settings  
 
-The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **XXXX** source code. Finally, an explanation is provided to help the course author better utilize the property.
+The attributes listed below are used in *course.json* to configure **Resources**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/example.json). Visit the [**Resources** wiki](resources/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
-The relationship between **XXXX's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-rrrr/blob/develop/properties.schema).
+The relationship between **Resources**'s properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/properties.schema).
 
+**_resources** (object): The Resources object that contains values for **title**, **description**, **_filterButtons**, **_filterAria**, and **_resourcesItems**.  
 
-**Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a shortened form in tighter spaces, such as in a menu or in the drawer.
+>**title** (string): This text is displayed (along with the **description**) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
 
-**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be used as a headline. In the authoring tool, Title and Display Title may be linked for easy input. Click the chain icon to toggle linking.
+>**description** (string): This text is displayed (along with the **title**) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
 
-**Body** (`body`): Optional text that appears above the component. It can be used in a variety of ways,
-including as an introduction to the content in the component. HTML is permitted.
+>**_filterButtons** (object):  This attribute group maintains the labels for the four buttons that filter resources by type. It contains values for **all**, **document**, **media**, and **link**.
 
-**Instruction** (`instruction`): This optional text appears above the component. It is frequently used to
-guide the learner’s interaction with the component.
+>>**all** (string): This text appears on the button that returns all **_resourcesItems**.    
 
-**Classes** (`_classes`): Custom classes predefined in the theme's Less files may be applied to this
-component. To do this, enter the name of the CSS class. If using more than one class, separate each with a
-space.
+>>**document** (string): This text appears on the filter button that returns **_resourcesItems** with `"_type": "document"`.  
 
-**Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. Choose from `left`, `right`, or `full`. When `left` or `right` is selected, another component can occupy the space next to it. If `full` is selected, the component spans the width of the containing block.
+>>**media** (string): This text appears on the filter button that returns **_resourcesItems** with `"_type": "media"`.  
 
-Further settings for this component are:
+>>**link** (string): This text appears on the filter button that returns **_resourcesItems** with `"_type": "link"`.    
 
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
+>**_filterAria** (object): This attribute group maintains the Aria labels for the four buttons that filter resources by type. It contains values for **allAria**, **documentAria**, **mediaAria**, and **linkAria**.  
 
- 
+>>**allAria** (string): This text is associated with the button that returns all **_resourcesItems** and is read by assistive technologies.    
+
+>>**documentAria** (string): This text is associated with the button that returns **_resourcesItems** with `"_type": "document"`and is read by assistive technologies.  
+
+>>**mediaAria** (string): This text is associated with the button that returns **_resourcesItems** with `"_type": "media"`and is read by assistive technologies.  
+
+>>**linkAria** (string): This text is associated with the button that returns **_resourcesItems** with `"_type": "link"`and is read by assistive technologies.  
+
+>**_resourcesItems** (object):  This object stores properties for each resource item. Multiple resource items may be created. Each contains values for **_type**, **title**, **description** (optional), and **_link**.
+
+>>**_type** (string):  This text is used to filter resources. If the resource is to be returned in a filtered group, this value must be one of the following: `document`, `media`, or `link`. (Note: There is no file type validation as part of **Resources**.)
+
+>>**title** (string):  This text appears (along with **description**) as a label on the button that links to the item.  
+
+>>**description** (string):  This optional text appears (along with **title**) as a label on the button that links to the item.    
+
+>>**_link** (string):  This value is the URI that accesses the resource item, e.g., *course/en/pdf/diagram.pdf*.
+
 <div float align=right><a href="#top">Back to Top</a></div>
-
 
 ##Limitations
  
-No known limitations. 
-<div float align=right><a href="#top">Back to Top</a></div>
-
-
-##Browser spec
-
-This component has been tested to the standard Adapt browser specification.   
-<div float align=right><a href="#top">Back to Top</a></div>
+No known limitations.  
