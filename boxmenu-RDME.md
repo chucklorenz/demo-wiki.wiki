@@ -1,3 +1,4 @@
+:exclamation: Do not edit this page. Edit the repo README. :exclamation: 
 # adapt-contrib-boxMenu  
 
 **Box Menu** is a *menu* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
