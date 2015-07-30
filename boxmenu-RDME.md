@@ -68,7 +68,7 @@ The attributes listed below are used in *contentObjects.json* to configure **Box
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ### Accessibility
-Several menu-related elements are assigned an [Aria label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels) in *properties.schema*: **ariaRegion**, **menuItem**, and **menuEnd**. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers. Should they need to be customised, they can be found in [*properties.schema*(https://github.com/adaptlearning/adapt-contrib-boxmenu/blob/master/properties.schema)].   
+Several menu-related elements are assigned an [Aria label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels): **ariaRegion**, **menuItem**, and **menuEnd**. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers. Should they need to be customised, they can be found within the **globals** object in [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-boxmenu/blob/master/properties.schema).   
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
