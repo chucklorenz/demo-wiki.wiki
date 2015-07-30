@@ -8,14 +8,12 @@ Upon returning to the course, a prompt inquires whether the learner would like t
 
 [Visit the **Bookmarking** wiki](bookmarking-wiki) for more information about its functionality and for explanations of key properties. 
 
-
-
 ##Installation
 
 As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions),* **Bookmarking** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
 * If **Bookmarking** has been uninstalled from the Adapt framework, it may be reinstalled.
-With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the following from the command line:  
+With the [Adapt CLI](https://github.com/adaptlearning/adapt-cli) installed, run the following from the command line:  
 `adapt install adapt-contrib-bookmarking`
 
     Alternatively, this component can also be installed by adding the following line of code to the *adapt.json* file:  
