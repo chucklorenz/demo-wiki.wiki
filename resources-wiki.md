@@ -26,7 +26,7 @@ The attributes listed below are used in *course.json* to configure **Resources**
 
 The relationship between **Resources**'s properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/properties.schema).
 
-**Resources** (`_resources`): The Resources object that contains values for **title**, **description**, **_filterButtons**, **_filterAria**, and **_resourcesItems**.  
+**Resources** (`_resources`): The Resources object that contains values for **title**, **description**, **Filter Buttons**, **Aria Labels**, and **Resources Items**.  
 
 >**title** (`title`): This text is displayed (along with the **description**) in the [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) as part of a button that gives access to the resources.  
 
@@ -34,25 +34,25 @@ The relationship between **Resources**'s properties and the way they are present
 
 >**Filter Buttons** (`_filterButtons`):  This attribute group maintains the labels for the four buttons that filter resources by type. It contains values for **all**, **document**, **media**, and **link**.
 
->>**all** (`all`): This text appears on the button that returns all **_resourcesItems**.    
+>>**all** (`all`): This text appears on the button that returns all **Resources Items**.    
 
->>**document** (`document`): This text appears on the filter button that returns **_resourcesItems** with `"_type": "document"`.  
+>>**document** (`document`): This text appears on the filter button that returns **Resources Items** with `"_type": "document"`.  
 
->>**media** (`media`): This text appears on the filter button that returns **_resourcesItems** with `"_type": "media"`.  
+>>**media** (`media`): This text appears on the filter button that returns **Resources Items** with `"_type": "media"`.  
 
->>**link** (`link`): This text appears on the filter button that returns **_resourcesItems** with `"_type": "link"`.    
+>>**link** (`link`): This text appears on the filter button that returns **Resources Items** with `"_type": "link"`.    
 
->**Aria Labels** (`_filterAria`): This attribute group maintains the Aria labels for the four buttons that filter resources by type. It contains values for **allAria**, **documentAria**, **mediaAria**, and **linkAria**.  
+>**Aria Labels** (`_filterAria`): This attribute group maintains the Aria labels for the four buttons that filter resources by type. It contains values for **All**, **Document**, **Media**, and **Links**.  
 
->>**All** (`allAria`): This text is associated with the button that returns all **_resourcesItems** and is read by assistive technologies.    
+>>**All** (`allAria`): This text is associated with the button that returns all **Resources Items** and is read by assistive technologies.    
 
->>**Documents** (`documentAria`): This text is associated with the button that returns **_resourcesItems** with `"_type": "document"`and is read by assistive technologies.  
+>>**Documents** (`documentAria`): This text is associated with the button that returns **Resources Items** with `"_type": "document"`and is read by assistive technologies.  
 
->>**Media** (`mediaAria`): This text is associated with the button that returns **_resourcesItems** with `"_type": "media"`and is read by assistive technologies.  
+>>**Media** (`mediaAria`): This text is associated with the button that returns **Resources Items** with `"_type": "media"`and is read by assistive technologies.  
 
->>**Links** (`linkAria`): This text is associated with the button that returns **_resourcesItems** with `"_type": "link"`and is read by assistive technologies.  
+>>**Links** (`linkAria`): This text is associated with the button that returns **Resources Items** with `"_type": "link"`and is read by assistive technologies.  
 
->**Resources Items** (`_resourcesItems`):  This object stores properties for each resource item. Multiple resource items may be created. Each contains values for **_type**, **title**, **description** (optional), and **_link**.
+>**Resources Items** (`_resourcesItems`):  This object stores properties for each resource item. Multiple resource items may be created. Each contains values for **Type**, **Title**, **Description** (optional), and **Link**.
 
 >>**Type** (`_type`):  This text is used to filter resources. If the resource is to be returned in a filtered group, this value must be one of the following: `document`, `media`, or `link`. (Note: There is no file type validation as part of **Resources**.)
 
