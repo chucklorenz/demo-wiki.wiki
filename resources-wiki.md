@@ -36,21 +36,21 @@ The relationship between **Resources**'s properties and the way they are present
 
 >>**all** (`all`): This text appears on the button that returns all **Resources Items**.    
 
->>**document** (`document`): This text appears on the filter button that returns **Resources Items** with `"_type": "document"`.  
+>>**document** (`document`): This text appears on the filter button that returns **Resources Items** that have `document` for its **Type**.  
 
->>**media** (`media`): This text appears on the filter button that returns **Resources Items** with `"_type": "media"`.  
+>>**media** (`media`): This text appears on the filter button that returns **Resources Items** that have `media` for its **Type**.
 
->>**link** (`link`): This text appears on the filter button that returns **Resources Items** with `"_type": "link"`.    
+>>**link** (`link`): This text appears on the filter button that returns **Resources Items** that have `link` for its **Type**.
 
->**Aria Labels** (`_filterAria`): This attribute group maintains the Aria labels for the four buttons that filter resources by type. It contains values for **All**, **Document**, **Media**, and **Links**.  
+>**Aria Labels** (`_filterAria`): This attribute group maintains the Aria labels for the four buttons that filter resources by **Type**. It contains values for **All**, **Document**, **Media**, and **Links**.  
 
 >>**All** (`allAria`): This text is associated with the button that returns all **Resources Items** and is read by assistive technologies.    
 
->>**Documents** (`documentAria`): This text is associated with the button that returns **Resources Items** with `"_type": "document"`and is read by assistive technologies.  
+>>**Documents** (`documentAria`): This text is associated with the button that returns **Resources Items** that have `document` for its **Type**. The text is read by assistive technologies.  
 
->>**Media** (`mediaAria`): This text is associated with the button that returns **Resources Items** with `"_type": "media"`and is read by assistive technologies.  
+>>**Media** (`mediaAria`): This text is associated with the button that returns **Resources Items** that have `media` for its **Type**. The text is read by assistive technologies.  
 
->>**Links** (`linkAria`): This text is associated with the button that returns **Resources Items** with `"_type": "link"`and is read by assistive technologies.  
+>>**Links** (`linkAria`): This text is associated with the button that returns **Resources Items** that have `link` for its **Type**. The text is read by assistive technologies.  
 
 >**Resources Items** (`_resourcesItems`):  This object stores properties for each resource item. Multiple resource items may be created. Each contains values for **Type**, **Title**, **Description** (optional), and **Link**.
 
