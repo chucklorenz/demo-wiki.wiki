@@ -4,7 +4,7 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/bookmarking01.gif" alt="bookmarking in action">
 
-Upon returning to the course, a prompt inquires whether the learner would like to continue where they left off. If the learner indicates "yes", the course navigates to the most recently visited structural element (page, block, or component), based on configuration.
+Upon returning to the course, a prompt inquires whether the learner would like to continue where they left off. If the learner selects "yes", the course navigates to the most recently visited structural element (page, block, or component), based on configuration. If the learner selects "no", the course navigates to the default start route. This prompt will not appear on first launch or if the user left from the default start route.
 
 [Visit the **Bookmarking** wiki](https://github.com/adaptlearning/adapt-contrib-bookmarking/wiki) for more information about its functionality and for explanations of key properties. 
 
