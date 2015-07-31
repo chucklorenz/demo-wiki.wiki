@@ -121,6 +121,8 @@ The attributes described above focus on the component's use with standard video.
 	"ogg": "course/en/audio/audio.ogg"
 },
 ```  
+### Accessibility
+**Media** has two elements that have been assigned a label using the [aria-label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels) attribute: **ariaRegion** and **transcriptButton**. These labels are not visible elements. They are utilized by assistive technology such as screen readers. Should the label texts need to be customised, they can be found within the **globals** object in [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-media/blob/master/properties.schema).   
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
