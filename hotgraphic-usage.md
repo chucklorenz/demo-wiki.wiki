@@ -4,7 +4,7 @@
 + a process, procedure or diagram 
 + locations shown on a map
 + a range of products
-+ the views of a group of individuals.
++ the views of a group of individuals
 + a timeline  
 
 ### Layouts  
