@@ -84,6 +84,14 @@ This command is useful for developing new components. It will create a new direc
 4. To update plug-ins to their most recent public release:  
 `adapt install`  
 Since no plug-in name is specified in this command, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled.  
+<div float align=right><a href="#top">Back to Top</a></div>  
+
+### adapt ls  
+
+#####Command:  
+`adapt ls`  
+
+This command shows the name and required version of all Adapt plug-ins installed in the current directory.    
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt uninstall  
