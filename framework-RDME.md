@@ -15,18 +15,18 @@ The Adapt framework creates HTML5 e-learning courses. They may be delivered with
 + 22 bundled plug-ins, more available through the community    
 + Meets WAI AA accessibility standards
 + Right-To-Left compatibility
-+ Assessments with support for question banks, randomisation, and customisable feedback
++ Assessments with support for question banks, randomisation, and customisable feedback  
++ Step locking and bookmarking  
 + Customisable theme
-
 
 ##Full Documentation  
 [Visit the wiki](https://github.com/adaptlearning/adapt_framework/wiki) for full documentation, including **installation**, course authoring, developer guides, and other information.  
 
 ## Communication  
 + Twitter: @AdaptLearning  
-+ [GitHub Issues](https://github.com/adaptlearning/adapt_framework/issues)  
 + [Community Site](https://community.adaptlearning.org/)  
-+ [Technical Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4)  
++ [Technical Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4) 
++ [Bugs / Feature Requests](https://adaptlearning.atlassian.net/secure/CreateIssueDetails!init.jspa?pid=10100&issuetype=1&priority=6&components=10201)  
 + [Responsive e-Learning Forum](https://community.adaptlearning.org/mod/forum/view.php?id=56)  
 
 ## Contributing to Adapt  
@@ -36,7 +36,8 @@ See [Contributing to the Adapt Framework](https://github.com/adaptlearning/adapt
 
 ## Troubleshooting, Bugs, and Feedback  
 + For help with troubleshooting, visit the [Technical Discussion Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4).
-+ To report bugs or to give feedback, please use the [GitHub Issues](https://github.com/adaptlearning/adapt_framework/issues).
++ To report a bug, please [submit a ticket on JIRA](https://adaptlearning.atlassian.net/secure/CreateIssueDetails!init.jspa?pid=10100&issuetype=1&priority=6&components=10201).
++ To provide feedback, please use the [GitHub Issues](https://github.com/adaptlearning/adapt_framework/issues).
 
 ## License   
 Adapt is licensed under the [GNU General Public License, Version 3](https://github.com/adaptlearning/adapt_framework/blob/master/LICENSE).
