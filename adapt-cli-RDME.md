@@ -92,7 +92,6 @@ Since no plug-in name is specified in this command, all plug-ins listed in *adap
 `adapt ls`  
 
 This command shows the name and required version of all Adapt plug-ins installed in the current directory.    
-<div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt uninstall  
 
@@ -104,7 +103,7 @@ This command shows the name and required version of all Adapt plug-ins installed
 #####Examples: 
 1. To install a plug-in:  
 `adapt uninstall adapt-contrib-pageLevelProgress` OR  
-`adapt uninstall contrib-pageLevelProgress` 
+`adapt uninstall contrib-pageLevelProgress`   
 Because the registry is not referenced during the uninstall process, this command will work whether or not the plug-in is registered.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
