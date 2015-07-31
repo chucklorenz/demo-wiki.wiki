@@ -83,7 +83,7 @@ contains values for three types of answers: **correct**, **_incorrect**, and **_
 >>**notFinal** (string): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.   
 
 ### Accessibility
-**Matching** has been assigned an [Aria label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels): **ariaRegion**. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers. Should the region's text need to be customised, it can be found within the **globals** object in [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-matching/blob/master/properties.schema).   
+**Matching** has been assigned a label using the [aria-label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels) attribute: **ariaRegion**. This label is not a visible element. It is utilized by assistive technology such as screen readers. Should the region's text need to be customised, it can be found within the **globals** object in [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-matching/blob/master/properties.schema).   
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations  
