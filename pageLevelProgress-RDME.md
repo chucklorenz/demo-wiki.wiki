@@ -45,7 +45,7 @@ Visit the [**Page Level Progress** wiki](pageLevelProgress/wiki) for more inform
 >**_isEnabled** (boolean): Turns **Page Level Progress** on and off. Acceptable values are `true` and `false`. 
 
 ### Accessibility
-Several elements of **Page Level Progress** have been assigned an [Aria label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels): **pageLevelProgress**, **pageLevelProgressIndicatorBar**, and **pageLevelProgressEnd**. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers. Should the label texts need to be customised, they can be found within the **globals** object in [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/properties.schema).   
+Several elements of **Page Level Progress** have been assigned a label using the [aria-label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels) attribute: **pageLevelProgress**, **pageLevelProgressIndicatorBar**, and **pageLevelProgressEnd**. These labels are not visible elements. They are utilized by assistive technology such as screen readers. Should the label texts need to be customised, they can be found within the **globals** object in [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/properties.schema).   
 <div float align=right><a href="#top">Back to Top</a></div> 
 
 ## Limitations
