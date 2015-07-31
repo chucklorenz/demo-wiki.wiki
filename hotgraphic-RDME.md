@@ -76,6 +76,8 @@ guide the learner’s interaction with the component.
 
 >**_left** (number): Enter the number of pixels this hot spot should be from the left border of the main graphic.  
 
+### Accessibility
+**Hot Graphic** has two elements assigned [Aria labels](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels): **ariaRegion** and **ariaPoupupLabel**. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers. Should the label texts need to be customised, they can be found within the **globals** object in [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-hotgraphic/blob/master/properties.schema).   
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
