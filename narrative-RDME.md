@@ -60,6 +60,9 @@ The attributes listed below are used in *components.json* to configure **Narrati
 >>**alt** (string): This text becomes the image’s `alt` attribute.
 
 >**strapline** (string): This text is displayed as a title above the image when `Adapt.device.screenSize` is `small` (i.e., when viewed on mobile devices).  
+
+### Accessibility
+**Narrative** has been assigned an [Aria label](https://github.com/adaptlearning/adapt_framework/wiki/Aria-Labels): **ariaRegion**. Aria labels are not visible elements. They are utilized by assistive technology such as screen readers. Should the region's text need to be customised, it can be found within the **globals** object in [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-narrative/blob/master/properties.schema).   
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ## Limitations
