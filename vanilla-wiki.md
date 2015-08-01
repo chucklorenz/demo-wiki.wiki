@@ -29,7 +29,7 @@ The Adapt framework and authoring tool do not allow the installation of more tha
 
 Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are required to be configured in the course JSON files. There is, however, an option to alter the background color of blocks as desired. Configure the attributes highlighted below in *blocks.json*. These attributes are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/example.json).
 
-The relationship between **Vanilla's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/develop/properties.schema).  
+The relationship between **Vanilla's** properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/develop/properties.schema).  
 
 [To Do: Translate the following attributes to the labels used within the authoring tool.]
 #### **blocks.json**
