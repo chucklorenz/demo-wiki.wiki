@@ -1,4 +1,4 @@
-#adapt-contrib-vanilla
+#Vanilla
 
 **Vanilla** is a *theme* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
@@ -37,6 +37,18 @@ The relationship between **Vanilla's** properties and the way they are presented
 [To Do: Add block level configuration when it is available in the authoring tool.]
 
 <div float align=right><a href="#top">Back to Top</a></div>
+
+## Structure  
+
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla-dir01.png" alt="directory named theme with child directory named adapt-contrib-vanilla which has five child directories named assets, fonts, js, less, and templates.">   **Vanilla** complies with the file/folder [structure specified](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide:-Theme) for Adapt themes. Of the files that are found in **Vanilla**'s root, only one impacts the visual presentation: *theme.json*. It contains pixel-widths used by Adapt to categorize screen sizes. Let's look at the purpose of the folders.  
+
+#####*assets*  
+   
+The *assets* folder is the proper location for all media used by the theme. These are primarily images and graphics; but, if a theme required audio or video files, they would be stored here. These assets are not content-specific, since themes are intended to be applied across multiple courses. In the case of **Vanilla**, the assets include the GIF that indicates the page is loading, some JPGs used to demonstrate how to use the **Classes** property, and a couple of utility PNGs.  
+
+#####*fonts*  
+
+
 
 ##Limitations
  
