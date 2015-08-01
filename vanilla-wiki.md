@@ -25,30 +25,17 @@ The Adapt framework and authoring tool do not allow the installation of more tha
 
  <div float align=right><a href="#top">Back to Top</a></div>
 
+[Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Usage-and-Tips) 
+
 ## Settings overview
 
-Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are required to be configured in the course JSON files. There is, however, an option to alter the background color of blocks as desired. Configure the attributes highlighted below in *blocks.json*. These attributes are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/example.json).
+Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are required to be configured in the authoring tool. There are several settings that can be used to configure individual blocks. These settings have not been integrated yet into the authoring tool.
 
 The relationship between **Vanilla's** properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/develop/properties.schema).  
 
-[To Do: Translate the following attributes to the labels used within the authoring tool.]
-#### **blocks.json**
-**_theme** (object): The theme attributes group contains attributes that override those set in **Vanilla**. These include **_backgroundColor**, **_minimumHeights**, and **_isDividerBlock**.
+[To Do: Add block level configuration when it is available in the authoring tool.]
 
->**_backgroundColor** (string): This value is the name of a color variable that has been defined in  *less/colors.less*. Omit the initial `@` that is a part of the variable declaration. For example, an acceptable value is `"background-color-inverted"`.  
-
->**_minimumHeights** (object): The minimum heights attribute group specifies the minimum height of the block at different device widths (`_large`, `_medium`, and `_small`).   
-
->>**_large** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_large"`.  
-        
->>**_medium** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_medium"`.   
-        
->>**_small** (number): This value specifies the CSS minimum height when `Adapt.device.screenSize'` evaluates to `"_small"`.   
- 
->**_isDividerBlock** (boolean): - Determines whether the CSS class `divider-block` *(less/src/theme-extras.less)* will be applied. Acceptable values are `true` and `false`.
- 
 <div float align=right><a href="#top">Back to Top</a></div>
-
 
 ##Limitations
  
