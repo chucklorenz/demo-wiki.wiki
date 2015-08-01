@@ -26,7 +26,7 @@ The Adapt framework and authoring tool do not allow the installation of more tha
  <div float align=right><a href="#top">Back to Top</a></div>
 
 This page focuses on the structure of the **Vanilla** theme and how it works with Adapt. [Visit the page dedicated to **Usage and Tips**](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Usage-and-Tips) for brief how-tos and other insights into modifications.   
->**Important:** The authoring tool does not yet provide the capability to modify theme colors, margins, graphics and other styles. For example, there is no user interface associated with the Adapt framework or authoring tool that will allow you to choose a font, or a pixel size from a dropdown or to choose a color using an eyedropper. Until that capability is introduced, it is recommended to make and test theme modifications using the Adapt framework.
+>**Important:** The authoring tool does not yet provide the capability to modify theme colors, margins, graphics and other styles. For example, there is no user interface associated with the Adapt framework or authoring tool that will allow you to choose a font, or a pixel size from a dropdown or to choose a color using an eyedropper. Until that capability is introduced, it is recommended to make and test theme modifications using the Adapt framework, then upload the completed theme into the authoring tool.
 
 ## Settings overview
 
