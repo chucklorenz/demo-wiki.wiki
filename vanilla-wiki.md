@@ -48,7 +48,7 @@ The *assets* folder is the proper location for all media used by the theme. Thes
 
 ####*fonts*  
 
-**Vanilla**'s *fonts* folder does not hold files for its text font *Roboto*. That font family is a Google font and is imported in *variables.less*. The *vanilla* font files found in this folder are not  
+**Vanilla**'s *fonts* folder does not hold files for its text font *Roboto*. That font family is a Google font and is imported in *variables.less*. The files found in this folder are various formats of an icon font that has been named *vanilla*.   
 
 
 
