@@ -48,7 +48,17 @@ The *assets* folder is the proper location for all media used by the theme. Thes
 
 ####*fonts*  
 
-**Vanilla**'s *fonts* folder does not hold files for its text font *Roboto*. That font family is a Google font and is imported in *variables.less*. The files found in this folder are various formats of an icon font that has been named *vanilla*.   
+**Vanilla**'s *fonts* folder does not hold files for its text font *Roboto*. That font family is a [Google font](https://www.google.com/fonts) and is imported in *variables.less*. The files found in this folder are various formats of an icon font that has been named *vanilla*. If you choose to include a font family rather than import it in a Less file, store it here.
+
+####*js* 
+
+This folder holds a file, named after the theme, that associates the theme with the Adapt application.
+
+####*less*
+
+Adapt employs a CSS pre-processor called [Less](http://lesscss.org/) which makes CSS more manageable. During the build process when the various developer files are assembled into a course for production, the Less files are transformed into CSS. Knowledge of CSS alone is often sufficient to effect significant modifications to the theme. However, that knowledge is applied to Less files&mdash;there are no CSS files. A serious theme developer will benefit from knowledge of Less.  
+
+        
 
 
 
