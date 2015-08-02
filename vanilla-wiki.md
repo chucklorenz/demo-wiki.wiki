@@ -58,7 +58,9 @@ This folder holds a couple of JavaScript files that associate user configuration
 
 Adapt employs a CSS pre-processor called [Less](http://lesscss.org/) which makes CSS more manageable by using variables and other techniques. During the build process, the Less files are transformed into CSS. Knowledge of CSS alone is often sufficient to effect significant modifications to the theme. However, that CSS knowledge is applied to Less files&mdash;there are no CSS files. Serious theme development requires knowledge of Less.  
 
-The *less* folder is organized in two groups: the four files (*colors.less*, *fonts.less*, *generic.less*, and *paddings.less*) and those in the *src* folder.
+CSS provides a cascading order that determines precedence by assigning greater weight to specificity and proximity of declaration. So a rule applied broadly can be overridden by a rule that is more narrowly targeted. The organization of style rules among **Vanilla**'s less files and within less files takes a similar approach. Values for styles of broadest impact are assigned first and then reassigned element by element with increasing specificity. A new value can be introduced into the cascade to effect styling of particular levels or portions of the course. Consistent styling is maintained across the course, while allowing targeted styling.  
+
+The *less* folder is organized in two groups: the four files (*colors.less*, *fonts.less*, *generic.less*, and *paddings.less*) and those in the *src* folder. The style rules in the four files have the broadest impact. The rules they contain have been organized from broadest impact to most narrow focus. For instance, color, fonts, and padding have a broad effect on elements across all pages. Instead of setting style rules for each component, better to set them Just as 
 
 The style rules have been divided among files that are named for their target element. For example, you will find all rules for the navigation bar in *navigation.less*. This is merely organizational as all files are ultimately combined in *build/adapt/css/adapt.css*.
 
