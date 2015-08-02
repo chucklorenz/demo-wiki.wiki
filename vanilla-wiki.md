@@ -48,15 +48,21 @@ The *assets* folder is the proper location for all media used by the theme. Thes
 
 ####*fonts*  
 
-**Vanilla**'s *fonts* folder does not hold files for its text font *Roboto*. That font family is a [Google font](https://www.google.com/fonts) and is imported in *variables.less*. The files found in this folder are various formats of an icon font that has been named *vanilla*. If you choose to include a font family rather than import it in a Less file, store it here.
+**Vanilla**'s *fonts* folder does not hold files for its text font *Open Sans*. That font family is a [Google font](https://www.google.com/fonts) and is imported in *fonts.less*. The files found in this folder are various formats of an icon font that has been named *vanilla*. If you choose to include a font family rather than import it in a Less file, store it here.
 
 ####*js* 
 
-This folder holds a file, named after the theme, that associates the theme with the Adapt application.
+This folder holds a couple of JavaScript files that associate user configurations with theme styles. It is unlikely that a desired theme modification would necessitate a change to these files.   
 
 ####*less*
 
-Adapt employs a CSS pre-processor called [Less](http://lesscss.org/) which makes CSS more manageable. During the build process when the various developer files are assembled into a course for production, the Less files are transformed into CSS. Knowledge of CSS alone is often sufficient to effect significant modifications to the theme. However, that knowledge is applied to Less files&mdash;there are no CSS files. A serious theme developer will benefit from knowledge of Less.  
+Adapt employs a CSS pre-processor called [Less](http://lesscss.org/) which makes CSS more manageable by using variables and other techniques. During the build process, the Less files are transformed into CSS. Knowledge of CSS alone is often sufficient to effect significant modifications to the theme. However, that CSS knowledge is applied to Less files&mdash;there are no CSS files. Serious theme development requires knowledge of Less.  
+
+The *less* folder is organized in two groups: the four files (*colors.less*, *fonts.less*, *generic.less*, and *paddings.less*) and those in the *src* folder.
+
+The style rules have been divided among files that are named for their target element. For example, you will find all rules for the navigation bar in *navigation.less*. This is merely organizational as all files are ultimately combined in *build/adapt/css/adapt.css*.
+
+
 
         
 
