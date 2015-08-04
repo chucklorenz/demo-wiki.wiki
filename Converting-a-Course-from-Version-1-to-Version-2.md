@@ -37,3 +37,4 @@ While this list is not comprehensive, the following are some things to watch for
 * [Presentation components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#presentation-components) with new properties: Accordion, Graphic, Narrative, Hot Graphic, and Media. 
 
 ##More Tips for Converting Content
+* (Add your tips here in this bulleted list.)
