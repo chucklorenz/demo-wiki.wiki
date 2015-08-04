@@ -11,13 +11,16 @@ On August 3, 2015, Adapt released version 2.0 of the framework. It included some
 `adapt create course "My Course"` where `"My Course"` is the name of your course&mdash;*do not overwrite your v1 course!*
 Once the course is created, run `grunt build` as usual and verify the sample course runs by running 'grunt server'.
 
-4. Build the version 2 course JSON files by referencing the version 1 files: config.json, course.json, contentObjects.json, articles.json, blocks.json, and components.json. While each file may have sections that can be copied and pasted into place, it is unlikely that the entire file can be copied. (If you have a course that has no assessments and does not use Trickle, you may get lucky with articles.json and blocks.json.)
+4. Construct the version 2 course JSON files by referencing the version 1 files: *config.json*, *course.json*, *contentObjects.json*, *articles.json*, *blocks.json*, and *components.json*. While each file may have sections that can be copied and pasted into place, it is unlikely that the entire file can be copied. (If your course has no assessments and does not use Trickle, you may get lucky with *articles.json* and *blocks.json*.) Until you are familiar with the version 2 plug-ins, it is recommended that you paste into place the JSON from *examples.json*, then configure it to your needs and transfer the content. 
 
 While this list is not comprehensive, the following are some things to watch for in each file.
 
 ####*config.json*  
+* little has remained the same  
+* here's where to configure Spoor, Right-to-Left display, accessibility, default weight for questions, default language, and drawer behavior
 
 ####*course.json*   
+* completely new sections for buttons used with questions, texts used globally with accessibility, page level progress, assessment, and bookmarking. The section for Resources has remained the same.
 
 ####*contentObjects.json*  
 
