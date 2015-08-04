@@ -128,6 +128,9 @@ See [Developing plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/
 Release History
 ===============
 
+- 2.0.1 - Fixed an issue with installing dependencies (https://github.com/adaptlearning/adapt-cli/tree/hotfix/has-no-method-install)
+- 2.0.0 - version bump to 2.0.0
+- 0.0.24 - Pre v2.0.0 release update
 - 0.0.23 - Updated NPM Module's version.
 - 0.0.22 - Added the 'ls' command.
 - 0.0.21 - Fixed an issue where the new slug library does not maintain case.
@@ -139,7 +142,7 @@ Release History
 - 0.0.14 - fixed Issue #15
 - 0.0.13 - Added support for versions of plugins (#14) and --version command
 - 0.0.12 - fixed Issue #13
-- 0.0.11 - fixed Issue #12  <a href="https://community.adaptlearning.org/ target="_blank"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo" align="right"></a>  
+- 0.0.11 - fixed Issue #12
 - 0.0.10 - fixed Issue #2 & #8
 - 0.0.9  - fixed Issue #7
 - 0.0.8  - Added 'create' command, fixed Issue #6
