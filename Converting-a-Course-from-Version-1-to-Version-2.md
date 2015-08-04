@@ -20,13 +20,20 @@ While this list is not comprehensive, the following are some things to watch for
 * here's where to configure Spoor, Right-to-Left display, accessibility, default weight for questions, default language, and drawer behavior
 
 ####*course.json*   
-* completely new sections for buttons used with questions, texts used globally with accessibility, page level progress, assessment, and bookmarking. The section for Resources has remained the same.
+* There are completely new sections for buttons used with questions, texts used globally with accessibility, page level progress, assessment, and bookmarking. The section for Resources has remained the same.
 
 ####*contentObjects.json*  
+* two new properties:`pageBody` and `linkText`
 
 ####*articles.json*  
+* While the properties proper to an article (the article model) have not changed, some of the properties of extensions that are *applied* to the article have changed. Assessment and Trickle are perhaps the most notable examples.
 
 ####*blocks.json*  
+* While the properties proper to an block (the block model) have not changed, some of the properties of extensions that are *applied* to the block have changed. Trickle is perhaps the most notable examples.
 
 ####*components.json*   
+* All [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) have been updated to use [core buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons). No question component JSON from a course created in version 1 can be copied entirely into a version 2 course without modification.
+* All components&mdash;both presentation and question&mdash;have been updated to meet WAI AA standards for accessibility. If you are using a custom component or other plug-in, it is recommended to review accessibility as it applies to its construction.
+* [Presentation components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#presentation-components) with new properties: Accordion, Graphic, Narrative, Hot Graphic, and Media. 
 
+##More Tips for Converting Content
