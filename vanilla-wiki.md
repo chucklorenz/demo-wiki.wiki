@@ -108,7 +108,7 @@ The style rules have been divided among files that are named for their target el
 
 ####*templates*
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla-dir05.png" alt="directory named theme with child directory named adapt-contrib-vanilla which has five child directories named assets, fonts, js, less, and templates." align="right">The *templates* folder stores files (Handlebars templates) used to generate portions the HTML for various Adapt modules such as the pages, articles, and blocks, the navigation bar, and the drawer. Since 
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla-dir05.png" alt="directory named theme with child directory named adapt-contrib-vanilla which has five child directories named assets, fonts, js, less, and templates." align="right">The *templates* folder stores files (Handlebars templates) used to generate portions the HTML for various Adapt modules such as the pages, articles, and blocks, the navigation bar, and the drawer. A subfolder named *partials* contains templates which are used by other templates throughout Adapt's plug-ins. *components.hbs* is used by all core components to deliver the display title, the body text, and the instruction. *buttons.hbs* is used by all question components to ensure common functionality. And *state.hbs* manages the feedback provided by questions through assistive technologies. Since these files 
         
 
 
