@@ -104,9 +104,7 @@ The benefit of this organization is realized when you want to make a change. Let
 `@menu-block-padding-left: @item-padding;`  
 `@menu-block-padding-right: @item-padding;` 
 
-The rules they contain have been organized from broadest impact to most narrow focus. For instance, color, fonts, and padding have a broad effect on elements across all pages. Instead of setting style rules for each component, better to set them Just as 
-
-The style rules have been divided among files that are named for their target element. For example, you will find all rules for the navigation bar in *navigation.less*. This is merely organizational as all files are ultimately combined in *build/adapt/css/adapt.css*.
+The style rules have been divided among files that are named for their target element. For example, you will find all rules for the navigation bar in *navigation.less*. This is merely organizational as all files are ultimately combined in *build/adapt/css/adapt.css*. Should your theme modifications warrant creating new variables, you can create a new *.less* file if you choose. But with a few variables, you'll find ample room in **generic.less**.
 
 ####*templates*
 
