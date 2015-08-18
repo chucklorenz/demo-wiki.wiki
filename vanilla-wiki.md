@@ -84,6 +84,26 @@ Later in the same file, this variable is assigned to three groups of variables t
 
 One variable became twelve variables whose names more readily connect them with their targets. These variables are assigned to CSS styles in *accordion.less*, *boxmenu.less*, *gmcq.less*, *hotgraphic.less*, *matching.less*, *mcq.less*, *narrative.less*, and *adapt.less*.
 
+The benefit of this organization is realized when you want to make a change. Let's say the bottom padding needs to increase by 5px except in the drawer where it needs to increase by 7. We make changes to the variables in *paddings.less* file and do not have to touch the eight files with the style rules. Our changes might look like this:  
+
+`@item-padding: 20px;`   
+`@item-padding-bottom: 25px;`
+    
+`@item-padding-top: @item-padding;`  
+`@item-padding-bottom: @item-padding-bottom;`  
+`@item-padding-left: @item-padding;`  
+`@item-padding-right: @item-padding;`  
+  
+`@drawer-item-padding-top: @item-padding;`  
+`@drawer-item-padding-bottom: 27px;`  
+`@drawer-item-padding-left: @item-padding;`  
+`@drawer-item-padding-right: @item-padding;`  
+
+`@menu-block-padding-top: @item-padding;`  
+`@menu-block-padding-bottom: @item-padding-bottom;`  
+`@menu-block-padding-left: @item-padding;`  
+`@menu-block-padding-right: @item-padding;` 
+
 The rules they contain have been organized from broadest impact to most narrow focus. For instance, color, fonts, and padding have a broad effect on elements across all pages. Instead of setting style rules for each component, better to set them Just as 
 
 The style rules have been divided among files that are named for their target element. For example, you will find all rules for the navigation bar in *navigation.less*. This is merely organizational as all files are ultimately combined in *build/adapt/css/adapt.css*.
