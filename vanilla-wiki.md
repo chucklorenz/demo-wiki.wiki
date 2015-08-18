@@ -60,11 +60,29 @@ This folder holds a couple of JavaScript files that associate user configuration
 
 CSS provides a cascading order that determines precedence by assigning greater weight to specificity and proximity of declaration. So a rule applied broadly can be overridden by a rule that is more narrowly targeted. The organization of style rules among **Vanilla**'s less files and within less files takes a similar approach. Values for styles of broadest impact are assigned first and then reassigned element by element with increasing specificity. A new value can be introduced into the cascade to effect styling of particular levels or portions of the course. Consistent styling is maintained across the course, while allowing targeted styling.  
 
-The *less* folder is organized in two groups: the four files (*colors.less*, *fonts.less*, *generic.less*, and *paddings.less*) and those in the *src* folder. The four files are used to assign values to less variables. These variables are assigned to styles in the files contained in the *src* folder.
+The *less* folder is organized in two groups: the four files (*colors.less*, *fonts.less*, *generic.less*, and *paddings.less*) and those in the *src* folder. The four files are used to assign values to less variables. The files contained in the *src* folder are where these variables are assigned to CSS styles.
 
-Colors, fonts, and paddings have been singled out for variables because their values are the ones that are most frequently repeated throughout Vanilla's design. If Vanilla made use of a variety of border styles, it might have made sense to include a *borders.less*. The values in these files are assigned to variables which oftentimes are reassigned to other variables. Look for this second layer of assignments to reflect logical groupings of elements or categories of elements. The result is that the values needs to be changed in only one place in order for it to affect all the elements that logically use
+Colors, fonts, and paddings have been singled out for variables because their values are frequently repeated throughout Vanilla's design. If Vanilla made use of a variety of border styles, it might have made sense to include a *borders.less*. The values in these files are assigned to variables which oftentimes are reassigned to other variables. Look for this second layer of assignments to reflect logical groupings of elements or categories of elements. The result is that a value changed in one place affects all the elements that use it. Let's examine `item-padding` as an example.
 
-The style rules in the four files have the broadest impact. 
+In *paddings.less* a less variable (identified by the initial `@`) is assigned a value:  
+`@item-padding: 20px;`   
+Later in the same file, this variable is assigned to three groups of variables that share the same value:    
+`@item-padding-top: @item-padding;`  
+`@item-padding-bottom: @item-padding;`  
+`@item-padding-left: @item-padding;`  
+`@item-padding-right: @item-padding;`  
+  
+`@drawer-item-padding-top: @item-padding;`  
+`@drawer-item-padding-bottom: @item-padding;`  
+`@drawer-item-padding-left: @item-padding;`  
+`@drawer-item-padding-right: @item-padding;`  
+
+`@menu-block-padding-top: @item-padding;`  
+`@menu-block-padding-bottom: @item-padding;`  
+`@menu-block-padding-left: @item-padding;`  
+`@menu-block-padding-right: @item-padding;`    
+
+One variable became twelve variables whose names more readily connect them with their targets. These variables are assigned to CSS styles in *accordion.less*, *boxmenu.less*, *gmcq.less*, *hotgraphic.less*, *matching.less*, *mcq.less*, *narrative.less*, and *adapt.less*.
 
 The rules they contain have been organized from broadest impact to most narrow focus. For instance, color, fonts, and padding have a broad effect on elements across all pages. Instead of setting style rules for each component, better to set them Just as 
 
