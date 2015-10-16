@@ -1,6 +1,6 @@
 ####What is *properties.schema?*  
 
-**_properties.schema_** is a JSON file that is provided by a plug-in. It informs the Adapt authoring tool what configuration data is required from the course author and what type of field input the authoring tool should use to gather that data. It is the point of contact between the plug-in, the authoring tool, and the course author.   
+**_properties.schema_** is a JSON file that is provided by a plug-in. It informs the Adapt authoring tool what configuration data is required from the course author and what type of field input the authoring tool should use to gather that data. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it.   
 
 ####How to Create a *properties.schema*  
 
