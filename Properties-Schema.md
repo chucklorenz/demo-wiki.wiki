@@ -1,12 +1,116 @@
-####What is *properties.schema?*  
+###What is *properties.schema?*  
 
 **_properties.schema_** is a JSON file that is provided by a plug-in. It informs the Adapt authoring tool what configuration data is required from the course author and what type of field input the authoring tool should use to gather that data. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. As such, every property that appears in the plug-in's model *that is intended to be configurable by the course author* must be appear in the *properties.schema.* Also it must include those properties that the authoring tool expects to be present in a plug-in.   
 
-####What does it contain 
+###Introduction    
 
-####How to Create a *properties.schema*  
+In the Adapt framework, the course author configures plug-ins (extensions, components, menu, theme) by assigning values in the following course JSON files: *config.json*, *course.json*, *componentObjects.json*, *articles.json*, *blocks.json*, and *components.json*. In which file the attribute resides is determined largely by the type of plug-in and the scope of its effects. The plug-in’s *example.json* provides a list of necessary attributes. If necessary, the *example.json* also specifies which course JSON file the attributes should be added to.  (An image with a snippet of example.json.)
 
-Who likes to start with a blank canvas?! Identify which [core plug-in](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework) has configuration needs most similar to your plug-in, copy it, and modify it.
+In the Adapt authoring tool, the course author does not have direct access to these course JSON files. Configuration of plug-ins is achieved through a user interface.  In order to know what configurable attributes to display to the course author, the authoring tool requires instructions. These instructions are contained in the plug-in’s *properties.schema*.
+
+*properties.schema* is based on JSON Schema draft-04. JSON Schema won’t be explained here, but it should be referenced for more detail or for situations not covered in this article.
+ 
+Each configurable attribute of the plug-in must be described in the *properties.schema*. If it is not, the authoring tool will have no ability to render it, and the course author will not be given the opportunity to configure it. If the model attribute is not configured by the course author using the authoring tool, the plug-in’s JavaScript code must assign and access a default value.  
+
+####Describing properties  
+
+In JSON primitives (number, string, and Boolean) are represented by a single key/value pair. Both the key and its value will be represented by *properties.schema*. **body** is a typical attribute of an Adapt component. In *example.json* it look like this:   
+ ```javascript
+“body”: “This is some body text.”
+```
+
+In *properties.schema* it is typically described like this:  
+```javascript
+"body": {
+    "type": "string",
+    "required": true,
+    "inputType": "TextArea",
+    "title": "Item Body",
+    "default": "",
+    "validators": ["required"],
+    "help": "This is the item body text that is hidden until the item title is clicked on"
+}
+```
+
+In the example above, **body** is modeled as an object. Some of its properties describe the data value, and some describe how it will be captured by the authoring tool. This is a model used with JavaScript primitives: numbers, strings, and Booleans.  
+
+####Describing objects  
+
+In JSON, objects and arrays are represented by nesting a key/value pair within a value. Likewise *properties.schema* makes use of nested descriptions with objects and arrays. **_graphic** is a typical object that is used to collect properties of a component’s image. In *example.json* it look like this:    
+```javascript
+"_graphic": {
+    "src": "hot_graphic.jpg",
+    "alt": "alt text"
+}
+```
+
+In *properties.schema* it is typically described like this:   
+```javascript
+"_graphic": {
+    "type": "object",
+    "required": false,
+    "title": "Main hotgraphic",
+    "properties": {
+        "src": {
+            "type": "string",
+            "required": true,
+            "default": "",
+            "inputType": "Asset:image",
+            "validators": ["required"],
+            "help": "This is the image that appears behind the pins"
+        },
+        "alt": {
+            "type": "string",
+            "required": false,
+            "default": "",
+            "inputType": "Text",
+            "validators": [],
+            "help": "Alternative text for this image"
+        }
+    }
+}
+```
+
+The expected description of “_graphic” is terminated by the key “properties” which holds object descriptions of **_graphic**’s two properties. Because **src** and **alt** are primitive data-types, their descriptions employ the model used above for **body**.  
+
+####Describing arrays  
+
+[To come.]
+
+Two objectives are in focus when creating a *properties.schema*: constructing the nested models that describe the key/value pairs and supplying the models with values appropriate for a user interface. More details follow.  
+
+###Constructing a *properties.schema*  
+
+####Header  
+
+The document begins with the following lines:  
+```javascript
+{
+  "type":"object",
+  "$schema": "http://json-schema.org/draft-04/schema",
+  "id": "http://jsonschema.net",
+  "$ref": "http://localhost/plugins/content/component/model.schema",
+```
+
+The value of `“$ref”` depends on the type of plug-in. Substitute where appropriate.  
+- component:  `"http://localhost/plugins/content/component/model.schema"`
+- menu: `"http://localhost/plugins/content/contentobject/model.schema"`
+- theme: `"http://localhost/plugins/content/theme/model.schema"`
+- extension: None. Omit the entire `“$ref”` key/value pair. Replace it with `"required": false,`. The Boolean value you supply, `true` or `false`, reflects whether or not the extension must be configured by the course author. 
+
+####Globals    
+
+```javascript
+  "globals": {
+    "ariaRegion": {
+      "type": "string",
+      "required": true,
+      "default": "This component is an accordion comprised of collapsible content panels containing display text. Select the item titles to toggle the visibility of these content panels.",
+      "inputType": "Text",
+      "validators": []
+    }
+  },
+```
 
 ####Options for Input Types  
 
