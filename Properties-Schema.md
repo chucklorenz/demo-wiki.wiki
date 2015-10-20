@@ -1,3 +1,7 @@
+* [What is *properties.schema?*](#what-is-propertiesschema) 
+* [Constructing a *properties.schema*](#constructing-a-propertiesschema)
+* [Options for Input Types](#options-for-input-types)
+
 ###What is *properties.schema?*  
 
 **_properties.schema_** is a JSON file that is provided by a plug-in. It informs the Adapt authoring tool what configuration data is required from the course author and what type of field input the authoring tool should use to gather that data. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. As such, every property that appears in the plug-in's model *that is intended to be configurable by the course author* must be appear in the *properties.schema.* Also it must include those properties that the authoring tool expects to be present in a plug-in.   
