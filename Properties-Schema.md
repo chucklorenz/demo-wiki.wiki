@@ -121,9 +121,21 @@ The value of `“$ref”` depends on the type of plug-in. Substitute where appro
 
 "inputType": "Text"  
 "inputType": {"type": "Boolean", "options": [true, false]}  
-"inputType": "Asset:image"  
+"inputType": "Asset:image" 
+"inputType": "Asset:video"
+"inputType": "Asset:audio" 
+"inputType": “Asset:other” (PDFs, docs, etc.)  
 "inputType": "TextArea"  
-"inputType": "Number"  
+"inputType": "Number"  "validators": ["number"],
+"inputType": { "type": "Select", "options": ["document", "media", "link”]} 
+"inputType": {"type": "Select", "options":["inview", "allItems"]}  
+"inputType": {"type": "Select", "options":["hidden", "visible"]}  
+"inputType": {"type": "Select", "options":["page", "block", "component"]}  
+"inputType": { "type": "Select", "options": ["document", "media", "link"]}  
+"inputType": "QuestionButton" (textInput) Are values case-sensitive?  Can new types be proposed to the authoring tool?  
+Does every Select require an "enum"? e.g., "enum": ["inview", "allItems"] 
+Boolean input does not require an enum.
+Every input should/must supply a default. 
 
 
 "enum": ["full-width", "half-width", "both"],
@@ -134,9 +146,18 @@ The value of `“$ref”` depends on the type of plug-in. Substitute where appro
 `"type": "number"` 
 `"type": "array"` 
 `"type": "string"`  
-`"type": "object"` 
+`"type": "object"`  
+"type" must match the options presented in Select.
+? Can Select options only be string? Can they be Number? (Boolean has its own inputType)?
+
+
+"default": 60
 
 ####Options for Data Validation    
+
+"validators": ["number"]
+"validators": ["required"] ?use with "required":true?  
+"validators": ["required", "number"]
 
 >Notes for composition:  
 >+ reference core plug-ins as models
