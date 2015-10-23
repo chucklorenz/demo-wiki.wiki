@@ -135,7 +135,7 @@ The value of `“$ref”` depends on the type of plug-in. Substitute where appro
 "inputType": "QuestionButton" (textInput) Are values case-sensitive?  Can new types be proposed to the authoring tool?  
 Does every Select require an "enum"? e.g., "enum": ["inview", "allItems"] 
 Boolean input does not require an enum.
-Every input should/must supply a default. 
+Every input must supply a default, though String can be an empty string. 
 
 
 "enum": ["full-width", "half-width", "both"],
