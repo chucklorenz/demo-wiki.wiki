@@ -204,6 +204,7 @@ Every input must supply a default, though String can be an empty string.
 >Notes for composition:  
 >+ reference core plug-ins as models
 >+ must address use with extensions
+>+ provide a very low level step-by-step: 1) copy example.json; 2) delete the following properties: _id,_parentId, etc; the remaining properties must be addressed in your schema; 3) for each property and each property of an object or array, paste the following model over the property's value; 4) referencing your original *example.json*, add values to the model's keys...
 
 ```JSON
 {
