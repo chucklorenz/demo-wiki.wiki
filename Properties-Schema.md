@@ -43,7 +43,7 @@ In the example above, `"body"` is modeled as an object. Some of its properties d
 
 **required** (boolean): Whether or not this property must have a value. If set to `true`, the user interface forces the course author to provide input. If set to `false`, no input is required from the author; the default value will be used.  
 
-**inputType** (string): [Describe, then link to a later section that lists the types and provides examples.] 
+**inputType** (string): [Describe, then link to a [later section](#options-for-input-types) that lists the types and provides examples.] 
 
 **title** (string):  
 
