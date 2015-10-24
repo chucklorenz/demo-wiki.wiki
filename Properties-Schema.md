@@ -39,6 +39,8 @@ In *properties.schema* it is typically described like this:
 
 In the example above, `"body"` is modeled as an object. Some of its properties describe the data value, and some describe how it will be captured by the authoring tool. This is a model used with JavaScript primitives: numbers, strings, and Booleans.  
 
+**type** (string): The JavaScript data-type of the expected value. 
+
 ####Describing objects  
 
 In JSON, objects and arrays are represented by nesting a key/value pair within a value. Likewise *properties.schema* makes use of nested descriptions with objects and arrays. `"_graphic"` is a typical object that is used to collect properties of a component’s image. In *example.json* it look like this:    
