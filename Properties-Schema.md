@@ -5,11 +5,11 @@
 
 ###What is *properties.schema?*  
 
-**_properties.schema_** is a JSON file that is provided by a plug-in. It informs the Adapt authoring tool what configuration data is required from the course author and what type of field input the authoring tool should use to gather that data. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. As such, every property that appears in the plug-in's model *that is intended to be configurable by the course author* must be appear in the *properties.schema.* Also it must include those properties that the authoring tool expects to be present in a plug-in.   
+*properties.schema* is a JSON file that is provided by a plug-in. It informs the Adapt authoring tool what configuration data is required from the course author and what type of field input the authoring tool should use to gather that data. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. As such, every property that appears in the plug-in's model *that is intended to be configurable by the course author* must be appear in the *properties.schema.* Also it must include those properties that the authoring tool expects to be present in a plug-in.   
 
 ###Introduction    
 
-In the Adapt framework, the course author configures plug-ins (extensions, components, menu, theme) by assigning values in the following course JSON files: *config.json*, *course.json*, *componentObjects.json*, *articles.json*, *blocks.json*, and *components.json*. In which file the attribute resides is determined largely by the type of plug-in and the scope of its effects. The plug-in’s *example.json* provides a list of necessary attributes. If necessary, the *example.json* also specifies which course JSON file the attributes should be added to.  (An image with a snippet of example.json.)
+In the Adapt framework, the course author configures plug-ins (extensions, components, menu, theme) by assigning values in the following course JSON files: *config.json*, *course.json*, *componentObjects.json*, *articles.json*, *blocks.json*, and *components.json*. In which file the attribute resides is determined largely by the type of plug-in and the scope of its effects. The plug-in’s *example.json* provides a list of necessary attributes. If necessary, the *example.json* also specifies which course JSON file the attributes should be added to.  (maybe an image with a snippet of example.json.)
 
 In the Adapt authoring tool, the course author does not have direct access to these course JSON files. Configuration of plug-ins is achieved through a user interface.  In order to know what configurable attributes to display to the course author, the authoring tool requires instructions. These instructions are contained in the plug-in’s *properties.schema*.
 
@@ -19,7 +19,7 @@ Each configurable attribute of the plug-in must be described in the *properties.
 
 ####Describing properties  
 
-In JSON primitives (number, string, and Boolean) are represented by a single key/value pair. Both the key and its value will be represented by *properties.schema*. **body** is a typical attribute of an Adapt component. In *example.json* it look like this:   
+In JSON primitives (number, string, and Boolean) are represented by a single key/value pair. Both the key and its value will be represented by *properties.schema*. `"body"` is a typical attribute of an Adapt component. In *example.json* it look like this:   
  ```javascript
 “body”: “This is some body text.”
 ```
@@ -37,11 +37,11 @@ In *properties.schema* it is typically described like this:
 }
 ```
 
-In the example above, **body** is modeled as an object. Some of its properties describe the data value, and some describe how it will be captured by the authoring tool. This is a model used with JavaScript primitives: numbers, strings, and Booleans.  
+In the example above, `"body"` is modeled as an object. Some of its properties describe the data value, and some describe how it will be captured by the authoring tool. This is a model used with JavaScript primitives: numbers, strings, and Booleans.  
 
 ####Describing objects  
 
-In JSON, objects and arrays are represented by nesting a key/value pair within a value. Likewise *properties.schema* makes use of nested descriptions with objects and arrays. **_graphic** is a typical object that is used to collect properties of a component’s image. In *example.json* it look like this:    
+In JSON, objects and arrays are represented by nesting a key/value pair within a value. Likewise *properties.schema* makes use of nested descriptions with objects and arrays. `"_graphic"` is a typical object that is used to collect properties of a component’s image. In *example.json* it look like this:    
 ```javascript
 "_graphic": {
     "src": "hot_graphic.jpg",
@@ -76,7 +76,7 @@ In *properties.schema* it is typically described like this:
 }
 ```
 
-The expected description of “_graphic” is terminated by the key “properties” which holds object descriptions of **_graphic**’s two properties. Because **src** and **alt** are primitive data-types, their descriptions employ the model used above for **body**.  
+The expected description of `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types, their descriptions employ the model used above for `"body"`.  
 
 ####Describing arrays  
 
@@ -120,9 +120,9 @@ The value of `“$ref”` depends on the type of plug-in. Substitute where appro
 ```
 
 ####"properties"  
-The Adapt framework requires particular properties based on the plug-in type. Those properties that must be present are presented to the course author by the authoring tool itself. The plug-in developer does not need to include these in the *properties.schema*. **_supportedLayout** is an exception that will be addressed shortly. The authoring tool provides for the following component properties: **_componentType**, **_type**, **_component**, **_layout**, **_classes**, **_isOptional**, **_parentId**, **_courseId**, **title**, **displayTitle**, and **body**. The most current list is maintained in code in [*component/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/component/model.schema). Properties for other plug-in types can be found by investigating [*extension/extensiontype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/extension/extensiontype.schema), [*menu/menutype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/menu/menutype.schema), and [*theme/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/theme/model.schema).  
+The Adapt framework requires particular properties based on the plug-in type. Those properties that must be present are presented to the course author by the authoring tool itself. The plug-in developer does not need to include these in the *properties.schema*. `"_supportedLayout** is an exception that will be addressed shortly. The authoring tool provides for the following component properties: `"_componentType"`, `"_type"`, `"_component"`, `"_layout"`, `"_classes"`, `"_isOptional"`, `"_parentId"`, `"_courseId"`, `"title"`, `"displayTitle"`, and `"body"`. The most current list is maintained in code in [*component/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/component/model.schema). Properties for other plug-in types can be found by investigating [*extension/extensiontype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/extension/extensiontype.schema), [*menu/menutype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/menu/menutype.schema), and [*theme/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/theme/model.schema).  
 
-After **globals** the schema lists the configurable properties of the plug-in.   
+After `"globals"` the schema lists the configurable properties of the plug-in.   
 
 ```javascript
 "properties": {
@@ -142,7 +142,7 @@ After **globals** the schema lists the configurable properties of the plug-in.
       "help": "This is the instruction text"
     },
 ```  
-The first property, **_supportedLayout**, is required by the authoring tool. It is associated with the **_layout** property that appears in the framework. The values present in the `"enum"` determine the layout options presented to the course author. `"full-width"` will allow the author to position the component to span the width of the page. `"half-width"` gives the author the option of positioning it either on the left or right side. And `"both"` provides the author with all three options. The developer specifies values only for `"enum"` and `"default"`; all other keys and values must remain as presented above.
+The first property, `"_supportedLayout"`, is required by the authoring tool. It is associated with the `"_layout"` property that appears in the framework. The values present in the `"enum"` determine the layout options presented to the course author. `"full-width"` will allow the author to position the component to span the width of the page. `"half-width"` gives the author the option of positioning it either on the left or right side. And `"both"` provides the author with all three options. The developer specifies values only for `"enum"` and `"default"`; all other keys and values must remain as presented above.
 
 ####Options for Input Types  
 
