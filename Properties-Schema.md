@@ -103,7 +103,9 @@ The value of `“$ref”` depends on the type of plug-in. Substitute where appro
 - theme: `"http://localhost/plugins/content/theme/model.schema"`
 - extension: None. Omit the entire `“$ref”` key/value pair. Replace it with `"required": false,`. The Boolean value you supply, `true` or `false`, reflects whether or not the extension must be configured by the course author. 
 
-####Globals    
+####"globals"    
+
+[introductory text explaining globals in general and accessibility via ariaRegions, ariaPopupLabels] Accessibility is an important issue in the world today, and Adapt has embraced accessibility solutions within its core modules. We hope every developer of Adapt plug-ins will do so, too. 
 
 ```javascript
   "globals": {
@@ -115,6 +117,27 @@ The value of `“$ref”` depends on the type of plug-in. Substitute where appro
       "validators": []
     }
   },
+```
+
+####"properties"  
+The next section focuses on the configurable properties of the plug-in. These are the input fields that the course author uses to configure the plug-in. The first property, _supportedLayout, is required by the authoring tool. It is equated with and replaces the _layout property that appears in the framework. 
+```javascript
+"properties": {
+    "_supportedLayout": {
+      "type": "string",
+      "required": true,
+      "enum": ["full-width", "half-width", "both"],
+      "default": "half-width",
+      "editorOnly": true
+    },
+    "instruction": {
+      "type": "string",
+      "required": false,
+      "default": "",
+      "inputType": "Text",
+      "validators": [],
+      "help": "This is the instruction text"
+    },
 ```
 
 ####Options for Input Types  
