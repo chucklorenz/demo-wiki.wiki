@@ -85,7 +85,7 @@ The expected description of `“_graphic”` is terminated by the key `“proper
 Two objectives are in focus when creating a *properties.schema*: constructing the nested models that describe the key/value pairs and supplying the models with values appropriate for a user interface. More details follow.  
 
 ###Constructing a *properties.schema*  
->**Note:** Presenting a complete schema as a universal example is problematic. Instead you are encouraged to reference the *properties.schemas* of the [core Adapt plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework).
+>**Note:** Presenting a complete schema as a universal example is problematic. Instead you are encouraged to reference the *properties.schema* of the [core Adapt plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework).
 
 ####Header  
 
