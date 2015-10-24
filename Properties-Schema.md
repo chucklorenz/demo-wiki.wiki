@@ -76,7 +76,7 @@ In *properties.schema* it is typically described like this:
 }
 ```
 
-The expected description of `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types, their descriptions employ the model used above for `"body"`.  
+The expected description of `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types (string), their descriptions employ the model used above for `"body"`.  
 
 ####Describing arrays  
 
