@@ -120,7 +120,14 @@ The value of `“$ref”` depends on the type of plug-in. Substitute where appro
 ```
 
 ####"properties"  
-The next section focuses on the configurable properties of the plug-in. These are the input fields that the course author uses to configure the plug-in. The first property, _supportedLayout, is required by the authoring tool. It is equated with and replaces the _layout property that appears in the framework. 
+The Adapt framework requires particular properties based on the plug-in type. Those properties that must be present are presented to the course author by the authoring tool itself. The plug-in developer does not need to include these in the *properties.schema*. _supportedLayout is an exception and will be addressed shortly. The authoring tool provides for the following component properties: _componentType, _type, _component, _layout, _classes, _isOptional, parentId, courseId, title, displayTitle, and body. The most current list is maintained in code in [*component/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/component/model.schema). Properties for other plug-in types can be found by investigating [*extenstion/extensiontype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/extension/extensiontype.schema), [*menu/menutype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/menu/menutype.schema), and [*theme/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/theme/model.schema).
+
+These are the input fields that the course author uses to configure the plug-in. all components have a body, title, displayTitle and _isOptional
+the rest are component specific, and taken from properties.schema
+The next section focuses on the configurable properties of the plug-in. 
+
+
+The first property, _supportedLayout, is required by the authoring tool. It is equated with and replaces the _layout property that appears in the framework. 
 ```javascript
 "properties": {
     "_supportedLayout": {
