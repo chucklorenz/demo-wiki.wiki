@@ -143,7 +143,7 @@ After `"globals"` the schema lists the configurable properties of the plug-in.
       "help": "This is the instruction text"
     },
 ```  
-The first property, `"_supportedLayout"`, is required by the authoring tool. It is associated with the `"_layout"` property that appears in the framework. The values present in the `"enum"` determine the layout options presented to the course author. `"full-width"` will allow the author to position the component to span the width of the page. `"half-width"` gives the author the option of positioning it either on the left or right side. And `"both"` provides the author with all three options. The developer specifies values only for `"enum"` and `"default"`; all other keys and values must remain as presented above.
+The first property, `"_supportedLayout"`, is required by the authoring tool. It is associated with the `"_layout"` property that appears in the framework. The values present in the `"enum"` determine the layout options presented to the course author. `"full-width"` allows the author to position the component to span the width of the page. `"half-width"` gives the author the option of positioning it either on the left or right side. And `"both"` provides the author with all three options. The developer specifies values only for `"enum"` and `"default"`; all other keys and values must remain as presented above.
 
 ####Options for Input Types  
 
