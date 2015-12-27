@@ -40,8 +40,21 @@ The steps for installing on Vagrant are:
  Password: password
 ```
 At this point you do not need to keep your terminal/command prompt window open. 
-8. When you want to shut down, (open a terminal/command prompt window if necessary and) `cd` into the `adapt_authoring` directory and run the command `vagrant halt`.  To restart it again later run the `vagrant up` command from the same directory.
+8. When you want to shut down, (open a terminal/command prompt window if necessary and) `cd` into the `adapt_authoring` directory and run the command `vagrant halt`.  To restart it again later run the `vagrant up` command from the same directory.  
 
+## Running the Authoring Tool in a Vagrant Installation
+To start:  
+1. Open a terminal/command prompt window.  
+2. `cd` into the `adapt_authoring` directory.  
+3. Run the command `vagrant up`.  
+4. Open a browser in your Vagrant/VirtualBox environment and navigate to *http://localhost:5000*  
+5. Login to the authoring tool. Once logged in, you may close the terminal/command prompt window.  
+
+To end:  
+1. Log out of the authoring tool.
+2. Open a terminal/command prompt window.  
+3. `cd` into the `adapt_authoring` directory.  
+4. Run the command `vagrant halt`.  
 
 ## Server Installation
 
