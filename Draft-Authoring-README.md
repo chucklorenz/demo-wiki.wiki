@@ -1,7 +1,11 @@
 Adapt Authoring Tool
 ===============
 [![Build Status](https://secure.travis-ci.org/adaptlearning/adapt_authoring.png)](http://travis-ci.org/adaptlearning/adapt_authoring)  [![Join the chat at https://gitter.im/adaptlearning/adapt_framework](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/adaptlearning/adapt_framework?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)  
-**Adapt** creates fully responsive, multi-device, HTML5 e-learning content. This repository holds the Adapt authoring tool codebase. The Adapt authoring tool uses the Adapt framework, but the Framework has [its own repository](https://github.com/adaptlearning/adapt_framework).
+**Adapt** creates fully responsive, multi-device, HTML5 e-learning content. This repository holds the Adapt authoring tool codebase. The Adapt authoring tool uses the Adapt framework, but the Framework has [its own repository](https://github.com/adaptlearning/adapt_framework).  
+
+
+## What Does It Do? 
+Use the Adapt Authoring Tool to create responsive, single-version HTML5 e-learning courses for delivery on a web server or SCORM-compliant learning management system.
 
 | [Installation](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)      | [Project & Community](https://community.adaptlearning.org)            | [Authoring Tool Wiki](https://github.com/adaptlearning/adapt_framework/wiki)|
 |:---------------------------|:--------------------------------|:------------------------------|
