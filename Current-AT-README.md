@@ -27,8 +27,8 @@ The steps for installing on Vagrant are:
     - Why the warning about Oracle VM VirtualBox 5.0.12 Networking feature? Read  https://forums.virtualbox.org/viewtopic.php?f=3&t=15769  
     - [uncheck "Start Oracle VM VirtualBox after installation" Vagrant will start VirtualBox when it is ready.]
 3. Get the latest release of the Authoring Tool code by one of the following methods
-    - download and unzip a zip of [directly from GitHub](https://github.com/adaptlearning/adapt_authoring/releases), or 
-    - [by cloning the repository using git](#clone-the-adapt_authoring-project).
+    - download and decompress/unzip an archive file from the [GitHub repository](https://github.com/adaptlearning/adapt_authoring/releases), OR 
+    - [clone the repository using git](#clone-the-adapt_authoring-project).
 4. Launch a terminal window (or command prompt) and `cd` into the `adapt_authoring` directory you have just downloaded.  (**Windows users**: it is essential that you launch command prompt as an Administrator.). <br/>*If you're unfamiliar with the terminal, have a look at our [Just Enough Command Line for Installing](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) page first.*  
 5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.)
 6. Depending on the performance of your hardware, allow 10 to 20 minutes for setup complete. Once it finishes, you can browse to *http://localhost:5000* to access the authoring tool. You can then login with the following credentials:
