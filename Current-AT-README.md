@@ -19,7 +19,11 @@ If you are a non-technical user, the Vagrant option is the quicker and easier op
 The steps for installing on Vagrant are:
 
 1. Install [Vagrant](https://docs.vagrantup.com/v2/installation/).
+- Vagrant is free.
 2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
+- VirtualBox is free
+- download and install platform package
+-  Should you install extension pack? Determine by reading this chapter from the User Manual for an introduction to this Extension Pack. Sounds like you need it if you are uploading media assets directly to AT using USB.
 3. Get the code by downloading a zip [directly from GitHub](https://github.com/adaptlearning/adapt_authoring/releases), or [by cloning the repository using git](#clone-the-adapt_authoring-project).
 4. Launch a terminal window (or command prompt) and `cd` into the `adapt_authoring` directory you have just downloaded.  (**Windows users**: it is essential that you launch command prompt as an Administrator.). <br/>*If you're unfamiliar with the terminal, have a look at our [Just Enough Command Line for Installing](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) page first.*  
 5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.)
