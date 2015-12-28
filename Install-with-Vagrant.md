@@ -4,7 +4,7 @@ If you would prefer to manually install the authoring tool and its prerequisites
 
 ### Creating the Vagrant Installation
 
-*If you're unfamiliar with the terminal, have a look at our [Just Enough Command Line for Installing](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) page first.*
+*If you're unfamiliar with using a terminal or command prompt window, have a look at our [Just Enough Command Line for Installing](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) page first.*
 
 1. Install [Vagrant](https://docs.vagrantup.com/v2/installation/).
     - After installing, ensure that Vagrant appears in the PATH. For Windows, in command prompt window type `PATH`. For Mac, in terminal type `echo $PATH`. If not Vagrant is not present in the PATH, restart your computer and check again. Reinstall Vagrant if still not present.
