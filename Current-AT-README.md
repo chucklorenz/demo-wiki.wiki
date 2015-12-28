@@ -33,7 +33,7 @@ The steps for installing on Vagrant are:
          1. cd to desired folder  
          2. run `git clone https://github.com/adaptlearning/adapt_authoring.git`  
 4. Launch a terminal window (or command prompt) and `cd` into the `adapt_authoring` directory you have just downloaded.  (**Windows users**: it is essential that you launch command prompt as an Administrator.). <br/>*If you're unfamiliar with the terminal, have a look at our [Just Enough Command Line for Installing](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) page first.*  
-5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.) The time needed to download and install some dependencies may give the impression that the installation has frozen. Installation times will vary according to the quality of your internet connection and system hardware. Please allow 10 to 20 minutes for setup to complete. 
+5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.) Installation times will vary according to the quality of your internet connection and system hardware. Please allow up to 30 minutes for setup to complete. 
 6. Once installation has successfully completed, you can browse to *http://localhost:5000* to access the authoring tool.  
 7. Login with the following credentials:
 
