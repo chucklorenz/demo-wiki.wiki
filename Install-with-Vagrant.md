@@ -1,12 +1,11 @@
-This installation method uses Vagrant to provision a VirtualBox virtual machine (VM). The authoring tool is automatically installed and configured on Vagrant's ubuntu/trusty64. Once installed, simple commands are used to start and stop the VM.
+This installation method uses [Vagrant](https://docs.vagrantup.com/v2/why-vagrant/index.html) to provision a [VirtualBox](https://www.virtualbox.org/) virtual machine (VM). The authoring tool is automatically installed and configured on Vagrant's ubuntu/trusty64. Once installed, simple commands are used to start and stop the VM. When the VM is running, the authoring tool is accessible through a web browser.
 
 If you would prefer to manually install the authoring tool and its prerequisites, please reference the [Developer's Install](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
 ### Creating the Vagrant Installation
 
 1. Install [Vagrant](https://docs.vagrantup.com/v2/installation/).
-    - Vagrant is free.  
-    - ensure that Vagrant appears in PATH. For Windows, in command prompt window type `PATH`. For Mac, in terminal type `echo $PATH`. If not present, restart your computer and check again. Reinstall Vagrant if still not present.
+    - After installing, ensure that Vagrant appears in the PATH. For Windows, in command prompt window type `PATH`. For Mac, in terminal type `echo $PATH`. If not Vagrant is not present in the PATH, restart your computer and check again. Reinstall Vagrant if still not present.
 2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
     - VirtualBox is free   
     - download and install platform package  
@@ -49,3 +48,8 @@ To end:
 2. Open a terminal/command prompt window.  
 3. `cd` into the `adapt_authoring` directory.  
 4. Run the command `vagrant halt`.  
+
+## Troubleshooting Installation
+- Some module dependencies will report an error and then resolve them. Please do not conclude too quickly that the installation has failed.
+- If after running the `vagrant up` command the installation freezes or terminates with an error, run `vagrant halt` to ensure the VM is no longer running. If the command line prompt is inaccessible, press `Ctrl+c` to regain the prompt, then run `vagrant halt`.
+- To clear out a failed installation, use one of the following commands as appropriate to your situation: [`vagrant destroy`](https://docs.vagrantup.com/v2/cli/destroy.html) or [`vagrant box remove NAME`](https://docs.vagrantup.com/v2/cli/box.html).
