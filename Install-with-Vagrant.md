@@ -14,8 +14,8 @@ If you would prefer to manually install the authoring tool and its prerequisites
 3. Get the latest release of the Authoring Tool code by one of the following methods
     - Download and decompress/unzip an archive file from the [GitHub repository](https://github.com/adaptlearning/adapt_authoring/releases), OR 
     - Use git to clone the repository:
-         1. cd to desired folder  
-         2. run `git clone https://github.com/adaptlearning/adapt_authoring.git`  
+         1. `cd` to the desired folder.  
+         2. Run `git clone https://github.com/adaptlearning/adapt_authoring.git`  
 4. Launch a terminal window (or command prompt) and `cd` into the `adapt_authoring` directory you have just downloaded.  (**Windows users**: it is essential that you launch command prompt as an Administrator.)  
 5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.) Installation times will vary according to the quality of your internet connection and system hardware. Please allow up to 30 minutes for setup to complete. 
 6. Installation has successfully completed when you see the following:  
@@ -24,7 +24,8 @@ If you would prefer to manually install the authoring tool and its prerequisites
     username: admin  
     password: password  
     ---------------------------------------------------------   
-7. Open a browser in your Vagrant/VirtualBox environment and navigate to *http://localhost:5000*  
+The virtual machine is now running in the background. It cannot be seen.  
+7. Open a browser and navigate to *http://localhost:5000*  
 8. Login with the following credentials:
 
 ```
@@ -35,14 +36,14 @@ At this point you do not need to keep your terminal/command prompt window open.
 8. When you want to shut down, open a terminal/command prompt window, if necessary, and `cd` into the `adapt_authoring` directory and run the command `vagrant halt`.  
 
 ## Running the Authoring Tool in a Vagrant Installation
-To start:  
+**To start:**  
 1. Open a terminal/command prompt window.  
 2. `cd` into the `adapt_authoring` directory.  
 3. Run the command `vagrant up`.  
 4. Open a browser in your Vagrant/VirtualBox environment and navigate to *http://localhost:5000*  
 5. Login to the authoring tool. Once logged in, you may close the terminal/command prompt window.  
 
-To end:  
+**To end:**  
 1. Log out of the authoring tool.  
 2. Open a terminal/command prompt window.  
 3. `cd` into the `adapt_authoring` directory.  
