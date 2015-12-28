@@ -5,7 +5,7 @@ Adapt Authoring Tool
 
 
 ## What Does It Do? 
-Use the Adapt Authoring Tool to create responsive, single-version HTML5 e-learning courses for delivery on a web server or SCORM-compliant learning management system.
+Use the Adapt Authoring Tool to create responsive, single-version HTML5 e-learning courses for delivery on a web server or SCORM-compliant learning management system. 
 
 | [Installation](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)      | [Project & Community](https://community.adaptlearning.org)            | [Authoring Tool Wiki](https://github.com/adaptlearning/adapt_framework/wiki)|
 |:---------------------------|:--------------------------------|:------------------------------|
