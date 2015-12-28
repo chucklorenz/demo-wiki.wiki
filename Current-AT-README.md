@@ -20,6 +20,7 @@ The steps for installing on Vagrant are:
 
 1. Install [Vagrant](https://docs.vagrantup.com/v2/installation/).
     - Vagrant is free.  
+    - ensure that Vagrant appears in PATH. For Windows, in command prompt window type `PATH`. For Mac, in terminal type `echo $PATH`. If not present, restart your computer and check again. Reinstall Vagrant if still not present.
 2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
     - VirtualBox is free   
     - download and install platform package  
