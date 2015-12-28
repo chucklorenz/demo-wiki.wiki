@@ -17,7 +17,7 @@ If you would prefer to manually install the authoring tool and its prerequisites
          1. `cd` to the desired folder.  
          2. Run `git clone https://github.com/adaptlearning/adapt_authoring.git`  
 4. Launch a terminal window (or command prompt) and `cd` into the `adapt_authoring` directory you have just downloaded.  (**Windows users**: it is essential that you launch command prompt as an Administrator.)  
-5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.) Installation times will vary according to the quality of your internet connection and system hardware. Please allow up to 30 minutes for setup to complete. 
+5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.) Installation times will vary according to the quality of your internet connection and system hardware. Please allow up to 30 minutes for setup to complete. [Errors reported during set-up]() are not always an indication of a failed installation.
 6. Installation has successfully completed when you see the following:  
     ---------------------------------------------------------  
     Adapt Authoring Tool is running on: http://localhost:5000  
@@ -35,7 +35,7 @@ The virtual machine is now running in the background. It cannot be seen.
 At this point you do not need to keep your terminal/command prompt window open.  
 8. When you want to shut down, open a terminal/command prompt window, if necessary, and `cd` into the `adapt_authoring` directory and run the command `vagrant halt`.  
 
-## Running the Authoring Tool in a Vagrant Installation
+### Running the Authoring Tool in a Vagrant Installation
 **To start:**  
 1. Open a terminal/command prompt window.  
 2. `cd` into the `adapt_authoring` directory.  
@@ -49,7 +49,7 @@ At this point you do not need to keep your terminal/command prompt window open.
 3. `cd` into the `adapt_authoring` directory.  
 4. Run the command `vagrant halt`.  
 
-## Troubleshooting Installation
+### Troubleshooting Installation
 - Some module dependencies will report an error and then resolve them. Please do not conclude too quickly that the installation has failed.
 - If after running the `vagrant up` command the installation freezes or terminates with an error, run `vagrant halt` to ensure the VM is no longer running. If the command line prompt is inaccessible, press `Ctrl+c` to regain the prompt, then run `vagrant halt`.
 - To clear out a failed installation, use one of the following commands as appropriate to your situation: [`vagrant destroy`](https://docs.vagrantup.com/v2/cli/destroy.html) or [`vagrant box remove NAME`](https://docs.vagrantup.com/v2/cli/box.html).
