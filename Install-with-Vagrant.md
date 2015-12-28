@@ -4,6 +4,8 @@ If you would prefer to manually install the authoring tool and its prerequisites
 
 ### Creating the Vagrant Installation
 
+*If you're unfamiliar with the terminal, have a look at our [Just Enough Command Line for Installing](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) page first.*
+
 1. Install [Vagrant](https://docs.vagrantup.com/v2/installation/).
     - After installing, ensure that Vagrant appears in the PATH. For Windows, in command prompt window type `PATH`. For Mac, in terminal type `echo $PATH`. If not Vagrant is not present in the PATH, restart your computer and check again. Reinstall Vagrant if still not present.
 2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) the platform packages (the extension pack is not needed).
@@ -14,7 +16,7 @@ If you would prefer to manually install the authoring tool and its prerequisites
     - Use git to clone the repository:
          1. cd to desired folder  
          2. run `git clone https://github.com/adaptlearning/adapt_authoring.git`  
-4. Launch a terminal window (or command prompt) and `cd` into the `adapt_authoring` directory you have just downloaded.  (**Windows users**: it is essential that you launch command prompt as an Administrator.). <br/>*If you're unfamiliar with the terminal, have a look at our [Just Enough Command Line for Installing](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) page first.*  
+4. Launch a terminal window (or command prompt) and `cd` into the `adapt_authoring` directory you have just downloaded.  (**Windows users**: it is essential that you launch command prompt as an Administrator.)  
 5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.) Installation times will vary according to the quality of your internet connection and system hardware. Please allow up to 30 minutes for setup to complete. 
 6. Installation has successfully completed when you see the following:  
     ---------------------------------------------------------  
