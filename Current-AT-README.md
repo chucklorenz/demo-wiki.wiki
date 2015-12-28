@@ -10,11 +10,13 @@ A web-based authoring tool for the [Adapt Framework](https://community.adaptlear
 * Supports all core extensions and components
 * Allows uploading and linking of course assets
 
-## Vagrant Installation
+## Installation
 
 You can either install the authoring tool as a web application (see [Server Installation](#server-installation)), or as a Vagrant installation running on Virtual Box.
 
 If you are a non-technical user, the Vagrant option is the quicker and easier option.
+
+### Vagrant Installation
 
 The steps for installing on Vagrant are:
 
