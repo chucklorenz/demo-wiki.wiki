@@ -1,1 +1,51 @@
-fsdf
+This installation method uses Vagrant to provision a VirtualBox virtual machine (VM). The authoring tool is automatically installed and configured on Vagrant's ubuntu/trusty64. Once installed, simple commands are used to start and stop the VM.
+
+If you would prefer to manually install the authoring tool and its prerequisites, please reference the [Developer's Install](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
+
+### Creating the Vagrant Installation
+
+1. Install [Vagrant](https://docs.vagrantup.com/v2/installation/).
+    - Vagrant is free.  
+    - ensure that Vagrant appears in PATH. For Windows, in command prompt window type `PATH`. For Mac, in terminal type `echo $PATH`. If not present, restart your computer and check again. Reinstall Vagrant if still not present.
+2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
+    - VirtualBox is free   
+    - download and install platform package  
+    -  Should you install extension pack? Determine by reading this chapter from the User Manual for an introduction to this Extension Pack. 
+    - Why the warning about Oracle VM VirtualBox 5.0.12 Networking feature? Read  https://forums.virtualbox.org/viewtopic.php?f=3&t=15769  
+    - [uncheck "Start Oracle VM VirtualBox after installation" Vagrant will start VirtualBox when it is ready.]
+3. Get the latest release of the Authoring Tool code by one of the following methods
+    - download and decompress/unzip an archive file from the [GitHub repository](https://github.com/adaptlearning/adapt_authoring/releases), OR 
+    - use git to clone the repository
+         1. cd to desired folder  
+         2. run `git clone https://github.com/adaptlearning/adapt_authoring.git`  
+4. Launch a terminal window (or command prompt) and `cd` into the `adapt_authoring` directory you have just downloaded.  (**Windows users**: it is essential that you launch command prompt as an Administrator.). <br/>*If you're unfamiliar with the terminal, have a look at our [Just Enough Command Line for Installing](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) page first.*  
+5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.) Installation times will vary according to the quality of your internet connection and system hardware. Please allow up to 30 minutes for setup to complete. 
+6. Installation has successfully completed when you see the following:  
+    ---------------------------------------------------------  
+    Adapt Authoring Tool is running on: http://localhost:5000  
+    username: admin  
+    password: password  
+    ---------------------------------------------------------   
+7. Open a browser in your Vagrant/VirtualBox environment and navigate to *http://localhost:5000*  
+8. Login with the following credentials:
+
+```
+ E-mail address: admin
+ Password: password
+```
+At this point you do not need to keep your terminal/command prompt window open.  
+8. When you want to shut down, open a terminal/command prompt window, if necessary, and `cd` into the `adapt_authoring` directory and run the command `vagrant halt`.  
+
+## Running the Authoring Tool in a Vagrant Installation
+To start:  
+1. Open a terminal/command prompt window.  
+2. `cd` into the `adapt_authoring` directory.  
+3. Run the command `vagrant up`.  
+4. Open a browser in your Vagrant/VirtualBox environment and navigate to *http://localhost:5000*  
+5. Login to the authoring tool. Once logged in, you may close the terminal/command prompt window.  
+
+To end:  
+1. Log out of the authoring tool.  
+2. Open a terminal/command prompt window.  
+3. `cd` into the `adapt_authoring` directory.  
+4. Run the command `vagrant halt`.  
