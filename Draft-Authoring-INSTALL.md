@@ -1,36 +1,21 @@
-##Introduction  
-The Adapt authoring tool is a node app that provides a user interface for the Adapt framework.  
+## Introduction  
+* The Adapt authoring tool is a node app that provides a user interface for the Adapt framework.  
+* This version of instructions contains only the essential details. [A more detailed set of installation instructions is also provided.](Installing-Adapt-Origin) If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>.  
 
-This version of instructions contains only the essential details. [A more detailed set of installation instructions is also provided.](Installing-Adapt-Origin) If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>.  
+##To Install Manually  
 
-____________
+###1. Install Prerequisites
 
-##1. Install Prerequisites  
+Install the following before proceeding:  
+* [Git](http://git-scm.com/downloads)  
+* [Node](http://nodejs.org/) The authoring tool has been tested with Node.js v4.2.2. Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)]  (https://github.com/creationix/nvm), make it easy to switch between versions of Node.  
+* [npm](https://www.npmjs.com/) npm is bundled and installed automatically with Node.  
+* [Grunt](http://gruntjs.com/)  
+* [Adapt-CLI](https://github.com/adaptlearning/adapt-cli)  
+* [MongoDB](http://docs.mongodb.org/manual/)  
 
-The authoring tool requires the following:
-* git <a href="http://git-scm.com" target="_blank">git-scm.com</a>
-* Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>. The authoring tool supports Node.js v4.2.2. Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node.
-* npm <a href="https://www.npmjs.com/" target="_blank">npmjs.com</a>
-* grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
-* adapt-cli <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>
-* MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
-
-The following is optional, but can be used to provide thumbnails for image and video assets:
-* FFmpeg <a href="https://www.ffmpeg.org/index.html" target="_blank">www.ffmpeg.org/index.html</a>
-
-For your convenience...  
-`git --version`  
-`node -v`  
-`nodist -v`  
-`nvm --version`  
-`npm -v`  
-`ffmpeg -version`  
-`mongod --version`  
-`grunt --version`  
-`adapt --version`  
-
- 
-
+The following is optional, but can be used to provide thumbnails for image and video assets:  
+* [FFmpeg](https://www.ffmpeg.org/index.html)  
 
 ##Install Guides  
 | software |download  |installation  |
@@ -55,14 +40,14 @@ To install the [Grunt](https://www.npmjs.com/package/grunt-cli) and [Adapt](http
 >**Tip:**  
 ><a href="" target="_blank">Robomongo</a> is not required, but you might find it helpful in your work with MongoDB.
 
-##<a name="2"></a>2. Clone the Adapt_Authoring Project
-  
+###2. Clone the Adapt_Authoring Project  
+
 > **Note:**  
 > Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. The Develop branch is currently the default branch. That's the branch you want and will get using the `git clone` command below.
 
 `git clone https://github.com/adaptlearning/adapt_authoring.git`
 
-##<a name="3"></a>3. Run the Install Script
+###3. Run the Install Script
 
 It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped.
 
@@ -84,7 +69,7 @@ If the script succeeds, you'll receive the following message:
 And you'll be instructed to  
 `Run the command 'node server' (or 'foreman start' if using heroku toolbelt) to start your instance.`  
 
-##<a name="4"></a>4. Run the Application  
+###4. Run the Application  
 1. Verify MongoDB service is running.  
 
 2. Run the following command.  
