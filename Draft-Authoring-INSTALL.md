@@ -24,24 +24,20 @@ The following are optional:
  
 ###2. Clone the Adapt_Authoring Project  
 
-> **Note:**  
-> Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. The Develop branch is currently the default branch. That's the branch you want and will get using the `git clone` command below.
+`git clone https://github.com/adaptlearning/adapt_authoring.git`  
 
-`git clone https://github.com/adaptlearning/adapt_authoring.git`
 
-###3. Run the Install Script
-
-It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped.
-
+###3. Install Dependencies
 Navigate to the folder where you cloned adapt_authoring and run the following command:  
 `npm install`  
 
-The following and final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. **The only input you are required to provide are an email address and password for the super user account.** (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
->**Note:**  
->FFmpeg is not used by default. When the question "Will ffmpeg be used?" N for no will appear as the default. If FFmpeg is installed and you want to use it, type Y before pressing the Enter key.
+###4. Run the Install Script
 
->**Note:**  
->In the future the authoring tool will be able to send notifications via e-mail. Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. Because this is not yet functioning, your responses have no impact. Accept the default of "none" for the SMTP service and leave the others blank.  
+The final portion of the install script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. **The only input you are required to provide are an email address and password for the super user account.** (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
+>**Notes:**  
+>* FFmpeg is not used by default. When the question "Will ffmpeg be used?" N for no will appear as the default. If FFmpeg is installed and you want to use it, type Y before pressing the Enter key.  
+>* In the future the authoring tool will be able to send notifications via e-mail. Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. Because this is not yet functioning, your responses have no impact. Accept the default of "none" for the SMTP service and leave the others blank.   
+>* It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped.
 
 Run the following command.  
 `node install`  
@@ -51,7 +47,7 @@ If the script succeeds, you'll receive the following message:
 And you'll be instructed to  
 `Run the command 'node server' (or 'foreman start' if using heroku toolbelt) to start your instance.`  
 
-###4. Run the Application  
+###5. Run the Application  
 1. Verify MongoDB service is running.  
 
 2. Run the following command.  
