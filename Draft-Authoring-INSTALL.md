@@ -9,37 +9,19 @@
 Install the following before proceeding:  
 * [Git](http://git-scm.com/downloads)  
 * [Node](http://nodejs.org/) The authoring tool has been tested with Node.js v4.2.2. Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)]  (https://github.com/creationix/nvm), make it easy to switch between versions of Node.  
-* [npm](https://www.npmjs.com/) npm is bundled and installed automatically with Node.  
+* [npm](https://www.npmjs.com/) is bundled and installed automatically with Node.  
 * [Grunt](http://gruntjs.com/)  
 * [Adapt-CLI](https://github.com/adaptlearning/adapt-cli)  
 * [MongoDB](http://docs.mongodb.org/manual/)  
 
-The following is optional, but can be used to provide thumbnails for image and video assets:  
-* [FFmpeg](https://www.ffmpeg.org/index.html)  
+The following are optional:   
+* [FFmpeg](https://www.ffmpeg.org/index.html) is used to provide thumbnails for image and video assets.
+* [Robomongo](http://robomongo.org/) is not used by the authoring tool, but you might find it helpful in your work with MongoDB.  
 
-##Install Guides  
-| software |download  |installation  |
-|:---|:---|:---|
-|<a href="http://git-scm.com" target="_blank">git</a>|<a href="http://git-scm.com/downloads" target="_blank">downloads</a>|<a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">Getting Started: Installing Git</a>|
-|<a href="http://nodejs.org/" target="_blank">Node.js</a>|<a href="https://nodejs.org/en/download/releases/" target="_blank">v4.2.2</a>|installation <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">on various operating systems</a> or <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">with package manager</a>|
-|<a href="https://github.com/marcelklehr/nodist" target="_blank">Nodist</a>|<a href="https://github.com/marcelklehr/nodist" target="_blank">download from GitHub</a>|<a href="https://github.com/marcelklehr/nodist#installation" target="_blank">installation</a>|
-|<a href="https://github.com/creationix/nvm" target="_blank">NVM</a>|<a href="https://github.com/creationix/nvm" target="_blank">download from GitHub</a>|<a href="https://github.com/creationix/nvm#installation" target="_blank">installation</a>|
-|<a href="https://www.npmjs.com/" target="_blank">npm</a>|bundled with Node.js|bundled with Node.js|
-|<a href="http://www.mongodb.org/" target="_blank">MongoDB</a>|<a href="http://www.mongodb.org/downloads?_ga=1.242755403.854231756.1427374809" target="_blank">download</a>|<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">installation guides</a>|
-|<a href="http://robomongo.org/" target="_blank">Robomongo</a>|<a href="http://robomongo.org/" target="_blank">installation packages</a>|<a href="https://github.com/paralect/robomongo" target="_blank">GitHub</a>|
-|<a href="https://www.ffmpeg.org/" target="_blank">FFmpeg</a>|<a href="http://ffmpeg.zeranoe.com/builds/" target="_blank">download</a>|<a href="https://github.com/adaptlearning/adapt_authoring/wiki/Installing-FFmpeg" target="_blank">installation</a>|
-|<a href="http://gruntjs.com/" target="_blank">grunt-cli</a>|<a href="http://gruntjs.com/getting-started" target="_blank">download</a>|<a href="http://gruntjs.com/getting-started#installing-the-cli" target="_blank">installation</a>|
-|<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">adapt-cli</a>|<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">download from GitHub</a>|<a href="https://github.com/adaptlearning/adapt-cli#installation" target="_blank">installation</a>|
-|<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring</a>|<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">download from GitHub</a>|<a href="https://github.com/adaptlearning/adapt_authoring#installation" target="_blank">installation</a>|
-
-
-To install the [Grunt](https://www.npmjs.com/package/grunt-cli) and [Adapt](https://www.npmjs.com/package/adapt-cli) Command Lines globally:  
-`npm install -g grunt-cli`  
-`npm install -g adapt-cli`  
-  
->**Tip:**  
-><a href="" target="_blank">Robomongo</a> is not required, but you might find it helpful in your work with MongoDB.
-
+> **Tips:**   
+> + Windows users should run these commands in Git Bash if Git was installed using default settings.  
+> + Mac and Linux users may need to prefix the commands with `sudo` or give yourself elevated permissions on the */usr/local directory* as documented [here](http://foohack.com/2010/08/intro-to-npm/#what_no_sudo).  
+ 
 ###2. Clone the Adapt_Authoring Project  
 
 > **Note:**  
