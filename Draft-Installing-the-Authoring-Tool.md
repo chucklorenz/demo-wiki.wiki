@@ -1,6 +1,8 @@
-### What is the authoring tool? 
+### What is installed?  
 
-The authoring tool is a user interface for the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki). The framework and the [core plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework) are installed as a part of the installation of the authoring tool. Upon installation you can begin [creating responsive e-learning courses](https://github.com/adaptlearning/adapt_authoring/wiki/Creating-a-Course).
+The authoring tool is a user interface for the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki). The framework and the [core plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework) are installed as a part of the installation of the authoring tool. You do not need to install them separately. The authoring tool requires NodeJS and MongoDB to run. The installation method you choose will determine whether these need to be installed manually.
+
+Upon installation you can begin [creating responsive e-learning courses](https://github.com/adaptlearning/adapt_authoring/wiki/Creating-a-Course).
 
 ### What skills are needed for installation?  
 
