@@ -18,7 +18,7 @@ The purpose of the authoring tool is to bring the power of the framework to pers
 **Instructions:** [Install with Vagrant](https://github.com/chucklorenz/demo-wiki/wiki/Install-with-Vagrant)  
 
 #### Install manually  
-**Summary:** This method requires you to install Git, NodeJS, MongoDB, and to clone the authoring tool repository before proceeding. Installation creates the authoring tool as a node application running on your system.  
+**Summary:** This method requires you to install Git, NodeJS, Grunt, Adapt CLI, MongoDB, and to clone the authoring tool repository before proceeding. Installation creates the authoring tool as a node application running on your system.  
 **Recommended for:** Persons with a technical background who want more control over configuration options.  
 **Advantages:** Control over configuration variables and MongoDB. Does not require the use of a virtual machine.  
 **Limitations:** System configuration can impact the ease and success of installation.   
