@@ -4,7 +4,7 @@ The authoring tool is a user interface for the Adapt framework. The framework an
 
 ### What skills are needed for installation?  
 
-The purpose of the authoring tool is to bring the power of the framework to persons whose technical skill sets are limited. While installation is getting easier, it still requires the installer to take steps that are typically hidden within a packaged installer. You can expect that installation methods will continue to develop as the tool itself develops. Currently, instructions are provided for two methods of installation. Both methods can be used on all computer platforms. Both require use of the command line (i.e., terminal, command prompt window, git bash, etc.), though only [basic skills](Just-Enough_Comand-Line-for-Installing) are used.  
+The purpose of the authoring tool is to bring the power of the framework to persons whose technical skill sets are limited. While installation is getting easier, it still requires the installer to take steps that are typically hidden within a packaged installer. You can expect that installation methods will continue to develop as the tool itself develops. Currently, instructions are provided for two methods of installation. Both methods can be used on all computer platforms. Both require use of the command line (i.e., terminal, command prompt window, git bash, etc.), though only [basic skills](Just-Enough_Comand-Line-for-Installing) are needed.  
 
 ### Installation Methods  
 
