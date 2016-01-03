@@ -21,3 +21,7 @@ The purpose of the authoring tool is to bring the power of the framework to pers
 **Advantages:** Control over configuration variables and MongoDB. Does not require the use of a virtual machine.  
 **Limitations:** System configuration can impact the ease and success of installation.   
 **Instructions:** Installing Adapt Origin (detailed); INSTALL.md (succinct)  
+
+### Troubleshooting  
+
+If you experience difficulties during installation, please visit the [Adapt community technical forum](https://community.adaptlearning.org/mod/forum/view.php?id=4) for assistance. Please begin by searching the posts for possible resolutions. When requesting help, please provide relevant information such your computer's operating system, what steps you took before trouble was encountered, and any error messages that were displayed.
