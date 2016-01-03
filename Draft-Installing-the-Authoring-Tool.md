@@ -1,10 +1,10 @@
 ### What is the authoring tool? 
 
-The authoring tool is a user interface for the Adapt framework. The framework and the core plug-ins are installed as a part of the installation of the authoring tool. Upon installation you can begin creating responsive e-learning courses.
+The authoring tool is a user interface for the [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki). The framework and the [core plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework) are installed as a part of the installation of the authoring tool. Upon installation you can begin [creating responsive e-learning courses](https://github.com/adaptlearning/adapt_authoring/wiki/Creating-a-Course).
 
 ### What skills are needed for installation?  
 
-The purpose of the authoring tool is to bring the power of the framework to persons whose technical skill sets are limited. While installation is getting easier, it still requires the installer to take steps that are typically hidden within a packaged installer. You can expect that installation methods will continue to develop as the tool itself develops. Currently, instructions are provided for two methods of installation. Both methods can be used on all computer platforms. Both require use of the command line (i.e., terminal, command prompt window, git bash, etc.), though only [basic skills](Just-Enough_Comand-Line-for-Installing) are needed.  
+The purpose of the authoring tool is to bring the power of the framework to persons whose technical skill sets are limited. While installation is getting easier, it still requires the installer to take steps that are typically hidden within a packaged installer. You can expect that installation methods will continue to develop as the tool itself develops. Currently, instructions are provided for two methods of installation. Both methods can be used on all computer platforms. Both require use of the command line (i.e., terminal, command prompt window, git bash, etc.), though only [basic skills](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) are needed.  
 
 ### Installation Methods  
 
@@ -13,14 +13,14 @@ The purpose of the authoring tool is to bring the power of the framework to pers
 **Recommended for:** Persons who are inexperienced with node applications, trouble-shooting install processes, and configuring modules. Systems with unusual configurations.  
 **Advantages:** Fewer pieces to install and configure. The authoring tool and its dependencies have been configured in advance to work on the virtual machine.   
 **Limitations:** Installation uses default values.     
-**Instructions:** Installing with Vagrant  
+**Instructions:** [Install with Vagrant](https://github.com/chucklorenz/demo-wiki/wiki/Install-with-Vagrant)  
 
 #### Install manually  
 **Summary:** This method requires you to install Git, NodeJS, MongoDB, and to clone the authoring tool repository before proceeding. Installation creates the authoring tool as a node application running on your system.  
 **Recommended for:** Persons with a technical background who want more control over configuration options.  
 **Advantages:** Control over configuration variables and MongoDB. Does not require the use of a virtual machine.  
 **Limitations:** System configuration can impact the ease and success of installation.   
-**Instructions:** Installing Adapt Origin (detailed); INSTALL.md (succinct)  
+**Instructions:** [Installing Adapt Origin](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin) (detailed); [INSTALL.md](https://github.com/chucklorenz/demo-wiki/wiki/Draft-Authoring-INSTALL) (succinct)  
 
 ### Troubleshooting  
 
