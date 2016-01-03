@@ -9,15 +9,15 @@ The purpose of the authoring tool is to bring the power of the framework to pers
 ### Installation Methods  
 
 Install with a provisioned virtual machine  
-Summary: This method requires you to install Git, Vagrant, and VirtualBox before proceeding. Installation creates a virtual machine that has been provisioned with the authoring tool and all its dependencies.
-Recommended for: Persons who are inexperienced with node applications, trouble-shooting install processes, and configuring modules. Systems with unusual configurations.
-Advantages: Fewer pieces to install and configure. The authoring tool and its dependencies have been configured in advance to work on the virtual machine. 
-Limitations: Installation uses default values.   
-Instructions: Installing with Vagrant
+Summary: This method requires you to install Git, Vagrant, and VirtualBox before proceeding. Installation creates a virtual machine that has been provisioned with the authoring tool and all its dependencies.  
+Recommended for: Persons who are inexperienced with node applications, trouble-shooting install processes, and configuring modules. Systems with unusual configurations.  
+Advantages: Fewer pieces to install and configure. The authoring tool and its dependencies have been configured in advance to work on the virtual machine.   
+Limitations: Installation uses default values.     
+Instructions: Installing with Vagrant  
 
 Install manually  
-Summary: This method requires you to install Git, NodeJS, MongoDB, and to clone the authoring tool repository before proceeding. Installation creates the authoring tool as a node application running on your system.
-Recommended for: Persons with a technical background who want more control over configuration options.
-Advantages: Control over configuration variables and MongoDB. Does not require the use of a virtual machine.
-Limitations: System configuration can impact the ease and success of installation. 
-Instructions: Installing Adapt Origin (detailed); INSTALL.md (succinct)
+Summary: This method requires you to install Git, NodeJS, MongoDB, and to clone the authoring tool repository before proceeding. Installation creates the authoring tool as a node application running on your system.  
+Recommended for: Persons with a technical background who want more control over configuration options.  
+Advantages: Control over configuration variables and MongoDB. Does not require the use of a virtual machine.  
+Limitations: System configuration can impact the ease and success of installation.   
+Instructions: Installing Adapt Origin (detailed); INSTALL.md (succinct)  
