@@ -22,7 +22,7 @@ The purpose of the authoring tool is to bring the power of the framework to pers
 **Recommended for:** Persons with a technical background who want more control over configuration options.  
 **Advantages:** Control over configuration variables and MongoDB. Does not require the use of a virtual machine.  
 **Limitations:** System configuration can impact the ease and success of installation.   
-**Instructions:** [Installing Manually](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin) (detailed); [INSTALL.md](https://github.com/chucklorenz/demo-wiki/wiki/Draft-Authoring-INSTALL) (succinct)  
+**Instructions:** [Installing Manually](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin) (detailed); [INSTALL.md](https://github.com/chucklorenz/demo-wiki/wiki/INSTALL:-Draft) (succinct)  
 
 ### Troubleshooting  
 
