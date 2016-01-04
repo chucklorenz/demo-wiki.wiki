@@ -23,13 +23,13 @@ A web-based authoring tool for the [Adapt Framework](https://community.adaptlear
 
 ## Contributing to Adapt  
 
-See [Contributing to the Adapt authoring tool](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Framework).
+See [Contributing to the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/blob/master/CONTRIBUTING.md).
 
 
 ## Troubleshooting, Bugs, and Feedback  
 + For help with troubleshooting, visit the [Technical Discussion Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4).
-+ To report a bug, please [submit a ticket on JIRA](https://adaptlearning.atlassian.net/secure/CreateIssueDetails!init.jspa?pid=10100&issuetype=1&priority=6&components=10201).
-+ To provide feedback, please use the [GitHub Issues](https://github.com/adaptlearning/adapt_framework/issues).
++ To report a bug, please [GitHub Issues](https://github.com/adaptlearning/adapt_authoring/issues).
++ To provide feedback, please use the [GitHub Issues](https://github.com/adaptlearning/adapt_authoring/issues).
 
 ## License   
-<a href="https://community.adaptlearning.org/" target="_blank"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo" align="right"></a>  Adapt is licensed under the [GNU General Public License, Version 3](https://github.com/adaptlearning/adapt_framework/blob/master/LICENSE).
+<a href="https://community.adaptlearning.org/" target="_blank"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo" align="right"></a>  Adapt is licensed under the [GNU General Public License, Version 3](https://github.com/adaptlearning/adapt_authoring/blob/master/LICENSE).
