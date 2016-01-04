@@ -1,6 +1,6 @@
 This installation method uses [Vagrant](https://docs.vagrantup.com/v2/why-vagrant/index.html) to provision a [VirtualBox](https://www.virtualbox.org/) virtual machine (VM). The authoring tool is automatically installed and configured on Vagrant's ubuntu/trusty64. Once installed, simple commands are used to start and stop the VM. When the VM is running, the authoring tool is accessible through a web browser.
 
-If you would prefer to manually install the authoring tool and its prerequisites, please reference the [Developer's Install](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
+If you would prefer to manually install the authoring tool and its prerequisites, please reference the [Developer's Install](https://github.com/chucklorenz/demo-wiki/wiki/INSTALL:-Draft).
 
 ### Creating the Vagrant Installation
 
