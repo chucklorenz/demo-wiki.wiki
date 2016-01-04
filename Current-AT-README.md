@@ -17,7 +17,7 @@ Interested? [See what Adapt can do.](https://community.adaptlearning.org/demo2/i
 * Allows uploading and linking of course assets  
 
 ##Full Documentation  
-[Visit the wiki](https://github.com/chucklorenz/demo-wiki/wiki/Authoring-Tool-Wiki-Home) for full documentation, including **installation**, course authoring, developer guides, and other information.  
+[Visit the wiki](https://github.com/chucklorenz/demo-wiki/wiki/Authoring-Tool-Wiki-Home) for full documentation, including [**installation**](https://github.com/chucklorenz/demo-wiki/wiki/Authoring-Tool-Wiki-Home), course authoring, developer guides, and other information.  
 
 ## Communication  
 + [Twitter: @AdaptLearning](https://twitter.com/adaptlearning)
