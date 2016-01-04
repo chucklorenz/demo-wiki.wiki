@@ -6,18 +6,18 @@ Adapt is a free and easy to use framework and authoring tool that creates fully 
  
 A web-based authoring tool for the [Adapt Framework](https://community.adaptlearning.org/).
 
-## Features
-
-* Web application built on Node.js, Backbone.js, and MongoDB for creating, editing and publishing Adapt content
-* Supports all core extensions and components
-* Allows uploading and linking of course assets  
-
 ## What Does It Do?  
 The Adapt framework is a toolkit for creating responsive, single-version HTML5 e-learning courses for delivery on a web server or SCORM-compliant learning management system. 
 
 We've also created a [server-based authoring tool](https://github.com/adaptlearning/adapt_authoring/) for creating courses using the framework. 
 
-Interested? [See what Adapt can do.](https://community.adaptlearning.org/demo2/index.html)
+Interested? [See what Adapt can do.](https://community.adaptlearning.org/demo2/index.html)  
+
+## Features
+
+* Web application built on Node.js, Backbone.js, and MongoDB for creating, editing and publishing Adapt content
+* Supports all core extensions and components
+* Allows uploading and linking of course assets  
 
 ##Full Documentation  
 [Visit the wiki](https://github.com/adaptlearning/adapt_authoring/wiki) for full documentation, including **installation**, course authoring, developer guides, and other information.  
