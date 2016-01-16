@@ -96,7 +96,87 @@ The list of key/value pairs that describe `“_graphic”` is terminated by the 
 
 Some components, such as the core Text and Graphic components, are comprised of non-repeating attributes. Other core plug-ins, such as Accordion and Narrative, have elements that repeat. Each of its repeating items has the same set of properties. The schema is not concerned with how many items the course author might want. It is only concerned with the properties of the repeating item and with the array that stores them. 
 
-Let's remind ourselves of how the expandable items of the Accordion are configured in the authoring tool. When it comes time to configure the items, the items array is empty. To begin the process of adding an item, the author clicks the `Add` button. The interface code references this model item in order to generate the configuration input fields for the new item. But the course author would never know what the `Add` button is for without a helpful label. This label is associated with the array in the *properties.schema*.
+Like objects explained above, arrays are represented by **nesting** a key/value pair within a value.  
+
+`"_items"` is a typical array that is used to store items such as the expandable items of the Accordion. In *example.json* it looks like this:  
+
+```javascript
+"_items": [
+    {
+        "title": "Heading 1",
+        "body": "This is display text 1.",
+        "_graphic": {
+            "src": "course/en/images/example.jpg",
+            "alt": "accordion item 1 graphic alt text here."
+        }
+    }
+]
+```
+
+In *properties.schema* it is typically described like this:   
+```javascript
+"_items": {
+    "type": "array",
+    "required": true,
+    "title": "Items",
+    "items": {
+        "type": "object",
+        "required": true,
+        "properties": {
+            "title": {
+                "type": "string",
+                "required": true,
+                "inputType": "Text",
+                "title": "Item Title",
+                "default": "",
+                "validators": ["required"],
+                "help": "This is the item title"
+            },
+            "body": {
+                "type": "string",
+                "required": true,
+                "inputType": "TextArea",
+                "title": "Item Body",
+                "default": "",
+                "validators": ["required"],
+                "help": "This is the item body text that is hidden until the item title is clicked on"
+            },
+            "_graphic": {
+                "type": "object",
+                "required": false,
+                "title": "Graphic",
+                "properties":{
+                    "alt": {
+                        "type": "string",
+                        "required": false,
+                        "default": "",
+                        "inputType": "Text",
+                        "validators": [],
+                        "help": "The alternative text for this image"
+                    },
+                    "src": {
+                        "type": "string",
+                        "required": false,
+                        "default": "",
+                        "inputType": "Asset:image",
+                        "validators": [],
+                        "help": "Optional image which will be rendered with the item body text"
+                    }
+                }   
+            }
+        }
+    }
+}
+```
+
+Unlike the object explored previously, the array does not have a `"properties"` attribute. Instead it uses `"items"`. 
+> **Caution:**
+> Avoid confusing `"_items"` with `"item"`. `"_items"` is a key established by the plug-in's source code. The developer could have chosen another identifier such as `"_stages"`, `"_widgets"`, or `"_tabs"` as long as the same identifier was used in the code to access this value. The `"items"` that appears in line with the keys that precede it&mdash;`"type"`, `"required"`, `"title"`&mdash;is not an arbitrary term. It must be used in conjunction with `"type": "array"`.
+
+The value of `"items"` is determined by the data type of the item. If each item is simply a word or phrase, it can follow the model set in [Describing properties that are primitives](#describing-properties-that-are-primitives). Most likely the item will be an object and should be described according to the model set in [Describing properties that are objects](#describing-properties-that-are-objects). In the code example above, `"items"` is indeed an object. Its `"properties"` key identifies two string properties (`"title"` and `"body"`) and one object property (`"_graphic"`). `"_graphic"`, as an object itself, provides a description of its properties, too.   
+
+The nesting involved with these descriptions can get confusing. The goal is to describe to values as primitive data types. 
+  
 
 Two objectives are in focus when creating a *properties.schema*: constructing the nested models that describe the key/value pairs and supplying the models with values appropriate for a user interface. More details follow.  
 
