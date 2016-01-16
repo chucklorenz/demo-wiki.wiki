@@ -5,21 +5,21 @@
 
 ###What is *properties.schema?*  
 
-*properties.schema* is a JSON file that is provided by a plug-in. It informs the Adapt authoring tool what configuration data is required from the course author and what type of field input the authoring tool should use to gather that data. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. As such, every property that appears in the plug-in's model *that is intended to be configurable by the course author* must be appear in the *properties.schema.* Also it must include those properties that the authoring tool expects to be present in a plug-in.   
+*properties.schema* is a JSON file that is provided by a plug-in. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. It tells the Adapt authoring tool what configuration data is required from the course author to make the plug-in work. And it specifies the type of field input the authoring tool should use to gather that data. Every property that appears in the plug-in's model *that is intended to be configurable by the course author* must be appear in the *properties.schema.* Also it must include those properties that the authoring tool expects to be present in a plug-in.   
 
 ###Introduction    
 
 In the Adapt framework, the course author configures plug-ins (extensions, components, menu, theme) by assigning values in the following course JSON files: *config.json*, *course.json*, *componentObjects.json*, *articles.json*, *blocks.json*, and *components.json*. In which file the attribute resides is determined largely by the type of plug-in and the scope of its effects. The plug-in’s *example.json* provides a list of necessary attributes. If necessary, the *example.json* also specifies which course JSON file the attributes should be added to.  (maybe an image with a snippet of example.json.)
 
-In the Adapt authoring tool, the course author does not have direct access to these course JSON files. Configuration of plug-ins is achieved through a user interface.  In order to know what configurable attributes to display to the course author, the authoring tool requires instructions. These instructions are contained in the plug-in’s *properties.schema*.
+In the Adapt authoring tool, the course author does not have direct access to these course JSON files. Configuration of plug-ins is achieved through a user interface.  In order to know what attributes to expose to the course author for configuration, the authoring tool requires instructions. These instructions are contained in the plug-in’s *properties.schema*.
 
 *properties.schema* is based on JSON Schema draft-04. JSON Schema won’t be explained here, but it should be referenced for more detail or for situations not covered in this article.
  
-Each configurable attribute of the plug-in must be described in the *properties.schema*. If it is not, the authoring tool will have no ability to render it, and the course author will not be given the opportunity to configure it. If the model attribute is not configured by the course author using the authoring tool, the plug-in’s JavaScript code must assign and access a default value.  
+Each configurable attribute of the plug-in must be described in the *properties.schema*. If it is not, the authoring tool will have no ability to render it, and the course author will not be given the opportunity to configure it. If the model attribute is not configured by the course author using the authoring tool, the plug-in’s JavaScript code must assign the attribute a default value.  
 
 ####Describing properties  
 
-In JSON primitives (number, string, and Boolean) are represented by a single key/value pair. Both the key and its value will be represented by *properties.schema*. `"body"` is a typical attribute of an Adapt component. In *example.json* it look like this:   
+In JSON, primitives (number, string, and Boolean) are represented by a single key/value pair. Both the key and its value are represented by *properties.schema*. `"body"` is a typical attribute of an Adapt component. Its value is always string data. In *example.json* it look like this:   
  ```javascript
 “body”: “This is some body text.”
 ```
@@ -37,19 +37,19 @@ In *properties.schema* it is typically described like this:
 }
 ```
 
-In the example above, `"body"` is modeled as an object. Some of its properties describe the data value, and some describe how it will be captured by the authoring tool. This is a model used with JavaScript primitives: numbers, strings, and Booleans.  
+In the example above, `"body"` is modeled as an object. Some of its properties describe the data value, and some describe how it will be captured by the authoring tool. This is the model used with JavaScript primitives: numbers, strings, and Booleans.  
 
 **type** (string): The JavaScript data-type of the expected value. One of `"string"`, `"number"`,   `"boolean"`, `'object"`, or `"array"`.  
 
 **required** (boolean): Whether or not this property must have a value. If set to `true`, the user interface forces the course author to provide input. If set to `false`, no input is required from the author; the default value will be used.  
 
-**inputType** (string): [Describe, then link to a [later section](#options-for-input-types) that lists the types and provides examples.] 
+**inputType** (string): The type of input field that the authoring tool will use to collect the configuration data from the course author. The types of input fields are associated with standard HTML form elements, such as text boxes and drop-down lists. The supplied value must conform to the constants and patterns expected by the authoring tool. Further explanation and descriptions are found below in [Options for Input Types](#options-for-input-types). 
 
-**title** (string):  
+**title** (string): This is displayed as the label for the input type.  
 
-**default** (data-type varies):   
+**default** (data-type varies): This value is pre-populates the input type. It is not a placeholder. If the course author does not specify a value, the default value is used. Use "" to represent the empty string when a more specific value is not required.   
 
-**validators** (string array):
+**validators** (string array): One or more string constants representing the kinds of validation that should be performed on the data when it is submitted. Acceptable values include `"required"` and `"number"`. Separate multiple values with a comma.   
 
 **help** (string):
 
