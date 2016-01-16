@@ -178,9 +178,11 @@ The value of `"items"` is determined by the data type of the item. If each item 
 The nesting involved with these descriptions can get confusing. Remember that `"type": "object"` is paired with `"properties"` and `"type": "array"` with `"items"`. And that no description is complete until complex data types have been described by their primitive components.
   
 
-Two objectives are in focus when creating a *properties.schema*: constructing the nested models that describe the key/value pairs and supplying the models with values appropriate for a user interface. More details follow.  
-
 ###Constructing a *properties.schema*  
+Keep two objectives in mind when creating a *properties.schema*: 
+- constructing the nested models that ultimately terminate in descriptions of primitive data types
+- supplying the models with values appropriate for a user interface  
+
 >**Note:** Presenting a complete schema as a universal example is problematic. Instead you are encouraged to reference the *properties.schema* of the [core Adapt plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework).
 
 ####Header  
@@ -194,7 +196,7 @@ The document begins with the following lines:
   "$ref": "http://localhost/plugins/content/component/model.schema",
 ```
 
-The value of `“$ref”` depends on the type of plug-in. Substitute where appropriate.  
+The value of `“$ref”` depends on the [type of plug-in](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes#pluggable-core). Substitute where appropriate.  
 - component:  `"http://localhost/plugins/content/component/model.schema"`
 - menu: `"http://localhost/plugins/content/contentobject/model.schema"`
 - theme: `"http://localhost/plugins/content/theme/model.schema"`
