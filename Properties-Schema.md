@@ -5,19 +5,19 @@
 
 ###What is *properties.schema?*  
 
-*properties.schema* is a JSON file that is provided by a plug-in. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. It tells the Adapt authoring tool what configuration data is required from the course author to make the plug-in work. And it specifies the type of field input the authoring tool should use to gather that data. Every property that appears in the plug-in's model *that is intended to be configurable by the course author* must be appear in the *properties.schema.* Also it must include those properties that the authoring tool expects to be present in a plug-in.   
+*properties.schema* is a JSON file that is provided by a plug-in. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. It tells the Adapt authoring tool what configuration data is required from the course author to make the plug-in work. And it specifies the type of field input the authoring tool should use to gather that data. Every property that appears in the plug-in's model *that is intended to be configurable by the course author* must be appear in the *properties.schema.* Also, it must include those properties that the authoring tool expects to be present in a plug-in.   
 
 ###Introduction    
 
 In the Adapt framework, the course author configures plug-ins (extensions, components, menu, theme) by assigning values in the following course JSON files: *config.json*, *course.json*, *componentObjects.json*, *articles.json*, *blocks.json*, and *components.json*. In which file the attribute resides is determined largely by the type of plug-in and the scope of its effects. The plug-in’s *example.json* provides a list of necessary attributes. If necessary, the *example.json* also specifies which course JSON file the attributes should be added to.  (maybe an image with a snippet of example.json.)
 
-In the Adapt authoring tool, the course author does not have direct access to these course JSON files. Configuration of plug-ins is achieved through a user interface.  In order to know what attributes to expose to the course author for configuration, the authoring tool requires instructions. These instructions are contained in the plug-in’s *properties.schema*.
+In the Adapt authoring tool, the course author does not directly edit these course JSON files. Configuration of plug-ins is achieved through a user interface.  In order to know what attributes to expose to the course author for configuration, the authoring tool requires instructions. These instructions are contained in the plug-in’s *properties.schema*.
 
 *properties.schema* is based on JSON Schema draft-04. JSON Schema won’t be explained here, but it should be referenced for more detail or for situations not covered in this article.
  
 Each configurable attribute of the plug-in must be described in the *properties.schema*. If it is not, the authoring tool will have no ability to render it, and the course author will not be given the opportunity to configure it. If the model attribute is not configured by the course author using the authoring tool, the plug-in’s JavaScript code must assign the attribute a default value.  
 
-####Describing properties  
+####Describing properties that are primitives  
 
 In JSON, primitives (number, string, and Boolean) are represented by a single key/value pair. Both the key and its value are represented by *properties.schema*. `"body"` is a typical attribute of an Adapt component. Its value is always string data. In *example.json* it look like this:   
  ```javascript
@@ -47,15 +47,15 @@ In the example above, `"body"` is modeled as an object. Some of its properties d
 
 **title** (string): This is displayed as the label for the input type.  
 
-**default** (data-type varies): This value is pre-populates the input type. It is not a placeholder. If the course author does not specify a value, the default value is used. Use "" to represent the empty string when a more specific value is not required.   
+**default** (data-type varies): This value is used if the course author does not specify a value. Use `""` to represent the empty string when a more specific value is not required.   
 
-**validators** (string array): One or more string constants representing the kinds of validation that should be performed on the data when it is submitted. Acceptable values include `"required"` and `"number"`. Separate multiple values with a comma.   
+**validators** (string array): One or more string constants representing the kinds of validation that should be performed on the data when it is submitted. Acceptable values include `"required"` and `"number"`. Separate multiple values with a comma. Use `[]` to represent an empty array when no validators are necessary.    
 
-**help** (string):
+**help** (string): Brief text intended to guide the course author in specifying configuration values. It is displayed below the *Title*.
 
-####Describing objects  
+####Describing properties that are objects  
 
-In JSON, objects and arrays are represented by nesting a key/value pair within a value. Likewise *properties.schema* makes use of nested descriptions with objects and arrays. `"_graphic"` is a typical object that is used to collect properties of a component’s image. In *example.json* it looks like this:    
+In JSON, objects and arrays are represented by **nesting** a key/value pair within a value. Likewise *properties.schema* makes use of **nested** descriptions with objects and arrays. `"_graphic"` is a typical object that is used to collect properties of a component’s image. In *example.json* it looks like this:    
 ```javascript
 "_graphic": {
     "src": "hot_graphic.jpg",
@@ -84,17 +84,19 @@ In *properties.schema* it is typically described like this:
             "default": "",
             "inputType": "Text",
             "validators": [],
-            "help": "Alternative text for this image"
+            "help": "Alternative text for this image read by screen readers"
         }
     }
 }
 ```
 
-The expected description of `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types (string), their descriptions employ the model used above for `"body"`.  
+The list of key/value pairs that describe `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types (string), their descriptions employ the model used above for [`"body"`](#describing-properties-that-are-primitives).  
 
-####Describing arrays  
+####Describing properties that are arrays  
 
-[To come.]
+Some components, such as the core Text and Graphic components, are comprised of non-repeating attributes. Other core plug-ins, such as Accordion and Narrative, have elements that repeat. Each of its repeating items has the same set of properties. The schema is not concerned with how many items the course author might want. It is only concerned with the properties of the repeating item and with the array that stores them. 
+
+Let's remind ourselves of how the expandable items of the Accordion are configured in the authoring tool. When it comes time to configure the items, the items array is empty. To begin the process of adding an item, the author clicks the `Add` button. The interface code references this model item in order to generate the configuration input fields for the new item. But the course author would never know what the `Add` button is for without a helpful label. This label is associated with the array in the *properties.schema*.
 
 Two objectives are in focus when creating a *properties.schema*: constructing the nested models that describe the key/value pairs and supplying the models with values appropriate for a user interface. More details follow.  
 
