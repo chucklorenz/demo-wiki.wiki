@@ -1,4 +1,4 @@
-In order to configure a plug-in in the Adapt authoring tool, the plug-in must supply a file named [*properties.schema*](). Its purpose is to specify which HTML input should be used to gather the necessary configuration data. Below are lists of *input types* and data *validators* that are recognised by the authoring tool. 
+In order to configure a plug-in in the Adapt authoring tool, the plug-in must supply a file named [*properties.schema*](https://github.com/chucklorenz/demo-wiki/wiki/Properties-Schema). Its purpose is to specify which HTML input should be used to gather the necessary configuration data. Below are lists of *input types* and data *validators* that are recognised by the authoring tool. 
 
 ### Options for Input Types
 
