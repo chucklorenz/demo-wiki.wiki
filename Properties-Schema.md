@@ -35,7 +35,7 @@ In *properties.schema* it is typically described like this:
 }
 ```
 
-In the example above, `"body"` is modeled as an object. Some of its properties describe the data value, and some describe how it will be captured by the authoring tool. This is the model used with JavaScript primitives: numbers, strings, and Booleans.  
+In the example above, `"body"` is modeled as an object. Some of its properties describe the data value (metadata), and some describe how it will be captured by the authoring tool. This is the model used with JavaScript primitives: numbers, strings, and Booleans.  
 
 **type** (string): The JavaScript data-type of the expected value. One of `"string"`, `"number"`,   `"boolean"`, `'object"`, or `"array"`.  
 
