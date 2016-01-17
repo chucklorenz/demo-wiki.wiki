@@ -7,7 +7,7 @@
 
 *properties.schema* is a JSON file that is provided by a plug-in. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. It tells the Adapt authoring tool what configuration data is required from the course author in order to make the plug-in work. It specifies the type of field input the authoring tool should use to gather that data. And in some cases, it directs the type of data validation should be performed upon submit. Every property that appears in the plug-in's model *that is intended to be configured by the course author* must appear in the *properties.schema.* If a model attribute is not configured by the course author using the authoring tool, the plug-in’s JavaScript code must assign to the attribute a default value.  
 
->*properties.schema* is based on JSON Schema draft-04. JSON Schema isn’t explained here, but it should be referenced for more detail or for situations not covered in this article. Adapt's *properties.schema* departs from JSON Schema draft-04 in how required fields are identified.
+>*properties.schema* is based on [JSON Schema draft-04](http://json-schema.org/). JSON Schema isn’t explained here, but it should be referenced for more detail or for situations not covered in this article. Adapt's *properties.schema* departs from JSON Schema draft-04 in how required fields are identified.
 
 ####The value of a quality *example.json*
 
