@@ -7,13 +7,13 @@
 
 *properties.schema* is a JSON file that is provided by a plug-in. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. It tells the Adapt authoring tool what configuration data is required from the course author in order to make the plug-in work. It specifies the type of field input the authoring tool should use to gather that data. And in some cases, it directs the type of data validation should be performed upon submit. Every property that appears in the plug-in's model *that is intended to be configured by the course author* must appear in the *properties.schema.* If a model attribute is not configured by the course author using the authoring tool, the plug-in’s JavaScript code must assign to the attribute a default value.  
 
+>*properties.schema* is based on JSON Schema draft-04. JSON Schema isn’t explained here, but it should be referenced for more detail or for situations not covered in this article.
+
 ####The value of a quality *example.json*
 
 In the Adapt *framework,* the course author configures plug-ins (extensions, components, menu, theme) by assigning values in the following course JSON files: *config.json*, *course.json*, *componentObjects.json*, *articles.json*, *blocks.json*, and *components.json*. In which file the property resides is determined largely by the type of plug-in and the scope of its effects. The plug-in’s *example.json* provides a model of its configurable properties. If necessary, the *example.json* also specifies which course JSON file the properties should be added to.  (maybe an image with a snippet of example.json.)  
 
 In the Adapt *authoring tool,* the course author does not directly edit these course JSON files. The tool uses an interface&mdash;based on *properties.schema*&mdash;to capture values for the same properties specified in *example.json.* For this reason, it is highly recommended that you reference an accurate *example.json* of your plug-in while constructing its *properties.schema.*
-
-*properties.schema* is based on JSON Schema draft-04. JSON Schema won’t be explained here, but it should be referenced for more detail or for situations not covered in this article.
  
 ####Describing properties that are primitives  
 
@@ -177,6 +177,7 @@ The nesting involved with these descriptions can get confusing. Remember that `"
   
 
 ###Constructing a *properties.schema*  
+
 Keep two objectives in mind when creating a *properties.schema*: 
 - constructing the nested models that ultimately terminate in descriptions of primitive data types
 - supplying the models with values appropriate for a user interface  
