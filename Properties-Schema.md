@@ -244,6 +244,8 @@ The first property, `"_supportedLayout"`, is required by the authoring tool. It 
 
 `"_supportedLayout"` is followed by the schema for `"instruction"`, if applicable, then by the schemas for all the configurable properties of the plug-in.  
 
+>(The sections for Input Types and Validators will be moved to a [separate page](https://github.com/chucklorenz/demo-wiki/wiki/Schema-Input-Types-and-Validators) to make it easier to quickly reference.)  
+
 ####Options for Input Types  
 
 "inputType": "Text"  
