@@ -17,7 +17,7 @@ In the Adapt *authoring tool,* the course author does not directly edit these co
  
 ####Describing properties that are primitives  
 
-In JSON, primitives (number, string, and Boolean) are represented by a single key/value pair. Both the key and its value are represented by *properties.schema*. `"body"` is a typical attribute of an Adapt component. Its value is always string data. In *example.json* it look like this:   
+In JSON, JavaScript primitives such as number, string, and Boolean are represented by a single key/value pair. Both the key and its value are represented by *properties.schema*. `"body"` is a typical attribute of an Adapt component. Its value is always string data. In *example.json* it look like this:   
  ```javascript
 “body”: “This is some body text.”
 ```
@@ -53,7 +53,7 @@ In the example above, `"body"` is modeled as an object. Some of its properties d
 
 ####Describing properties that are objects  
 
-In JSON, objects and arrays are represented by **nesting** a key/value pair within a value. Likewise *properties.schema* makes use of **nested** descriptions with objects and arrays. `"_graphic"` is a typical object that is used to collect properties of a component’s image. In *example.json* it looks like this:    
+In JSON, objects and arrays are represented by **nesting** a key/value pair within a value. Likewise *properties.schema* makes use of **nested** descriptions&mdash; or schemas and subschemas. `"_graphic"` is a typical object that is used to collect properties of a component’s image. In *example.json* it looks like this:    
 ```javascript
 "_graphic": {
     "src": "hot_graphic.jpg",
