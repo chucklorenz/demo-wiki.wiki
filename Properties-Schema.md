@@ -15,7 +15,7 @@ In the Adapt *framework,* the course author configures plug-ins (extensions, com
 
 In the Adapt *authoring tool,* the course author does not directly edit these course JSON files. The tool uses an interface&mdash;based on *properties.schema*&mdash;to capture values for the same properties specified in *example.json.* For this reason, it is highly recommended that you reference an accurate *example.json* of your plug-in while constructing its *properties.schema.*
  
-####Describing properties that are primitives  
+####Schemas for primitives  
 
 In JSON, JavaScript primitives such as number, string, and Boolean are represented by a single key/value pair. Both the key and its value are represented by *properties.schema*. `"body"` is a typical attribute of an Adapt component. Its value is always string data. In *example.json* it look like this:   
  ```javascript
@@ -51,7 +51,7 @@ In the example above, `"body"` is modeled as an object. Some of its properties d
 
 **help** (string): Brief text intended to guide the course author in specifying configuration values. It is displayed below the *Title*.
 
-####Describing properties that are objects  
+####Schemas for objects  
 
 In JSON, objects and arrays are represented by **nesting** a key/value pair within a value. Likewise *properties.schema* makes use of **nested** descriptions&mdash; or schemas and subschemas. `"_graphic"` is a typical object that is used to collect properties of a component’s image. In *example.json* it looks like this:    
 ```javascript
@@ -88,9 +88,9 @@ In *properties.schema* it is typically described like this:
 }
 ```
 
-The list of key/value pairs that describe `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types (string), their descriptions employ the model used above for [`"body"`](#describing-properties-that-are-primitives).  
+The list of key/value pairs that describe `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types (string), their descriptions employ the model used above for [`"body"`](#schemas-for-primitives).  
 
-####Describing properties that are arrays  
+####Schemas for arrays  
 
 Some components, such as the core Text and Graphic components, are comprised of non-repeating attributes. Other core plug-ins, such as Accordion and Narrative, have elements that repeat. Each of its repeating items has the same set of properties. The schema is not concerned with how many items the course author might want. It is only concerned with the properties of the repeating item and with the array that stores them. 
 
@@ -171,7 +171,7 @@ Unlike the object explored previously, the array does not have a `"properties"` 
 > **Caution:**
 > Avoid confusing `"_items"` with `"item"`. `"_items"` is a key established by the plug-in's source code. The developer could have chosen another identifier such as `"_stages"`, `"_widgets"`, or `"_tabs"` as long as the same identifier was used in the code to access this value. The `"items"` that appears in line with the keys that precede it&mdash;`"type"`, `"required"`, `"title"`&mdash;is not an arbitrary term. It must be used in conjunction with `"type": "array"`.
 
-The value of `"items"` is determined by the data type of the item. If each item is simply a word or phrase, it can follow the model set in [Describing properties that are primitives](#describing-properties-that-are-primitives). Most likely the item will be an object and should be described according to the model set in [Describing properties that are objects](#describing-properties-that-are-objects). In the code example above, `"items"` is indeed an object. Its `"properties"` key identifies two string properties (`"title"` and `"body"`) and one object property (`"_graphic"`). `"_graphic"`, as an object itself, provides a description of its properties, too.   
+The value of `"items"` is determined by the data type of the item. If each item is simply a word or phrase, it can follow the model set in [Schemas for primitives](#schemas-for-primitives). Most likely the item will be an object and should be described according to the model set in [Schemas for  objects](#schemas-for-objects). In the code example above, `"items"` is indeed an object. Its `"properties"` key identifies two string properties (`"title"` and `"body"`) and one object property (`"_graphic"`). `"_graphic"`, as an object itself, provides a description of its properties, too.   
 
 The nesting involved with these descriptions can get confusing. Remember that `"type": "object"` is paired with `"properties"` and `"type": "array"` with `"items"`. And remember that no description is complete until complex data types have been described by their primitive components.
   
@@ -179,8 +179,8 @@ The nesting involved with these descriptions can get confusing. Remember that `"
 ###Constructing a *properties.schema*  
 
 Keep two objectives in mind when creating a *properties.schema*: 
-- constructing the nested models that ultimately terminate in descriptions of primitive data types
-- supplying the models with values appropriate for a user interface  
+- constructing the nested descriptions that ultimately terminate in definitions of primitive data types
+- supplying the models with values appropriate for the configuration interface  
 
 >**Note:** Presenting a complete schema as a universal example is problematic. Instead you are encouraged to reference the *properties.schema* of the [core Adapt plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework).
 
@@ -241,6 +241,8 @@ After `"globals"` the schema lists the configurable properties of the plug-in.
     },
 ```  
 The first property, `"_supportedLayout"`, is required by the authoring tool. It is associated with the `"_layout"` property that appears in the Adapt framework. The values listed in the `"enum"` determine the layout options presented to the course author. `"full-width"` allows the author to position the component to span the width of the page. `"half-width"` gives the author the option of positioning it either on the left or right side. And `"both"` provides the author with all three options. The developer specifies values only for `"enum"` and `"default"`; all other keys and values must remain as presented above.
+
+`"_supportedLayout"` is followed by the schema for `"instruction"`, if applicable, then by the schemas for all the configurable properties of the plug-in.  
 
 ####Options for Input Types  
 
