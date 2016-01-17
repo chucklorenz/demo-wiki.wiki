@@ -3,19 +3,19 @@ In order to configure a plug-in in the Adapt authoring tool, the plug-in must su
 ### Options for Input Types
 
 - `"inputType": "Text"`  
+- `"inputType": "TextArea"`  
 - `"inputType": {"type": "Boolean", "options": [true, false]}`  
-`"inputType": "Asset:image"`  
-`"inputType": "Asset:video"`  
-`"inputType": "Asset:audio"`  
-`"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
-`"inputType": "TextArea"`  
-`"inputType": "Number" "validators": ["number"]`  
-`"inputType": { "type": "Select", "options": ["document", "media", "link"]}`  
-`"inputType": {"type": "Select", "options":["inview", "allItems"]}`  
-`"inputType": {"type": "Select", "options":["hidden", "visible"]}`  
-`"inputType": {"type": "Select", "options":["page", "block", "component"]}`  
-`"inputType": { "type": "Select", "options": ["document", "media", "link"]}`  
-`"inputType": "QuestionButton"` (textInput) Are values case-sensitive? Can new types be proposed to the authoring tool?  
+- `"inputType": "Asset:image"`  
+- `"inputType": "Asset:video"`  
+- `"inputType": "Asset:audio"`  
+- `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
+- `"inputType": "Number" "validators": ["number"]`  
+- `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
+- `"inputType": {"type": "Select", "options": ["inview", "allItems"]}`  
+- `"inputType": {"type": "Select", "options": ["hidden", "visible"]}`  
+- `"inputType": {"type": "Select", "options": ["page", "block", "component"]}`  
+- `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
+- `"inputType": "QuestionButton"` (textInput) Are values case-sensitive? Can new types be proposed to the authoring tool?  
 Does every Select require an "enum"? e.g., "enum": ["inview", "allItems"] Boolean input does not require an enum. Every input must supply a default, though String can be an empty string.  
 
 "enum": ["full-width", "half-width", "both"], "default": "full-width", "editorOnly": true  
