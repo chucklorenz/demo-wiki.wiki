@@ -173,7 +173,7 @@ Unlike the object explored previously, the array does not have a `"properties"` 
 
 The value of `"items"` is determined by the data type of the item. If each item is simply a word or phrase, it can follow the model set in [Describing properties that are primitives](#describing-properties-that-are-primitives). Most likely the item will be an object and should be described according to the model set in [Describing properties that are objects](#describing-properties-that-are-objects). In the code example above, `"items"` is indeed an object. Its `"properties"` key identifies two string properties (`"title"` and `"body"`) and one object property (`"_graphic"`). `"_graphic"`, as an object itself, provides a description of its properties, too.   
 
-The nesting involved with these descriptions can get confusing. Remember that `"type": "object"` is paired with `"properties"` and `"type": "array"` with `"items"`. And that no description is complete until complex data types have been described by their primitive components.
+The nesting involved with these descriptions can get confusing. Remember that `"type": "object"` is paired with `"properties"` and `"type": "array"` with `"items"`. And remember that no description is complete until complex data types have been described by their primitive components.
   
 
 ###Constructing a *properties.schema*  
