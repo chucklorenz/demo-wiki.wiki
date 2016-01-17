@@ -2,8 +2,8 @@ In order to configure a plug-in in the Adapt authoring tool, the plug-in must su
 
 ### Options for Input Types
 
--`"inputType": "Text"`  
--`"inputType": {"type": "Boolean", "options": [true, false]}`  
+- `"inputType": "Text"`  
+- `"inputType": {"type": "Boolean", "options": [true, false]}`  
 `"inputType": "Asset:image"`  
 `"inputType": "Asset:video"`  
 `"inputType": "Asset:audio"`  
