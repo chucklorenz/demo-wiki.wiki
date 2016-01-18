@@ -27,6 +27,12 @@ Does every Select require an "enum"? e.g., "enum": ["inview", "allItems"] Boolea
 
 ###Options for Data Validation  
 
+`"number"`, `"required"`, `"regexp"`, `"number"`, `"email"`, `"match"`
+Validators are maintained in frontend\src\core\libraries\backbone-forms.js  
+Custom validators may be registered by using Origin.scaffold.addCustomValidator(name, validatorMethod) per scaffold.js  
+?how to implement a custom validator?  
+
 "validators": ["number"]  
-"validators": ["required"] ?use with "required":true?   
+"validators": ["required"] ?Must this be used with "required":true?   
+
 "validators": ["required", "number"]  
