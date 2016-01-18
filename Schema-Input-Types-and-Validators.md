@@ -2,6 +2,7 @@ In order to configure a plug-in in the Adapt authoring tool, the plug-in must su
 
 ### Options for Input Types
 
+Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. More details there.   
 - `"inputType": "Text"`  
 - `"inputType": "TextArea"`  
 - `"inputType": {"type": "Boolean", "options": [true, false]}`  
