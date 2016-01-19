@@ -28,7 +28,7 @@ Attributes vary depending on the type of form input that is needed. When you don
 - `"inputType": "Asset:video"`  
 - `"inputType": "Asset:audio"`  
 - `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
-- `"inputType": "QuestionButton"` 
+- `"inputType": "QuestionButton"` (QuestionButton is a custom editor. If a button is needed, use the properties.schema from one of the core question components as a model.)
  
 Every input must supply a default, though String can be an empty string.  
 
