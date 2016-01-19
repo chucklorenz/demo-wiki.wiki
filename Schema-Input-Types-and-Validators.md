@@ -2,15 +2,26 @@ In order to configure a plug-in in the Adapt authoring tool, the plug-in must su
 
 ### Options for Input Types
 
-Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. More details there.   
+Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The library provides for the configuration of a variety of editors&mdash;More details [here](https://github.com/powmedia/backbone-forms#schema-definition). The fundamental model is:  
+`"inputType": {"type": "Tttt", "options": ["xxxx", "yyyyy", "zzzz"]}`  
+Attributes vary depending on the type of form input (editor) is needed. When you don't need to specify any options, you can pass the "type" (editor name) as a string. The following are equivalent:  
+`"inputType": "Text"` and `"inputType": {"type": "Text"}`  
+
+  
 - `"inputType": "Text"`  
+- `"inputType": {"type": "Text", "dataType": "email"}`  
+- `"inputType": {"type": "Text", "dataType": "url"}`  
+- `"inputType": {"type": "Text", "dataType": "tel"}`  
 - `"inputType": "TextArea"`  
+- `"inputType": "Number"`  
+- `"inputType": "Password"`  
+- `"inputType": {"type": "Date", "options": ["document", "media", "link"]}` 
 - `"inputType": {"type": "Boolean", "options": [true, false]}`  
 - `"inputType": "Asset:image"`  
 - `"inputType": "Asset:video"`  
 - `"inputType": "Asset:audio"`  
 - `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
-- `"inputType": "Number" "validators": ["number"]`  
+
 - `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
 - `"inputType": {"type": "Select", "options": ["inview", "allItems"]}`  
 - `"inputType": {"type": "Select", "options": ["hidden", "visible"]}`  
@@ -37,3 +48,6 @@ Custom validators may be registered by using Origin.scaffold.addCustomValidator(
 "validators": ["required"] ?Must this be used with "required":true?   
 
 "validators": ["required", "number"]  
+
+Questions for Brian:  
+- Is `"inputType": {"type": "Boolean", "options": [true, false]}` custom? I don't see it [here](https://github.com/powmedia/backbone-forms#guide).  
