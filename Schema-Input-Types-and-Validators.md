@@ -52,4 +52,4 @@ Custom validators may be registered by using Origin.scaffold.addCustomValidator(
 Questions for Brian:  
 1. Is `"inputType": {"type": "Boolean", "options": [true, false]}` custom? I don't see it [here](https://github.com/powmedia/backbone-forms#guide).  
 2. Does AT include a library that functions as a modal adapter for the case of lists described [here](https://github.com/powmedia/backbone-forms#list)?  
-3. Does every Select require an "enum"? e.g., `"enum": ["inview", "allItems"]` Boolean input does not have an enum. Is it required by the AT or by backbone forms? Is it used for generating the editor or for validation?
+3. Does every Select require an "enum", e.g., `"enum": ["inview", "allItems"]`? Boolean input (in 1.) does not have an enum. Is it required by the AT or by backbone forms? Is it used for generating the editor or for validation?
