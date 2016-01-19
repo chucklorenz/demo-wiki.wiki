@@ -2,7 +2,7 @@ In order to configure a plug-in in the Adapt authoring tool, the plug-in must su
 
 ### Options for Input Types
 
-Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The library provides for the configuration of a variety of editors/input fields&mdash;more than have been tested by the Adapt core plug-ins. More details about configuring editors can be found [here](https://github.com/powmedia/backbone-forms#schema-definition). 
+Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The library provides for the configuration of a variety of editors/input fields&mdash;more than have been tested by the Adapt core plug-ins. More details about configuring editors can be found [here](https://github.com/powmedia/backbone-forms#schema-definition). The authoring tool includes the [file](https://github.com/powmedia/backbone-forms#list) required to create a list of items.
 
 The fundamental model is:  
 `"inputType": {"type": "Tttt", "options": ["xxxx", "yyyyy", "zzzz"]}`  
@@ -11,25 +11,25 @@ Attributes vary depending on the type of form input that is needed. When you don
   
 ####A short list of common input fields  
 - `"inputType": "Text"`  
-- `"inputType": {"type": "Text", "dataType": "email"}` (dataType)  
+- `"inputType": {"type": "Text", "dataType": "email"}`  
 - `"inputType": {"type": "Text", "dataType": "url"}`  
 - `"inputType": {"type": "Text", "dataType": "tel"}`  
 - `"inputType": "TextArea"`  
 - `"inputType": "Number"`  
 - `"inputType": "Password"`  
-- `"inputType": {"type": "Date", "options": ["document", "media", "link"]}` 
+- `"inputType": {"type": "Date", "yearStart": "YYYY", "yearEnd": "YYYY"}` 
 - `"inputType": {"type": "Boolean", "options": [true, false]}`  
-- `"inputType": "Asset:image"`  
-- `"inputType": "Asset:video"`  
-- `"inputType": "Asset:audio"`  
-- `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
-
 - `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
 - `"inputType": {"type": "Select", "options": ["inview", "allItems"]}`  
 - `"inputType": {"type": "Select", "options": ["hidden", "visible"]}`  
 - `"inputType": {"type": "Select", "options": ["page", "block", "component"]}`  
 - `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
-- `"inputType": "QuestionButton"` (textInput) Are values case-sensitive? Can new types be proposed to the authoring tool?  
+- `"inputType": "Asset:image"` (The Asset inputType is a custom editor that allows a file to be selected and uploaded to teh authoring tool.)  
+- `"inputType": "Asset:video"`  
+- `"inputType": "Asset:audio"`  
+- `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
+- `"inputType": "QuestionButton"` 
+ 
 Does every Select require an "enum"? e.g., "enum": ["inview", "allItems"] Boolean input does not require an enum. Every input must supply a default, though String can be an empty string.  
 
 "enum": ["full-width", "half-width", "both"], "default": "full-width", "editorOnly": true  
@@ -53,3 +53,4 @@ Custom validators may be registered by using Origin.scaffold.addCustomValidator(
 
 Questions for Brian:  
 - Is `"inputType": {"type": "Boolean", "options": [true, false]}` custom? I don't see it [here](https://github.com/powmedia/backbone-forms#guide).  
+- Does AT include a library that functions as a modal adapter for the case of lists described [here](https://github.com/powmedia/backbone-forms#list)?
