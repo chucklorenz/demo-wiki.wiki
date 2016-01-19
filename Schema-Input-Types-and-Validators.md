@@ -2,14 +2,16 @@ In order to configure a plug-in in the Adapt authoring tool, the plug-in must su
 
 ### Options for Input Types
 
-Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The library provides for the configuration of a variety of editors&mdash;More details [here](https://github.com/powmedia/backbone-forms#schema-definition). The fundamental model is:  
-`"inputType": {"type": "Tttt", "options": ["xxxx", "yyyyy", "zzzz"]}`  
-Attributes vary depending on the type of form input (editor) is needed. When you don't need to specify any options, you can pass the "type" (editor name) as a string. The following are equivalent:  
-`"inputType": "Text"` and `"inputType": {"type": "Text"}`  
+Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The library provides for the configuration of a variety of editors/input fields&mdash;more than have been tested by the Adapt core plug-ins. More details about configuring editors can be found [here](https://github.com/powmedia/backbone-forms#schema-definition). 
 
+The fundamental model is:  
+`"inputType": {"type": "Tttt", "options": ["xxxx", "yyyyy", "zzzz"]}`  
+Attributes vary depending on the type of form input that is needed. When you don't need to specify any options, you can pass the "type" (the editor name) as a string. The following are equivalent:  
+`"inputType": "Text"` and `"inputType": {"type": "Text"}`  
   
+####A short list of common input fields  
 - `"inputType": "Text"`  
-- `"inputType": {"type": "Text", "dataType": "email"}`  
+- `"inputType": {"type": "Text", "dataType": "email"}` (dataType)  
 - `"inputType": {"type": "Text", "dataType": "url"}`  
 - `"inputType": {"type": "Text", "dataType": "tel"}`  
 - `"inputType": "TextArea"`  
