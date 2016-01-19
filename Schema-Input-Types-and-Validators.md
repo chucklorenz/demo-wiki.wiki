@@ -24,17 +24,15 @@ Attributes vary depending on the type of form input that is needed. When you don
 - `"inputType": {"type": "Select", "options": ["hidden", "visible"]}`  
 - `"inputType": {"type": "Select", "options": ["page", "block", "component"]}`  
 - `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
-- `"inputType": "Asset:image"` (The Asset inputType is a custom editor that allows a file to be selected and uploaded to teh authoring tool.)  
+- `"inputType": "Asset:image"` (The Asset inputType is a custom editor that allows a file to be selected and uploaded to the authoring tool.)  
 - `"inputType": "Asset:video"`  
 - `"inputType": "Asset:audio"`  
 - `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
 - `"inputType": "QuestionButton"` 
  
-Does every Select require an "enum"? e.g., "enum": ["inview", "allItems"] Boolean input does not require an enum. Every input must supply a default, though String can be an empty string.  
+Every input must supply a default, though String can be an empty string.  
 
-"enum": ["full-width", "half-width", "both"], "default": "full-width", "editorOnly": true  
 
-"type": "boolean" "type": "number" "type": "array" "type": "string"  
 "type" must match the options presented in Select. ? Can Select options only be string? Can they be Number? (Boolean has its own inputType)?
 
 "default": 60  
@@ -54,3 +52,4 @@ Custom validators may be registered by using Origin.scaffold.addCustomValidator(
 Questions for Brian:  
 - Is `"inputType": {"type": "Boolean", "options": [true, false]}` custom? I don't see it [here](https://github.com/powmedia/backbone-forms#guide).  
 - Does AT include a library that functions as a modal adapter for the case of lists described [here](https://github.com/powmedia/backbone-forms#list)?
+- Does every Select require an "enum"? e.g., `"enum": ["inview", "allItems"]` Boolean input does not have an enum. Is it required by the AT or by backbone forms? Is it used for generating the editor or for validation?
