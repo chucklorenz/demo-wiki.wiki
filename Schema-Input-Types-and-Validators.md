@@ -8,6 +8,7 @@ The fundamental model is:
 `"inputType": {"type": "Tttt", "options": ["xxxx", "yyyyy", "zzzz"]}`  
 Attributes vary depending on the type of form input that is needed. When you don't need to specify any options, you can pass the "type" (the editor name) as a string. The following are equivalent:  
 `"inputType": "Text"` and `"inputType": {"type": "Text"}`  
+If the key `"inputType"` is not specified, it will default to `"type": "Text"`.  
   
 ####A short list of common input fields  
 - `"inputType": "Text"`  
