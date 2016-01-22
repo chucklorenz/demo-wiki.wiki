@@ -203,7 +203,7 @@ The value of `“$ref”` depends on the [type of plug-in](https://github.com/ad
 
 ####"globals"    
 
-[introductory text explaining globals in general and accessibility via ariaRegions, ariaPopupLabels] Accessibility is an important issue in the world today, and Adapt has embraced accessibility solutions within its core modules. We hope every developer of Adapt plug-ins will do so, too. 
+Accessibility is an important issue in the world today, and Adapt has embraced accessibility solutions within its core modules. We hope every developer of Adapt plug-ins will do so, too. 
 
 ```javascript
   "globals": {
@@ -218,7 +218,7 @@ The value of `“$ref”` depends on the [type of plug-in](https://github.com/ad
 ```
 
 ####"properties"  
-The Adapt framework requires that plug-ins have certain properties based on the plug-in's type: component, extension, theme, or menu. These required properties presented to the course author by the authoring tool itself. (`"_supportedLayout"` is an exception that will be addressed shortly.) The plug-in developer does not need to include the following component properties in the *properties.schema*: `"_componentType"`, `"_type"`, `"_component"`, `"_layout"`, `"_classes"`, `"_isOptional"`, `"_parentId"`, `"_courseId"`, `"title"`, `"displayTitle"`, and `"body"`. The most current list is maintained in code in [*component/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/component/model.schema). Properties for other plug-in types can be found by investigating [*extension/extensiontype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/extension/extensiontype.schema), [*menu/menutype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/menu/menutype.schema), and [*theme/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/theme/model.schema).  
+The Adapt framework requires that plug-ins have certain properties based on the plug-in's type: component, extension, theme, or menu. These required properties are presented to the course author by the authoring tool itself. (`"_supportedLayout"` is an exception that will be addressed shortly.) The plug-in developer does not need to include the following component properties in the *properties.schema*: `"_componentType"`, `"_type"`, `"_component"`, `"_layout"`, `"_classes"`, `"_isOptional"`, `"_parentId"`, `"_courseId"`, `"title"`, `"displayTitle"`, and `"body"`. The most current list is maintained in code in [*component/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/component/model.schema). Properties for other plug-in types can be found by investigating [*extension/extensiontype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/extension/extensiontype.schema), [*menu/menutype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/menu/menutype.schema), and [*theme/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/theme/model.schema).  
 
 After `"globals"` the schema lists the configurable properties of the plug-in.   
 
@@ -243,6 +243,8 @@ After `"globals"` the schema lists the configurable properties of the plug-in.
 The first property, `"_supportedLayout"`, is required by the authoring tool. It is associated with the `"_layout"` property that appears in the Adapt framework. The values listed in the `"enum"` determine the layout options presented to the course author. `"full-width"` allows the author to position the component to span the width of the page. `"half-width"` gives the author the option of positioning it either on the left or right side. And `"both"` provides the author with all three options. The developer specifies values only for `"enum"` and `"default"`; all other keys and values must remain as presented above.
 
 `"_supportedLayout"` is followed by the schema for `"instruction"`, if applicable, then by the schemas for all the configurable properties of the plug-in.  
+
+The plug-in's properties are described using the models outlined above in [Schemas for primitives](), [Schemas for objects](), and [Schemas for arrays](). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].
 
 >(The sections for Input Types and Validators will be moved to a [separate page](https://github.com/chucklorenz/demo-wiki/wiki/Schema-Input-Types-and-Validators) to make it easier to quickly reference.)  
 
