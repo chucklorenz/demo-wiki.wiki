@@ -41,13 +41,13 @@ In the example above, `"body"` is modeled as an object. Some of its properties d
 
 **required** (boolean): Whether or not this property must have a value. If set to `true`, the user interface forces the course author to provide input. If set to `false`, no input is required from the author; the default value will be used.  
 
-**inputType** (string): The type of input field that the authoring tool will use to collect the configuration data from the course author. The types of input fields are associated with standard HTML form elements, such as text boxes and drop-down lists. The supplied value must conform to the constants and patterns expected by the authoring tool. Further explanation and descriptions are found below in [Options for Input Types](#options-for-input-types). 
+**inputType** (string): The type of input field that the authoring tool will use to collect the configuration data from the course author. The types of input fields are associated with standard HTML form elements, such as text boxes and drop-down lists. The supplied value must conform to Backbone forms (https://github.com/powmedia/backbone-forms). Further explanation and descriptions are found in [Schema Input Types and Validators](Schema-Input-Types-and-Validators#options-for-input-types). 
 
 **title** (string): This is displayed as the label for the input type.  
 
 **default** (data-type varies): This value is used if the course author does not specify a value. Use `""` to represent the empty string when a more specific value is not required.   
 
-**validators** (string array): One or more string constants representing the kinds of validation that should be performed on the data when it is submitted. Acceptable values include `"required"` and `"number"`. Separate multiple values with a comma. Use `[]` to represent an empty array when no validators are necessary.    
+**validators** (string array): One or more string constants representing the kinds of validation that should be performed on the data when it is submitted. Most common values values include `"required"`, `"number"`, `"match"`, `"email"`, `"url"`, and `"regexp"`. Separate multiple values with a comma. Use `[]` to represent an empty array when no validators are necessary. Further explanation and descriptions are found in [Schema Input Types and Validators](Schema-Input-Types-and-Validators#options-for-input-types).     
 
 **help** (string): Brief text intended to guide the course author in specifying configuration values. It is displayed below the *Title*.
 
