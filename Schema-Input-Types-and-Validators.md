@@ -67,8 +67,3 @@ password: { validators: [
 Regular expression:  
 `foo: { validators: [/foo/] }`  
 
-
-"validators": ["number"]  
-"validators": ["required"] ?Must this be used with "required":true?   
-
-"validators": ["required", "number"]  
