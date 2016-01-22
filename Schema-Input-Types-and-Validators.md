@@ -29,7 +29,7 @@ If the key `"inputType"` is not specified, it will default to `"type": "Text"`.
 - `"inputType": "Asset:video"`  
 - `"inputType": "Asset:audio"`  
 - `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
-- `"inputType": "QuestionButton"` (Custom editor provided by Adapt. If a button is needed, use the properties.schema from one of the core question components as a model.)
+- `"inputType": "QuestionButton"` (Custom editor provided by Adapt. If a button is needed, use the *properties.schema* from one of the core question components as a model.)
  
 Every input must supply a default, though String can be an empty string.  
 
