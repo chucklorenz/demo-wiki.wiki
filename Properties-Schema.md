@@ -1,7 +1,7 @@
 * [What is *properties.schema?*](#what-is-propertiesschema) 
 * [Constructing a *properties.schema*](#constructing-a-propertiesschema)
-* [Options for Input Types](#options-for-input-types)
-* [Options for Data Validation](#options-for-data-validation)
+* [Options for Input Types](Schema-Input-Types-and-Validators#options-for-input-types)
+* [Options for Data Validation](Schema-Input-Types-and-Validators#options-for-data-validation)
 
 ###What is *properties.schema?*  
 
