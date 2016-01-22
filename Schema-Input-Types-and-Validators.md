@@ -4,11 +4,13 @@ In order to configure a plug-in in the Adapt authoring tool, the plug-in must su
 
 Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The library provides for the configuration of a variety of editors/input fields&mdash;more than have been tested by the Adapt core plug-ins. More details about configuring editors can be found [here](https://github.com/powmedia/backbone-forms#schema-definition). The authoring tool includes the [file](https://github.com/powmedia/backbone-forms#list) required to create a list of items.
 
-The fundamental model is:  
+- The fundamental model is:  
 `"inputType": {"type": "Tttt", "options": ["xxxx", "yyyyy", "zzzz"]}`  
-Attributes vary depending on the type of form input that is needed. When you don't need to specify any options, you can pass the "type" (the editor name) as a string. The following are equivalent:  
+- If the key `"inputType"` is not specified, it will default to `"type": "Text"`.  
+- Attributes vary depending on the type of form input that is needed. When you don't need to specify any options, you can pass the "type" (the editor name) as a string. The following are equivalent:  
 `"inputType": "Text"` and `"inputType": {"type": "Text"}`  
-If the key `"inputType"` is not specified, it will default to `"type": "Text"`.  
+- Every input must supply a default, though String can be an empty string.  
+  
   
 ####A short list of common input fields  
 - `"inputType": "Text"`  
@@ -24,33 +26,49 @@ If the key `"inputType"` is not specified, it will default to `"type": "Text"`.
 - `"inputType": {"type": "Select", "options": ["inview", "allItems"]}`  
 - `"inputType": {"type": "Select", "options": ["hidden", "visible"]}`  
 - `"inputType": {"type": "Select", "options": ["page", "block", "component"]}`  
-- `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
 - `"inputType": "Asset:image"` (Custom editor provided by Adapt. The Asset inputType allows a file to be selected and uploaded to the authoring tool.)  
 - `"inputType": "Asset:video"`  
 - `"inputType": "Asset:audio"`  
 - `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
-- `"inputType": "QuestionButton"` (Custom editor provided by Adapt. If a button is needed, use the *properties.schema* from one of the core question components as a model.)
+- `"inputType": "QuestionButton"` (Custom editor provided by Adapt. If a button is needed, use the *properties.schema* from one of the core question components as a model.)  
+
+>Adapt code for `"type": "Boolean"` and `"_supportedLayout"` requires `"enum"`; other `"Select"`s do not.
  
-Every input must supply a default, though String can be an empty string.  
-
-
-"type" must match the options presented in Select. ? Can Select options only be string? Can they be Number? (Boolean has its own inputType)?
-
-"default": 60  
 
 ###Options for Data Validation  
 
-`"number"`, `"required"`, `"regexp"`, `"number"`, `"email"`, `"match"`
-Validators are maintained in frontend\src\core\libraries\backbone-forms.js  
-Custom validators may be registered by using Origin.scaffold.addCustomValidator(name, validatorMethod) per scaffold.js  
-?how to implement a custom validator?  
+Validators are maintained in *frontend\src\core\libraries\backbone-forms.js*  
+Custom validators may be registered by using `Origin.scaffold.addCustomValidator(name, validatorMethod)` per *scaffold.js*  
+
+Built-in validators:  
+
+- **required**: Checks the field has been filled in
+- **number**: Checks it is a number, allowing a decimal point
+- **email**: Checks it is a valid email address
+- **url**: Checks it is a valid URL
+- **match**: Checks that the field matches another. The other field name must be set in the `field` option.
+- **regexp**: Runs a regular expression. Requires the `regexp` option, which takes a compiled regular expression. Setting the `match` option to `false` ensures that the regexp does NOT pass.  
+
+Examples:
+
+Built-in validator:  
+`name: { validators: ['required'] }`
+
+Multiple built-in validators:  
+`email: { validators: ['required', 'email'] }`
+
+Built-in editor with options:  
+```
+password: { validators: [  
+    { type: 'match', field: 'passwordConfirm', message: 'Passwords must match!' }  
+] }
+```  
+ 
+Regular expression:  
+`foo: { validators: [/foo/] }`  
+
 
 "validators": ["number"]  
 "validators": ["required"] ?Must this be used with "required":true?   
 
 "validators": ["required", "number"]  
-
-Questions for Brian:  
-1. Is `"inputType": {"type": "Boolean", "options": [true, false]}` custom? I don't see it [here](https://github.com/powmedia/backbone-forms#guide).  
-2. Does AT include a library that functions as a modal adapter for the case of lists described [here](https://github.com/powmedia/backbone-forms#list)?  
-3. Does every Select require an "enum", e.g., `"enum": ["inview", "allItems"]`? Boolean input (in 1.) does not have an enum. Is it required by the AT or by backbone forms? Is it used for generating the editor or for validation?
