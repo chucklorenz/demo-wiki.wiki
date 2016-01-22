@@ -180,7 +180,7 @@ The nesting involved with these descriptions can get confusing. Remember that `"
 
 Keep two objectives in mind when creating a *properties.schema*: 
 - constructing the nested descriptions that ultimately terminate in definitions of primitive data types
-- supplying the models with values appropriate for the configuration interface  
+- supplying the models with values appropriate for configuring your plug-in  
 
 >**Note:** Presenting a complete schema as a universal example is problematic. Instead you are encouraged to reference the *properties.schema* of the [core Adapt plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework).
 
