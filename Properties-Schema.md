@@ -178,6 +178,8 @@ The nesting involved with these descriptions can get confusing. Remember that `"
 
 ###Constructing a *properties.schema*  
 
+This section focuses on creating a *properties.schema* for a component. All of it is applicable to other types of plug-ins. The following section will addresses the unique needs for extensions, themes, and menus.  
+
 Keep two objectives in mind when creating a *properties.schema*: 
 - constructing the nested descriptions that ultimately terminate in definitions of primitive data types
 - supplying the models with values appropriate for configuring your plug-in  
@@ -247,6 +249,12 @@ The first property, `"_supportedLayout"`, is required by the authoring tool. It 
 The plug-in's properties are described using the models outlined above in [Schemas for primitives](), [Schemas for objects](), and [Schemas for arrays](). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].
 
 >(The sections for Input Types and Validators will be moved to a [separate page](https://github.com/chucklorenz/demo-wiki/wiki/Schema-Input-Types-and-Validators) to make it easier to quickly reference.)  
+
+####What about extensions, menus, and themes  
+[To come: `"pluginLocations"`]
+
+####Oh and don't forget bower.json  
+[To come.]
 
 
 >Notes for composition:  
