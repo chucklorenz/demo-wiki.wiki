@@ -19,17 +19,17 @@ If the key `"inputType"` is not specified, it will default to `"type": "Text"`.
 - `"inputType": "Number"`  
 - `"inputType": "Password"`  
 - `"inputType": {"type": "Date", "yearStart": "YYYY", "yearEnd": "YYYY"}` 
-- `"inputType": {"type": "Boolean", "options": [true, false]}`  
+- `"inputType": {"type": "Boolean", "options": [true, false]}` (Custom editor provided by Adapt.)  
 - `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
 - `"inputType": {"type": "Select", "options": ["inview", "allItems"]}`  
 - `"inputType": {"type": "Select", "options": ["hidden", "visible"]}`  
 - `"inputType": {"type": "Select", "options": ["page", "block", "component"]}`  
 - `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
-- `"inputType": "Asset:image"` (The Asset inputType is a custom editor that allows a file to be selected and uploaded to the authoring tool.)  
+- `"inputType": "Asset:image"` (Custom editor provided by Adapt. The Asset inputType allows a file to be selected and uploaded to the authoring tool.)  
 - `"inputType": "Asset:video"`  
 - `"inputType": "Asset:audio"`  
 - `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
-- `"inputType": "QuestionButton"` (QuestionButton is a custom editor. If a button is needed, use the properties.schema from one of the core question components as a model.)
+- `"inputType": "QuestionButton"` (Custom editor provided by Adapt. If a button is needed, use the properties.schema from one of the core question components as a model.)
  
 Every input must supply a default, though String can be an empty string.  
 
