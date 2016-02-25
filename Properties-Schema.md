@@ -255,6 +255,7 @@ The plug-in's properties are described using the models outlined above in [Schem
 
 ####Oh and don't forget bower.json  
 [To come.]
+- `_targetAttribute`
 
 
 >Notes for composition:  
