@@ -14,7 +14,7 @@ The properties listed below and their values are used to configure an Adapt proj
 
 **_defaultDirection** (string): This value is used to set the base direction of text for display. Adapt's default direction is left-to-right (`ltr`). To enable HTML for such right-to-left scripts as Arabic and Hebrew, use the value `rtl`. This will add the 'dir-rtl' class to the html tag. (No similar class is added for `ltr`.) 
 
-**_questionWeight** (number): This value is used by [Question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) when using the function [`setScore()`](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/questionView.js). This value functions as a global default for all Question components; but individual components may override it by including the same attribute in its JSON model. Reference the Matching component's [_example.json_](https://github.com/adaptlearning/adapt-contrib-matching/blob/master/example.json#L13) as an example.
+**_questionWeight** (number): This value is used by [Question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) when using the function [`setScore()`](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/questionView.js). This value functions as a global default for all Question components; but individual components may override it by including the same attribute in its JSON model. Reference the Matching component's [_example.json_](https://github.com/adaptlearning/adapt-contrib-matching/blob/master/example.json) as an example.
 
 **_accessibility** (object): Adapt's built-in accessibility feature provides tab-highlighting, enables aria-labels that are otherwise hidden, and processes content text to ensure screen readers can access it. The accessibility attributes group contains values for **_isEnabled**, **_shouldSupportLegacyBrowsers**, and **_isTextProcessorEnabled**.  
 
@@ -23,6 +23,15 @@ The properties listed below and their values are used to configure an Adapt proj
 >**_shouldSupportLegacyBrowsers** (boolean):  If set to `true`, Adapt will supply the 'focused' class to accommodate some legacy browser's inability to recognize `:focus`. The 'focused' class is used to outline elements when tab-highlighting is enabled.
 
 >**_isTextProcessorEnabled** (boolean):  If set to `true`, content text is processed by the `a11y_text` function of [_jquery.a11y.js_](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/libraries/jquery.a11y.js). The primary goal is to ensure the text or HTML is accessible by tabbing.
+
+**_drawer** (object): Adapt's built-in accessibility feature provides tab-highlighting, enables aria-labels that are otherwise hidden, and processes content text to ensure screen readers can access it. The accessibility attributes group contains values for **_showEasing**, **_hideEasing**, and **_duration**.  
+
+>**_showEasing** (boolean):  Specify a value of `true` or `false` to enable or to disable the accessibility feature.  
+
+>**_hideEasing** (boolean):  If set to `true`, Adapt will supply the 'focused' class to accommodate some legacy browser's inability to recognize `:focus`. The 'focused' class is used to outline elements when tab-highlighting is enabled.
+
+>**_duration** (boolean):  If set to `true`, content text is processed by the `a11y_text` function of [_jquery.a11y.js_](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/libraries/jquery.a11y.js). The primary goal is to ensure the text or HTML is accessible by tabbing.
+
 
     "_drawer": {
         "_showEasing": "easeOutQuart",
