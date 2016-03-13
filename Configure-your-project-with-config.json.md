@@ -34,7 +34,7 @@ The properties listed below and their values are used to configure an Adapt proj
 
 **_spoor** (object): Adapt's **Spoor** provides course tracking functionality. Its attributes are detailed in its [README](https://github.com/adaptlearning/adapt-contrib-spoor).  
 
-**_disableAnimationFor** (string array): A comma separated list of jQuery selectors that could match on the HTML tag. A match allows core modules and other plug-ins to employ alternative styles for those browsers that do not support common animation techniques. Typical strings include `".ie8"` (*index.html*), and `".iPhone.version-7\\.0"` (*src/core/js/views/device.js*). 
+**_disableAnimationFor** (string array): A comma separated list of jQuery selectors that could match on the HTML tag. A match allows core modules and other plug-ins to employ alternative styles for those browsers that do not support common animation techniques. Typical strings include `".ie8"` ([*index.html*](https://github.com/adaptlearning/adapt_framework/blob/master/src/index.html)), and `".iPhone.version-7\\.0"` ([*src/core/js/device.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/device.js)). 
 
 **build** (object): By default, Adapt includes all installed plug-ins in its build process. (The result of the build is found at `build/adapt/`.) Sometimes the developer may install plug-ins that are only used in development or plug-ins that are not yet being  The **build** object allows the developer to specify explicitly which plug-ins will be included in the build or excluded from the build. Its primary purpose is to reduce the size of the published project
 
