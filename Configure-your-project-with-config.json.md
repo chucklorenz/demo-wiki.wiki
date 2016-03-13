@@ -24,13 +24,13 @@ The properties listed below and their values are used to configure an Adapt proj
 
 >**_isTextProcessorEnabled** (boolean):  If set to `true`, content text is processed by the `a11y_text` function of [_jquery.a11y.js_](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/libraries/jquery.a11y.js). The primary goal is to ensure the text or HTML is accessible by tabbing.
 
-**_drawer** (object): Adapt's built-in accessibility feature provides tab-highlighting, enables aria-labels that are otherwise hidden, and processes content text to ensure screen readers can access it. The accessibility attributes group contains values for **_showEasing**, **_hideEasing**, and **_duration**.  
+**_drawer** (object): Adapt's [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) provides a slide out panel that is often used to display indicators of page level progress and links to ancillary course resources. The Drawer uses the [velocity.js](http://julian.com/research/velocity/) engine for its animations. The Drawer attributes group contains values for **_showEasing**, **_hideEasing**, and **_duration**.  
 
->**_showEasing** (boolean):  Specify a value of `true` or `false` to enable or to disable the accessibility feature.  
+>**_showEasing** (string):  This value controls the variations in speed and bounce as the Drawer opens. It must be a [value acceptable to Velocity](http://julian.com/research/velocity/#easing). Most of [jQueryUI's easings](http://easings.net/) are built into Velocity. 
 
->**_hideEasing** (boolean):  If set to `true`, Adapt will supply the 'focused' class to accommodate some legacy browser's inability to recognize `:focus`. The 'focused' class is used to outline elements when tab-highlighting is enabled.
+>**_hideEasing** (string):  This value controls the variations in speed and bounce as the Drawer closes. It must be a [value acceptable to Velocity](http://julian.com/research/velocity/#easing). Most of [jQueryUI's easings](http://easings.net/) are built into Velocity. 
 
->**_duration** (boolean):  If set to `true`, content text is processed by the `a11y_text` function of [_jquery.a11y.js_](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/libraries/jquery.a11y.js). The primary goal is to ensure the text or HTML is accessible by tabbing.
+>**_duration** (number):  Specifies the number of milliseconds it will take for the Drawer to open or close.
 
 
     "_drawer": {
