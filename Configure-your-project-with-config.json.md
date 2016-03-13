@@ -42,6 +42,17 @@ The properties listed below and their values are used to configure an Adapt proj
 
 >**includes** (array):  
 
+>Example:  
+```
+"build": {
+    "excludes": [
+        "adapt-inspector",
+        "adapt-contrib-assessmentResultsTotal"
+    ]
+} 
+```   
+
+
 
    
     
