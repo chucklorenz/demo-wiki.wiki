@@ -14,11 +14,12 @@ The properties listed below and their values are used to configure an Adapt proj
 
 >**_isEnabled** (boolean):  Turns on and off the **Trickle** extension. Can be set in *course.json*, *articles.json* and *blocks.json* to disable **Trickle** where not required. Also useful during course development. 
 
-**_defaultLanguage** (string): This value represents the primary language in which course content will appear. A subfolder of _/course_ is created using this value (e.g., _/course/en_). Its value is assigned to the "lang" attribute of the HTML tag (e.g., &lt;html lang='en'&gt;). It is recommended to choose values from the [IANA language tag registry](http://www.iana.org/assignments/language-tags).
+**_defaultLanguage** (string): This value represents the primary language in which course content will appear. A subfolder of _/course_ is created using this value (e.g., _/course/en_). Its value is assigned to the "lang" attribute of the HTML tag (e.g., &lt;html lang='en'&gt;). It is recommended to choose values from the [IANA language tag registry](http://www.iana.org/assignments/language-tags).  
 
-"_defaultLanguage": "en",
-    "_defaultDirection": "ltr",
-    "_questionWeight": 1,
+**_defaultDirection** (string): This value is used to set the base direction of text for display. Adapt's default direction is left-to-right (`ltr`). To enable HTML for such right-to-left scripts as Arabic and Hebrew, use the value `rtl`. This will add the 'dir-rtl' class to the html tag. (No similar class is added for `ltr`.) 
+
+**_questionWeight** (number): 
+
     "_accessibility": {
         "_isEnabled": true,
         "_shouldSupportLegacyBrowsers": true,
