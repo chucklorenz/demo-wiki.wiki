@@ -10,10 +10,6 @@ The properties listed below and their values are used to configure an Adapt proj
 
 ### Attributes  
 
-**_trickle** (object): The Trickle attributes group contains values for **_isEnabled**, **_scrollDuration**, **_autoScroll**, **_scrollTo**, **_onChildren**, **_button**, and **_stepLocking**.
-
->**_isEnabled** (boolean):  Turns on and off the **Trickle** extension. Can be set in *course.json*, *articles.json* and *blocks.json* to disable **Trickle** where not required. Also useful during course development. 
-
 **_defaultLanguage** (string): This value represents the primary language in which course content will appear. A subfolder of _/course_ is created using this value (e.g., _/course/en_). Its value is assigned to the "lang" attribute of the HTML tag (e.g., &lt;html lang='en'&gt;). It is recommended to choose values from the [IANA language tag registry](http://www.iana.org/assignments/language-tags).  
 
 **_defaultDirection** (string): This value is used to set the base direction of text for display. Adapt's default direction is left-to-right (`ltr`). To enable HTML for such right-to-left scripts as Arabic and Hebrew, use the value `rtl`. This will add the 'dir-rtl' class to the html tag. (No similar class is added for `ltr`.) 
@@ -23,6 +19,7 @@ The properties listed below and their values are used to configure an Adapt proj
 **_accessibility** (object): Adapt's built-in accessibility feature provides tab-highlighting, enables aria-labels that are otherwise hidden, and processes content text to ensure screen readers can access it. The accessibility attributes group contains values for **_isEnabled**, **_shouldSupportLegacyBrowsers**, and **_isTextProcessorEnabled**.  
 
 >**_isEnabled** (boolean):  Specify a value of `true` or `false` to enable or to disable the accessibility feature.  
+
 >**_shouldSupportLegacyBrowsers** (boolean):  If set to `true`, Adapt will supply the 'focused' class to accommodate some legacy browser's inability to recognize `:focus`. The 'focused' class is used to outline elements when tab-highlighting is enabled.
 
 >**_isTextProcessorEnabled** (boolean):  If set to `true`, content text is processed by the `a11y_text` function of [_jquery.a11y.js_](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/libraries/jquery.a11y.js). The primary goal is to ensure the text or HTML is accessible by tabbing.
