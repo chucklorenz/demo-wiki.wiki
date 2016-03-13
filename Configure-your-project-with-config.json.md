@@ -32,27 +32,12 @@ The properties listed below and their values are used to configure an Adapt proj
 
 >**_duration** (number):  Specifies the number of milliseconds it will take for the Drawer to open or close.
 
+**_spoor** (object): Adapt's **Spoor** provides course tracking functionality. Its attributes are detailed in its [README](https://github.com/adaptlearning/adapt-contrib-spoor).  
 
-    "_drawer": {
-        "_showEasing": "easeOutQuart",
-        "_hideEasing": "easeInQuart",
-        "_duration": 400
-    },
-    "_spoor": {
-        "_isEnabled": true,
-        "_tracking": {
-            "_requireCourseCompleted": true,
-            "_requireAssessmentPassed": true,
-            "_shouldSubmitScore": false,
-            "_shouldStoreResponses": false,
-            "_shouldRecordInteractions": true
-        },
-        "_reporting": {
-            "_comment": "Your options here are 'completed', 'passed', 'failed', and 'incomplete'",
-            "_onTrackingCriteriaMet": "completed",
-            "_onAssessmentFailure": "incomplete"
-        }
-    },
-    "_disableAnimationFor": [".ie8", ".iPhone.version-7\\.0"],
-    "build": {
-    }
+**_disableAnimationFor** (array): Adapt's **Spoor** provides course tracking functionality. Its attributes are detailed in its [README](https://github.com/adaptlearning/adapt-contrib-spoor).  
+
+**build** (abject): Adapt's **Spoor** provides course tracking functionality. Its attributes are detailed in its [README](https://github.com/adaptlearning/adapt-contrib-spoor).
+
+   
+    
+   
