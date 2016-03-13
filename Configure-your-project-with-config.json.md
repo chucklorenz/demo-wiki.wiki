@@ -36,7 +36,12 @@ The properties listed below and their values are used to configure an Adapt proj
 
 **_disableAnimationFor** (array): Adapt's **Spoor** provides course tracking functionality. Its attributes are detailed in its [README](https://github.com/adaptlearning/adapt-contrib-spoor).  
 
-**build** (abject): Adapt's **Spoor** provides course tracking functionality. Its attributes are detailed in its [README](https://github.com/adaptlearning/adapt-contrib-spoor).
+**build** (object): Adapt's **Spoor** provides course tracking functionality. Its attributes are detailed in its [README](https://github.com/adaptlearning/adapt-contrib-spoor).
+
+>**excludes** (array):  
+
+>**includes** (array):  
+
 
    
     
