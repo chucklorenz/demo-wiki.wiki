@@ -6,9 +6,9 @@ _course.json_ is located at [_/src/course/en/course.json_](https://github.com/ad
 
 ## Settings Overview  
 
-Adapt employs a hierarchy of web elements to provide structure to course content: pages, articles, blocks, and components. The structure finds its root, the originating ID, in *course.json*. It supplies content that is used throughout the course and is not specific to any one of the structural elements.
+Adapt employs a hierarchy of web elements to provide structure to course content: pages, articles, blocks, and components. The structure finds its root, the originating ID, in *course.json*. It supplies content that is used throughout the course and that is not specific to any particular structural element.
 
-The properties listed below and their values are used to configure an Adapt project. Reference [_config.json_](https://github.com/adaptlearning/adapt_framework/blob/master/src/course/config.json) on GitHub to see them properly formatted as JSON. [_Configuring General Settings_](https://github.com/adaptlearning/adapt_authoring/wiki) provides information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).
+The properties and their values explained below found in _course.json_. Reference [_course.json_](https://github.com/adaptlearning/adapt_framework/blob/master/src/course/en/course.json) on GitHub to see them properly formatted as JSON. [_Configuring General Settings_](https://github.com/adaptlearning/adapt_authoring/wiki) provides information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki).
 
 ### Attributes  
 
