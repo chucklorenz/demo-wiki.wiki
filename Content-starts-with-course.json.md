@@ -36,7 +36,21 @@ The order in which the properties appear in *course.json* is unimportant. And wh
 
 **_latestTrackingId** (number): This value is maintained by Adapt's build process and by Grunt's `--tracking-reset` task. It is used to number the blocks that are tracked by a learning management system (LMS). Under normal conditions, there is no reason to change this.  
 
-**_start** (object): When enabled, the optional **start** group provides a way of controlling which page of the course is viewed first. 
+**_start** (object): When enabled, the optional **Start Controller** group provides a way of controlling which page of the course is viewed first. It contains values for **_isEnabled**, **_startIds**, **_id**, and **_force**.  
+
+**_isEnabled** (boolean): This value provides a way to turn off the start page. This is convenient during development. Acceptable values include `true` and `false`.  
+
+**_startIds** (object):  A **start ID** group describes a start page and the conditions under which it will be chosen. When multiple pages are specified, the first one that satisfies criteria will be used. The **start ID** group contains values for **_className**, **_id**, and **_skipIfComplete**.  
+
+>**_id** (string):  This value matches the `_id` of the page found in *contentObjects.json*.  
+
+>**_skipIfComplete** (boolean): If set to `true`, the page will not be selected as the first page if it has already been viewed (`"_isComplete:" true`). 
+
+>**_className** (string): This optional attribute provides classes that can be used to select a start page based on device width and on whether its screen is touch-enabled. Classes are assembled as a comma separated list. Values may be any combination of `.size-small`, `.size-medium`, and `.size-large`, and may include `.touch` and `.no-touch`; however, it makes no sense to include both `.touch` and `.no-touch` since they are exclusive. These values are compared against the classes in the HTML element.  
+
+**_id** (string): Set **_id** to the default start page. If no page represented by a **start ID** group is selected (no match on **_className** or on completion status), the course will be routed to this page ID. It is recommended that the value match the originating **_id** of *course.json*.  
+
+**_force** (boolean): If set to `true`, this attribute will cause the course to route to the eligible start page regardless of the URL provided.
 
 Example:  
 ```
@@ -44,14 +58,14 @@ Example:
     "_isEnabled": true,
     "_startIds": [
         {
-            "_className": ".size-small.touch, .size-medium.touch",
             "_id": "co-05",
-            "_skipIfComplete": false
+            "_skipIfComplete": false,
+            "_className": ".size-small.touch, .size-medium.touch",
         },
         {
-            "_className": ".size-small.no-touch, .size-medium.no-touch",
             "_id": "co-10",
-            "_skipIfComplete": false
+            "_skipIfComplete": false,
+            "_className": ".size-small.no-touch, .size-medium.no-touch"
         }
     ],
     "_id": "course",
