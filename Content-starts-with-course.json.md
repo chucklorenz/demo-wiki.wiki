@@ -38,20 +38,23 @@ The order in which the properties appear in *course.json* is unimportant. And wh
 
 **_start** (object): When enabled, the optional **start** group provides a way of controlling which page of the course is viewed first. 
 
+Example:  
+```
 "_start": {
-        "_isEnabled": true,
-        "_startIds": [
-            {
-                "_className": ".size-small.touch, .size-medium.touch",
-                "_id": "co-05",
-                "_skipIfComplete": false
-            },
-            {
-                "_className": ".size-small.no-touch, .size-medium.no-touch",
-                "_id": "co-10",
-                "_skipIfComplete": false
-            }
-        ],
-        "_id": "course",
-        "_force": true
-    },
+    "_isEnabled": true,
+    "_startIds": [
+        {
+            "_className": ".size-small.touch, .size-medium.touch",
+            "_id": "co-05",
+            "_skipIfComplete": false
+        },
+        {
+            "_className": ".size-small.no-touch, .size-medium.no-touch",
+            "_id": "co-10",
+            "_skipIfComplete": false
+        }
+    ],
+    "_id": "course",
+    "_force": true
+}
+```
