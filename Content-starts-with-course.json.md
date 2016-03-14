@@ -16,10 +16,18 @@ The order in which the properties appear in *course.json* is unimportant. And wh
 
 ### Attributes  
 
-**_id** (string): Any value is acceptable, though `"course"` or a course code is often used.  
+**_id** (string): Any value is acceptable, though `"course"` or a course code is often used.   
+
 **_type** (string): Only one value is acceptable: `"course"`.  
+
 **title** (string): This is the value assigned to the web document title.  
+
 **displayTitle** (string):  Refer to your chosen menu (*example.json*, */templates/*menu*.hbs*) to see if this value is required.  
+
 **description** (string):  Refer to your chosen menu (*example.json*, */templates/*menu*.hbs*) to see if this value is required.  
+
 **body** (string):  Refer to your chosen menu (*example.json*, */templates/*menu*.hbs*) to see if this value is required.  
-**_buttons** (object): The **buttons** group supplies label texts for the buttons used by the Question components. The use of five buttons (**_submit**, **_reset**, **_showCorrectAnswer**, **_hideCorrectAnswer**, **_showFeedback**) is governed by the configuration of the component that uses them. **_showCorrectAnswer** is enabled when **_canShowModelAnswer** is `true`. **_reset** is enabled when the value of **_attempts** is greater than 1. **remainingAttemptsText** and **remainingAttemptText** are enabled when **_shouldDisplayAttempts** is `true`. ARIA labels are not visible. They are used by assistive technology such as a screen reader when accessibility is enabled. 
+
+**_buttons** (object): The **buttons** group supplies label texts for the buttons used by questions. The five buttons labels (**_submit**, **_reset**, **_showCorrectAnswer**, **_hideCorrectAnswer**, **_showFeedback**) are applied to two buttons used by the core Question components. The use is governed by the configuration of the component that uses them. **_showCorrectAnswer** is enabled when **_canShowModelAnswer** is `true`. **_reset** is enabled when the value of **_attempts** is greater than 1. A third element, a text label, becomes visible when **_shouldDisplayAttempts** is `true`. It displays the values of **remainingAttemptsText** and **remainingAttemptText**. ARIA labels are not visible. They are used by assistive technology such as a screen reader when accessibility is enabled.  
+
+**_globals** (object): The **globals** group provides ARIA labels for all of Adapt's core modules and installed plug-ins. It is divided into subgroups, organizing labels for **_components**, **_extensions**, **_menu**, and **_accessibility**.  When installing a component or extension that has followed Adapt's plug-in design standards, it is recommended to add an entry to **_globals**.
