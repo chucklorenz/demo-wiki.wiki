@@ -32,5 +32,5 @@ The order in which the properties appear in *course.json* is unimportant. And wh
 
 **_globals** (object): The **globals** group provides ARIA labels for all of Adapt's core modules and installed plug-ins. It is divided into subgroups, organizing labels for **_components**, **_extensions**, **_menu**, and **_accessibility**.  When installing a component or extension that has followed Adapt's plug-in design standards, it is recommended to add an entry to **_globals**.
 
-**_latestTrackingId** (number): This value is maintained by Adapt's build process and by Grunt's `--resetTracking` task. It is used to number the blocks that are tracked by a learning management system (LMS). Under normal conditions, there is no reason to change this.  
+**_latestTrackingId** (number): This value is maintained by Adapt's build process and by Grunt's `--tracking-reset` task. It is used to number the blocks that are tracked by a learning management system (LMS). Under normal conditions, there is no reason to change this.  
 
