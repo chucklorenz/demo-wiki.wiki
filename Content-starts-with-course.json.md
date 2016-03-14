@@ -32,8 +32,6 @@ The order in which the properties appear in *course.json* is unimportant. And wh
 
 **_globals** (object): The **globals** group provides ARIA labels for all of Adapt's core modules and installed plug-ins. It is divided into subgroups, organizing labels for **_components**, **_extensions**, **_menu**, and **_accessibility**.  When installing a component or extension that has followed Adapt's plug-in design standards, it is recommended to add an entry to **_globals**.  
 
-**screenSize** (object): The **screen size** group allows pixel widths to be assigned to three device widths: **small**, **medium**, and **large**. Values assigned must be numbers only; include no measurement unit. Note: The screen sizes set the Adapt.device.width that is used within the application code. They are not referenced by the CSS theme for media queries. Set screen sizes for CSS media queries in *theme.json* located in the theme folder.  
-
 **_latestTrackingId** (number): This value is maintained by Adapt's build process and by Grunt's `--tracking-reset` task. It is used to number the blocks that are tracked by a learning management system (LMS). Under normal conditions, there is no reason to change this.  
 
 **_start** (object): When enabled, the optional **Start Controller** group provides a way of controlling which page of the course is viewed first. It contains values for **_isEnabled**, **_startIds**, **_id**, and **_force**.  
