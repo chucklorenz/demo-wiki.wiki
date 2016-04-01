@@ -2,6 +2,7 @@
 * [Constructing a *properties.schema*](#constructing-a-propertiesschema)
 * [Options for Input Types](Schema-Input-Types-and-Validators#options-for-input-types)
 * [Options for Data Validation](Schema-Input-Types-and-Validators#options-for-data-validation)
+* [Oh and don't forget *bower.json*](#Oh-and-dont-forget-bower-json)
 
 ###What is *properties.schema?*  
 
@@ -329,7 +330,7 @@ For an example of a plug-in that sets properties in multiple locations (multiple
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-####Oh and don't forget *bower.json*  
+###Oh and don't forget *bower.json*  
 
 In addition to the *properties.schema* file, a plug-in must have a correctly defined *bower.json* file. The *bower.json* file contains properties that are specific to the plug-in and plug-in type (component, extension, menu, theme).
 
