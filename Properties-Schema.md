@@ -300,7 +300,7 @@ This structure has a `pluginLocations` element with objects representing each of
 
 A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_tutor`). Within this element, properties of the plug-in are described in the same way as for components, as explained above for [primitives](#Schemas-for-primitives), [objects](#Schemas-for-objects), and [arrays](#Schemas-for-arrays).
 
-For example, the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In this snippet of *properties.schema* it is described like this:
+For example, the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In this snippet of [Tutor's *properties.schema*](https://github.com/adaptlearning/adapt-contrib-tutor/blob/master/properties.schema) it is described like this:
 ```json
 "config": {
   "type":"object",
