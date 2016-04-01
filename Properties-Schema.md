@@ -256,7 +256,7 @@ The plug-in's properties are described using the models outlined above in [Schem
 
 ####What about extensions, menus, and themes  
 
-The attributes for extensions, menus, and themes can be placed in any of the course JSON files. Because of this, the structure of the *properties.schema* file is different and has a `pluginLocations` element for each of the course JSON files. The extension, menu, and theme properties for each of these `pluginLocations` should be added as required by the plug-in. 
+Properties of extensions, menus, and themes may be placed in any of the course JSON files (reference adapt-contrib-pageLevelProgress's [example.json](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json)). Because of this, the structure of the *properties.schema* file used with extensions, menus, and themes differs from the structure used with components. 
 
 An empty *properties.shema* file for an extension looks like this:
 ```json
@@ -294,8 +294,11 @@ An empty *properties.shema* file for an extension looks like this:
     }
   }
 }
-```
-A plug-ins properties would be specified within the corresponding location within `pluginLocations`. A plug-in's properties must be contained within an element specific for this plug-in. The value for this is set in the `_targetAttribute` attribute of *bower.json* file. If your extensions `_targetAttribute` is `"_tutor"` you must contain your attributes within an object named `"_tutor"`. 
+```  
+
+This structure has a `pluginLocations` element with objects representing each of the course JSON files. Properties of the plug-in are added to one or more of these objects depending on where the plug-in's code expects to find them.  
+
+A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_pageLevelProgress`). The value for this is set in the `_targetAttribute` attribute of *bower.json* file. If your extensions `_targetAttribute` is `"_tutor"` you must contain your attributes within an object named `"_tutor"`. 
 
 For example the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In *properties.schema* it is described like this:
 ```json
