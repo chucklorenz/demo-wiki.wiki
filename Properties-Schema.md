@@ -300,7 +300,7 @@ This structure has a `pluginLocations` element with objects representing each of
 
 A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_tutor`). Within this element, properties of the plug-in are described in the same way as for components, as explained above for [primitives](#Schemas-for-primitives), [objects](#Schemas-for-objects), and [arrays](#Schemas-for-arrays).
 
-For example, the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In *properties.schema* it is described like this:
+For example, the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In this snippet of *properties.schema* it is described like this:
 ```json
 "config": {
   "type":"object",
@@ -326,17 +326,36 @@ For an example of a plug-in that sets properties in multiple locations (multiple
 
 >**Important:**  The authoring tool currently supports properties for **extensions only**.
 
-####Oh and don't forget bower.json  
+####Oh and don't forget *bower.json*  
 
-This value is assigned to the `_targetAttribute` attribute of the plug-in's *bower.json* file&mdash;the two must match. If your extension's `_targetAttribute` is `"_tutor"` you must contain your properties within an object named `"_tutor"`. 
+In addition to the *properties.schema* file, a plug-in must have a correctly defined *bower.json* file. The *bower.json* file contains properties that are specific to the plug-in and plug-in type (component, extension, menu, theme).
 
-In addition to the *properties.schema* file, a plug-in must have a correctly defined *bower.json* file. The *bower.json* file will contains properties that are specific to the plug-in and plug-in type.
+All plug-ins should contain a `displayName` and `description` attribute. These will be displayed in the authoring tool and will help identify your plug-in. 
 
-All plug-ins should contain a `displayName` and `description` attribute that will be displayed in the authoring tool and will help identify your plug-in. 
-
-If a minimum framework version is defined in bower.json this will be used by the authoring tool to determine if the plug-in is compatible with the installed framework version. The minimum framework version would be described like this:
+If a minimum framework version is defined in *bower.json*, it will be used by the authoring tool to determine if the plug-in is compatible with the installed framework version. The minimum framework version is described like this:
 ```json
 "framework": "^2.0.0",
 ```
 
-If a plug-in is an extension, menu or theme it must also define a `_targetAttribute` which is also used in the *properties.schema* as described above.
+An extension, menu, or theme must also define a `_targetAttribute` (components are exempt). The `_targetAttribute` property must match the value used to identify the plug-in within `pluginLocations`. Using `_tutor` in *properties.schema* requires you to use it as the value of `_targetAttribute`.
+
+Tutor's *bower.json* looks like this:  
+```json
+{
+  "name": "adapt-contrib-tutor",
+  "version": "2.0.3",
+  "framework": "^2.0.0",
+  "homepage": "https://github.com/adaptlearning/adapt-contrib-tutor",
+  "issues": "https://adaptlearning.atlassian.net/secure/CreateIssueDetails!init.jspa?pid=10100&issuetype=1&priority=6&components=10521",
+  "displayName" : "Tutor",
+  "extension" : "tutor",
+  "description": "An extension which provides a basic feedback overlay for question components",
+  "main": "/js/adapt-contrib-tutor.js",
+  "keywords": [
+    "adapt-plugin",
+    "adapt-extension"
+  ],
+  "license": "GPLv3",
+  "targetAttribute": "_tutor"
+}
+```
