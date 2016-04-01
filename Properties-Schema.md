@@ -182,7 +182,7 @@ The nesting involved with these descriptions can get confusing. Remember that `"
 
 ###Constructing a *properties.schema*  
 
-This section focuses on creating a *properties.schema* for a component. All of it is applicable to other types of plug-ins. The following section will addresses the unique needs for extensions, themes, and menus.  
+This section focuses on creating a *properties.schema* for a component. It is applicable to other types of plug-ins. The [following section](#Properties-Schema#what-about-extensions-menus-and-themes) addresses the unique needs of extensions, themes, and menus.  
 
 Keep two objectives in mind when creating a *properties.schema*: 
 - constructing the nested descriptions that ultimately terminate in definitions of primitive data types
@@ -252,7 +252,8 @@ The first property, `"_supportedLayout"`, is required by the authoring tool. It 
 
 `"_supportedLayout"` is followed by the schema for `"instruction"`, if applicable, then by the schemas for all the configurable properties of the plug-in.  
 
-The plug-in's properties are described using the models outlined above in [Schemas for primitives](#schemas-for-primitives), [Schemas for objects](#schemas-for-objects), and [Schemas for arrays](#schemas-for-arrays). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].
+The plug-in's properties are described using the models outlined above in [Schemas for primitives](#schemas-for-primitives), [Schemas for objects](#schemas-for-objects), and [Schemas for arrays](#schemas-for-arrays). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].  
+<div float align=right><a href="#top">Back to Top</a></div>  
 
 ####What about extensions, menus, and themes  
 
@@ -324,7 +325,9 @@ For example, the Tutor extension has only one property, `isEnabled`, and it is d
 
 For an example of a plug-in that sets properties in multiple locations (multiple course JSON files), reference pageLevelProgress's [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/properties.schema).
 
->**Important:**  The authoring tool currently supports properties for **extensions only**.
+>**Important:**  The authoring tool currently supports properties for **extensions only**.  
+
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ####Oh and don't forget *bower.json*  
 
@@ -358,4 +361,5 @@ Tutor's *bower.json* looks like this:
   "license": "GPLv3",
   "targetAttribute": "_tutor"
 }
-```
+```  
+<div float align=right><a href="#top">Back to Top</a></div>
