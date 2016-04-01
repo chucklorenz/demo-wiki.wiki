@@ -298,9 +298,9 @@ An empty *properties.shema* file for an extension looks like this:
 
 This structure has a `pluginLocations` element with objects representing each of the course JSON files. Properties of the plug-in are added to one or more of these objects depending on where the plug-in's code expects to find them.  
 
-A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_pageLevelProgress`). The value for this is set in the `_targetAttribute` attribute of *bower.json* file. If your extensions `_targetAttribute` is `"_tutor"` you must contain your attributes within an object named `"_tutor"`. 
+A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_tutor`, `_pageLevelProgress`). This value is assigned to the `_targetAttribute` attribute of the plug-in's *bower.json* file&mdash;the two must match. If your extension's `_targetAttribute` is `"_tutor"` you must contain your properties within an object named `"_tutor"`. 
 
-For example the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In *properties.schema* it is described like this:
+For example, the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In *properties.schema* it is described like this:
 ```json
 "config": {
   "type":"object",
