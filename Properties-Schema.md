@@ -38,7 +38,7 @@ In *properties.schema* it is typically described like this:
 
 In the example above, `"body"` is modeled as an object. Some of its properties describe the data value (metadata), and some describe how it will be captured by the authoring tool. This is the model used with JavaScript primitives: numbers, strings, and Booleans.  
 
-**type** (string): The JavaScript data-type of the expected value. One of `"string"`, `"number"`,   `"boolean"`, `'object"`, or `"array"`.  
+**type** (string): The JavaScript data-type of the expected value. One of `"string"`, `"number"`,   `"boolean"`, `"object"`, or `"array"`.  
 
 **required** (boolean): Whether or not this property must have a value. If set to `true`, the user interface forces the course author to provide input. If set to `false`, no input is required from the author; the default value will be used.  
 
