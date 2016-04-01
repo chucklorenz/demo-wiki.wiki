@@ -298,7 +298,7 @@ An empty *properties.shema* file for an extension looks like this:
 
 This structure has a `pluginLocations` element with objects representing each of the course JSON files. Properties of the plug-in are added to one or more of these objects depending on where the plug-in's code expects to find them.  
 
-A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_tutor`, `_pageLevelProgress`). This value is assigned to the `_targetAttribute` attribute of the plug-in's *bower.json* file&mdash;the two must match. If your extension's `_targetAttribute` is `"_tutor"` you must contain your properties within an object named `"_tutor"`. 
+A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_tutor`). Within this element, properties of the plug-in are described in the same way as for components, as explained above for [primitives](#Schemas-for-primitives), [objects](#Schemas-for-objects), and [arrays](#Schemas-for-arrays).
 
 For example, the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In *properties.schema* it is described like this:
 ```json
@@ -321,11 +321,14 @@ For example, the Tutor extension has only one property, `isEnabled`, and it is d
   }
 }
 ```
-Within the nested target attribute, properties for an extension are constructed in the same way as all other plug-ins.
 
-*Please note that currently the authoring tool only supports properties for extensions.* 
+For an example of a plug-in that sets properties in multiple locations (multiple course JSON files), reference pageLevelProgress's [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/properties.schema).
+
+>**Important:**  The authoring tool currently supports properties for **extensions only**.
 
 ####Oh and don't forget bower.json  
+
+This value is assigned to the `_targetAttribute` attribute of the plug-in's *bower.json* file&mdash;the two must match. If your extension's `_targetAttribute` is `"_tutor"` you must contain your properties within an object named `"_tutor"`. 
 
 In addition to the *properties.schema* file, a plug-in must have a correctly defined *bower.json* file. The *bower.json* file will contains properties that are specific to the plug-in and plug-in type.
 
