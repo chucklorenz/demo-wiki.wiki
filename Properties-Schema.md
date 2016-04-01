@@ -254,15 +254,11 @@ The first property, `"_supportedLayout"`, is required by the authoring tool. It 
 
 The plug-in's properties are described using the models outlined above in [Schemas for primitives](#schemas-for-primitives), [Schemas for objects](#schemas-for-objects), and [Schemas for arrays](#schemas-for-arrays). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].
 
-
-####What about extensions, menus, and themes  
-[To come: `"pluginLocations"`]
-
 ####What about extensions, menus, and themes  
 
-The attributes for extensions, menus, and themes can be placed in any of the course JSON files. Because of this the structure of the properties.schema file is different and has a `pluginLocations` element for each of the course JSON files. The extension, menu, and theme properties for each of these `pluginLocations` should be added as required by the plug-in. 
+The attributes for extensions, menus, and themes can be placed in any of the course JSON files. Because of this, the structure of the *properties.schema* file is different and has a `pluginLocations` element for each of the course JSON files. The extension, menu, and theme properties for each of these `pluginLocations` should be added as required by the plug-in. 
 
-An empty properties.shema file for an extension would be described like this:
+An empty *properties.shema* file for an extension looks like this:
 ```json
 {
   "type":"object",
@@ -299,9 +295,9 @@ An empty properties.shema file for an extension would be described like this:
   }
 }
 ```
-A plugins properties would be specified within the corresponding location within `pluginLocations`. A plugins properties must be contained within an element specific for this plugin. The value for this is set in the `_targetAttribute` attribute of bower.json file. If your extensions `_targetAttribute` is `"_tutor"` you must contain your attributes within an object named `"_tutor"`. 
+A plug-ins properties would be specified within the corresponding location within `pluginLocations`. A plug-in's properties must be contained within an element specific for this plug-in. The value for this is set in the `_targetAttribute` attribute of *bower.json* file. If your extensions `_targetAttribute` is `"_tutor"` you must contain your attributes within an object named `"_tutor"`. 
 
-For example the Tutor extension has only one property `isEnabled` defined within config.json which in *properties.schema* would be described like this:
+For example the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In *properties.schema* it is described like this:
 ```json
 "config": {
   "type":"object",
@@ -322,23 +318,19 @@ For example the Tutor extension has only one property `isEnabled` defined within
   }
 }
 ```
-Within the nested target attribute, properties for an extension are constructed in the same way as all other plugins.
+Within the nested target attribute, properties for an extension are constructed in the same way as all other plug-ins.
 
 *Please note that currently the authoring tool only supports properties for extensions.* 
 
 ####Oh and don't forget bower.json  
 
-In addition to the properties.schema file a plug-in must have a correctly defined bower.json file. The bower.json file will contains properties that are specific to the plug-in and plug-in type.
+In addition to the *properties.schema* file, a plug-in must have a correctly defined *bower.json* file. The *bower.json* file will contains properties that are specific to the plug-in and plug-in type.
 
-All plug-in's should contain a `displayName` and `description` attribute that will be displayed in the authoring tool and will help identify your plug-in. 
+All plug-ins should contain a `displayName` and `description` attribute that will be displayed in the authoring tool and will help identify your plug-in. 
 
-If a minimum framework version is defined in bower.json this will be used by the authoring tool to determine if the plugin is compatible with the installed framework version. The minimum framework version would be described like this:
+If a minimum framework version is defined in bower.json this will be used by the authoring tool to determine if the plug-in is compatible with the installed framework version. The minimum framework version would be described like this:
 ```json
 "framework": "^2.0.0",
 ```
 
-If a plug-in is an extension, menu or theme it must also define a `_targetAttribute` which is also used in the properties.schema as described above.
-
-####Oh and don't forget bower.json  
-[To come.]  
-`_targetAttribute`
+If a plug-in is an extension, menu or theme it must also define a `_targetAttribute` which is also used in the *properties.schema* as described above.
