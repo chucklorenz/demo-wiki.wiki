@@ -2,7 +2,7 @@
 * [Constructing a *properties.schema*](#constructing-a-propertiesschema)
 * [Options for Input Types](Schema-Input-Types-and-Validators#options-for-input-types)
 * [Options for Data Validation](Schema-Input-Types-and-Validators#options-for-data-validation)
-* [Oh and don't forget *bower.json*](#Oh-and-dont-forget-bower-json)
+* [Oh and don't forget *bower.json*](#Oh-and-dont-forget-bowerjson)
 
 ###What is *properties.schema?*  
 
