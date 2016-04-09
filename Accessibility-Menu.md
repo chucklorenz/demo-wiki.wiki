@@ -7,7 +7,7 @@
 3. [For the course author: Make your course accessible.](#make-your-course-accessible)
     - enable accessibility
     - use plug-ins that support accessibility (how to check)
-    - add globals for non-core plug-ins (review globals for core plug-ins)
+    - add _globals for non-core plug-ins (review _globals for core plug-ins)
     - images
         - no-state
         - alt='' (for validation); alt='some text'; link resource for deciding deserves an alt value 
@@ -44,5 +44,11 @@ All plug-ins (components, extensions, menus, and themes) bundled with the Adapt 
 You cannot assume that a third-party plug-in adequately supports accessibility. Look for evidence in the following.
 - **_README.md_**. Chances are you located the plug-in either through the Adapt community [Plug-in Browser](https://www.adaptlearning.org/index.php/plugin-browser/) or by [searching GitHub](https://github.com/search?l=JavaScript&q=adapt-&type=Repositories&utf8=%E2%9C%93) repositories. Either way makes it easy for you find and review the repository's README. Look for notice of accessibility support or mention of WAI AA or WCAG.  
 - **Code**. Look in the plug-in's template for ARIA. You don't need to know JavaScript. Here's what you do:  
-    1. In the plug-in's GitHub repository, open the folder named *templates*. There you will find one or more files whose name end with the *.hbs* extension. Open each file in GitHub and examine its content (you do not need to download it).
+    1. In the plug-in's GitHub repository, open the folder named *templates*. There you will find one or more files whose name ends with the *.hbs* extension. Open each file in GitHub and examine its content (no need to download it).
     2. Look for phrases that begin with `aria-`, such as `aria-region`, `aria-role`, and `aria-label`. Also look for the presence of `a11y_text`. This is evidence that the developer has made an effort to support Adapt accessibility features. It is no guarantee that the effort was successful, but the plug-in meets the basic requirement for testing.   
+
+### Add *_global* ARIA labels for non-core plug-ins  
+
+The bulk of Adapt course content is found in components: presentation components and question components. The sighted learner has the ability to scan the page to determine what next step she'll take to access the content. Because low-vision can impede this ability, each component presents an `aria-label` that describes how it functions. ARIA labels are not visible; they are announced by screen readers. Regardless of how many times a particular component is used within a course, the same description of it is announced to the learner.    
+
+The Adapt framework gathers these descriptions in the *course.json* file in a section called `"_globals"`. You'll find the same descriptions in the Adapt authoring tool in the Accessibility section of the Project configuration menu. Adapt provides descriptions for the core plug-ins. It cannot provide descriptions for plug-ins it does not about. If you use a third-party plug-in AND if the accessibility feature is important to your learners, ensure your plug-in has a description in `"_globals"`.
