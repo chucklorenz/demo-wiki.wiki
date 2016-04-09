@@ -1,6 +1,6 @@
 # Accessibility
 
-1. What is meant by accessibility? 
+1. [What is meant by accessibility?](#what-is-meant-by-accessibility) 
 2. For the learner: How does the accessibility feature function in Adapt?
     - tab
 3. For the course author: Make your course accessible.
