@@ -1,3 +1,5 @@
+# `_globals` and ARIA Labels  
+
 Aria labels appear in *course.json*. They will be listed here with a short introduction. This page is meant to be referenced by other topics. It is not intended to be the main discussion of accessibility.
 
 ```
