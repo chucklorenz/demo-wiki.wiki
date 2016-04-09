@@ -1,7 +1,8 @@
 # Accessibility
+>*The following is an outline that will be pared down to become a menu.*   
 
 1. [What is meant by accessibility?](#what-is-meant-by-accessibility) 
-2. For the learner: How does the accessibility feature function in Adapt?
+2. [For the learner: How does the accessibility feature function in Adapt?](#how-does-the-accessibility-feature-function-in-adapt)
     - tab
 3. For the course author: Make your course accessible.
     - enable accessibility
@@ -21,7 +22,7 @@ Accessibility is a short way of referring to:
 
 ## How does the accessibility feature function in Adapt?  
 
-All Adapt courses have the accessibility feature built-in. It must be enabled by the course author and activated by the learner.
+All Adapt courses have the accessibility feature built-in. However, it must be enabled by the course author and activated by the learner.
 
 To activate the accessibility feature while viewing a course, press the keyboard's Tab button.
 
