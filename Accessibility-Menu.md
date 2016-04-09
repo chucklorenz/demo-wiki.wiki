@@ -4,7 +4,7 @@
 1. [What is meant by accessibility?](#what-is-meant-by-accessibility) 
 2. [For the learner: How does the accessibility feature function in Adapt?](#how-does-the-accessibility-feature-function-in-adapt)
     - tab
-3. For the course author: Make your course accessible.
+3. [For the course author: Make your course accessible.](#make-your-course-accessible)
     - enable accessibility
     - use plug-ins that support accessibility (how to check)
     - add globals for non-core plug-ins (review globals for core plug-ins)
