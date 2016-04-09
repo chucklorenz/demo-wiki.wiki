@@ -32,8 +32,7 @@ Aria labels appear in *course.json*. They will be listed here with a short intro
                 "instruction": ""
             },
             "_media": {
-                "ariaRegion": "This is a media component which plays a video. Select the play / pause button to watch or listen.",
-                "transcriptButton": "Alternatively you can select the link below for the transcript.",
+                "ariaRegion": "This is a media component which plays a video. Select the play / pause button to watch or listen. Alternatively you can select the link below for the transcript.",
                 "instruction": ""
             },
             "_narrative": {
@@ -55,33 +54,44 @@ Aria labels appear in *course.json*. They will be listed here with a short intro
         },
         "_extensions": {
             "_pageLevelProgress": {
+                "pageLevelProgress": "Page sections",
+                "pageLevelProgressEnd": "You have reached the end of the list of page sections.",
+                "pageLevelProgressIndicatorBar": "Progress bar. Select here to view your current progress, and select an item to navigate to it. You have completed ",
+                "pageLevelProgressMenuBar": "You have completed ",
                 "optionalContent": "Optional Content"
+            }
+        },
+        "_menu": {
+            "_boxmenu": {
+                "ariaRegion": "Menu",
+                "menuItem": "Menu item.",
+                "menuEnd": "You have reached the end of the menu."
             }
         },
         "_accessibility": {
             "_accessibilityToggleTextOn": "Turn accessibility on?",
             "_accessibilityToggleTextOff": "Turn accessibility off?",
             "_accessibilityInstructions": {
-                "touch": "Usage instructions. Use swipe left for next. Use swipe right for previous. Use a double tab to select. Use a two finger slide up to go to the top of the page.",
+                "touch": "Usage instructions. Use swipe right for next. Use swipe left for previous. Use a double tap to select. Use a two finger slide up to go to the top of the page.",
                 "notouch": "Usage instructions. Use tab for next. Use shift tab for previous. Use enter to select. Use escape to go to the top of the page.",
-                "ipad": "Usage instructions for touchscreens. Use swipe left for next. Use swipe right for previous. Use a double tab to select. Use a two finger slide up to go to the top of the page. Usage instructions for keyboard access. Use left for next. Use right for previous. Use up and down together to select."
+                "ipad": "Usage instructions for touchscreens. Use swipe right for next. Use swipe left for previous. Use a double tap to select. Use a two finger slide up to go to the top of the page. Usage instructions for keyboard access. Use right for next. Use left for previous. Use up and down together to select."
             },
             "_ariaLabels": {
                 "navigation": "Course navigation bar",
                 "menuLoaded": "Menu Loaded.",
                 "menu": "Menu",
-                "menuItem": "Menu item.",
-                "menuViewButton": "Select here to enter.",
                 "page": "Page",
                 "pageLoaded": "Page Loaded.",
+                "pageEnd": "You have reached the end of the page.",
                 "previous": "Back",
                 "navigationBack": "Navigate back",
-                "navigationDrawer": "Open course resources and search.",
+                "navigationDrawer": "Open course resources.",
                 "close": "Close",
                 "closeDrawer": "Close Drawer",
                 "closeResources": "Close resources",
+                "resourcesEnd": "You have reached the end of the list of resources.",
                 "drawerBack": "Back to drawer",
-                "drawer": "Side drawer",
+                "drawer": "Top of side drawer",
                 "closePopup": "Close popup",
                 "next": "Next",
                 "done": "Done",
@@ -91,14 +101,10 @@ Aria labels appear in *course.json*. They will be listed here with a short intro
                 "correct": "Correct",
                 "locked": "Locked",
                 "accessibilityToggleButton": "By selecting this button you can set whether accessibility is turned on or off",
-                "sliderHandle": "Slider handle. Use the left and right arrow keys to move the slider and give your answer. Then tab to the submit button below and press enter.",
-                "hotgraphicPopUp": "Hotgraphic popup.",
                 "feedbackPopUp": "Popup opened.",
                 "menuBack": "Back to menu",
-                "menuIndicatorHeading": "Menu item heading ",
-                "pageLevelProgress": "Page sections",
-                "pageLevelProgressIndicatorBar": "You have completed "
+                "visited": "Visited"
             }
         }
-    }
+    },
 ```
