@@ -33,9 +33,15 @@ To ensure a course is accessible to the learner, the course author takes several
 
 ### Enable accessibility
 
-To enable accessibility in a course while working in the Adapt authoring tool, set accessibility to true in the Project Settings. To enable accessibility while working in the Adapt framework, set "_isEnabled" to true within the "_accessibility" section of *config.json*. If accessibility is not enabled, the learner cannot activate the feature.
+- To enable accessibility in a course while working in the Adapt authoring tool, set accessibility to true in the Project Settings.  
+- To enable accessibility while working in the Adapt framework, set `"_isEnabled"` to true within the `"_accessibility"` section of *config.json*. If accessibility is not enabled, the learner cannot activate the feature.
 
 ### Use plug-ins that support accessibility  
 
-All plug-ins (components, extensions, menus, and themes) bundled with the Adapt framework and authoring tool support accessibility. This means their code includes [ARIA roles, regions, and labels](https://www.w3.org/WAI/intro/aria). 
+All plug-ins (components, extensions, menus, and themes) bundled with the Adapt framework and authoring tool support accessibility. This means their code includes [ARIA roles, regions, and labels](https://www.w3.org/WAI/intro/aria) and supplements tab indexes where necessary. 
 
+You cannot assume that a third-party plug-in adequately supports accessibility. Look for evidence in the following.
+- **_README.md_**. Chances are you located the plug-in either through the Adapt community [Plug-in Browser](https://www.adaptlearning.org/index.php/plugin-browser/) or by [searching GitHub](https://github.com/search?l=JavaScript&q=adapt-&type=Repositories&utf8=%E2%9C%93) repositories. Either way makes it easy for you find and review the repository's README. Look for notice of accessibility support or mention of WAI AA or WCAG.  
+- **Code**. Look in the plug-in's template for ARIA. You don't need to know JavaScript. Here's what you do:  
+    - In the plug-in's GitHub repository, open the folder names *templates*. There you will find one or more files whose name end with the *.hbs* extension. Open each file in GitHub and examine its content (you do not need to download it).
+    - Look for phrases that begin with `aria-`, such as `aria-region`, `aria-role`, and `aria-label`. Also look for the presence of `a11y_text`. This is evidence that the developer has made an effort to support Adapt accessibility features. It is no guarantee that the effort was successful, but the plug-in meets the basic requirement for testing.   
