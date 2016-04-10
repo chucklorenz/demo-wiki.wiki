@@ -11,7 +11,7 @@
     - caveat about not explaining ARIA
     - accessibility.js
     - jquery.a11y.js
-    - Accessibility: worked example (https://github.com/adaptlearning/adapt_framework/wiki/Accessibility:-worked-example)
+    - [Accessibility: worked example](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility:-worked-example)
     - resources
 
 ## What is meant by accessibility? 
