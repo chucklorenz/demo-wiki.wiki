@@ -9,6 +9,7 @@
         - alt='' (for validation); alt='some text'; link resource for deciding deserves an alt value 
 4. [For the plug-in developer: Make your plug-in accessible.](#make-your-plug-in-accessible)  
     - caveat about not explaining ARIA
+    - accessibility.js
     - jquery.a11y.js
     - Accessibility: worked example (https://github.com/adaptlearning/adapt_framework/wiki/Accessibility:-worked-example)
     - resources
