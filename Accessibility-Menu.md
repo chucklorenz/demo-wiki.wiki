@@ -3,11 +3,7 @@
 
 1. [What is meant by accessibility?](#what-is-meant-by-accessibility) 
 2. [For the learner: How does the accessibility feature function in Adapt?](#how-does-the-accessibility-feature-function-in-adapt)
-    - tab
 3. [For the course author: Make your course accessible.](#make-your-course-accessible)
-    - enable accessibility
-    - use plug-ins that support accessibility (how to check)
-    - add _globals for non-core plug-ins (review _globals for core plug-ins)
     - images
         - no-state
         - alt='' (for validation); alt='some text'; link resource for deciding deserves an alt value 
@@ -51,4 +47,6 @@ You cannot assume that a third-party plug-in adequately supports accessibility. 
 
 The bulk of Adapt course content is found in components: presentation components and question components. The sighted learner has the ability to scan the page to determine what next step she'll take to access the content. Because low-vision can impede this ability, each component presents an `aria-label` that describes how it functions. ARIA labels are not visible; they are announced by screen readers. Regardless of how many times a particular component is used within a course, the same description of it is announced to the learner.    
 
-The Adapt framework gathers these descriptions in the *course.json* file in a section called [`"_globals"`](https://github.com/chucklorenz/demo-wiki/wiki/Globals-and-ARIA-Labels). You'll find the same descriptions in the Adapt authoring tool in the Accessibility section of the Project configuration menu. Adapt provides descriptions for the core plug-ins. It cannot provide descriptions for plug-ins it does not about. If you use a third-party plug-in AND if the accessibility feature is important to your learners, ensure your plug-in has a description in `"_globals"`.
+The Adapt framework gathers these descriptions in the *course.json* file in a section called [`"_globals"`](https://github.com/chucklorenz/demo-wiki/wiki/Globals-and-ARIA-Labels). You'll find the same descriptions in the Adapt authoring tool in the Accessibility section of the Project configuration menu. Adapt provides descriptions for the core plug-ins. It cannot provide descriptions for plug-ins it does not about. If you use a third-party plug-in AND if the accessibility feature is important to your learners, ensure your plug-in has a description in `"_globals"`.  
+
+## Make your plug-in accessible.  
