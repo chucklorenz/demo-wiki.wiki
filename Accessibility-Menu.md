@@ -53,4 +53,10 @@ The bulk of Adapt course content is found in components: presentation components
 
 The Adapt framework gathers these descriptions in the *course.json* file in a section called [`"_globals"`](https://github.com/chucklorenz/demo-wiki/wiki/Globals-and-ARIA-Labels). You'll find the same descriptions in the Adapt authoring tool in the Accessibility section of the Project configuration menu. Adapt provides descriptions for the core plug-ins. It cannot provide descriptions for plug-ins it does not about. If you use a third-party plug-in AND if the accessibility feature is important to your learners, ensure your plug-in has a description in `"_globals"`.  
 
+### Attend to images  
+
+#### alt attribute  
+
+#### no-state class
+
 ## Make your plug-in accessible.  
