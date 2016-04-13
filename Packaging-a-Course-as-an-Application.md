@@ -43,16 +43,16 @@ Summary of steps:
 `electron-packager . --all`  
 or create a package for a desired operating system by specifying options, like this:  
 `electron-packager . --platform=win32 --arch=ia32 --overwrite`  
->Note: The options in the above command line can be changed to meet your needs. Reference https://github.com/electron-userland/electron-packager or https://github.com/electron-userland/electron-packager/blob/master/usage.txt.  
+Note: The options in the above command line can be changed to meet your needs. Reference https://github.com/electron-userland/electron-packager or https://github.com/electron-userland/electron-packager/blob/master/usage.txt.  
 11. Optional. Rebrand the packages using information from:   http://electron.atom.io/docs/v0.37.5/tutorial/application-distribution/#rebranding-with-downloaded-binaries  
 
 
-Using NW.js 
+## Using NW.js 
 
-We will:
-1. Export the course as a SCO/zip. Although we will not be using an LMS, we want the zip with minified code.
-2. We will modify the contents of the zip (our app) to make it compatible with NW.js.
-3. We will add the NW runtime to our app.
+Summary of steps:  
+1. Prepare a build of your Adapt course.  
+2. Modify the contents of the build to make it compatible with NW.js.   
+3. Add the NW runtime to our app.  
 
 Simple method:
 1) Create a new folder as the root of your app; name it as you'd like.
@@ -93,4 +93,3 @@ package.json:
     "icon": null
   }
 }
-
