@@ -89,30 +89,10 @@ Steps:
     }
 }
 ```
-b.) Modify package.json to reflect your app in accord with http://docs.nwjs.io/en/latest/References/Manifest%20Format.  Ensure the value of “main” accurately reflects the path to index.html.
-6) Download the pre-built zip of nwjs from http://nwjs.io/downloads/. (NOT from the standard Github 'Download ZIP' button). Select stable, then normal.
-7) Unzip the archive. Copy and paste the files (omit the surrounding folder) into the root of your app, not inside package.nw. 
-8) Verify that the root of your app now contains all the files extract from the zip, a folder named package.nw containing your course, and a package.json whose “main” reflects the path to index.html.
-9) To launch, click nw.exe (or nwjs.app)
-10) Documentation: http://docs.nwjs.io/en/latest/ Consult documentation about changing the name of the .exe/.app, application signing, changing icons, and more. 
+6. Modify *package.json* to reflect your app and its needs. Reference http://docs.nwjs.io/en/latest/References/Manifest%20Format.  Ensure the value of `“main”` accurately reflects the path to *index.html*.  
+7. Download the pre-built zip of **nwjs** from http://nwjs.io/downloads/ (not from the standard Github 'Download ZIP' button). Select `stable`, then `normal` for your computer's operating system (not your end-user's). Of course, you can use the latest release candidate if you are so inclined.  
+8. Unzip the downloaded archive. Copy and paste the files (omit the surrounding folder) into the root of your app (not inside *package.nw*).   
+9. Verify that the root of your app now contains all the extracted **nwjs** files, a folder named *package.nw* containing your course, and a *package.json* whose `“main”` accurately reflects the path to *index.html*.
+10. To launch, click *nw.exe* (or *nwjs.app*).  
+11. Optional. Rebrand using information from the documentation: http://docs.nwjs.io/en/latest/  
 
-package.json:
-
-{
-  "main": "package.nw/index.html",
-  "name": "nw-app",
-  "description": "demo app of nwjs",
-  "version": "0.1.0",
-  "keywords": [ "demo", "node-webkit" ],
-  "window": {
-    "title": "nwjs demo",
-    "frame": true,
-    "width": 800,
-    "height": 500,
-    "position": "center",
-    "min_width": 900,
-    "min_height": 400,
-    "resizable": true,
-    "icon": null
-  }
-}
