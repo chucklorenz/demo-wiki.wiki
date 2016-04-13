@@ -28,17 +28,11 @@ Steps:
     - Are the window dimensions found within the `createWindow` function appropriate?   
     - Is your root HTML page named *index.html* as it is in the `createWindow` function?  
     - If you don't want the DevTools frame to be seen as soon as the window opens, comment out the `openDevTools` line.  
-7. Ensure that the file name of *main.js* matches the value in *package.json* for `“main”` and `“scripts.start”`.  (You can change the name of *main.js* as long as the values in *package.json* are changed to match.)  
+7. Ensure that the file name of *main.js* matches the value in *package.json* for `“main”` and `“scripts.start”`.  (You can change the name of *main.js* as long as the values in *package.json* are changed to match.)
 8. The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:
-
- ```
- <script>
-    window.nodeRequire = require;
-    delete window.require;
-    delete window.exports;
-    delete window.module;
- </script>
- ```  
+    ```
+    Code block
+    ```
 9. Navigate into the root of the app and run  
 `npm install electron-prebuilt --save`  
 10. Again from within the root of your app, run  
@@ -92,4 +86,24 @@ Steps:
 8. Verify that the root of your app now contains all the extracted **nwjs** files, a folder named *package.nw* containing your course, and a *package.json* whose `“main”` accurately reflects the path to *index.html*.
 9. To launch, click *nw.exe* (or *nwjs.app*).  
 10. Optional. Rebrand using information from the documentation: http://docs.nwjs.io/en/latest/  
+
+1. item 1
+2. item 2
+
+    ```
+    <script>
+        window.nodeRequire = require;
+        delete window.require;
+        delete window.exports;
+        delete window.module;
+    </script>
+    ````
+3. item 3
+1. item 1
+2. item 2
+
+    ```
+    Code block
+    ```
+3. item 3
 
