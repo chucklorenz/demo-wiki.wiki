@@ -9,42 +9,42 @@ Web technology&mdash;HTML, JavaScript, Backbone&mdash;is at the heart of Adapt. 
 - *electron-packager* (https://github.com/electron-userland/electron-packager): `electron-packager` bundles your app (your Adapt course) with the binaries for easy distribution.  
 - *electron-builder* (https://github.com/electron-userland/electron-builder): `electron-builder` installs the application on the end-user's computer. This is not addressed below.    
 
-Summary of steps:
-1. Prepare a build of your Adapt course.
-2. Modify the contents of the build to make it compatible with electron.
-3. Add the pre-built electron runtime to our app.
-4. Package the app while specifying the operating systems for which it will be built.
+Summary of steps:  
+1. Prepare a build of your Adapt course.  
+2. Modify the contents of the build to make it compatible with electron.  
+3. Add the pre-built electron runtime to our app.  
+4. Package the app while specifying the operating systems for which it will be built.  
 
+>Note: All instructions assume that `npm` has been installed globally.
 
-(use electron or electron-prebuilt)
-
-navigate into the root of the app and run
-npm install electron-prebuilt --save-dev
-
-All instructions assume that npm has been installed globally.
-1. Install the  electron-packager globally. (You may need to do this with advanced permissions.)
-npm install electron-packager -g
-1. ./rub -z m05; then extract.
-2. a.) Copy package.json from electron-quick-start (https://github.com/electron/electron-quick-start/blob/master/package.json) and paste into the root of your app.
-b.) Modify package.json to reflect your app. Primarily “name”, “version”, “description”.
-c.) Copy main.js from electron-quick-start (https://github.com/electron/electron-quick-start/blob/master/main.js) and paste into the root of your app.
-d). Modify main.js as you see fit. Some things to consider: window dimensions found within the createWindow function; is your root HTML page named “index.html” as it is in the createWindow function; comment out the openDevTools line if you don't want the tools to be seen as soon as the window opens.
-e.) Ensure that the file name of “main.js” matches the value in package.json for “main” and “scripts.start”.  (You can change the name of “main.js” as long as the values in package.json are changed to match.)
-f.) The following code eliminates conflicts between “require”symbols. Paste it into the head of index.html:
+1. Install the  `electron-packager` globally. (You may need to do this with advanced permissions.)
+`npm install electron-packager -g`
+2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it or copy and relocate your project's `build` folder.
+3. Copy *package.json* from `electron-quick-start` (https://github.com/electron/electron-quick-start/blob/master/package.json) and paste into the root of your app (your `build` folder).  
+4. Modify *package.json* to reflect your app: “name”, “version”, “description”, etc.  
+5. Copy *main.js* from `electron-quick-start` (https://github.com/electron/electron-quick-start/blob/master/main.js) and paste into the root of your app.  
+6. Modify *main.js* as you see fit. Some modifcations to consider:  
+  - Are the window dimensions found within the `createWindow` function appropriate?   
+  - Is your root HTML page named *index.html* as it is in the `createWindow` function?  
+  - If you don't want the DevTools frame to be seen as soon as the window opens, comment out the `openDevTools` line.  
+7. Ensure that the file name of *main.js* matches the value in *package.json* for `“main”` and `“scripts.start”`.  (You can change the name of *main.js* as long as the values in *package.json* are changed to match.)  
+8. The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:  
+```
 <script>
     window.nodeRequire = require;
     delete window.require;
     delete window.exports;
     delete window.module;
 </script>
-3. Navigate into the root of the app and run
-npm install electron-prebuilt --save
-4. Again from within the root of your app, run
-electron-packager . --all
-or
-electron-packager . --platform=win32 --arch=ia32 --overwrite
-Note: The options in the above command line can be changed to meet your needs. Reference https://github.com/electron-userland/electron-packager or https://github.com/electron-userland/electron-packager/blob/master/usage.txt.
-5. Optional. Rebrand the packages using information from: http://electron.atom.io/docs/v0.37.5/tutorial/application-distribution/#rebranding-with-downloaded-binaries
+```
+9. Navigate into the root of the app and run  
+`npm install electron-prebuilt --save`  
+10. Again from within the root of your app, run  
+`electron-packager . --all`  
+or create a package for a desired operating system by specifying options, like this:  
+`electron-packager . --platform=win32 --arch=ia32 --overwrite`  
+>Note: The options in the above command line can be changed to meet your needs. Reference https://github.com/electron-userland/electron-packager or https://github.com/electron-userland/electron-packager/blob/master/usage.txt.  
+11. Optional. Rebrand the packages using information from:   http://electron.atom.io/docs/v0.37.5/tutorial/application-distribution/#rebranding-with-downloaded-binaries  
 
 
 Using NW.js 
@@ -93,5 +93,4 @@ package.json:
     "icon": null
   }
 }
-
 
