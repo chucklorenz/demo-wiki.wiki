@@ -18,18 +18,18 @@ Summary of steps:
 >Note: All instructions assume that `npm` has been installed globally.
 
 Steps:  
-1. Install the  `electron-packager` globally. (You may need to do this with advanced permissions.)
-`npm install electron-packager -g`
-2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it or copy and relocate your project's `build` folder.
+1. Install the  `electron-packager` globally. (You may need to do this with advanced permissions.)  
+`npm install electron-packager -g`  
+2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it or copy and relocate your project's `build` folder.  
 3. Copy *package.json* from `electron-quick-start` (https://github.com/electron/electron-quick-start/blob/master/package.json) and paste into the root of your app (your `build` folder).  
 4. Modify *package.json* to reflect your app: “name”, “version”, “description”, etc.  
 5. Copy *main.js* from `electron-quick-start` (https://github.com/electron/electron-quick-start/blob/master/main.js) and paste into the root of your app.  
-6. Modify *main.js* as you see fit. Some modifcations to consider:  
-  - Are the window dimensions found within the `createWindow` function appropriate?   
-  - Is your root HTML page named *index.html* as it is in the `createWindow` function?  
-  - If you don't want the DevTools frame to be seen as soon as the window opens, comment out the `openDevTools` line.  
+6. Modify *main.js* as you see fit. Some modifications to consider:  
+    - Are the window dimensions found within the `createWindow` function appropriate?   
+    - Is your root HTML page named *index.html* as it is in the `createWindow` function?  
+    - If you don't want the DevTools frame to be seen as soon as the window opens, comment out the `openDevTools` line.  
 7. Ensure that the file name of *main.js* matches the value in *package.json* for `“main”` and `“scripts.start”`.  (You can change the name of *main.js* as long as the values in *package.json* are changed to match.)  
-8. The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:  
+8. The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:
 ```
 <script>
     window.nodeRequire = require;
@@ -60,14 +60,14 @@ Steps:
 2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it, or copy your project's *build* folder. Move the build into you app folder.  
 3. Rename the build folder *package.nw*.  
 4. The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:  
-```
+    ```
 <script>
     window.nodeRequire = require;
     delete window.require;
     delete window.exports;
     delete window.module;
 </script>
-```
+    ```
 5. Create a *package.json* in the root of your application (not inside *package.nw*). Add the following base code:  
 ```
 {
