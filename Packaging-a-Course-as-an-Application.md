@@ -9,7 +9,7 @@ Web technology&mdash;HTML, JavaScript, Backbone&mdash;is at the heart of Adapt. 
 - *electron-packager* (https://github.com/electron-userland/electron-packager): `electron-packager` bundles your app (your Adapt course) with the binaries for easy distribution.  
 - *electron-builder* (https://github.com/electron-userland/electron-builder): `electron-builder` installs the application on the end-user's computer. This is not addressed below.    
 
-Summary of steps:  
+### Summary of steps:  
 
 1. Prepare a build of your Adapt course.  
 2. Modify the contents of the build to make it compatible with electron.  
@@ -18,7 +18,7 @@ Summary of steps:
 
 >Note: All instructions assume that `npm` has been installed globally.
 
-Steps:  
+###Steps:  
 
 1. Install the  `electron-packager` globally. (You may need to do this with advanced permissions.)  
 `npm install electron-packager -g`  
@@ -53,17 +53,17 @@ Note: The options in the above command line can be changed to meet your needs. R
 
 ## Using NW.js  
 
-Issues to watch for:
+**Issues to watch for:**
 - code signing on Mac  
 - Videos may require extra attention. Test to ensure the component chosen to handle your video is compatible. 
 
-Summary of steps:  
+### Summary of steps:  
 
 1. Prepare a build of your Adapt course.  
 2. Modify the contents of the build to make it compatible with NW.js.   
 3. Add the NW runtime to our app.  
 
-Steps:  
+### Steps:  
 
 1. Create a new folder to serve as the root of your app; name it as you'd like.  
 2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it, or copy your project's *build* folder. Move the build into you app folder.  
