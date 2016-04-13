@@ -56,10 +56,10 @@ Summary of steps:
 3. Add the NW runtime to our app.  
 
 Steps:
-1) Create a new folder to serve as the root of your app; name it as you'd like.
-2) Prepare a build of your Adapt project. Either publish a SCO zip and extract it, or copy your project's *build* folder. Move the build into you app folder. 
-3) Rename the build folder *package.nw*.
-4) The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:  
+1. Create a new folder to serve as the root of your app; name it as you'd like.
+2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it, or copy your project's *build* folder. Move the build into you app folder. 
+3. Rename the build folder *package.nw*.
+4. The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:  
 ```
 <script>
     window.nodeRequire = require;
@@ -68,7 +68,7 @@ Steps:
     delete window.module;
 </script>
 ```
-5) Create a *package.json* in the root of your application (not inside *package.nw*). Add the following base code:  
+5. Create a *package.json* in the root of your application (not inside *package.nw*). Add the following base code:  
 ```
 {
     "main": "package.nw/index.html",
