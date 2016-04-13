@@ -30,14 +30,15 @@ Steps:
     - If you don't want the DevTools frame to be seen as soon as the window opens, comment out the `openDevTools` line.  
 7. Ensure that the file name of *main.js* matches the value in *package.json* for `“main”` and `“scripts.start”`.  (You can change the name of *main.js* as long as the values in *package.json* are changed to match.)  
 8. The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:
-```
-<script>
+
+ ```
+ <script>
     window.nodeRequire = require;
     delete window.require;
     delete window.exports;
     delete window.module;
-</script>
-```
+ </script>
+ ```  
 9. Navigate into the root of the app and run  
 `npm install electron-prebuilt --save`  
 10. Again from within the root of your app, run  
@@ -48,7 +49,11 @@ Note: The options in the above command line can be changed to meet your needs. R
 11. Optional. Rebrand the packages using information from:   http://electron.atom.io/docs/v0.37.5/tutorial/application-distribution/#rebranding-with-downloaded-binaries  
 
 
-## Using NW.js 
+## Using NW.js  
+
+Issues to watch for:
+- code signing on Mac  
+- videos require the correct version of *ffmpegsumo.dll* 
 
 Summary of steps:  
 1. Prepare a build of your Adapt course.  
@@ -59,25 +64,17 @@ Steps:
 1. Create a new folder to serve as the root of your app; name it as you'd like.  
 2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it, or copy your project's *build* folder. Move the build into you app folder.  
 3. Rename the build folder *package.nw*.  
-4. The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:  
-    ```
-<script>
-    window.nodeRequire = require;
-    delete window.require;
-    delete window.exports;
-    delete window.module;
-</script>
-    ```
-5. Create a *package.json* in the root of your application (not inside *package.nw*). Add the following base code:  
+4. Create a *package.json* in the root of your application (not inside *package.nw*). Add the following base code:  
 ```
 {
     "main": "package.nw/index.html",
     "name": "nw-app",
-    "description": "demo app of nwjs",
+    "description": "my app that does this and that",
     "version": "0.1.0",
-    "keywords": [ "demo", "node-webkit" ],
+    "keywords": [ "demo", "this", "that" ],
+    "nodejs": false,
     "window": {
-        "title": "nwjs demo",
+        "title": "myapp demo",
         "frame": true,
         "width": 800,
         "height": 500,
@@ -89,10 +86,10 @@ Steps:
     }
 }
 ```
-6. Modify *package.json* to reflect your app and its needs. Reference http://docs.nwjs.io/en/latest/References/Manifest%20Format.  Ensure the value of `“main”` accurately reflects the path to *index.html*.  
-7. Download the pre-built zip of **nwjs** from http://nwjs.io/downloads/ (not from the standard Github 'Download ZIP' button). Select `stable`, then `normal` for your computer's operating system (not your end-user's). Of course, you can use the latest release candidate if you are so inclined.  
-8. Unzip the downloaded archive. Copy and paste the files (omit the surrounding folder) into the root of your app (not inside *package.nw*).   
-9. Verify that the root of your app now contains all the extracted **nwjs** files, a folder named *package.nw* containing your course, and a *package.json* whose `“main”` accurately reflects the path to *index.html*.
-10. To launch, click *nw.exe* (or *nwjs.app*).  
-11. Optional. Rebrand using information from the documentation: http://docs.nwjs.io/en/latest/  
+4. Modify *package.json* to reflect your app and its needs. Reference http://docs.nwjs.io/en/latest/References/Manifest%20Format.  Ensure the value of `“main”` accurately reflects the path to *index.html*.  
+6. Download the pre-built zip of **nwjs** from http://nwjs.io/downloads/ (not from the standard Github 'Download ZIP' button). Select `stable`, then `normal` for your computer's operating system (not your end-user's). Of course, you can use the latest release candidate if you are so inclined.  
+7. Unzip the downloaded archive. Copy and paste the files (omit the surrounding folder) into the root of your app (not inside *package.nw*).   
+8. Verify that the root of your app now contains all the extracted **nwjs** files, a folder named *package.nw* containing your course, and a *package.json* whose `“main”` accurately reflects the path to *index.html*.
+9. To launch, click *nw.exe* (or *nwjs.app*).  
+10. Optional. Rebrand using information from the documentation: http://docs.nwjs.io/en/latest/  
 
