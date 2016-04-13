@@ -55,10 +55,10 @@ Summary of steps:
 2. Modify the contents of the build to make it compatible with NW.js.   
 3. Add the NW runtime to our app.  
 
-Steps:
-1. Create a new folder to serve as the root of your app; name it as you'd like.
-2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it, or copy your project's *build* folder. Move the build into you app folder. 
-3. Rename the build folder *package.nw*.
+Steps:  
+1. Create a new folder to serve as the root of your app; name it as you'd like.  
+2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it, or copy your project's *build* folder. Move the build into you app folder.  
+3. Rename the build folder *package.nw*.  
 4. The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:  
 ```
 <script>
