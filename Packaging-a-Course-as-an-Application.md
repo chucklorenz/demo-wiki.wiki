@@ -49,6 +49,7 @@ or create a package for a desired operating system by specifying options, like t
 `electron-packager . --platform=win32 --arch=ia32 --overwrite`  
 Note: The options in the above command line can be changed to meet your needs. Reference https://github.com/electron-userland/electron-packager or https://github.com/electron-userland/electron-packager/blob/master/usage.txt.  
 11. Optional. Rebrand the packages using information from:   http://electron.atom.io/docs/v0.37.5/tutorial/application-distribution/#rebranding-with-downloaded-binaries  
+<div float align=right><a href="#top">Back to Top</a></div> 
 
 
 ## Using NW.js  
@@ -96,4 +97,5 @@ Note: The options in the above command line can be changed to meet your needs. R
 7. Unzip the downloaded archive. Copy and paste the files (omit the surrounding folder) into the root of your app (not inside *package.nw*).   
 8. Verify that the root of your app now contains all the extracted **nwjs** files, a folder named *package.nw* containing your course, and a *package.json* whose `“main”` accurately reflects the path to *index.html*.
 9. To launch, click *nw.exe* (or *nwjs.app*).  
-10. Optional. Rebrand using information from the documentation: http://docs.nwjs.io/en/latest/  
+10. Optional. Rebrand using information from the documentation: http://docs.nwjs.io/en/latest/   
+<div float align=right><a href="#top">Back to Top</a></div>
