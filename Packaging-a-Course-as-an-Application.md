@@ -17,6 +17,7 @@ Summary of steps:
 
 >Note: All instructions assume that `npm` has been installed globally.
 
+Steps:  
 1. Install the  `electron-packager` globally. (You may need to do this with advanced permissions.)
 `npm install electron-packager -g`
 2. Prepare a build of your Adapt project. Either publish a SCO zip and extract it or copy and relocate your project's `build` folder.
@@ -54,18 +55,40 @@ Summary of steps:
 2. Modify the contents of the build to make it compatible with NW.js.   
 3. Add the NW runtime to our app.  
 
-Simple method:
-1) Create a new folder as the root of your app; name it as you'd like.
-2) rub -z m05; Move the zip into you app folder and extract. 
-3) Rename the interior folder package.nw.
-4) The following code eliminates conflicts between “require”symbols. Paste it into the head of index.html:
+Steps:
+1) Create a new folder to serve as the root of your app; name it as you'd like.
+2) Prepare a build of your Adapt project. Either publish a SCO zip and extract it, or copy your project's *build* folder. Move the build into you app folder. 
+3) Rename the build folder *package.nw*.
+4) The following code eliminates conflicts between “require” symbols. Paste it into the head of *index.html*:  
+```
 <script>
     window.nodeRequire = require;
     delete window.require;
     delete window.exports;
     delete window.module;
 </script>
-5) a.) Copy package.json from below and paste into the root of your app, not inside package.nw.
+```
+5) Create a *package.json* in the root of your application (not inside *package.nw*). Add the following base code:  
+```
+{
+    "main": "package.nw/index.html",
+    "name": "nw-app",
+    "description": "demo app of nwjs",
+    "version": "0.1.0",
+    "keywords": [ "demo", "node-webkit" ],
+    "window": {
+        "title": "nwjs demo",
+        "frame": true,
+        "width": 800,
+        "height": 500,
+        "position": "center",
+        "min_width": 900,
+        "min_height": 400,
+        "resizable": true,
+        "icon": null
+    }
+}
+```
 b.) Modify package.json to reflect your app in accord with http://docs.nwjs.io/en/latest/References/Manifest%20Format.  Ensure the value of “main” accurately reflects the path to index.html.
 6) Download the pre-built zip of nwjs from http://nwjs.io/downloads/. (NOT from the standard Github 'Download ZIP' button). Select stable, then normal.
 7) Unzip the archive. Copy and paste the files (omit the surrounding folder) into the root of your app, not inside package.nw. 
