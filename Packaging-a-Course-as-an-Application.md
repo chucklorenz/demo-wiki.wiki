@@ -55,7 +55,7 @@ Note: The options in the above command line can be changed to meet your needs. R
 
 Issues to watch for:
 - code signing on Mac  
-- videos require the correct version of *ffmpegsumo.dll* 
+- Videos may require extra attention. Test to ensure the component chosen to handle your video is compatible. 
 
 Summary of steps:  
 
