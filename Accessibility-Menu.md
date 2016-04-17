@@ -68,8 +68,25 @@ To override this default behaviour, add the class `no-state` to the component. T
 As a component developer, you can take advantage of the accessibility features present in the Adapt core by  
 - extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) 
 - adding ARIA roles and labels to your template
-- processing significant user-supplied text in your template with `a11y_text`
-- providing sample text for inclusion in *course.json*'s `_globals.components`   
+``` javascript  
+//Example of ARIA role and aria-label: 
+<div class="mynewcomp-inner component-inner" role="region" aria-label="{{_globals._components._mynewcomp.ariaRegion}}">
+```  
+- processing significant user-supplied text in your template with `a11y_text`  
+``` javascript  
+//Example of processing body text with a11y_text:  
+<div class="mynewcomp-content-body-inner">{{{a11y_text body}}}</div>
+```  
+- providing sample text in *example.json* for inclusion in *course.json*'s `_globals._components` 
+``` javascript  
+//Add the _mynewcomp section to the _globals in your course.json:  
+"_globals": {
+        "_components": {
+            "_mynewcomp": {
+                "ariaRegion": "This component is made up of things that do this and that. Select the thingamajig to access the content.",
+                "instruction": ""
+            },  
+```
 
 
     - caveat about not explaining ARIA
