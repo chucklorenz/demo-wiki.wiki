@@ -10,6 +10,9 @@ Accessibility is a short way of referring to:
 - the features in Adapt that make content usable to persons with low- or no-vision and to those who do not use a mouse;
 - industry standards such as the W3C's [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/intro/wcag) and regional standards such as the Equality Act in Europe, BS 8878:2010 in the UK, and section 508 in the US.  
 
+The goal of Adapt's accessibility feature is to aid users and screen readers by making every piece of content tabbable and readable. The rationale behind it is to ensure the Adapt framework adheres to the W3C2 AA standards
+where possible.  
+
 ## How does the accessibility feature function in Adapt?  
 
 All Adapt courses have the accessibility feature built-in. However, it must be enabled by the course author and activated by the learner.
