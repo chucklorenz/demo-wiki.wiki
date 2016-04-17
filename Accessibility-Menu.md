@@ -5,11 +5,6 @@
 2. [For the learner: How does the accessibility feature function in Adapt?](#how-does-the-accessibility-feature-function-in-adapt)
 3. [For the course author: Make your course accessible.](#make-your-course-accessible)  
 4. [For the plug-in developer: Make your plug-in accessible.](#make-your-plug-in-accessible)  
-    - caveat about not explaining ARIA
-    - accessibility.js
-    - jquery.a11y.js
-    - [Accessibility: worked example](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility:-worked-example)
-    - resources
 
 ## What is meant by accessibility? 
 
@@ -69,6 +64,19 @@ All components that conform to Adapt standards by extending the [*componentView.
 To override this default behaviour, add the class `no-state` to the component. This class does not control CSS styles; rather it controls whether [*state.hbs*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/templates/partials/state.hbs) will be added to the component. [adapt-contrib-blank](https://github.com/adaptlearning/adapt-contrib-blank/blob/master/js/adapt-contrib-blank.js) automatically adds the class to itself. [adapt-contrib-graphic](https://github.com/adaptlearning/adapt-contrib-graphic) does not. Although rare, there may be scenarios in which it is important to track whether an image and/or its alt text have been presented to a learner. A clue may be whether you are tracking the image with [adapt-contrib-pageLevelProgress](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress) for sighted learners.
 
 ## Make your plug-in accessible.  
+
+As a component developer, you can take advantage of the accessibility features present in the Adapt core by  
+- extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) 
+- adding ARIA roles and labels to your template
+- processing significant user-supplied text in your template with `a11y_text`
+- providing sample text for inclusion in *course.json*'s `_globals.components`   
+
+
+    - caveat about not explaining ARIA
+    - accessibility.js
+    - jquery.a11y.js
+    - [Accessibility: worked example](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility:-worked-example)
+    - resources
 
 (Saving these for later use:   
 https://www.paciellogroup.com/blog/2012/05/html5-accessibility-chops-hidden-and-aria-hidden/  
