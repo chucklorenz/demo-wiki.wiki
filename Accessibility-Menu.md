@@ -62,7 +62,7 @@ Give care to charts and diagrams. If an adequate description and interpretation 
 
 >Note: Often confused with the alt attribute, the [title](http://www.w3schools.com/tags/att_global_title.asp) attribute plays a minor role in accessibility. It can hinder efforts to be accessible if employed improperly. 
 
-#### no-state class  
+#### `no-state` class  
 
 All components that conform to Adapt standards by extending the [*componentView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) report their state&mdash;complete or incomplete&mdash;in ARIA labels. Reporting state is unnecessary for most components that are not interactive. And its unexpected presence may distract the learner.
 
