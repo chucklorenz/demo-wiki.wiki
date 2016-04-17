@@ -49,7 +49,7 @@ The Adapt framework gathers these descriptions in the *course.json* file in a se
 
 All images should have an alt attribute. The value assigned to this attribute is often called "alt text". Whether or not the alt attribute is assigned alt text depends on the purpose of the image. Nonetheless, the alt attribute should be present in all cases, even if it is not assigned a value, e.g., `alt=""`.
 
-Graphics in courses fall into two broad categories: images that convey course content and those that don't. Focus on those that do. Decide which images represent information significant to your content. Assign alt text to these images. Balance your decisions with the understanding of the additional time it will take your visually impaired learner to scan through the page. A description of your course avatar's physical characteristics may have significance for some topics but not for others.
+Graphics in courses fall into two broad categories: images that convey course content and those that don't. Focus on those that do. Decide which images represent information significant to your content. Assign alt text to these images. Balance your decisions with a recognition of the additional time it will take your visually impaired learner to scan through the page. A description of your course avatar's physical characteristics may have significance for some topics but not for others.
 
 Give care to charts and diagrams. If an adequate description and interpretation is provided in the text, it is possible that no alt text is needed. 
 
