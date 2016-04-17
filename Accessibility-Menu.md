@@ -18,7 +18,7 @@
 
 Accessibility is a short way of referring to:   
 - the features in Adapt that make content usable to persons with low- or no-vision and to those who do not use a mouse;
-- industry standards such as the W3C's [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/intro/wcag) and national standards such as BS 8878:2010 in the UK and section 508 in the US.  
+- industry standards such as the W3C's [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/intro/wcag) and regional standards such as the Equality Act in Europe, BS 8878:2010 in the UK, and section 508 in the US.  
 
 ## How does the accessibility feature function in Adapt?  
 
@@ -57,6 +57,16 @@ The Adapt framework gathers these descriptions in the *course.json* file in a se
 
 #### alt attribute  
 
-#### no-state class
+All images should have an alt attribute. The value assigned to this attribute is often called "alt text". Whether or not the alt attribute is assigned alt text depends on the purpose of the image. Nonetheless, the alt attribute should be present in all cases, even if it is not assigned a value, e.g., `alt=""`.
+
+Graphics in courses fall into two broad categories: images that convey course content and those that don't. Focus on those that do. Decide which images represent information significant to your content. Assign alt text to these images. Balance your decisions with the understanding of the additional time it will take your visually impaired learner to scan through the page. A description of your course avatar's physical characteristics may have significance for some topics but not for others.
+
+Give care to charts and diagrams. If an adequate description and interpretation is provided in the text, it is possible that no alt text is needed. 
+
+>Note: Often confused with the alt attribute, the [title](http://www.w3schools.com/tags/att_global_title.asp) attribute plays a minor role in accessibility. It can hinder efforts to be accessible if employed improperly. 
+
+#### no-state class  
+
+
 
 ## Make your plug-in accessible.  
