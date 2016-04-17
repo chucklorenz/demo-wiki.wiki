@@ -24,7 +24,7 @@ Accessibility is a short way of referring to:
 
 All Adapt courses have the accessibility feature built-in. However, it must be enabled by the course author and activated by the learner.
 
-To activate the accessibility feature while viewing a course, press the keyboard's Tab button.
+To activate the accessibility feature while viewing a course, press the Tab key. A button is displayed: "Turn accessibility on?". Press the Enter/Return key. (If the Enter/Return key is not pressed, the button will continue to display until tabbing encounters the first naturally tabbable element in the page.)
 
 Once the feature is activated, pressing the Tab key navigates the learner through content, focused content regions are highlighted within an outline, and ARIA labels are enabled for screen readers.  
 
