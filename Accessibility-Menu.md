@@ -70,3 +70,7 @@ Give care to charts and diagrams. If an adequate description and interpretation 
 
 
 ## Make your plug-in accessible.  
+
+(Saving these for later use:   
+https://www.paciellogroup.com/blog/2012/05/html5-accessibility-chops-hidden-and-aria-hidden/  
+http://www.karlgroves.com/2013/03/02/name-state-role-and-value-whats-it-all-about/)
