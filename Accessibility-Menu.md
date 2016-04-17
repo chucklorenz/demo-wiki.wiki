@@ -89,6 +89,15 @@ As a component developer, you can take advantage of the accessibility features p
             },  
 ```
 
+>Note: Some components can never be accessible. Those which rely on making sighted judgments or those
+components which require a level of visual special awareness should be specifically labelled as
+inaccessible. To mark a plug-in as inaccessible, add the following line of code to the plug-in's preRender function:  
+``` javascript  
+preRender: function() {
+    this.$el.addClass("not-accessible");
+    // other code
+},
+```
 
     - caveat about not explaining ARIA
     - accessibility.js
