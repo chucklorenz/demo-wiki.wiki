@@ -68,7 +68,7 @@ To override this default behaviour, add the class `no-state` to the component. T
 
 As a component developer, you can take advantage of the accessibility features present in the Adapt core by  
 - extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) 
-- adding ARIA roles and labels to your template
+- adding [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) to your template
 ``` javascript  
 //Example of ARIA role and aria-label: 
 <div class="mynewcomp-inner component-inner" role="region" aria-label="{{_globals._components._mynewcomp.ariaRegion}}">
