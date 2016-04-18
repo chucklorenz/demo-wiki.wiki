@@ -73,6 +73,9 @@ As a component developer, you can take advantage of the accessibility features p
 //Example of ARIA role and aria-label: 
 <div class="mynewcomp-inner component-inner" role="region" aria-label="{{_globals._components._mynewcomp.ariaRegion}}">
 ```  
+Essential technical guidance can be found in two doucments:
+    - [The Adapt Accessibility Standards and Guidelines]().  
+
 - processing significant user-supplied text in your template with `a11y_text`  
 ``` javascript  
 //Example of processing body text with a11y_text:  
@@ -90,8 +93,8 @@ As a component developer, you can take advantage of the accessibility features p
 ```
 
 >Note: Some components can never be accessible. Those which rely on making sighted judgments or those
-components which require a level of visual special awareness should be specifically labelled as
-inaccessible. To mark a plug-in as inaccessible, add the following line of code to the plug-in's preRender function:  
+components which require a level of visual special awareness should be specifically labeled as
+inaccessible. To mark a plug-in as inaccessible, add the following line of code to the plug-in's `preRender` function:  
 ``` javascript  
 preRender: function() {
     this.$el.addClass("not-accessible");
