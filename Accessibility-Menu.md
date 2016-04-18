@@ -75,7 +75,7 @@ As a component developer, you can take advantage of the accessibility features p
 ```  
 >**Essential technical guidance** can be found in three documents:  
     - [*The Adapt Accessibility Standards and Guidelines*]() provides instruction and examples useful for implementing ARIA in templates.   
-    - [jquery.a11y README](https://github.com/adaptlearning/jquery.a11y) 
+    - [jquery.a11y README](https://github.com/adaptlearning/jquery.a11y) provides usage examples, functions references, and style descriptions.   
     - [*Accessibility in Adapt: A Technical Perspective*]() provides information about the properties, methods, and events found in accessibility.js and [jquery.a11y.js](https://github.com/adaptlearning/jquery.a11y).  
 
 - processing significant user-supplied text in your template with `a11y_text`  
