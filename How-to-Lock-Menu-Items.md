@@ -23,4 +23,4 @@ _force
 *src/core/js/models/adaptModel.js*
 Matt: please note that I have instructed that all lockTypes including custom to be assigned in course.json, and that custom requires an additional assignment of `_lockedBy`in contentObjects.json.
 
-Complete page: How to ensure the menu can be locked. 
+Complete page: Developers Guide: Menu. How to ensure the menu can be locked. 
