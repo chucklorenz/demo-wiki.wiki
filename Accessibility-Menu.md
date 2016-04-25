@@ -83,7 +83,7 @@ The plug-in developer can ensure a component is accessible by taking several ste
 - [Extend *componentView.js*](#extend-componentviewjs)
 - [Add ARIA roles and labels](#add-aria-roles-and-labels)
 - [Process text with `a11y_text`](#process-text-with-a11y_text)
-- [Provide sample text for `_globals`]()
+- [Provide sample text for `_globals`](#provide-sample-text-for-_globals)
 
   
 ### Extend *componentView.js*  
@@ -122,7 +122,9 @@ You could hard-code the description and instruction into the aria-label, but it 
             },  
 ```
 
->Note: Some components can never be accessible. Those which rely on making sighted judgments or those
+### Inaccessible plug-ins
+
+Some components can never be accessible. Those which rely on making sighted judgments or those
 components which require a level of visual special awareness should be specifically labeled as
 inaccessible. To mark a plug-in as inaccessible, add the following line of code to the plug-in's `preRender` function:  
 ``` javascript  
