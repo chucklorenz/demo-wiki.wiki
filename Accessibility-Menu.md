@@ -82,7 +82,7 @@ Some components can never be accessible. Components which rely on making sighted
 The plug-in developer can ensure a component is accessible by taking several steps: 
 - [Extend *componentView.js*](#extend-componentviewjs)
 - [Add ARIA roles and labels](#add-aria-roles-and-labels)
-- [Process text with `a11y_text`](processing significant user-supplied text in your template with `a11y_text` )
+- [Process text with `a11y_text`](#process-text-with-a11y_text)
 
   
 ### Extend *componentView.js*  
@@ -101,11 +101,12 @@ ARIA roles and labels are described by [ARIA roles and labels](https://github.co
     - [*Accessibility in Adapt: A Technical Perspective*]() provides information about the properties, methods, and events found in [accessibility.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/accessibility.js) and [jquery.a11y.js](https://github.com/adaptlearning/jquery.a11y).  
 
 ### Process text with `a11y_text` 
-Processing significant user-supplied text in your template with `a11y_text`  
+Course authors may include HTML tags in their text content. Sometimes it is welcomed and extends the plug-in's usefulness. Sometimes it undermines accessibility. Some HTML elements, such as `<div>` and `<span>`, do not have a natural ability to receive focus. This removes them from the tabbing order and makes their content unreachable by screen readers. You can make such content tabbable and accessible by processing it with `a11y_text`.  `a11y_text` is a function found within Adapt's *jquery.a11y.js*. Implement it in your template as in the model below:  
 ``` javascript  
 //Example of processing body text with a11y_text:  
 <div class="mynewcomp-content-body-inner">{{{a11y_text body}}}</div>
 ```  
+
 - providing sample text in *example.json* for inclusion in *course.json*'s `_globals._components` 
 ``` javascript  
 //Add the _mynewcomp section to the _globals in your course.json:  
