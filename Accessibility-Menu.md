@@ -68,7 +68,7 @@ To override this default behaviour, add the class `no-state` to the non-interact
 
 #### `not-accessible` class
 
-Some components can never be accessible. Components which rely on making sighted judgments or which require a level of visual special awareness can be skipped over when the course has accessibility enabled. To achieve this, assign the component the class `not-accessible`. Doing that will remove the component from the tabbing order. Be sure to configure these components as optional, since they will never be completed by the learner who relies on tabbing.
+Some components can never be accessible. Components which rely on making sighted judgments or which require a level of visual special awareness can be skipped over when the course has accessibility enabled. To achieve this, assign the component the class `not-accessible`. Doing that will remove the component from the tabbing order. Be sure to configure these components as [optional](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes), since they will never be completed by the learner who relies on tabbing.
 
 ## Make your plug-in accessible.  
 
