@@ -29,7 +29,7 @@ To ensure a course is accessible to the learner, the course author takes several
 - [Add *_global* ARIA labels for non-core plug-ins](#add-_global-aria-labels-for-non-core-plug-ins)  
 - [Attend to images: alt text](#alt-attribute)
 - [Attend to images: `no-state`](#no-state-class)
-- [Attend to inaccessible components: `not-accessible`]
+- [Attend to inaccessible components: `not-accessible`](#not-accessible-class)
 
 ### Enable accessibility
 
