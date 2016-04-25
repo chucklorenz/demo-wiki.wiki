@@ -90,7 +90,6 @@ The plug-in developer can ensure a component is accessible by taking several ste
 - [Process text with `a11y_text`](#process-text-with-a11y_text)
 - [Provide sample text for `_globals`](#provide-sample-text-for-_globals)
 
-  
 ### Extend *componentView.js*  
 
 Extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) is the first step in ensuring your component integrates Adapt's accessibility feature.  
