@@ -8,7 +8,8 @@
 
 Accessibility is a short way of referring to:   
 - the features in Adapt that make content usable to persons with low- or no-vision and to those who do not use a mouse;
-- industry standards such as the W3C's [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/intro/wcag) and regional standards such as the Equality Act in Europe, BS 8878:2010 in the UK, and section 508 in the US.  
+- industry standards such as the W3C's [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/intro/wcag)
+- [government regulations](http://www.powermapper.com/blog/government-accessibility-standards/) such as the Equality Act in Europe, BS 8878:2010 in the UK, and section 508 in the US.  
 
 The goal of Adapt's accessibility feature is to aid users and screen readers by making every piece of content tabbable and readable. The rationale behind it is to ensure the Adapt framework adheres to the W3C2 AA standards
 where possible.  
@@ -78,9 +79,17 @@ Some components can never be accessible. Components which rely on making sighted
 
 ## Make your plug-in accessible.  
 
-The component developer can take advantage of the accessibility features present in the Adapt core by  
-- extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) 
-- adding [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) to your template
+The plug-in developer can ensure a component is accessible by taking several steps: 
+- [Extend *componentView.js*]
+- [Add ARIA roles and labels]
+
+  
+### Extend *componentView.js*  
+
+Extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) is the first step in ensuring your component integrates Adapt's accessibility feature. 
+
+### Add ARIA roles and labels
+ARIA roles and labels are described by [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) to your template
 ``` javascript  
 //Example of ARIA role and aria-label: 
 <div class="mynewcomp-inner component-inner" role="region" aria-label="{{_globals._components._mynewcomp.ariaRegion}}">
