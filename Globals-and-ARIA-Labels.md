@@ -2,7 +2,7 @@
 
 `_globals` and `_accessibility._ariaLabels` are found in *src/course/en/course.json* in the Adapt framework. They are configured in the Adapt authoring tool in the Project configuration menu. 
 
-## `_globals`
+### `_globals`
 
 `_globals` are used by assistive technology such as screen readers. They provide a description a plug-in's basic function and guidance about how to access its content. They are enabled when Adapt's accessibility feature is activated by the learner, but they are never visible. They are instead announced by a screen reader. 
 
@@ -80,7 +80,7 @@ These values rarely require editing, but they are exposed in case a course autho
         },
 ```  
 
-## `_accessibility _ariaLabels`
+### `_accessibility _ariaLabels`
 
 The aria-labels in this section of *course.json* are for various modules and elements built into the Adapt framework. Like the "_globals", these, too, rarely require editing. They are exposed in case a course author feels the learner can benefit from a different description. 
 
