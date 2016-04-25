@@ -22,6 +22,7 @@ All Adapt courses have the accessibility feature built-in. However, it must be e
 To activate the accessibility feature while viewing a course, press the Tab key. A button is displayed: "Turn accessibility on?". Press the Enter/Return key. (If the Enter/Return key is not pressed, the button will continue to display until tabbing encounters the first naturally tabbable element in the page.)
 
 Once the feature is activated, pressing the Tab key navigates the learner through content, focused content regions are highlighted with an outline, and ARIA labels are enabled for assistive technology such as screen readers.  
+<div float align=right><a href="#top">Back to Top</a></div>  
 
 ## Make your course accessible.  
 
@@ -53,6 +54,8 @@ You cannot assume that a third-party plug-in adequately supports accessibility. 
 The bulk of Adapt course content is found in presentation components and question components. The sighted learner has the ability to scan the page to determine what next step she'll take to access the content. Because low-vision can impede this ability, each component presents an `aria-label` that describes how it functions. ARIA labels are not visible; they are announced by screen readers. Regardless of how many times a particular component is used within a course, the same description of it is announced to the learner.    
 
 The Adapt framework gathers these descriptions in the *course.json* file in a section called [`"_globals"`](https://github.com/chucklorenz/demo-wiki/wiki/Globals-and-ARIA-Labels). You'll find the same descriptions in the Adapt authoring tool in the Accessibility section of the Project configuration menu. Adapt provides descriptions for the core plug-ins. It cannot provide descriptions for plug-ins it does not about. If you use a third-party plug-in AND if the accessibility feature is important to your learners, ensure your plug-in has an entry in `"_globals"`.  
+<div float align=right><a href="#top">Back to Top</a></div>
+
 
 ### Attend to images  
 
@@ -76,7 +79,8 @@ To override this default behaviour, add the class `no-state` to the non-interact
 
 #### `not-accessible` class
 
-Some components can never be accessible. Components which rely on making sighted judgments or which require a level of visual special awareness can be skipped over when the course has accessibility enabled. To achieve this, assign the component the class `not-accessible`. Doing that will remove the component from the tabbing order. Be sure to configure these components as [optional](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes), since they will never be completed by the learner who relies on tabbing.
+Some components can never be accessible. Components which rely on making sighted judgments or which require a level of visual special awareness can be skipped over when the course has accessibility enabled. To achieve this, assign the component the class `not-accessible`. Doing that will remove the component from the tabbing order. Be sure to configure these components as [optional](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes), since they will never be completed by the learner who relies on tabbing.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ## Make your plug-in accessible.  
 
@@ -89,7 +93,8 @@ The plug-in developer can ensure a component is accessible by taking several ste
   
 ### Extend *componentView.js*  
 
-Extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) is the first step in ensuring your component integrates Adapt's accessibility feature. 
+Extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) is the first step in ensuring your component integrates Adapt's accessibility feature.  
+<div float align=right><a href="#top">Back to Top</a></div> 
 
 ### Add ARIA roles and labels
 ARIA roles and labels are described by [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) to your template
@@ -108,6 +113,8 @@ Course authors may include HTML tags in their text content. Sometimes it is welc
 //Example of processing body text with a11y_text:  
 <div class="mynewcomp-content-body-inner">{{{a11y_text body}}}</div>
 ```  
+  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ### Provide sample text for `_globals`
 The sighted learner can scan a plug-in to determine how to interact with it. The learner who relies on a screen reader requires a description of the component or an instruction to know how to interact with it. Your plug-in should provide this description in an aria-label that is associated with `role="region"` and that is located in your component's root div. Reference the template of any of Adapt's [core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components) for a model. 
