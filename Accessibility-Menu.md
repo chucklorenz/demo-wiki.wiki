@@ -138,6 +138,6 @@ preRender: function() {
 ## Resources
  
 - https://www.w3.org/WAI/intro/aria
-- https://www.paciellogroup.com/blog/2012/05/html5-accessibility-chops-hidden-and-aria-hidden/  
+- [HTML5 Accessibility Chops: hidden and aria-hidden (The Paciello Group)](https://www.paciellogroup.com/blog/2012/05/html5-accessibility-chops-hidden-and-aria-hidden/)  
 - http://www.karlgroves.com/2013/03/02/name-state-role-and-value-whats-it-all-about/)
 - [Accessibility: worked example](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility:-worked-example)
