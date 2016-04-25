@@ -81,7 +81,7 @@ Some components can never be accessible. Components which rely on making sighted
 
 The plug-in developer can ensure a component is accessible by taking several steps: 
 - [Extend *componentView.js*](#extend-componentviewjs)
-- [Add ARIA roles and labels]
+- [Add ARIA roles and labels](#add-aria-roles-and-labels)
 
   
 ### Extend *componentView.js*  
@@ -99,7 +99,8 @@ ARIA roles and labels are described by [ARIA roles and labels](https://github.co
     - [jquery.a11y README](https://github.com/adaptlearning/jquery.a11y) provides usage examples, functions references, and style descriptions.   
     - [*Accessibility in Adapt: A Technical Perspective*]() provides information about the properties, methods, and events found in [accessibility.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/accessibility.js) and [jquery.a11y.js](https://github.com/adaptlearning/jquery.a11y).  
 
-- processing significant user-supplied text in your template with `a11y_text`  
+### Process text with `a11y_text` 
+Processing significant user-supplied text in your template with `a11y_text`  
 ``` javascript  
 //Example of processing body text with a11y_text:  
 <div class="mynewcomp-content-body-inner">{{{a11y_text body}}}</div>
