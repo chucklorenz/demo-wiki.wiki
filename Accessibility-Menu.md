@@ -23,7 +23,7 @@ Once the feature is activated, pressing the Tab key navigates the learner throug
 
 ## Make your course accessible.  
 
-To ensure a course is accessible to the learner, the course author takes several steps:  
+The course author can ensure a course is accessible by taking several steps:  
 - [Enable accessibility](#enable-accessibility)
 - [Use plug-ins that support accessibility](#use-plug-ins-that-support-accessibility)  
 - [Add *_global* ARIA labels for non-core plug-ins](#add-_global-aria-labels-for-non-core-plug-ins)  
