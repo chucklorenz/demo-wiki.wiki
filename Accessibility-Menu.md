@@ -93,7 +93,7 @@ The plug-in developer can ensure a component is accessible by taking several ste
 ### Extend *componentView.js*  
 
 Extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) is the first step in ensuring your component integrates Adapt's accessibility feature.  
-<div float align=right><a href="#top">Back to Top</a></div> 
+<div float align=right><a href="#top">Back to Top</a></div>  
 
 ### Add ARIA roles and labels
 ARIA roles and labels are described by [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) to your template
