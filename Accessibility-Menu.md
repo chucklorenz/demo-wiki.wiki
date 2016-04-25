@@ -12,14 +12,14 @@ Accessibility is a short way of referring to:
 - industry standards such as the W3C's [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/intro/wcag)
 - [government regulations](http://www.powermapper.com/blog/government-accessibility-standards/) such as the Equality Act in Europe, BS 8878:2010 in the UK, and section 508 in the US.  
 
-The goal of Adapt's accessibility feature is to aid users and screen readers by making every piece of content tabbable and readable. The rationale behind it is to ensure the Adapt framework adheres to the W3C2 AA standards
+The goal of Adapt's accessibility feature is to aid users and screen readers by making every piece of content keyboard-accessible and readable. The rationale behind it is to ensure the Adapt framework adheres to the W3C2 AA standards
 where possible.  
 
 ## How does the accessibility feature function in Adapt?  
 
 All Adapt courses have the accessibility feature built-in. However, it must be enabled by the course author and activated by the learner.
 
-To activate the accessibility feature while viewing a course, press the Tab key. A button is displayed: "Turn accessibility on?". Press the Enter/Return key. (If the Enter/Return key is not pressed, the button will continue to display until tabbing encounters the first naturally tabbable element in the page.)
+To activate the accessibility feature while viewing a course, press the Tab key. A button is displayed: "Turn accessibility on?". Press the Enter/Return key. (If the Enter/Return key is not pressed, the button will continue to display until tabbing encounters the first naturally "tabbable" element in the page.)
 
 Once the feature is activated, pressing the Tab key navigates the learner through content, focused content regions are highlighted with an outline, and ARIA labels are enabled for assistive technology such as screen readers.  
 <div float align=right><a href="#top">Back to Top</a></div>  
@@ -107,7 +107,7 @@ ARIA roles and labels are described by [ARIA roles and labels](https://github.co
     - [*Accessibility in Adapt: A Technical Perspective*]() provides information about the properties, methods, and events found in [accessibility.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/accessibility.js) and [jquery.a11y.js](https://github.com/adaptlearning/jquery.a11y).  
 
 ### Process text with `a11y_text` 
-Course authors may include HTML tags in their text content. Sometimes it is welcomed and extends the plug-in's usefulness. Sometimes it undermines accessibility. Some HTML elements, such as `<div>` and `<span>`, do not have a natural ability to receive focus. This removes them from the tabbing order and makes their content unreachable by screen readers. You can make such content tabbable and accessible by processing it with `a11y_text`.  `a11y_text` is a function found within Adapt's *jquery.a11y.js*. Implement it in your template as in the model below:  
+Course authors may include HTML tags in their text content. Sometimes it is welcomed and extends the plug-in's usefulness. Sometimes it undermines accessibility. Some HTML elements, such as `<div>` and `<span>`, do not have a natural ability to receive focus. This removes them from the tabbing order and makes their content unreachable by screen readers. You can make such content keyboard-accessible and accessible by processing it with `a11y_text`.  `a11y_text` is a function found within Adapt's *jquery.a11y.js*. Implement it in your template as in the model below:  
 ``` javascript  
 //Example of processing body text with a11y_text:  
 <div class="mynewcomp-content-body-inner">{{{a11y_text body}}}</div>
