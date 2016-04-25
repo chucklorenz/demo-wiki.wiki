@@ -42,7 +42,7 @@ You cannot assume that a third-party plug-in adequately supports accessibility. 
 
 ### Add *_global* ARIA labels for non-core plug-ins  
 
-The bulk of Adapt course content is found in components: presentation components and question components. The sighted learner has the ability to scan the page to determine what next step she'll take to access the content. Because low-vision can impede this ability, each component presents an `aria-label` that describes how it functions. ARIA labels are not visible; they are announced by screen readers. Regardless of how many times a particular component is used within a course, the same description of it is announced to the learner.    
+The bulk of Adapt course content is found in presentation components and question components. The sighted learner has the ability to scan the page to determine what next step she'll take to access the content. Because low-vision can impede this ability, each component presents an `aria-label` that describes how it functions. ARIA labels are not visible; they are announced by screen readers. Regardless of how many times a particular component is used within a course, the same description of it is announced to the learner.    
 
 The Adapt framework gathers these descriptions in the *course.json* file in a section called [`"_globals"`](https://github.com/chucklorenz/demo-wiki/wiki/Globals-and-ARIA-Labels). You'll find the same descriptions in the Adapt authoring tool in the Accessibility section of the Project configuration menu. Adapt provides descriptions for the core plug-ins. It cannot provide descriptions for plug-ins it does not about. If you use a third-party plug-in AND if the accessibility feature is important to your learners, ensure your plug-in has a description in `"_globals"`.  
 
@@ -52,7 +52,7 @@ The Adapt framework gathers these descriptions in the *course.json* file in a se
 
 All images should have an alt attribute. The value assigned to this attribute is often called "alt text". Whether or not the alt attribute is assigned alt text depends on the purpose of the image. Nonetheless, the alt attribute should be present in all cases, even if it is not assigned a value, e.g., `alt=""`.
 
-Graphics in courses fall into two broad categories: images that convey course content and those that don't. Focus on those that do. Decide which images represent information significant to your content. Assign alt text to these images. Balance your decisions with a recognition of the additional time it will take your visually impaired learner to scan through the page. A description of your course avatar's physical characteristics may have significance for some topics but not for others.
+Graphics in courses fall into two broad categories: images that convey course content and those that don't. Focus on those that do. Decide which images represent information significant to the content. Assign alt text to these images. Balance your decisions with a recognition of the additional time it will take your visually impaired learner to scan through the page. For example, alt text that describes the physical characteristics of your course avatar may have significance for some topics but not for others.
 
 Give care to charts and diagrams. If an adequate description and interpretation is provided in the text, it is possible that no alt text is needed. 
 
@@ -60,9 +60,13 @@ Give care to charts and diagrams. If an adequate description and interpretation 
 
 #### `no-state` class  
 
-All components that conform to Adapt standards by extending the [*componentView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) report their state&mdash;complete or incomplete&mdash;in ARIA labels. Reporting state is unnecessary for most components that are not interactive. And its unexpected presence may distract the learner.
+All components that conform to Adapt standards by extending the [*componentView.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) report their state&mdash;complete or incomplete&mdash;in ARIA labels. This is achieved through [*state.hbs*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/templates/partials/state.hbs) which *componentView.js* automatically appends to the component. 
 
-To override this default behaviour, add the class `no-state` to the component. This class does not control CSS styles; rather it controls whether [*state.hbs*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/templates/partials/state.hbs) will be added to the component. [adapt-contrib-blank](https://github.com/adaptlearning/adapt-contrib-blank/blob/master/js/adapt-contrib-blank.js) automatically adds the class to itself. [adapt-contrib-graphic](https://github.com/adaptlearning/adapt-contrib-graphic) does not. Although rare, there may be scenarios in which it is important to track whether an image and/or its alt text have been presented to a learner. A clue may be whether you are tracking the image with [adapt-contrib-pageLevelProgress](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress) for sighted learners.
+Reporting state is necessary for components that are interactive. But reporting state for those that are not, such as [adapt-contrib-blank](https://github.com/adaptlearning/adapt-contrib-blank/blob/master/js/adapt-contrib-blank.js) and [adapt-contrib-graphic](https://github.com/adaptlearning/adapt-contrib-graphic), is unnecessary and may even distract the learner.
+
+To override this default behaviour, add the class `no-state` to the component. This class has no inherent impact on CSS styles. Instead, its presence prevents [*state.hbs*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/templates/partials/state.hbs) from being added to the component. [adapt-contrib-blank](https://github.com/adaptlearning/adapt-contrib-blank/blob/master/js/adapt-contrib-blank.js) automatically adds the class to itself. [adapt-contrib-graphic](https://github.com/adaptlearning/adapt-contrib-graphic/blob/master/js/adapt-contrib-graphic.js) does not. Although rare, there may be scenarios in which it is important to track whether an image and/or its alt text have been presented to a learner. A clue may be whether you are tracking the image with [adapt-contrib-pageLevelProgress](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress) for sighted learners. For this reason, `no-state` is **_not_** automatically added to **Graphic**. If **Graphic** and its alt text do not contribute significant content to the course, it is recommended to assign it the class `no-state`.
+
+#### `not-accessible` class
 
 ## Make your plug-in accessible.  
 
