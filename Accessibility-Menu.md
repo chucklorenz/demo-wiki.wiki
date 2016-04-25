@@ -109,7 +109,9 @@ Course authors may include HTML tags in their text content. Sometimes it is welc
 ```  
 
 ### Provide sample text for `_globals`
-- providing sample text in *example.json* for inclusion in *course.json*'s `_globals._components` 
+The sighted learner can scan a plug-in to determine how to interact with it. The learner who relies on a screen reader requires a description of the component or an instruction to know how to interact with it. Your plug-in should provide this description in an aria-label that is associated with `role="region"` and that is located in your component's root div. Reference any of Adapt's [core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components) for a model. `ariaRegion` .
+
+Interactive plug-ins  providing sample text in *example.json* for inclusion in *course.json*'s `_globals._components` 
 ``` javascript  
 //Add the _mynewcomp section to the _globals in your course.json:  
 "_globals": {
