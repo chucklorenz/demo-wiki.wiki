@@ -125,3 +125,5 @@ The aria-labels in this section of *course.json* are for various modules and ele
         }
     },
 ```
+
+[### Read more about accessibility in Adapt.]() 
