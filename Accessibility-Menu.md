@@ -78,7 +78,7 @@ Some components can never be accessible. Components which rely on making sighted
 
 ## Make your plug-in accessible.  
 
-As a component developer, you can take advantage of the accessibility features present in the Adapt core by  
+The component developer can take advantage of the accessibility features present in the Adapt core by  
 - extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) 
 - adding [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) to your template
 ``` javascript  
