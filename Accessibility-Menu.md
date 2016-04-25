@@ -82,6 +82,7 @@ Some components can never be accessible. Components which rely on making sighted
 The plug-in developer can ensure a component is accessible by taking several steps: 
 - [Extend *componentView.js*](#extend-componentviewjs)
 - [Add ARIA roles and labels](#add-aria-roles-and-labels)
+- [Process text with `a11y_text`](processing significant user-supplied text in your template with `a11y_text` )
 
   
 ### Extend *componentView.js*  
