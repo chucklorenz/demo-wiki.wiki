@@ -1,6 +1,6 @@
 
 
-`_globals` and `_accessibility._ariaLabels` are found in *src/course/en/course.json* in the Adapt framework. They are configured in the Adapt authoring tool in the Project configuration menu. 
+`_globals` and [`_accessibility._ariaLabels`](#_accessibility-_arialabels) are found in *src/course/en/course.json* in the Adapt framework. They are configured in the Adapt authoring tool in the Project configuration menu. 
 
 ### `_globals`
 
