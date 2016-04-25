@@ -83,6 +83,7 @@ The plug-in developer can ensure a component is accessible by taking several ste
 - [Extend *componentView.js*](#extend-componentviewjs)
 - [Add ARIA roles and labels](#add-aria-roles-and-labels)
 - [Process text with `a11y_text`](#process-text-with-a11y_text)
+- [Provide sample text for `_globals`]()
 
   
 ### Extend *componentView.js*  
@@ -107,6 +108,7 @@ Course authors may include HTML tags in their text content. Sometimes it is welc
 <div class="mynewcomp-content-body-inner">{{{a11y_text body}}}</div>
 ```  
 
+### Provide sample text for `_globals`
 - providing sample text in *example.json* for inclusion in *course.json*'s `_globals._components` 
 ``` javascript  
 //Add the _mynewcomp section to the _globals in your course.json:  
