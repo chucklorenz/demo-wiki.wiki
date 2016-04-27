@@ -5,7 +5,7 @@ A course presents a number of menu items to the learner. Of this number, only th
 
 ## How To 
 
-1. Ensure your framework is ^2.0.9
+1. Ensure your Adapt framework version is ^2.0.9
 2. Ensure the menu includes [code snippet](https://github.com/adaptlearning/adapt-contrib-boxmenu/blob/master/js/adapt-contrib-boxmenu.js#L37), but implement the menu json normally per the *example.json* or README.
 3. Add your "_lockType" to *course.json*
 4. Style CSS and/or adjust JavaScript based on class locked.
