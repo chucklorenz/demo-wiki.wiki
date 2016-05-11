@@ -15,7 +15,7 @@ Accessibility is a short way of referring to:
 The goal of Adapt's accessibility feature is to aid users and screen readers by making every piece of content keyboard-accessible and readable. The rationale behind it is to ensure the Adapt framework adheres to the W3C2 AA standards
 where possible.  
 
-## How does the accessibility feature function in Adapt?  
+## How does the feature function in Adapt?  
 
 All Adapt courses have the accessibility feature built-in. However, it must be enabled during development by the course author before the course is published. Once the course is published, the feature remains hidden until it is activated by the learner.
 
