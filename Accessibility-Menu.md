@@ -109,9 +109,9 @@ Your plug-in's HTML will be read by assistive technology such as screen readers.
 <div class="mynewcomp-inner component-inner" role="region" aria-label="{{_globals._components._mynewcomp.ariaRegion}}">
 ```  
 >**Essential technical guidance** can be found in three documents:  
-    - [*The Adapt Accessibility Standards and Guidelines*]() provides instruction and examples useful for implementing ARIA in templates.   
+    - [*The Adapt Accessibility Standards and Guidelines*](https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_framework/Adapt-Accessibility-OS-Doc.pdf) provides instruction and examples useful for implementing ARIA in templates.   
     - [jquery.a11y README](https://github.com/adaptlearning/jquery.a11y) provides usage examples, functions references, and style descriptions.   
-    - [*Accessibility in Adapt: A Technical Perspective*]() provides information about the properties, methods, and events found in [accessibility.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/accessibility.js) and [jquery.a11y.js](https://github.com/adaptlearning/jquery.a11y).  
+    - [*Accessibility in Adapt: A Technical Perspective*](https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_framework/accessibility-notes.pdf) provides information about the properties, methods, and events found in [accessibility.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/accessibility.js) and [jquery.a11y.js](https://github.com/adaptlearning/jquery.a11y).  
 
 ### Process text with `a11y_text` 
 Course authors may include HTML tags in their text content. Sometimes it is welcomed and extends the plug-in's usefulness. Sometimes it undermines accessibility. Some HTML elements, such as `<div>` and `<span>`, do not have a natural ability to receive focus. This removes them from the tabbing order and makes their content unreachable by screen readers. You can make such content keyboard-accessible and accessible by processing it with `a11y_text`.  `a11y_text` is a function found within Adapt's *jquery.a11y.js*. Implement it in your template as in the model below:  
