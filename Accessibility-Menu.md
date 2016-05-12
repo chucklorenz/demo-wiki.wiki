@@ -103,7 +103,7 @@ define(function(require) {
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ### Add ARIA roles and labels to your template  
-Your plug-in's HTML will be read by assistive technology such as screen readers. Most widgets require additional attributes to facilitate this. Add them to your plug-in's Handlebars (.hbs) template. [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) provides a useful summary.   
+Your plug-in's HTML will be read by assistive technology such as screen readers. Most widgets require additional attributes to facilitate this. Add them to your plug-in's Handlebars (.hbs) template. [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/ARIA-Roles-and-Labels) provides a useful summary.   
 ``` javascript  
 //Example of ARIA role and aria-label: 
 <div class="mynewcomp-inner component-inner" role="region" aria-label="{{_globals._components._mynewcomp.ariaRegion}}">
