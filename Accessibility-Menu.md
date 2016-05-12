@@ -93,10 +93,17 @@ The plug-in developer can ensure a component is accessible by taking several ste
 ### Extend *componentView.js*  
 
 Extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) is the first step in ensuring your component integrates Adapt's accessibility feature.  
+``` javascript  
+//Code snippet of extending componentView: 
+define(function(require) {
+    var ComponentView = require('coreViews/componentView');
+    var Adapt = require('coreJS/adapt');
+    var HotGraphic = ComponentView.extend({
+```
 <div float align=right><a href="#top">Back to Top</a></div>  
 
-### Add ARIA roles and labels
-ARIA roles and labels are described by [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) to your template
+### Add ARIA roles and labels to your template  
+Your plug-in's HTML will be read by assistive technology such as screen readers. Most widgets require additional attributes to facilitate this. Add them to your plug-in's Handlebars (.hbs) template. [ARIA roles and labels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) provides a useful summary.   
 ``` javascript  
 //Example of ARIA role and aria-label: 
 <div class="mynewcomp-inner component-inner" role="region" aria-label="{{_globals._components._mynewcomp.ariaRegion}}">
