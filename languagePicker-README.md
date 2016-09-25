@@ -1,6 +1,6 @@
 # adapt-contrib-languagePicker  
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/languagePicker01.gif" alt="" align="right">  **Language Picker** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/languagePicker02.png" alt="" align="right">  **Language Picker** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
 **Language Picker** is intended to be used with courses that provide content in more than one language. Prior to entering the course, the learner is presented with a group of buttons. Each button is labelled with a language. Clicking a language button loads content in the chosen language. Language Picker may configured to allow the learner to switch languages while in the course.
 
@@ -58,6 +58,20 @@ The following attributes are set within *config.json*.
 >>>**yes** (string): Label for button that confirms the learner's intent to switch languages.
 
 >>>**no** (string): Label for button that cancels the switch languages dialog.   
+
+>**_accessibility** (object):  The accessibility attribute group stores the text of labels employed with [Adapt's accessibility feature](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility). It contains values for **_accessibilityToggleTextOn**, **_accessibilityToggleTextOff**, and **_accessibilityInstructions**.  
+
+>>**_accessibilityToggleTextOn** (string): Label to confirm the learner's intent to enable the accessibility feature.  
+
+>>**_accessibilityToggleTextOff** (string): Label to confirm the learner's intent to disable the accessibility feature.  
+
+>>**_accessibilityInstructions** (object):  The accessibilityInstructions attribute group stores the text of navigation instructions for various types of devices when [Adapt's accessibility feature](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) is enabled. It contains values for **touch**, **notouch**, and **ipad**.  
+
+>>>**touch** (string): Instruction text for navigating by gestures.  
+
+>>>**notouch** (string): Instruction text for navigating with the keyboard.  
+
+>>>**ipad** (string): Instruction text for navigating on iPads both by gestures and with the keyboard.
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
