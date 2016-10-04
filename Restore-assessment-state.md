@@ -1,4 +1,4 @@
-If a course is connected to an LMS and [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor) is enabled, Adapt can restore a learner's answers in assessments. See below how this can be achieved.
+If a course is connected to an LMS and [Spoor](https://github.com/adaptlearning/adapt-contrib-spoor) is enabled, Adapt can restore the learner's answers in assessments. See below how this can be achieved.
 ## Prerequisites
 - [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor) must be installed and enabled.  
 
@@ -39,8 +39,8 @@ Example snippet:
 ### Behaviour
 With the above settings, the behaviour of Assessment is as follows:
 
-Exit the course **without completing** the assessment. On revisit, the submitted questions are restored so the learners progress in the assessment is not lost.  
+- Exit the course **without completing the assessment**. Upon return, **answers that have been submitted** are **restored** so that the learner's progress in the assessment is not lost.  
 
-Exit the course, **assessment completed** but **failed**. On revisit, the **assessment** is always **reset**.   
+- Exit the course with a **completed but failed assessment**. Upon return, the **assessment** is always **reset** (if further attempts are still available).   
 
-Exit the course, **assessment completed** and **passed**. On revisit, the **assessment** is **restored** with the learners answers.   
+- Exit the course with a **completed and passed assessment**. Upon return, the **assessment** is **restored** with the learner's answers.   
