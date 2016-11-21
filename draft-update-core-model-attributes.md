@@ -1,11 +1,20 @@
-The following extend the Backbone model:
-configModel (configModel.js)  
-lockingModel (lockingModel.js)  
-notifyModel (notifyModel.js)  
-routerModel (routerModel.js)  
-adaptModel (adaptModel.js)  
+The following extend the **Backbone model**:  
+- configModel (configModel.js)  
+- lockingModel (lockingModel.js)  
+- notifyModel (notifyModel.js)  
+- routerModel (routerModel.js)  
+- adaptModel (adaptModel.js)  
 
-All core models extend AdaptModel (adaptModel.js), and so contain its attributes. In addition, questionModel (questionModel.js) extends componentModel (componentModel.js). An asterisk denotes that an attribute is required.  
+All core models extend **adaptModel** (adaptModel.js), and so contain its attributes:  
+- courseModel (courseModel.js)  
+- contentObjectsModel (contentObjectsModel.js)  
+- articleModel (articleModel.js)  
+- blockModel (blockModel.js)  
+- componentModel (componentModel.js)  
+
+In addition, questionModel (questionModel.js) extends componentModel (componentModel.js). 
+
+An asterisk denotes that an attribute is required.  
 
 ##Adapt Model Attributes
 
@@ -51,29 +60,42 @@ Attribute | Description | Default value
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
+`_parent`   |  | `"course"`  
+`_siblings`   |  | `"contentObjects"`  
 `_children`   |  | `"contentObjects"`  
 
 ##Article Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
-`_children`   |  | `"contentObjects"`  
+`_parent`   |  | `"contentObjects"`  
+`_siblings`   |  | `"articles"`  
+`_children`   |  | `"blocks"`  
 
 ##Block Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
-`_children`   |  | `"contentObjects"`  
+`_parent`   |  | `"articles"`  
+`_siblings`   |  | `"blocks"`  
+`_children`   |  | `"components"` 
+`_sortComponents`   |  | `true` 
 
 ##Component Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
-`_children`   |  | `"contentObjects"`  
+`_parent`   |  | `"blocks"`  
+`_siblings`   |  | `"components"`  
 
 
 ##Question Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
-`_children`   |  | `"contentObjects"`  
+`_isQuestionType` | | `true`  
+`_shouldDisplayAttempts` | | `false`
+`_canShowModelAnswer` | | `true`
+`_canShowFeedback` | | `true`
+`_canShowMarking` | | `true`
+`_questionWeight` | | 
