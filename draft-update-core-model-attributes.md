@@ -1,4 +1,4 @@
-The following extend the **Backbone model**:  
+The following extend the [**Backbone model**](http://backbonejs.org/#Model):  
 - configModel (configModel.js)  
 - lockingModel (lockingModel.js)  
 - notifyModel (notifyModel.js)  
