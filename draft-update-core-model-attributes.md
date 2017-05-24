@@ -16,7 +16,7 @@ In addition, questionModel (questionModel.js) extends componentModel (componentM
 
 An asterisk denotes that an attribute is required.  
 
-##Adapt Model Attributes
+## Adapt Model Attributes
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
@@ -45,7 +45,7 @@ Attribute | Description | Default value
 }
 ```
 
-##Course Model Attributes  
+## Course Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
@@ -56,7 +56,7 @@ Attribute | Description | Default value
 `_start`   |   |   
 `_isReady` | This is used to determine if the current item is ready (i.e. has been initialised). This needs to be set manually for custom components. For instance, this may be set to true post-render. | `false`
 
-##ContentObjects Model Attributes  
+## ContentObjects Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
@@ -64,7 +64,7 @@ Attribute | Description | Default value
 `_siblings`   |  | `"contentObjects"`  
 `_children`   |  | `"contentObjects"`  
 
-##Article Model Attributes  
+## Article Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
@@ -72,7 +72,7 @@ Attribute | Description | Default value
 `_siblings`   |  | `"articles"`  
 `_children`   |  | `"blocks"`  
 
-##Block Model Attributes  
+## Block Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
@@ -81,7 +81,7 @@ Attribute | Description | Default value
 `_children`   |  | `"components"` 
 `_sortComponents`   |  | `true` 
 
-##Component Model Attributes  
+## Component Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
@@ -89,7 +89,7 @@ Attribute | Description | Default value
 `_siblings`   |  | `"components"`  
 
 
-##Question Model Attributes  
+## Question Model Attributes  
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
