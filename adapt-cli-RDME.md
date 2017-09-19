@@ -19,14 +19,14 @@ Some systems may require elevated permissions in order to install a script globa
 
 ### adapt create  
 
-#####Model:  
+##### Model:  
 `adapt create {type} {path} [{branch}]`
 
 **type**: What to create. Acceptable values are `course` and `component`.   
 **path**: The directory of the new course. Enclose in quotes if the path/name includes spaces.  
 **branch**: The branch of the framework to be downloaded. This is optional. If not specified, the master branch will be used. 
 
-#####Examples:  
+##### Examples:  
 
 1. To create an Adapt course *(do not use in conjunction with the Adapt authoring tool)*:  
 `adapt create course "My Course"`  
@@ -44,12 +44,12 @@ This command is useful for developing new components. It will create a new direc
 
 ### adapt search  
 
-#####Model:  
+##### Model:  
 `adapt search {plug-in}`   
 
 **plug-in**: The name of the plug-in that you want to search for. Any part of the name may be used; multiple results may be returned if the part is not unique. The search will return the plug-in's complete name and its source repository if the plug-in is located within the registry. Search is conducted within the registry only. 
 
-#####Examples:  
+##### Examples:  
 1. To view the name and repository of all registered plug-ins:  
 `adapt search`  
 2. To locate the repository of a known plug-in that is registered:   
@@ -60,13 +60,13 @@ This command is useful for developing new components. It will create a new direc
 
 ### adapt install 
 
-#####Model:  
+##### Model:  
 `adapt install {plug-in}[#{version}]`  
 
 **plug-in**: The name of the plug-in to be installed. The name may be fully qualified with "adapt-" or the prefix may be omitted. Parts of names are not acceptable.  
 **version**: A specific version number of the plug-in. This is optional.  
 
-#####Examples:  
+##### Examples:  
 1. To install a registered plug-in:  
 `adapt install adapt-contrib-pageLevelProgress` OR  
 `adapt install contrib-pageLevelProgress`  
@@ -88,19 +88,19 @@ Since no plug-in name is specified in this command, all plug-ins listed in *adap
 
 ### adapt ls  
 
-#####Command:  
+##### Command:  
 `adapt ls`  
 
 This command shows the name and required version of all Adapt plug-ins installed in the current directory.    
 
 ### adapt uninstall  
 
-#####Model:  
+##### Model:  
 `adapt uninstall {plug-in}`  
 
 **plug-in**: The name of the plug-in to be installed. The name may be fully qualified with "adapt-" or the prefix may be omitted. Parts of names are not acceptable. 
 
-#####Examples: 
+##### Examples: 
 1. To install a plug-in:  
 `adapt uninstall adapt-contrib-pageLevelProgress` OR  
 `adapt uninstall contrib-pageLevelProgress`   
@@ -109,7 +109,7 @@ Because the registry is not referenced during the uninstall process, this comman
 
 ### adapt register  
 
-#####Command:  
+##### Command:  
 `adapt register`  
 
 The preceding command must be run from within the root directory of the plug-in you want to register. "name" and "repository" will be read from *bower.json* in the current directory. Plug-in names will be accepted by the registry on a "first come, first served" basis.  
