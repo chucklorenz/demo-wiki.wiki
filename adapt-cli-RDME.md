@@ -103,10 +103,10 @@ Since no plug-in name is specified in this command, all plug-ins listed in *adap
 
 ### adapt ls  
 
-##### Command:  
+##### Model:  
 `adapt ls`  
 
-This command shows the name and required version of all Adapt plug-ins installed in the current directory.    
+This command lists the name and version number of all plug-ins listed in the *adapt.json* file of the current directory.    
 
 ### adapt uninstall  
 
@@ -116,10 +116,25 @@ This command shows the name and required version of all Adapt plug-ins installed
 **plug-in**: The name of the plug-in to be installed. The name may be fully qualified with "adapt-" or the prefix may be omitted. Parts of names are not acceptable. 
 
 ##### Examples: 
-1. To install a plug-in:  
+1. To uninstall a plug-in:  
 `adapt uninstall adapt-contrib-pageLevelProgress` OR  
 `adapt uninstall contrib-pageLevelProgress`   
 Because the registry is not referenced during the uninstall process, this command will work whether or not the plug-in is registered.  
+<div float align=right><a href="#top">Back to Top</a></div>
+
+### adapt devinstall
+
+##### Model:  
+`adapt create {type} {path} [{branch}]`
+
+**type**: What to create. Acceptable values are `course` and `component`.   
+**path**: The directory of the new course. Enclose in quotes if the path/name includes spaces.  
+**branch**: The branch of the framework to be downloaded. This is optional. If not specified, the master branch will be used. 
+
+##### Examples:  
+
+1. To create an Adapt course *(do not use in conjunction with the Adapt authoring tool)*:  
+`adapt create course "My Course"`  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt register  
