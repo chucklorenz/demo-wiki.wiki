@@ -135,8 +135,10 @@ Because the registry is not referenced during the uninstall process, this comman
 
 1. To clone as git repositories the Adapt framework and all the plug-ins listed in *adapt.json* of the current directory:  
 `adapt devinstall`  
+
 2. To clone a specific plug-in listed in the *adapt.json*:  
 `adapt devinstall adapt-contrib-matching`  
+
 3. To clone a specific version of a plug-in listed in the *adapt.json*:  
 `adapt devinstall adapt-contrib-matching#v2.2.0`  
 <div float align=right><a href="#top">Back to Top</a></div>
