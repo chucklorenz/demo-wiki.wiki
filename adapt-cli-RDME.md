@@ -106,7 +106,8 @@ Since no plug-in name is specified in this command, all plug-ins listed in *adap
 ##### Model:  
 `adapt ls`  
 
-This command lists the name and version number of all plug-ins listed in the *adapt.json* file of the current directory.    
+This command lists the name and version number of all plug-ins listed in the *adapt.json* file of the current directory.  
+<div float align=right><a href="#top">Back to Top</a></div>    
 
 ### adapt uninstall  
 
@@ -125,16 +126,19 @@ Because the registry is not referenced during the uninstall process, this comman
 ### adapt devinstall
 
 ##### Model:  
-`adapt create {type} {path} [{branch}]`
+`adapt devinstall [{plug-in}[#{version}]]`  
 
-**type**: What to create. Acceptable values are `course` and `component`.   
-**path**: The directory of the new course. Enclose in quotes if the path/name includes spaces.  
-**branch**: The branch of the framework to be downloaded. This is optional. If not specified, the master branch will be used. 
+**plug-in**: Name of the plug-in to be cloned.   
+**version**: Version of the plug-in to be installed.  
 
 ##### Examples:  
 
-1. To create an Adapt course *(do not use in conjunction with the Adapt authoring tool)*:  
-`adapt create course "My Course"`  
+1. To clone as git repositories the Adapt framework and all the plug-ins listed in *adapt.json* of the current directory:  
+`adapt devinstall`  
+2. To clone a specific plug-in listed in the *adapt.json*:  
+`adapt devinstall adapt-contrib-matching`  
+3. To clone a specific version of a plug-in listed in the *adapt.json*:  
+`adapt devinstall adapt-contrib-matching#v2.2.0`  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt register  
