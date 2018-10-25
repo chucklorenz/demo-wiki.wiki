@@ -50,7 +50,7 @@ This command is useful for developing new components. It will create a new direc
 **plug-in**: The name of the plug-in that you want to search for. Any part of the name may be used; multiple results may be returned if the part is not unique. The search will return the plug-in's complete name and its source repository if the plug-in is located within the registry. Search is conducted within the registry only. 
 
 ##### Examples:  
-1. To view the name and repository of all registered plug-ins:  
+1. To view the name and repository of all plug-ins registered with the Adapt Plugin Browser:  
 `adapt search`  
 2. To locate the repository of a known plug-in that is registered:   
 `adapt search adapt-contrib-pageLevelProgress` OR    
@@ -96,9 +96,9 @@ This command must be run in the root directory of an Adapt framework installatio
     3. Run the following command from the course root:  
     `adapt install`  
 
-4. To update plug-ins to their most recent public release:  
+4. To update all registered plug-ins to their most recent public release:  
 `adapt install`  
-Since no plug-in name is specified in this command, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled.  
+Since no plug-in name is specified in this command, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled. **Note:** Whether the plug-in is updated will be determined by the compatible framework versions specified in *adapt.json*.  
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ### adapt ls  
