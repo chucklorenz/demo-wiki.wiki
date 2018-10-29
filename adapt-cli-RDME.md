@@ -180,7 +180,39 @@ Note: The `--check` option may be used to report on a specific plug-in or on a c
 ##### Command:  
 `adapt register`  
 
-The preceding command must be run from within the root directory of the plug-in you want to register. "name" and "repository" will be read from *bower.json* in the current directory. Plug-in names will be accepted by the registry on a "first come, first served" basis.  
+This command must be run from within the root directory of the plug-in you want to register. "name" and "repository" will be read from *bower.json* in the current directory. The plug-in name must be prefixed with 'adapt' and each word separated with a hyphen (-). Plug-in names are checked against those already registered to avoid duplicates.  
+
+### adapt rename  
+
+##### Command:  
+`adapt rename {current-name} {new-name}`  
+
+**current-name**: Name of the plug-in currently used in the plug-in registry.   
+**new-name**: Name proposed to replace the current plug-in name.
+
+Please note that you must authenticate with GitHub to use **rename**. You must be a collaborator on the endpoint registered with the plug-in or a collaborator on the Adapt framework. Access to GitHub is for authentication only.  
+
+##### Example:  
+
+1. To rename a plug-in:  
+`adapt rename adapt-incorrectName adapt-betterName`  
+
+### adapt unregister  
+
+##### Command:  
+`adapt unregister [{plug-in}]`  
+
+**plug-in**: Name of the plug-in currently used in the plug-in registry.   
+
+Please note that you must authenticate with GitHub to use **rename**. You must be a collaborator on the endpoint registered with the plug-in or a collaborator on the Adapt framework. Access to GitHub is for authentication only.  
+
+##### Examples:  
+
+1. To unregister a plug-in while in the root directory of the plug-in:  
+`adapt unregister`  
+
+2. To unregister a plug-in by name:  
+`adapt unregister adapt-myMistake`  
 
 
 The Plug-in Registry
