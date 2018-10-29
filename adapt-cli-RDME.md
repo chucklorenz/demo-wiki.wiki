@@ -204,7 +204,7 @@ Please note that you must authenticate with GitHub to use **rename**. You must b
 
 **plug-in**: Name of the plug-in currently used in the plug-in registry.   
 
-Please note that you must authenticate with GitHub to use **rename**. You must be a collaborator on the endpoint registered with the plug-in or a collaborator on the Adapt framework. Access to GitHub is for authentication only.  
+Please note that you must authenticate with GitHub to use **unregister**. You must be a collaborator on the endpoint registered with the plug-in or a collaborator on the Adapt framework. Access to GitHub is for authentication only.  
 
 ##### Examples:  
 
@@ -218,9 +218,7 @@ Please note that you must authenticate with GitHub to use **rename**. You must b
 The Plug-in Registry
 -------------------
 
-The plug-in system is powered by [Bower](http://bower.io/). Each plug-in should be a valid bower package and registered with the Adapt registry.
-
-    http://adapt-bower-repository.herokuapp.com/packages/
+The Adapt community maintains the Adapt Plugin Browser as a convenient registry of components, extensions, themes, and menus. The plug-in system is powered by [Bower](http://bower.io/): http://adapt-bower-repository.herokuapp.com/packages/. To register, a plug-in must be a valid bower package with *bower.json*, and have a unique name that is prefixed with "adapt-".  
 
 See [Developing plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plug-in's package and on [registering your plug-in](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin).  
 <div float align=right><a href="#top">Back to Top</a></div>
