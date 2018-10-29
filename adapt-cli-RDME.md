@@ -190,5 +190,5 @@ The plug-in system is powered by [Bower](http://bower.io/). Each plug-in should 
 
     http://adapt-bower-repository.herokuapp.com/packages/
 
-See [Developing plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plug-in's package.  
+See [Developing plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plug-in's package and on [registering your plug-in](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin).  
 <div float align=right><a href="#top">Back to Top</a></div>
