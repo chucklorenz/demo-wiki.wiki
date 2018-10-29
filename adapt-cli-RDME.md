@@ -19,6 +19,22 @@ Some systems may require elevated permissions in order to install a script globa
 
 ## Commands  
 
+### adapt version  
+
+##### Model:  
+`adapt version` 
+
+This command reports both the version of the CLI and the version of the Adapt framework. The version of the framework is reported as "0.0.0" unless the command is run from the root directory of an installed framework. 
+<div float align=right><a href="#top">Back to Top</a></div>  
+
+### adapt help  
+
+##### Model:  
+`adapt help` 
+
+This command lists all the CLI commands with a brief description of each.  
+<div float align=right><a href="#top">Back to Top</a></div>
+
 ### adapt create  
 
 ##### Model:  
@@ -37,7 +53,7 @@ This will create a new directory named "My Course" in your current working direc
 
 2. To create an Adapt course from a specific branch:  
 `adapt create course "My Course" develop`  
-This is the same as example 1 except that the framework will be downloaded from its develop branch. This can be useful for development. It is not recommended for use in production. 
+This is the same as example 1 except that the framework will be downloaded from its develop branch, not from the default master branch.
 
 3. To create an empty component:  
 `adapt create component "test-component"`  
@@ -47,13 +63,16 @@ This command is useful for developing new components. It will create a new direc
 ### adapt search  
 
 ##### Model:  
-`adapt search {plug-in}`   
+`adapt search [{plug-in}]`   
 
-**plug-in**: The name of the plug-in that you want to search for. Any part of the name may be used; multiple results may be returned if the part is not unique. The search will return the plug-in's complete name and its source repository if the plug-in is located within the registry. Search is conducted within the registry only. 
+**plug-in**: The optional name of the plug-in that you want to search for. Any part of the name may be used; multiple results may be returned if the partial name is not unique. 
+
+The **search** command searches within [Adapt Plugin Browser](https://www.adaptlearning.org/index.php/plugin-browser/). It will return the plug-in's complete name and its source repository only if the plug-in is registered.
 
 ##### Examples:  
 1. To view the name and repository of all plug-ins registered with the Adapt Plugin Browser:  
 `adapt search`  
+
 2. To locate the repository of a known plug-in that is registered:   
 `adapt search adapt-contrib-pageLevelProgress` OR    
 `adapt search contrib-pageLevelProgress` OR  
@@ -172,7 +191,6 @@ Note: The `--check` option may be used to report on a specific plug-in or on a c
 `adapt update adapt-contrib-pageLevelProgress@1.1.0` OR  
 `adapt update contrib-pageLevelProgress#1.1.0` OR  
 `adapt update contrib-pageLevelProgress@1.1.0`  
-
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt register  
@@ -180,7 +198,8 @@ Note: The `--check` option may be used to report on a specific plug-in or on a c
 ##### Command:  
 `adapt register`  
 
-This command must be run from within the root directory of the plug-in you want to register. "name" and "repository" will be read from *bower.json* in the current directory. The plug-in name must be prefixed with 'adapt' and each word separated with a hyphen (-). Plug-in names are checked against those already registered to avoid duplicates.  
+This command must be run from within the root directory of the plug-in you want to register. "name" and "repository" will be read from *bower.json* in the current directory. The plug-in name must be prefixed with "adapt-" and each word separated with a hyphen (-). Plug-in names are checked against those already registered to avoid duplicates.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt rename  
 
@@ -196,6 +215,7 @@ Please note that you must authenticate with GitHub to use **rename**. You must b
 
 1. To rename a plug-in:  
 `adapt rename adapt-incorrectName adapt-betterName`  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt unregister  
 
@@ -213,12 +233,13 @@ Please note that you must authenticate with GitHub to use **unregister**. You mu
 
 2. To unregister a plug-in by name:  
 `adapt unregister adapt-myMistake`  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 
 The Plug-in Registry
 -------------------
 
-The Adapt community maintains the Adapt Plugin Browser as a convenient registry of components, extensions, themes, and menus. The plug-in system is powered by [Bower](http://bower.io/): http://adapt-bower-repository.herokuapp.com/packages/. To register, a plug-in must be a valid bower package with *bower.json*, and have a unique name that is prefixed with "adapt-".  
+The Adapt community maintains the [Adapt Plugin Browser](https://www.adaptlearning.org/index.php/plugin-browser/) as a convenient registry of components, extensions, themes, and menus. The plug-in system is powered by [Bower](http://bower.io/): http://adapt-bower-repository.herokuapp.com/packages/. To register, a plug-in must be a valid bower package with *bower.json*, and have a unique name that is prefixed with "adapt-".  
 
 See [Developing plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plug-in's package and on [registering your plug-in](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin).  
 <div float align=right><a href="#top">Back to Top</a></div>
