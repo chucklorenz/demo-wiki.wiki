@@ -30,9 +30,18 @@ This command reports both the version of the CLI and the version of the Adapt fr
 ### adapt help  
 
 ##### Model:  
-`adapt help` 
+`adapt help [{command}]` 
 
-This command lists all the CLI commands with a brief description of each.  
+**command**: A CLI command.  
+
+##### Examples:  
+
+1. To list all the CLI commands with a brief description of each:  
+`adapt help`  
+
+2. To report a brief description of a specific command:  
+`adapt help create`  
+ 
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt create  
@@ -242,4 +251,9 @@ The Plug-in Registry
 The Adapt community maintains the [Adapt Plugin Browser](https://www.adaptlearning.org/index.php/plugin-browser/) as a convenient registry of components, extensions, themes, and menus. The plug-in system is powered by [Bower](http://bower.io/): http://adapt-bower-repository.herokuapp.com/packages/. To register, a plug-in must be a valid bower package with *bower.json*, and have a unique name that is prefixed with "adapt-".  
 
 See [Developing plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins) for more information on defining your plug-in's package and on [registering your plug-in](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin).  
-<div float align=right><a href="#top">Back to Top</a></div>
+<div float align=right><a href="#top">Back to Top</a></div>  
+
+----------------------------
+**Version number:**  2.1.2   <a href="https://community.adaptlearning.org/" target="_blank"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo-mrgn-lft.jpg" alt="adapt learning logo" align="right"></a>   
+**Framework versions:**  >=1   
+**Author / maintainer:** Adapt Core Team with [contributors](https://github.com/adaptlearning/adapt-contrib-hotgraphic/graphs/contributors)  
