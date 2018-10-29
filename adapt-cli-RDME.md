@@ -156,7 +156,7 @@ Because the plug-in registry is not referenced during the uninstall process, thi
 
 1. To report the latest compatible version for each plug-in in the current directory (plug-ins are not updated):  
 `adapt update --check`  
-Note: The `--check` option may be used to report on a specific plug-in or on a complete plug-in group (components, extensions, theme, menu):
+Note: The `--check` option may be used to report on a specific plug-in or on a complete plug-in group (components, extensions, theme, menu):  
 `adapt update adapt-contrib-matching --check`    
 `adapt update extensions --check`  
 
