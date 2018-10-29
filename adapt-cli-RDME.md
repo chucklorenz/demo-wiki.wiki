@@ -156,12 +156,9 @@ Because the plug-in registry is not referenced during the uninstall process, thi
 
 1. To report the latest compatible version for each plug-in in the current directory (plug-ins are not updated):  
 `adapt update --check`  
-
-2. To report the latest compatible version for a specified plug-in (the plug-in is not updated):  
+Note: The `--check` option may be used to report on a specific plug-in or on a complete plug-in group (components, extensions, theme, menu):
 `adapt update adapt-contrib-matching --check`    
-
-3. To report the latest compatible version for each plug-in in one of the following plug-in groups, components, extensions, theme, menu (plug-ins are not updated):  
-`adapt update extensions`  
+`adapt update extensions --check`  
 
 The update command 
 <div float align=right><a href="#top">Back to Top</a></div>
