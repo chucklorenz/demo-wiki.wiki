@@ -153,6 +153,7 @@ Because the plug-in registry is not referenced during the uninstall process, thi
 
 **plug-in**: Name of the plug-in to be cloned.   
 **version**: Version of the plug-in to be installed.  
+Before running the update command, ensure that there is no *bower.json* file in your project directory.
 
 ##### Examples:  
 
@@ -172,7 +173,6 @@ Note: The `--check` option may be used to report on a specific plug-in or on a c
 `adapt update contrib-pageLevelProgress#1.1.0` OR  
 `adapt update contrib-pageLevelProgress@1.1.0`  
 
-Before running the update command, ensure that there is no *bower.json* file in your project directory.
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt register  
