@@ -143,6 +143,29 @@ Because the plug-in registry is not referenced during the uninstall process, thi
 `adapt devinstall adapt-contrib-matching#v2.2.0`  
 <div float align=right><a href="#top">Back to Top</a></div>
 
+### adapt update
+
+##### Models:  
+`adapt update [{plug-in}[#|@{version}]][--check]`  
+`adapt update [components|extensions|menu|theme|all][--check]`
+
+**plug-in**: Name of the plug-in to be cloned.   
+**version**: Version of the plug-in to be installed.  
+
+##### Examples:  
+
+1. To report the latest compatible version for each plug-in in the current directory (plug-ins are not updated):  
+`adapt update --check`  
+
+2. To report the latest compatible version for a specified plug-in (the plug-in is not updated):  
+`adapt update adapt-contrib-matching --check`    
+
+3. To report the latest compatible version for each plug-in in one of the following plug-in groups, components, extensions, theme, menu (plug-ins are not updated):  
+`adapt update extensions`  
+
+The update command 
+<div float align=right><a href="#top">Back to Top</a></div>
+
 ### adapt register  
 
 ##### Command:  
