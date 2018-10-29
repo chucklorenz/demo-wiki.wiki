@@ -3,7 +3,7 @@ Adapt Command Line Interface
 
 [![Build Status](https://travis-ci.org/adaptlearning/adapt-cli.png?branch=master)](https://travis-ci.org/adaptlearning/adapt-cli)  [![Join the chat at https://gitter.im/adaptlearning/adapt-cli](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/adaptlearning/adapt-cli?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)    
 
-The **Adapt CLI** is a command line interface required to run the [Adapt Framework](https://github.com/adaptlearning/adapt_framework) and the [Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring).
+The **Adapt CLI** is a command line interface for use with the [Adapt framework](https://github.com/adaptlearning/adapt_framework). It is not intended to be used with courses in the [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring). The authoring tool tracks versions of plug-ins in its database. Using the CLI bypasses this tracking.
 
 ## Installation
 
@@ -160,7 +160,17 @@ Note: The `--check` option may be used to report on a specific plug-in or on a c
 `adapt update adapt-contrib-matching --check`    
 `adapt update extensions --check`  
 
-The update command 
+2. To update a registered plug-in:  
+`adapt update adapt-contrib-pageLevelProgress` OR  
+`adapt update contrib-pageLevelProgress` 
+
+3. To update a specific version of a registered plug-in:  
+`adapt update adapt-contrib-pageLevelProgress#1.1.0` OR  
+`adapt update adapt-contrib-pageLevelProgress@1.1.0` OR  
+`adapt update contrib-pageLevelProgress#1.1.0` OR  
+`adapt update contrib-pageLevelProgress@1.1.0`  
+
+Before running the update command, ensure that there is no *bower.json* file in your project directory.
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ### adapt register  
