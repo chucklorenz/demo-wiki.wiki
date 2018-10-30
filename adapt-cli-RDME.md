@@ -142,7 +142,7 @@ This command lists the name and version number of all plug-ins listed in the *ad
 ### adapt uninstall  
 
 ##### Model:  
-`adapt uninstall {plug-in}`  
+`adapt uninstall <plug-in>`  
 
 **plug-in**: The name of the plug-in to be installed. The name may be fully qualified with "adapt-" or the prefix may be omitted. Parts of names are not acceptable. 
 
