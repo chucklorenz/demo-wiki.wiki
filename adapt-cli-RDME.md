@@ -30,7 +30,7 @@ This command reports both the version of the CLI and the version of the Adapt fr
 ### adapt help  
 
 ##### Model:  
-`adapt help [{command}]` 
+`adapt help [<command>]` 
 
 **command**: A CLI command.  
 
@@ -47,7 +47,7 @@ This command reports both the version of the CLI and the version of the Adapt fr
 ### adapt create  
 
 ##### Model:  
-`adapt create {type} {path} [{branch}]`
+`adapt create <type> <path> [<branch>]`
 
 **type**: What to create. Acceptable values are `course` and `component`.   
 **path**: The directory of the new course. Enclose in quotes if the path/name includes spaces.  
@@ -72,7 +72,7 @@ This command is useful for developing new components. It will create a new direc
 ### adapt search  
 
 ##### Model:  
-`adapt search [{plug-in}]`   
+`adapt search [<plug-in>]`   
 
 **plug-in**: The optional name of the plug-in that you want to search for. Any part of the name may be used; multiple results may be returned if the partial name is not unique. 
 
@@ -91,7 +91,7 @@ The **search** command searches within [Adapt Plugin Browser](https://www.adaptl
 ### adapt install 
 
 ##### Models:  
-`adapt install {plug-in}[#|@{version}]`  
+`adapt install <plug-in>[#|@<version>]`  
 `adapt install [--dry-run|--compatible]`  
 
 **plug-in**: The name of the plug-in to be installed. The name may be fully qualified with "adapt-" or the prefix may be omitted. Parts of names are not acceptable.  
@@ -120,13 +120,13 @@ This command must be run in the root directory of an Adapt framework installatio
 `adapt install contrib-pageLevelProgress#1.1.0` OR  
 `adapt install contrib-pageLevelProgress@1.1.0`  
 
-4. To use the CLI to install a plug-in that is not registered with [Adapt Plug-in Browser](https://www.adaptlearning.org/index.php/plugin-browser/) registry:  
+6. To use the CLI to install a plug-in that is not registered with [Adapt Plug-in Browser](https://www.adaptlearning.org/index.php/plugin-browser/) registry:  
     1. Copy the uncompressed folder to the proper location for the type of plug-in. Components: *src/components*. Extensions: *src/extensions*. Menu: *src/menu*. Theme: *src/theme*. Note: The Adapt framework allows only one theme and one menu at a time. Uninstall the current before replacing it with an alternative. More than one menu is allowed.  
     2. Open *adapt.json* in an editor and add the full name of the new component to the list.  
     3. Run the following command from the course root:  
     `adapt install`  
 
-4. To update all registered plug-ins to their most recent public release:  
+7. To update all registered plug-ins to their most recent public release:  
 `adapt install`  
 Since no plug-in name is specified in this command, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled. **Note:** Whether the plug-in is updated will be determined by the compatible framework versions specified in *adapt.json*.  
 <div float align=right><a href="#top">Back to Top</a></div>  
@@ -156,7 +156,7 @@ Because the plug-in registry is not referenced during the uninstall process, thi
 ### adapt devinstall
 
 ##### Model:  
-`adapt devinstall [{plug-in}[#{version}]]`  
+`adapt devinstall [<plug-in>[#<version>]]`  
 
 **plug-in**: Name of the plug-in to be cloned.   
 **version**: Version of the plug-in to be installed.  
@@ -176,7 +176,7 @@ Because the plug-in registry is not referenced during the uninstall process, thi
 ### adapt update
 
 ##### Models:  
-`adapt update [{plug-in}[#|@{version}]][--check]`  
+`adapt update [<plug-in>[#|@<version>]][--check]`  
 `adapt update [components|extensions|menu|theme|all][--check]`
 
 **plug-in**: Name of the plug-in to be cloned.   
@@ -213,7 +213,7 @@ This command must be run from within the root directory of the plug-in you want 
 ### adapt rename  
 
 ##### Command:  
-`adapt rename {current-name} {new-name}`  
+`adapt rename <current-name> <new-name>`  
 
 **current-name**: Name of the plug-in currently used in the plug-in registry.   
 **new-name**: Name proposed to replace the current plug-in name.
@@ -229,7 +229,7 @@ Please note that you must authenticate with GitHub to use **rename**. You must b
 ### adapt unregister  
 
 ##### Command:  
-`adapt unregister [{plug-in}]`  
+`adapt unregister [<plug-in>]`  
 
 **plug-in**: Name of the plug-in currently used in the plug-in registry.   
 
