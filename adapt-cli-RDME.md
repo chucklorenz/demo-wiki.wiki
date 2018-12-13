@@ -106,7 +106,7 @@ This command must be run in the root directory of an Adapt framework installatio
 `adapt install --dry-run`
 This command must be run in the root directory of an Adapt framework installation. 
 
-3. To install all plug-ins listed in *adapt.json* that are compatible with the installed framework version:  
+3. To install versions of all plug-ins listed in *adapt.json* that are compatible with the installed framework version. This overrides any incompatible settings provided on the command line or in *adapt.json*.  
 `adapt install --compatible`
 This command must be run in the root directory of an Adapt framework installation.
 
@@ -121,14 +121,16 @@ This command must be run in the root directory of an Adapt framework installatio
 `adapt install contrib-pageLevelProgress@1.1.0`  
 
 6. To use the CLI to install a plug-in that is not registered with [Adapt Plug-in Browser](https://www.adaptlearning.org/index.php/plugin-browser/) registry:  
-    1. Copy the uncompressed folder to the proper location for the type of plug-in. Components: *src/components*. Extensions: *src/extensions*. Menu: *src/menu*. Theme: *src/theme*. Note: The Adapt framework allows only one theme and one menu at a time. Uninstall the current before replacing it with an alternative. More than one menu is allowed.  
+    1. Copy the uncompressed folder to the proper location for the type of plug-in. Components: *src/components*. Extensions: *src/extensions*. Menu: *src/menu*. Theme: *src/theme*. Note: The Adapt framework allows only one theme. Uninstall the current before replacing it with an alternative. More than one menu is allowed.  
     2. Open *adapt.json* in an editor and add the full name of the new component to the list.  
     3. Run the following command from the course root:  
     `adapt install`  
+After installation, most CLI commands will operate on the plug-in with the exception of `adapt update`. Plug-ins must be registered with the [Adapt Plugin Browser](https://www.adaptlearning.org/index.php/plugin-browser/) for `adapt update` to succeed.
 
 7. To update all registered plug-ins to their most recent public release:  
-`adapt install`  
-Since no plug-in name is specified in this command, all plug-ins listed in *adapt.json* are reinstalled. If the list includes a plug-in that is not registered, it will not be reinstalled. **Note:** Whether the plug-in is updated will be determined by the compatible framework versions specified in *adapt.json*.  
+`adapt update`  
+Since no plug-in name is specified in this command, all plug-ins listed in *adapt.json* are reinstalled. Whether the plug-in is updated will be determined by the compatible framework versions specified in *adapt.json*.  If it includes a plug-in that is not registered, it will not be updated.    
+**Note to developers:** The CLI determines newest version by comparing release tags in the GitHub repo. Be sure to use a tag when you release a new version.   
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ### adapt ls  
